@@ -186,12 +186,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "MOROCCO",
-      t2: "150+ FIXED-PRICE ROUTES",
+      t2: "150+ POPULAR MOROCCO ROUTES",
       t3: "From Tangier to Dakhla,<br>one driver, one price",
     },
     inset: {
       country: "Morocco",
-      tagline: "One driver, one fixed price",
+      tagline: "One driver, estimated price",
     },
     types: {
       airport: { n: "Airport transfer", d: "Meet & greet in arrivals", e: "From €40" },
@@ -236,7 +236,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "travellers",
       privateDriver: "private driver",
       fuelTollsAcIncluded: "fuel, tolls & A/C included",
-      fixedPricePerVehicle: "fixed price per vehicle",
+      fixedPricePerVehicle: "estimated price per vehicle",
       upToSeats: (max) => `Up to ${max} seats`,
       vehiclePrefix: "Vehicle",
       fromPrice: (p) => `From €${p}`,
@@ -251,7 +251,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "What kind of trip are you [planning?]",
-        subtitle: "Five quick questions and we'll match your driver, vehicle and fixed price.",
+        subtitle: "Five quick questions and we'll match your driver, vehicle and estimated price.",
       },
       s2: {
         cityTitle: "Where are we [driving?]",
@@ -268,7 +268,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "Your route",
         statChoose: "Choose both ends to see the distance",
         statLocalDesc: "Arrivals hall to your door",
-        statPerVehicle: "fixed price per vehicle",
+        statPerVehicle: "estimated price per vehicle",
       },
       s3: {
         title: "How many [travellers?]",
@@ -290,14 +290,14 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "Matching your driver",
       routeChecked: "Route checked",
       vehicleMatched: (car) => `${car} matched`,
-      priceLocked: "Fixed price locked",
+      priceLocked: "Estimated price calculated",
       done: "Done",
       roadDesc: "of road with the same driver",
-      doorToDoorDesc: "door to door, fixed price",
+      doorToDoorDesc: "door to door, estimated price",
     },
     result: {
       title: "Your driver is [ready]",
-      yourFixedPrice: "Your fixed price",
+      yourFixedPrice: "Your estimated price",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} MAD per vehicle · ${comfort} ${cname.toLowerCase()}, ${car}`,
       trip: "Trip",
       distance: "Distance",
@@ -323,11 +323,11 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       emailErrorGeneric: "We couldn't save your request right now. Please try again, or send your trip on WhatsApp below.",
       or: "or",
       waBtn: "Send my trip on WhatsApp",
-      finePrint: "Estimate from our published rates. Your driver confirms the exact fixed price on WhatsApp, usually within minutes.",
+      finePrint: "Estimate from our published rates. Your driver confirms the exact price and availability on WhatsApp, usually within minutes.",
       startAgain: "Start again",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hello Private Morocco Transfers! 👋\nI'd like a fixed price for:\n• ${typeName}: ${route}\n• Travellers: ${pax}\n• Vehicle: ${comfort} (${car})\n• When: ${when}\nTrip finder estimate: from €${price}\nIs a driver available?`,
+      `Hello Private Morocco Transfers! 👋\nI'd like an estimated price for:\n• ${typeName}: ${route}\n• Travellers: ${pax}\n• Vehicle: ${comfort} (${car})\n• When: ${when}\nTrip finder estimate: from €${price}\nIs a driver available?`,
     back: "← Back",
     edit: "← Edit",
     routeInfoTexts: {
@@ -341,8 +341,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "Same driver throughout",
     },
     projTexts: {
-      subTrip: "Fixed price · same driver · fuel & tolls included",
-      fromFixed: (price) => `From €${price} fixed`,
+      subTrip: "Estimated price · same driver · fuel & tolls included",
+      fromFixed: (price) => `From €${price} est.`,
     },
   },
 
@@ -386,12 +386,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "MAROC",
-      t2: "+150 TRAJETS À PRIX FIXE",
-      t3: "De Tanger à Dakhla,<br>un chauffeur, un prix fixe",
+      t2: "+150 TRAJETS À TARIF ESTIMÉ",
+      t3: "De Tanger à Dakhla,<br>un chauffeur, un tarif estimé",
     },
     inset: {
       country: "Maroc",
-      tagline: "Un chauffeur, un tarif fixe garanti",
+      tagline: "Un chauffeur, un tarif estimé transparent",
     },
     types: {
       airport: { n: "Transfert aéroport", d: "Accueil personnalisé aux arrivées", e: "Dès 40 €" },
@@ -436,7 +436,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "voyageurs",
       privateDriver: "chauffeur privé",
       fuelTollsAcIncluded: "carburant, péages & clim inclus",
-      fixedPricePerVehicle: "tarif fixe par véhicule",
+      fixedPricePerVehicle: "tarif estimé par véhicule",
       upToSeats: (max) => `Jusqu'à ${max} places`,
       vehiclePrefix: "Véhicule",
       fromPrice: (p) => `Dès ${p} €`,
@@ -451,7 +451,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "Quel type de trajet [prévoyez-vous ?]",
-        subtitle: "Cinq questions rapides pour trouver votre chauffeur, votre véhicule et votre tarif fixe garanti.",
+        subtitle: "Cinq questions rapides pour trouver votre chauffeur, votre véhicule et votre tarif estimé.",
       },
       s2: {
         cityTitle: "Où souhaitez-vous [vous rendre ?]",
@@ -468,7 +468,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "Votre itinéraire",
         statChoose: "Sélectionnez vos deux points pour afficher la distance",
         statLocalDesc: "Du hall des arrivées jusqu'à votre hôtel",
-        statPerVehicle: "tarif fixe par véhicule",
+        statPerVehicle: "tarif estimé par véhicule",
       },
       s3: {
         title: "Combien de [voyageurs ?]",
@@ -497,7 +497,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     result: {
       title: "Votre chauffeur est [prêt]",
-      yourFixedPrice: "Votre tarif fixe garanti",
+      yourFixedPrice: "Votre tarif estimé",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} MAD par véhicule · ${comfort} ${cname.toLowerCase()}, ${car}`,
       trip: "Trajet",
       distance: "Distance",
@@ -541,8 +541,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "Même chauffeur tout au long du trajet",
     },
     projTexts: {
-      subTrip: "Prix fixe · même chauffeur · carburant & péages inclus",
-      fromFixed: (price) => `Dès ${price} € garanti`,
+      subTrip: "Tarif estimé · même chauffeur · carburant & péages inclus",
+      fromFixed: (price) => `Dès ${price} € estimé`,
     },
   },
 
@@ -586,12 +586,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "MARRUECOS",
-      t2: "+150 RUTAS A PRECIO FIJO",
+      t2: "+150 RUTAS A PRECIO ESTIMADO",
       t3: "De Tánger a Dajla,<br>un chófer, un precio cerrado",
     },
     inset: {
       country: "Marruecos",
-      tagline: "Un chófer privado, precio fijo garantizado",
+      tagline: "Un chófer privado, precio estimado transparente",
     },
     types: {
       airport: { n: "Traslado aeropuerto", d: "Bienvenida con cartel en llegadas", e: "Desde 40 €" },
@@ -636,7 +636,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "pasajeros",
       privateDriver: "chófer privado",
       fuelTollsAcIncluded: "combustible, peajes y A/C incluidos",
-      fixedPricePerVehicle: "precio fijo por vehículo",
+      fixedPricePerVehicle: "precio estimado por vehículo",
       upToSeats: (max) => `Hasta ${max} plazas`,
       vehiclePrefix: "Vehículo",
       fromPrice: (p) => `Desde ${p} €`,
@@ -651,7 +651,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "¿Qué tipo de viaje estás [planeando?]",
-        subtitle: "Cinco preguntas rápidas y asignamos tu chófer, tu vehículo y tu precio fijo garantizado.",
+        subtitle: "Cinco preguntas rápidas y asignamos tu chófer, tu vehículo y tu precio estimado.",
       },
       s2: {
         cityTitle: "¿A dónde vamos a [viajar?]",
@@ -668,7 +668,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "Tu itinerario",
         statChoose: "Selecciona origen y destino para ver la distancia",
         statLocalDesc: "De la sala de llegadas a la puerta de tu hotel",
-        statPerVehicle: "precio fijo por vehículo",
+        statPerVehicle: "precio estimado por vehículo",
       },
       s3: {
         title: "¿Cuántos [viajeros sois?]",
@@ -690,14 +690,14 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "Asignando tu chófer",
       routeChecked: "Ruta confirmada",
       vehicleMatched: (car) => `${car} asignado`,
-      priceLocked: "Precio fijo garantizado",
+      priceLocked: "Precio estimado calculado",
       done: "Listo",
       roadDesc: "de ruta con el mismo chófer",
       doorToDoorDesc: "puerta a puerta, tarifa cerrada",
     },
     result: {
       title: "Tu chófer está [preparado]",
-      yourFixedPrice: "Tu precio fijo garantizado",
+      yourFixedPrice: "Tu precio estimado",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} MAD por vehículo · ${comfort} ${cname.toLowerCase()}, ${car}`,
       trip: "Viaje",
       distance: "Distancia",
@@ -727,7 +727,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Volver a empezar",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `¡Hola Private Morocco Transfers! 👋\nMe gustaría confirmar precio fijo para:\n• ${typeName}: ${route}\n• Pasajeros: ${pax}\n• Vehículo: ${comfort} (${car})\n• Fecha: ${when}\nEstimación del buscador: desde ${price} €\n¿Tienen un chófer disponible?`,
+      `¡Hola Private Morocco Transfers! 👋\nMe gustaría consultar el precio estimado para:\n• ${typeName}: ${route}\n• Pasajeros: ${pax}\n• Vehículo: ${comfort} (${car})\n• Fecha: ${when}\nEstimación del buscador: desde ${price} €\n¿Tienen un chófer disponible?`,
     back: "← Atrás",
     edit: "← Modificar",
     routeInfoTexts: {
@@ -741,8 +741,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "Mismo chófer todo el recorrido",
     },
     projTexts: {
-      subTrip: "Precio fijo · mismo chófer · combustible y peajes incluidos",
-      fromFixed: (price) => `Desde ${price} € cerrado`,
+      subTrip: "Precio estimado · mismo chófer · combustible y peajes incluidos",
+      fromFixed: (price) => `Desde ${price} € est.`,
     },
   },
 
@@ -786,12 +786,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "MAROCCO",
-      t2: "+150 TRATTE A PREZZO FISSO",
-      t3: "Da Tangeri a Dakhla,<br>un autista, un prezzo fisso",
+      t2: "+150 TRATTE A PREZZO STIMATO",
+      t3: "Da Tangeri a Dakhla,<br>un autista, un prezzo stimato",
     },
     inset: {
       country: "Marocco",
-      tagline: "Un autista privato, tariffa fissa garantita",
+      tagline: "Un autista privato, tariffa stimata trasparente",
     },
     types: {
       airport: { n: "Transfer aeroporto", d: "Accoglienza agli arrivi con cartello", e: "Da 40 €" },
@@ -836,7 +836,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "passeggeri",
       privateDriver: "autista privato",
       fuelTollsAcIncluded: "carburante, pedaggi e A/C inclusi",
-      fixedPricePerVehicle: "prezzo fisso per veicolo",
+      fixedPricePerVehicle: "prezzo stimato per veicolo",
       upToSeats: (max) => `Fino a ${max} posti`,
       vehiclePrefix: "Veicolo",
       fromPrice: (p) => `Da ${p} €`,
@@ -868,7 +868,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "Il tuo itinerario",
         statChoose: "Scegli partenza e arrivo per visualizzare la distanza",
         statLocalDesc: "Dagli arrivi direttamente alla porta dell'hotel",
-        statPerVehicle: "prezzo fisso a veicolo",
+        statPerVehicle: "prezzo stimato a veicolo",
       },
       s3: {
         title: "Quanti [viaggiatori siete?]",
@@ -890,14 +890,14 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "Assegnazione autista in corso",
       routeChecked: "Percorso verificato",
       vehicleMatched: (car) => `${car} assegnato`,
-      priceLocked: "Prezzo fisso bloccato",
+      priceLocked: "Prezzo stimato calcolato",
       done: "Fatto",
       roadDesc: "di strada con lo stesso autista",
       doorToDoorDesc: "porta a porta, tariffa fissa",
     },
     result: {
       title: "Il tuo autista è [pronto]",
-      yourFixedPrice: "La tua tariffa fissa garantita",
+      yourFixedPrice: "La tua tariffa stimata",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} MAD per veicolo · ${comfort} ${cname.toLowerCase()}, ${car}`,
       trip: "Viaggio",
       distance: "Distanza",
@@ -927,7 +927,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Ricomincia",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Buongiorno Private Morocco Transfers! 👋\nVorrei confermare la tariffa fissa per:\n• ${typeName}: ${route}\n• Passeggeri: ${pax}\n• Veicolo: ${comfort} (${car})\n• Periodo: ${when}\nStima preventivo: da ${price} €\nAvete un autista disponibile?`,
+      `Buongiorno Private Morocco Transfers! 👋\nVorrei richiedere il prezzo stimato per:\n• ${typeName}: ${route}\n• Passeggeri: ${pax}\n• Veicolo: ${comfort} (${car})\n• Periodo: ${when}\nStima preventivo: da ${price} €\nAvete un autista disponibile?`,
     back: "← Indietro",
     edit: "← Modifica",
     routeInfoTexts: {
@@ -941,8 +941,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "Stesso autista per tutto il viaggio",
     },
     projTexts: {
-      subTrip: "Prezzo fisso · stesso autista · carburante e pedaggi inclusi",
-      fromFixed: (price) => `Da ${price} € garantito`,
+      subTrip: "Prezzo stimato · stesso autista · carburante e pedaggi inclusi",
+      fromFixed: (price) => `Da ${price} € stimato`,
     },
   },
 
@@ -986,12 +986,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "MAROKKO",
-      t2: "150+ FESTPREIS-ROUTEN",
+      t2: "150+ ROUTEN MIT RICHTPREIS",
       t3: "Von Tanger bis Dakhla,<br>ein Fahrer, ein verbindlicher Preis",
     },
     inset: {
       country: "Marokko",
-      tagline: "Ein Privatchauffeur, garantierter Festpreis",
+      tagline: "Ein Privatchauffeur, transparenter geschätzter Preis",
     },
     types: {
       airport: { n: "Flughafentransfer", d: "Abholung mit Namensschild in der Ankunft", e: "Ab 40 €" },
@@ -1036,7 +1036,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "Reisende",
       privateDriver: "Privatchauffeur",
       fuelTollsAcIncluded: "Treibstoff, Maut & Klima inklusive",
-      fixedPricePerVehicle: "Festpreis pro Fahrzeug",
+      fixedPricePerVehicle: "geschätzter Preis pro Fahrzeug",
       upToSeats: (max) => `Bis zu ${max} Sitze`,
       vehiclePrefix: "Fahrzeug",
       fromPrice: (p) => `Ab ${p} €`,
@@ -1051,7 +1051,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "Welche Reise [planen Sie?]",
-        subtitle: "Fünf kurze Fragen und wir ermitteln Ihren Fahrer, das passende Fahrzeug und den Festpreis.",
+        subtitle: "Fünf kurze Fragen und wir ermitteln Ihren Fahrer, das passende Fahrzeug und den geschätzten Preis.",
       },
       s2: {
         cityTitle: "Wohin möchten Sie [fahren?]",
@@ -1068,7 +1068,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "Ihre Route",
         statChoose: "Wählen Sie Start und Ziel für Distanz und Fahrzeit",
         statLocalDesc: "Von der Ankunftshalle bis zur Hoteltür",
-        statPerVehicle: "verbindlicher Festpreis pro Fahrzeug",
+        statPerVehicle: "geschätzter Preis pro Fahrzeug",
       },
       s3: {
         title: "Wie viele [Reisende sind Sie?]",
@@ -1090,14 +1090,14 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "Fahrer wird zugeteilt",
       routeChecked: "Route überprüft",
       vehicleMatched: (car) => `${car} zugewiesen`,
-      priceLocked: "Festpreis fixiert",
+      priceLocked: "Geschätzter Preis berechnet",
       done: "Fertig",
       roadDesc: "Reisestrecke mit demselben Chauffeur",
-      doorToDoorDesc: "Tür-zu-Tür zum garantierten Festpreis",
+      doorToDoorDesc: "Tür-zu-Tür zum geschätzten Preis",
     },
     result: {
       title: "Ihr Fahrer steht [bereit]",
-      yourFixedPrice: "Ihr garantierter Festpreis",
+      yourFixedPrice: "Ihr geschätzter Preis",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} MAD pro Fahrzeug · ${comfort} ${cname.toLowerCase()}, ${car}`,
       trip: "Fahrt",
       distance: "Distanz",
@@ -1123,11 +1123,11 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       emailErrorGeneric: "Anfrage konnte nicht gespeichert werden. Bitte versuchen Sie es erneut oder schreiben Sie uns per WhatsApp.",
       or: "oder",
       waBtn: "Fahrt per WhatsApp anfragen",
-      finePrint: "Schätzung basierend auf unseren regulären Tarifen. Ihr Fahrer bestätigt Festpreis und Verfügbarkeit direkt auf WhatsApp.",
+      finePrint: "Schätzung basierend auf unseren regulären Tarifen. Ihr Fahrer bestätigt den genauen Preis und die Verfügbarkeit direkt auf WhatsApp.",
       startAgain: "Neu starten",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hallo Private Morocco Transfers! 👋\nIch hätte gerne ein Festpreis-Angebot für:\n• ${typeName}: ${route}\n• Reisende: ${pax}\n• Fahrzeug: ${comfort} (${car})\n• Reisezeitraum: ${when}\nReise-Finder Schätzung: ab ${price} €\nIst ein Fahrer verfügbar?`,
+      `Hallo Private Morocco Transfers! 👋\nIch hätte gerne ein Preisangebot für:\n• ${typeName}: ${route}\n• Reisende: ${pax}\n• Fahrzeug: ${comfort} (${car})\n• Reisezeitraum: ${when}\nReise-Finder Schätzung: ab ${price} €\nIst ein Fahrer verfügbar?`,
     back: "← Zurück",
     edit: "← Anpassen",
     routeInfoTexts: {
@@ -1141,8 +1141,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "Derselbe Fahrer während der gesamten Reise",
     },
     projTexts: {
-      subTrip: "Festpreis · derselbe Fahrer · Maut & Treibstoff inklusive",
-      fromFixed: (price) => `Ab ${price} € garantiert`,
+      subTrip: "Geschätzter Preis · derselbe Fahrer · Maut & Treibstoff inklusive",
+      fromFixed: (price) => `Ab ${price} € geschätzt`,
     },
   },
 
@@ -1186,12 +1186,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "المغرب",
-      t2: "+150 مسار بسعر ثابت",
+      t2: "+150 مسار بسعر تقديري",
       t3: "من طنجة إلى الداخلة،<br>سائقك الخاص بسعر محدد ومضمون",
     },
     inset: {
       country: "المغرب",
-      tagline: "سائق خاص بسعر ثابت ومضمون",
+      tagline: "سائق خاص بسعر تقديري شفاف",
     },
     types: {
       airport: { n: "توصيل المطار", d: "استقبال بالاسم في صالة الوصول", e: "من 40 €" },
@@ -1236,7 +1236,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "مسافرين",
       privateDriver: "سائق خاص",
       fuelTollsAcIncluded: "شامل الوقود والرسوم والتكييف",
-      fixedPricePerVehicle: "سعر ثابت للسيارة بالكامل",
+      fixedPricePerVehicle: "سعر تقديري للسيارة بالكامل",
       upToSeats: (max) => `حتى ${max} مقاعد`,
       vehiclePrefix: "نوع السيارة",
       fromPrice: (p) => `ابتداءً من ${p} €`,
@@ -1251,7 +1251,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "ما نوع الرحلة التي [تخطط لها؟]",
-        subtitle: "خمسة أسئلة سريعة لنحدد لك السائق والسيارة والسعر الثابت المضمون.",
+        subtitle: "خمسة أسئلة سريعة لنحدد لك السائق والسيارة والسعر التقديري.",
       },
       s2: {
         cityTitle: "إلى أين تريد [السفر؟]",
@@ -1268,7 +1268,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "مسار الرحلة",
         statChoose: "اختر نقطتي البداية والنهاية لمعرفة المسافة",
         statLocalDesc: "من صالة الوصول مباشرة إلى باب فندقك",
-        statPerVehicle: "سعر ثابت وشامل للسيارة بالكامل",
+        statPerVehicle: "سعر تقديري وشامل للسيارة بالكامل",
       },
       s3: {
         title: "كم عدد [المسافرين؟]",
@@ -1290,14 +1290,14 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "جارٍ تخصيص السائق",
       routeChecked: "تم التحقق من المسار",
       vehicleMatched: (car) => `تم تعيين ${car}`,
-      priceLocked: "تم قفل السعر الثابت",
+      priceLocked: "تم حساب السعر التقديري",
       done: "جاهز",
       roadDesc: "طريق مع نفس السائق",
-      doorToDoorDesc: "من الباب إلى الباب بسعر ثابت",
+      doorToDoorDesc: "من الباب إلى الباب بسعر تقديري",
     },
     result: {
       title: "سائقك في [انتظارك]",
-      yourFixedPrice: "سعرك الثابت والمضمون",
+      yourFixedPrice: "سعرك التقديري",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} درهم مغربي للسيارة · ${comfort} ${cname}، ${car}`,
       trip: "الرحلة",
       distance: "المسافة",
@@ -1323,11 +1323,11 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       emailErrorGeneric: "تعذر حفظ طلبك حالياً. يرجى المحاولة لاحقاً أو مراسلتنا فوراً عبر واتساب.",
       or: "أو",
       waBtn: "إرسال طلبي عبر واتساب",
-      finePrint: "تقدير دقيق بناءً على أسعارنا المعتمدة. سيؤكد لك السائق التفاصيل والسعر الثابت مباشرة عبر واتساب.",
+      finePrint: "تقدير دقيق بناءً على أسعارنا المعتمدة. سيؤكد لك السائق التفاصيل والسعر النهائي مباشرة عبر واتساب.",
       startAgain: "البدء من جديد",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `السلام عليكم Private Morocco Transfers! 👋\nأود الحصول على تأكيد السعر الثابت لخدمة:\n• ${typeName}: ${route}\n• عدد الركاب: ${pax}\n• السيارة: ${comfort} (${car})\n• الموعد: ${when}\nتقدير الحساب: ابتداءً من ${price}€\nهل يتوفر سائق لهذه الرحلة؟`,
+      `السلام عليكم Private Morocco Transfers! 👋\nأود الاستفسار عن السعر التقديري لخدمة:\n• ${typeName}: ${route}\n• عدد الركاب: ${pax}\n• السيارة: ${comfort} (${car})\n• الموعد: ${when}\nتقدير الحساب: ابتداءً من ${price}€\nهل يتوفر سائق لهذه الرحلة؟`,
     back: "رجوع ←",
     edit: "تعديل ←",
     routeInfoTexts: {
@@ -1341,8 +1341,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "نفس السائق طوال الجولة",
     },
     projTexts: {
-      subTrip: "سعر ثابت · نفس السائق · الوقود ورسوم الطرق مشمولة",
-      fromFixed: (price) => `ابتداءً من ${price} € ثابت`,
+      subTrip: "سعر تقديري · نفس السائق · الوقود ورسوم الطرق مشمولة",
+      fromFixed: (price) => `ابتداءً من ${price} € تقديري`,
     },
   },
 
@@ -1386,12 +1386,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "MARROCOS",
-      t2: "+150 ROTAS A PREÇO FIXO",
-      t3: "De Tânger a Dakhla,<br>um motorista, um preço fixo garantido",
+      t2: "+150 ROTAS A PREÇO ESTIMADO",
+      t3: "De Tânger a Dakhla,<br>um motorista, um preço estimado transparente",
     },
     inset: {
       country: "Marrocos",
-      tagline: "Um motorista particular, preço fixo garantido",
+      tagline: "Um motorista particular, preço estimado transparente",
     },
     types: {
       airport: { n: "Transfer de aeroporto", d: "Recepção com placa nas chegadas", e: "Desde 40 €" },
@@ -1436,7 +1436,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "passageiros",
       privateDriver: "motorista particular",
       fuelTollsAcIncluded: "combustível, portagens e A/C incluídos",
-      fixedPricePerVehicle: "preço fixo por veículo",
+      fixedPricePerVehicle: "preço estimado por veículo",
       upToSeats: (max) => `Até ${max} lugares`,
       vehiclePrefix: "Veículo",
       fromPrice: (p) => `Desde ${p} €`,
@@ -1451,7 +1451,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "Que tipo de viagem está a [planear?]",
-        subtitle: "Cinco perguntas rápidas e combinamos o motorista, o veículo ideal e o preço fixo garantido.",
+        subtitle: "Cinco perguntas rápidas e combinamos o motorista, o veículo ideal e o preço estimado.",
       },
       s2: {
         cityTitle: "Para onde vamos [viajar?]",
@@ -1468,7 +1468,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "O seu itinerário",
         statChoose: "Escolha partida e destino para ver a distância",
         statLocalDesc: "Da sala de chegadas à porta do seu hotel",
-        statPerVehicle: "preço fixo por veículo",
+        statPerVehicle: "preço estimado por veículo",
       },
       s3: {
         title: "Quantos [viajantes são?]",
@@ -1490,14 +1490,14 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "A atribuir o seu motorista",
       routeChecked: "Itinerário validado",
       vehicleMatched: (car) => `${car} atribuído`,
-      priceLocked: "Preço fixo confirmado",
+      priceLocked: "Preço estimado calculado",
       done: "Concluído",
       roadDesc: "de estrada com o mesmo motorista",
-      doorToDoorDesc: "porta a porta, preço fixo",
+      doorToDoorDesc: "porta a porta, preço estimado",
     },
     result: {
       title: "O seu motorista está [pronto]",
-      yourFixedPrice: "O seu preço fixo garantido",
+      yourFixedPrice: "O seu preço estimado",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} MAD por veículo · ${comfort} ${cname.toLowerCase()}, ${car}`,
       trip: "Viagem",
       distance: "Distância",
@@ -1527,7 +1527,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Começar de novo",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Olá Private Morocco Transfers! 👋\nGostaria de confirmar o preço fixo para:\n• ${typeName}: ${route}\n• Passageiros: ${pax}\n• Veículo: ${comfort} (${car})\n• Data: ${when}\nEstimativa do simulador: desde ${price} €\nTêm um motorista disponível?`,
+      `Olá Private Morocco Transfers! 👋\nGostaria de consultar o preço estimado para:\n• ${typeName}: ${route}\n• Passageiros: ${pax}\n• Veículo: ${comfort} (${car})\n• Data: ${when}\nEstimativa do simulador: desde ${price} €\nTêm um motorista disponível?`,
     back: "← Voltar",
     edit: "← Alterar",
     routeInfoTexts: {
@@ -1541,8 +1541,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "Mesmo motorista durante todo o percurso",
     },
     projTexts: {
-      subTrip: "Preço fixo · mesmo motorista · combustível e portagens incluídos",
-      fromFixed: (price) => `Desde ${price} € garantido`,
+      subTrip: "Preço estimado · mesmo motorista · combustível e portagens incluídos",
+      fromFixed: (price) => `Desde ${price} € estimado`,
     },
   },
 
@@ -1586,12 +1586,12 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     map: {
       t1: "MAROKKO",
-      t2: "150+ VASTE PRIJS ROUTES",
+      t2: "150+ ROUTES MET GESCHATTE PRIJS",
       t3: "Van Tanger tot Dakhla,<br>één chauffeur, één gegarandeerde prijs",
     },
     inset: {
       country: "Marokko",
-      tagline: "Eén privéchauffeur, vaste prijs gegarandeerd",
+      tagline: "Eén privéchauffeur, transparante geschatte prijs",
     },
     types: {
       airport: { n: "Luchthaventransfer", d: "Ontvangst met naambordje in de aankomsthal", e: "Vanaf €40" },
@@ -1636,7 +1636,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       travellers: "reizigers",
       privateDriver: "privéchauffeur",
       fuelTollsAcIncluded: "brandstof, tol & airco inbegrepen",
-      fixedPricePerVehicle: "vaste prijs per voertuig",
+      fixedPricePerVehicle: "geschatte prijs per voertuig",
       upToSeats: (max) => `Tot ${max} zitplaatsen`,
       vehiclePrefix: "Voertuig",
       fromPrice: (p) => `Vanaf €${p}`,
@@ -1651,7 +1651,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "Wat voor reis bent u van [plan?]",
-        subtitle: "Vijf korte vragen en we koppelen de ideale chauffeur, auto en vaste prijs aan uw rit.",
+        subtitle: "Vijf korte vragen en we koppelen de ideale chauffeur, auto en geschatte prijs aan uw rit.",
       },
       s2: {
         cityTitle: "Waar rijden we [naartoe?]",
@@ -1668,7 +1668,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
         statRoute: "Uw route",
         statChoose: "Kies vertrek en bestemming om de afstand te zien",
         statLocalDesc: "Van de aankomsthal tot aan uw hoteldeur",
-        statPerVehicle: "vaste prijs per voertuig",
+        statPerVehicle: "geschatte prijs per voertuig",
       },
       s3: {
         title: "Hoeveel [reizigers bent u?]",
@@ -1690,14 +1690,14 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "Chauffeur wordt toegewezen",
       routeChecked: "Route gecontroleerd",
       vehicleMatched: (car) => `${car} geselecteerd`,
-      priceLocked: "Vaste prijs vergrendeld",
+      priceLocked: "Geschatte prijs berekend",
       done: "Klaar",
       roadDesc: "reisafstand met dezelfde chauffeur",
-      doorToDoorDesc: "deur-tot-deur tegen vaste prijs",
+      doorToDoorDesc: "deur-tot-deur tegen geschatte prijs",
     },
     result: {
       title: "Uw chauffeur staat [klaar]",
-      yourFixedPrice: "Uw gegarandeerde vaste prijs",
+      yourFixedPrice: "Uw geschatte prijs",
       madSub: (mad, comfort, cname, car) => `≈ ${mad} MAD per voertuig · ${comfort} ${cname.toLowerCase()}, ${car}`,
       trip: "Rit",
       distance: "Afstand",
@@ -1723,11 +1723,11 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       emailErrorGeneric: "Aanvraag kon niet worden opgeslagen. Probeer het opnieuw of stuur uw rit via WhatsApp.",
       or: "of",
       waBtn: "Verstuur mijn rit via WhatsApp",
-      finePrint: "Schatting op basis van onze officiële tarieven. Uw chauffeur bevestigt de exacte vaste prijs op WhatsApp.",
+      finePrint: "Schatting op basis van onze officiële tarieven. Uw chauffeur bevestigt de exacte prijs op WhatsApp.",
       startAgain: "Opnieuw beginnen",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hallo Private Morocco Transfers! 👋\nIk wil graag een vaste prijs bevestigen voor:\n• ${typeName}: ${route}\n• Reizigers: ${pax}\n• Voertuig: ${comfort} (${car})\n• Wanneer: ${when}\nReisplanner schatting: vanaf €${price}\nIs er een chauffeur beschikbaar?`,
+      `Hallo Private Morocco Transfers! 👋\nIk wil graag een geschatte prijs opvragen voor:\n• ${typeName}: ${route}\n• Reizigers: ${pax}\n• Voertuig: ${comfort} (${car})\n• Wanneer: ${when}\nReisplanner schatting: vanaf €${price}\nIs er een chauffeur beschikbaar?`,
     back: "← Terug",
     edit: "← Wijzigen",
     routeInfoTexts: {
@@ -1741,8 +1741,8 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       sameDriverThroughout: "Dezelfde chauffeur tijdens de gehele reis",
     },
     projTexts: {
-      subTrip: "Vaste prijs · dezelfde chauffeur · brandstof & tol inbegrepen",
-      fromFixed: (price) => `Vanaf €${price} vast`,
+      subTrip: "Geschatte prijs · dezelfde chauffeur · brandstof & tol inbegrepen",
+      fromFixed: (price) => `Vanaf €${price} geschat`,
     },
   },
 };

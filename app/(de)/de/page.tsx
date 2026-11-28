@@ -125,13 +125,13 @@ export default function GermanHomePage() {
                 <Link
                   href="/de/trip-finder"
                   className="btn btn-white"
-                  title="Reise-Finder — Route, Fahrzeug und garantierten Festpreis in 30 Sekunden berechnen"
+                  title="Reise-Finder — Route, Fahrzeug und geschätzten Preis in 30 Sekunden berechnen"
                 >
                   {"Reise-Finder"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"Sofortpreis"}</span>
-                  <span>{"Finden Sie Route, Fahrzeug & Festpreis"}</span>
+                  <span>{"Finden Sie Route, Fahrzeug & geschätzten Preis"}</span>
                 </div>
               </div>
             </div>

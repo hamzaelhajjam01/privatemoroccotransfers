@@ -125,13 +125,13 @@ export default function SpanishHomePage() {
                 <Link
                   href="/es/trip-finder"
                   className="btn btn-white"
-                  title="Buscador de Viaje — Calcule su ruta, vehículo y precio fijo garantizado en 30 segundos"
+                  title="Buscador de Viaje — Calcule su ruta, vehículo y precio estimado en 30 segundos"
                 >
                   {"Buscador de Viaje"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"Precio Directo"}</span>
-                  <span>{"Encuentre su ruta, vehículo y precio fijo"}</span>
+                  <span>{"Encuentre su ruta, vehículo y precio estimado"}</span>
                 </div>
               </div>
             </div>

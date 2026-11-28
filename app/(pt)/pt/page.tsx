@@ -125,13 +125,13 @@ export default function PortugueseHomePage() {
                 <Link
                   href="/pt/trip-finder"
                   className="btn btn-white"
-                  title="Planeador de Viagem — Calcule o seu trajeto, veículo e preço fixo garantido em 30 segundos"
+                  title="Planeador de Viagem — Calcule o seu trajeto, veículo e preço estimado em 30 segundos"
                 >
                   {"Planeador de Viagem"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"Preço Direto"}</span>
-                  <span>{"Encontre o seu trajeto, veículo & preço fixo"}</span>
+                  <span>{"Encontre o seu trajeto, veículo & preço estimado"}</span>
                 </div>
               </div>
             </div>

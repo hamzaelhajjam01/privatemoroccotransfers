@@ -90,13 +90,13 @@ export default function ArabicHomePage() {
                 <Link
                   href="/ar/trip-finder"
                   className="btn btn-white"
-                  title="محدد الرحلات — احسب مسارك ونوع السيارة والسعر الثابت المضمون خلال 30 ثانية"
+                  title="محدد الرحلات — احسب مسارك ونوع السيارة والسعر التقديري خلال 30 ثانية"
                 >
                   {"محدد الرحلات"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"سعر فوري"}</span>
-                  <span>{"اختر مسارك، سيارتك واحصل على السعر الثابت"}</span>
+                  <span>{"اختر مسارك، سيارتك واحصل على السعر التقديري"}</span>
                 </div>
               </div>
             </div>

@@ -112,13 +112,13 @@ export default function Home() {
                 <Link
                   href="/trip-finder"
                   className="btn btn-white"
-                  title="Interactive Trip Finder — Find your route, vehicle & get an instant fixed price quote in 30 seconds"
+                  title="Interactive Trip Finder — Find your route, vehicle & get an instant estimated price quote in 30 seconds"
                 >
                   {"Trip Finder"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"Instant Quote"}</span>
-                  <span>{"Find your route, vehicle & fixed price"}</span>
+                  <span>{"Find your route, vehicle & estimated price"}</span>
                 </div>
               </div>
             </div>

@@ -141,13 +141,13 @@ export default function FrenchHomePage() {
                 <Link
                   href="/fr/trip-finder"
                   className="btn btn-white"
-                  title="Trouver un Trajet — Calculez votre itinéraire, véhicule et tarif fixe garanti en 30 secondes"
+                  title="Trouver un Trajet — Calculez votre itinéraire, véhicule et tarif estimé en 30 secondes"
                 >
                   {"Trouver un Trajet"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"Tarif Immédiat"}</span>
-                  <span>{"Trouvez votre trajet, véhicule & prix fixe"}</span>
+                  <span>{"Trouvez votre trajet, véhicule & tarif estimé"}</span>
                 </div>
               </div>
             </div>

@@ -125,13 +125,13 @@ export default function ItalianHomePage() {
                 <Link
                   href="/it/trip-finder"
                   className="btn btn-white"
-                  title="Trova Viaggio — Calcola percorso, veicolo e tariffa fissa garantita in 30 secondi"
+                  title="Trova Viaggio — Calcola percorso, veicolo e tariffa stimata in 30 secondi"
                 >
                   {"Trova Viaggio"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"Tariffa Subito"}</span>
-                  <span>{"Trova tragitto, veicolo & tariffa fissa"}</span>
+                  <span>{"Trova tragitto, veicolo & tariffa stimata"}</span>
                 </div>
               </div>
             </div>

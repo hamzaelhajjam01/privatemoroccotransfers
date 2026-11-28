@@ -125,13 +125,13 @@ export default function DutchHomePage() {
                 <Link
                   href="/nl/trip-finder"
                   className="btn btn-white"
-                  title="Reisplanner — Bereken uw route, voertuig en gegarandeerde vaste prijs in 30 seconden"
+                  title="Reisplanner — Bereken uw route, voertuig en geschatte prijs in 30 seconden"
                 >
                   {"Reisplanner"}
                 </Link>
                 <div className="cta-tooltip" role="tooltip">
                   <span className="cta-tooltip-badge">{"Directe Prijs"}</span>
-                  <span>{"Vind uw route, voertuig & vaste prijs"}</span>
+                  <span>{"Vind uw route, voertuig & geschatte prijs"}</span>
                 </div>
               </div>
             </div>
