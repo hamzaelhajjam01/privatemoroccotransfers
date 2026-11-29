@@ -11,6 +11,9 @@ type Props = {
   priceSedan: number;
   waUrl: string;
   isFr?: boolean;
+  fromLabel?: string;
+  bookLabel?: string;
+  ariaLabel?: string;
 };
 
 export default function StickyMobileBookingBar({
@@ -19,6 +22,9 @@ export default function StickyMobileBookingBar({
   priceSedan,
   waUrl,
   isFr = false,
+  fromLabel,
+  bookLabel,
+  ariaLabel,
 }: Props) {
   const [visible, setVisible] = useState(false);
   const [currency, setCurrency] = useState<Currency>("EUR");
@@ -73,7 +79,7 @@ export default function StickyMobileBookingBar({
   return (
     <aside
       className="sticky-booking-bar"
-      aria-label={isFr ? "Réservation rapide" : "Quick booking"}
+      aria-label={ariaLabel || (isFr ? "Réservation rapide" : "Quick booking")}
     >
       <div className="sticky-booking-inner">
         <div className="sticky-booking-meta">
@@ -81,7 +87,7 @@ export default function StickyMobileBookingBar({
             {from} → {to}
           </span>
           <span className="sticky-booking-price">
-            <span className="sticky-booking-from">{isFr ? "Dès" : "From"}</span>
+            <span className="sticky-booking-from">{fromLabel || (isFr ? "Dès" : "From")}</span>
             <strong>{converted.formatted}</strong>
             {currency !== "MAD" && (
               <small className="sticky-booking-mad">
@@ -98,7 +104,7 @@ export default function StickyMobileBookingBar({
           className="btn btn-gold btn-sm no-ring sticky-booking-btn"
         >
           <Icon name="whatsapp" size={16} />
-          <span>{isFr ? "Réserver" : "Book"}</span>
+          <span>{bookLabel || (isFr ? "Réserver" : "Book")}</span>
         </a>
       </div>
     </aside>
