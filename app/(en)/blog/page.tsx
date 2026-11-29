@@ -75,6 +75,28 @@ export default function BlogPage() {
         <div className="container">
           <div className="blog-grid">
             <div className="blog-card" data-category="tips">
+              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/marrakech-to-fes-card.webp)" }}></div>
+              <span className="blog-tag">
+                {"Route Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/marrakech-to-fes">
+                  {"Marrakech to Fes: Train, Bus or Private Driver?"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"Train, coach or private driver compared, plus the scenic Middle Atlas route via Ifrane and the Sahara alternative."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-11-29"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="tips">
               <div className="blog-img" style={{ backgroundImage: "url(/img/blog/casablanca-to-marrakech-card.webp)" }}></div>
               <span className="blog-tag">
                 {"Route Guides"}

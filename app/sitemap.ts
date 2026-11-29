@@ -59,6 +59,7 @@ const BLOG_SLUGS = [
   "agafay-desert",
   "ourika-valley",
   "casablanca-to-marrakech",
+  "marrakech-to-fes",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
