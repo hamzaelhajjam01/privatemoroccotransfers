@@ -68,7 +68,7 @@ const G: Record<string, RouteGuide> = {
     href: "/blog/getting-around-morocco",
     img: "/img/blog/getting-around-morocco-card.webp",
     tag: "Morocco Tips",
-    title: "Getting around Morocco: train, bus, grand taxi or private driver?",
+    title: "Transportation in Morocco: train, bus, taxi or private driver?",
     excerpt: "Costs, comfort and luggage space for every way of travelling between cities.",
   },
   taxi: {

@@ -151,18 +151,18 @@ export default function BlogPage() {
               </span>
               <h2 className="blog-title">
                 <Link href="/blog/getting-around-morocco">
-                  {"Getting Around Morocco in 2026: Train, Bus, Grand Taxi or Private Driver?"}
+                  {"Transportation in Morocco: Train, Bus, Taxi or Private Driver?"}
                 </Link>
               </h2>
               <p className="blog-excerpt">
-                {"High-speed Al Boraq trains, CTM coaches, grand taxis, or a dedicated chauffeur. Full breakdown of costs, comfort, and luggage space."}
+                {"Trains, coaches, taxis, car rental and private drivers compared, route by route, with travel times and fixed prices."}
               </p>
               <div className="blog-meta">
                 <span>
                   {"2026-11-06"}
                 </span>
                 <span>
-                  {"9 min read"}
+                  {"10 min read"}
                 </span>
               </div>
             </div>
