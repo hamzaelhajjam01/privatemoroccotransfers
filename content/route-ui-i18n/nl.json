@@ -15,7 +15,7 @@
   "hero": {
     "tag": "Privétransfer tegen Vaste Prijs · 100% Deur-tot-Deur",
     "h1": "Privétransfer van {from} naar {to}",
-    "sub": "Rechtstreekse privétransfer van {from} naar {to} (~{duration}, {distance}) met een gecertificeerde chauffeur. Deur-tot-deur ophaalservice, brandstof, tolwegen en bagagehulp inbegrepen.",
+    "sub": "Rechtstreekse privétransfer van {from} naar {to} met een gecertificeerde chauffeur. Deur-tot-deur ophaalservice, brandstof, tolwegen en bagagehulp inbegrepen.",
     "durBadge": "Reistijd ca.",
     "distBadge": "Afstand",
     "priceBadge": "Vaste prijs",
@@ -36,17 +36,29 @@
     "sedan": "Comfort Sedan",
     "sedanPax": "1–4 Passagiers",
     "sedanDesc": "Skoda Octavia, Toyota Corolla of vergelijkbare moderne sedan. Ideaal voor stellen en soloreizigers met standaard bagage.",
-    "sedanSpecs": ["1–4 passagiers", "3 koffers", "Airco & mineraalwater"],
+    "sedanSpecs": [
+      "1–4 passagiers",
+      "3 koffers",
+      "Airco & mineraalwater"
+    ],
     "vanCat": "Ruime Van",
     "van": "Ruime Van / SUV",
     "vanPax": "5–7 Passagiers",
     "vanDesc": "Mercedes-Benz Vito, V-Klasse of Hyundai H1. Hoog dak, royale beenruimte en veel bagageruimte voor gezinnen.",
-    "vanSpecs": ["5–7 passagiers", "6 grote koffers", "Dual-zone airco & USB"],
+    "vanSpecs": [
+      "5–7 passagiers",
+      "6 grote koffers",
+      "Dual-zone airco & USB"
+    ],
     "minibusCat": "Minibus",
     "minibus": "Privé Minibus",
     "minibusPax": "8–14 Passagiers",
     "minibusDesc": "Mercedes Sprinter VIP of Ford Transit. Geschikt voor grotere gezelschappen, bruiloftsgasten, golfgroepen en rondreizen.",
-    "minibusSpecs": ["8–14 passagiers", "14 koffers", "Klimaatregeling & verstelbare stoelen"],
+    "minibusSpecs": [
+      "8–14 passagiers",
+      "14 koffers",
+      "Klimaatregeling & verstelbare stoelen"
+    ],
     "bookSedan": "Boek Sedan",
     "bookVan": "Boek Van",
     "bookMinibus": "Boek Minibus",
@@ -58,7 +70,7 @@
       },
       {
         "title": "Duidelijke Betaalvoorwaarden",
-        "desc": "Onder €300 betaalt u zonder aanbetaling rechtstreeks aan de chauffeur. Boven €300 geldt een aanbetaling van 30% en de rest in Marokko."
+        "desc": "Onder €300 geen aanbetaling en rechtstreeks te betalen aan de chauffeur; daarboven geldt een aanbetaling van 30% en de rest in Marokko."
       },
       {
         "title": "Deur-tot-Deur Service",
@@ -72,53 +84,29 @@
   },
   "journey": {
     "highlightsLabel": "Reisdetails",
-    "highlightsTitle": "Routekenmerken & tussenstops",
+    "highlightsTitle": "Routedetails, wegtraject & tussenstops",
     "overviewLabel": "Ophaal- & Routelogistiek",
     "roadDescTemplate": "Deze verbinding van {distance} tussen {from} en {to} loopt grotendeels over {highway}, met een gemiddelde reistijd van {duration} en flexibele tussenstops op verzoek.",
     "directionCopy": {
       "airport_arrival": {
-        "sectionLabel": "Luchthaven Aankomstprotocol",
-        "heading": "Landing op {from} → Rechtstreeks naar {to}",
-        "introParagraph": "Na uw landing op {from} volgt ons team uw vlucht live tot de aankomsthal. Uw chauffeur wacht u op met een naambordje, helpt met de koffers en rijdt {distance} (~{duration}) via {highway} tot aan uw hotel of dichtstbijzijnde riadpoort in {to}.",
-        "bullets": [
-          "Live vluchtmonitoring op {from} inclusief 45 minuten gratis wachttijd na de landing.",
-          "Persoonlijke ontvangst in de aankomsthal zonder toeslag bij vertraagde bagageafhandeling.",
-          "Deur-tot-deur aankomst in {to}, met afstemming voor een kruier bij autovrije medinasteegjes.",
-          "Vaste prijs €{price_sedan} per sedan; onder €300 directe betaling aan chauffeur (boven €300 30% aanbetaling)."
-        ]
+        "sectionLabel": "Routedetails & Aankomst",
+        "heading": "Van {from} naar {to}: route en ontvangst",
+        "introParagraph": "Bij uw landing op {from} volgen wij uw vlucht live en wacht uw chauffeur u op in de aankomsthal met een naambordje. Via vlotte, moderne wegen rijdt u rechtstreeks naar uw hotel of de dichtstbijzijnde riadpoort in {to}, met alle vrijheid voor een korte koffie- of fotostop."
       },
       "airport_departure": {
-        "sectionLabel": "Vertrek Luchthavenprotocol",
-        "heading": "Stipte rit van {from} naar {to}",
-        "introParagraph": "Voor uw vlucht vanaf {to} staat de chauffeur 10 minuten voor vertrek klaar bij uw accommodatie of dichtstbijzijnde poort in {from}. Reken circa {duration} voor de {distance} over {highway} plus tijd voor check-in.",
-        "bullets": [
-          "Stipt ophalen overal in {from}, inclusief de berijdbare toegangspoorten van de medina.",
-          "Ruim ingeplande reistijd over {distance} (~{duration}) tot de vertrekhal van {to}.",
-          "Rechtstreeks afzetten bij de vertrekhal met volledige hulp bij het uitladen.",
-          "€{price_sedan} vast per auto: onder €300 direct aan de chauffeur, boven €300 30% aanbetaling."
-        ]
+        "sectionLabel": "Routedetails & Vertrek",
+        "heading": "Van {from} naar {to}: stipt naar de terminal",
+        "introParagraph": "Voor vertrek vanuit {from} naar {to} staat de chauffeur tien minuten vóór het afgesproken tijdstip bij uw accommodatie of riadpoort. De rit verloopt over goed onderhouden hoofdwegen tot aan de vertrekhal, met ruimte voor een korte pauze indien gewenst."
       },
       "port_transfer": {
-        "sectionLabel": "Haven & Veerbootverbinding",
-        "heading": "Directe haventransfer: {from} naar {to}",
-        "introParagraph": "Vermijd onduidelijke taxitarieven bij de veerbootterminal tussen {from} en {to}. Over {distance} (~{duration} via {highway}) stemmen wij het ophalen precies af op de aankomst van uw veerboot.",
-        "bullets": [
-          "Ophaaltijd afgestemd op de actuele aankomst of afvaart van veerboten tussen {from} en {to}.",
-          "Ruime gekoelde voertuigen met veel kofferruimte voor gezinsbagage.",
-          "Vaste prijs €{price_sedan} inclusief tol en brandstof zonder extra havengelden.",
-          "Onder €300 direct aan chauffeur; boven €300 is 30% aanbetaling vereist en de rest in Marokko."
-        ]
+        "sectionLabel": "Routedetails Veerhaven",
+        "heading": "Rechtstreekse verbinding tussen {from} en {to}",
+        "introParagraph": "Zonder wachttijd bij de veerterminal stemmen wij de rit tussen {from} en {to} exact af op de aankomsttijd van de boot. U reist ontspannen met veel kofferruimte en de mogelijkheid om onderweg even te pauzeren."
       },
       "intercity": {
-        "sectionLabel": "Directe Intercity Logistiek",
-        "heading": "Zorgeloos van {from} naar {to} zonder overstappen",
-        "introParagraph": "Een privéchauffeur van {from} naar {to} bespaart overstappen op stations, busterminals en gesleep met koffers. U rijdt {distance} in ongeveer {duration} via {highway} op uw eigen gekozen vertrektijd.",
-        "bullets": [
-          "Flexibele vertrektijd direct vanaf uw hotel, riad of privéadres in {from}.",
-          "Comfortabele rit over {distance} via {highway} rechtstreeks naar {to}.",
-          "Gratis korte tussenstops onderweg voor foto's, koffie of een lunchpauze.",
-          "Vanaf €{price_sedan} per sedan; onder €300 zonder aanbetaling (boven €300 30% aanbetaling, rest ter plaatse)."
-        ]
+        "sectionLabel": "Routedetails Intercity",
+        "heading": "Comfortabel over de weg van {from} naar {to}",
+        "introParagraph": "Met een privéchauffeur van {from} naar {to} voorkomt u overstappen op trein- of busstations met zware koffers. U vertrekt op het tijdstip dat u uitkomt via moderne snelwegen of mooie routes, met onderweg vrije tussenstops voor koffie, uitzichtpunten of een lunchpauze."
       }
     }
   },
@@ -128,7 +116,7 @@
     "steps": [
       {
         "title": "Aanvraag via WhatsApp",
-        "desc": "Stuur uw reisdatum, ophaallocatie in {from} en aantal passagiers. Geen ingewikkelde formulieren en geen aanbetaling onder €300."
+        "desc": "Stuur uw reisdatum, ophaallocatie in {from} en aantal passagiers via WhatsApp — snel en zonder ingewikkelde formulieren."
       },
       {
         "title": "Directe Bevestiging",
@@ -136,19 +124,25 @@
       },
       {
         "title": "Deur-tot-Deur & Betaling",
-        "desc": "Uw chauffeur haalt u op en rijdt u rechtstreeks naar {to}. Ritten onder €300 betaalt u direct aan de chauffeur; ritten boven €300 vragen 30% aanbetaling en het restant in Marokko."
+        "desc": "Uw chauffeur haalt u op en brengt u rechtstreeks naar {to}; u betaalt aan de chauffeur of voldoet het restbedrag in Marokko volgens de boekingsvoorwaarden hierboven."
       }
     ]
   },
   "comparison": {
     "label": "Vervoersvergelijking",
     "title": "Reizen van {from} naar {to}",
-    "columns": ["Vervoermiddel", "Vertrek & Aankomst", "Tijd & Flexibiliteit", "Relatieve Kosten", "Comfort & Stops"],
+    "columns": [
+      "Vervoermiddel",
+      "Vertrek & Aankomst",
+      "Tijd & Flexibiliteit",
+      "Relatieve Kosten",
+      "Comfort & Stops"
+    ],
     "rows": {
       "private": {
         "name": "Privétransfer (Private Morocco Transfers)",
         "pickup": "100% Deur-tot-deur (hotel, riad of luchthaven)",
-        "schedule": "Rechtstreeks (~{duration}) op elk gewenst tijdstip",
+        "schedule": "Rechtstreeks en flexibel op uw gekozen vertrektijd",
         "pricing": "Vaste prijs per voertuig (€{price_sedan} sedan / €{price_van} van / €{price_minibus} minibus)",
         "comfort": "Eigen voertuig met airco, ruime kofferbak en flexibele stops"
       },
@@ -233,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Hoe werkt het boeken en betalen?",
-        "a": "U boekt eenvoudig via WhatsApp met datum, tijd, aantal passagiers en adres. Ritten onder €300 hebben geen aanbetaling en betaalt u direct aan de chauffeur; boven €300 geldt 30% aanbetaling met de rest in Marokko. Bij heen- en terugreis krijgt u 10% korting op de terugweg."
+        "a": "U boekt eenvoudig via WhatsApp met datum, tijd, aantal passagiers en adres. Ritten onder €300 betaalt u direct aan de chauffeur zonder aanbetaling; boven dit bedrag geldt 30% aanbetaling met de rest in Marokko. Bij heen- en terugreis krijgt u 10% korting op de terugweg."
       }
     ]
   },
@@ -247,14 +241,14 @@
     "bullets": [
       "Erkende privéchauffeur",
       "Deur-tot-deur, brandstof & tol inbegrepen",
-      "Aan chauffeur < €300 · 30% aanbetaling > €300"
+      "Transparante prijs per voertuig"
     ],
     "fromLabel": "Vanaf",
     "detailsBtn": "Details & Tarieven"
   },
   "cta": {
     "title": "Klaar om uw transfer te reserveren?",
-    "sub": "Onder €300 betaalt u rechtstreeks aan de chauffeur in Marokko (boven €300 30% aanbetaling en rest ter plaatse). Stuur ons een WhatsApp-bericht.",
+    "sub": "Stuur uw reisdatum en ophaaladres via WhatsApp voor snelle bevestiging en gegevens van uw chauffeur.",
     "btn": "Boeken via WhatsApp",
     "all": "Alle Routes Bekijken",
     "stickyFromLabel": "Vanaf",
@@ -289,11 +283,11 @@
     "N9 High Atlas Tizi n'Tichka Pass & Draa-Tafilalet Valley": "Nationale weg N9 (Tizi n'Tichka & Draa-Tafilalet)"
   },
   "highlightPatterns": {
-    "doorToDoor": "Deur-tot-deur privétransfer tussen {from} en {to} ({distance}, ca. {duration})",
-    "smoothHighway": "Vlotte rit over {highway} met optionele foto- of koffiestops",
+    "doorToDoor": "Deur-tot-deur privétransfer tussen {from} en {to}",
+    "smoothHighway": "Vlotte rit over de snelweg met optionele foto- of koffiestops",
     "directToPlace": "Rechtstreekse privérit tot aan uw hotel, riad of verblijf in {to}",
-    "fixedRateVehicle": "Vaste gegarandeerde prijs van €{price} per auto — geen verborgen kosten; onder €300 direct aan chauffeur (boven €300 30% aanbetaling)",
-    "fixedRateAllTaxes": "Vaste prijs €{price} per auto — luchthavengelden, parkeren en bagage inbegrepen"
+    "fixedRateVehicle": "Transparant tarief voor het volledige voertuig zonder verborgen kosten",
+    "fixedRateAllTaxes": "Luchthavengelden, parkeren en bagagehulp inbegrepen"
   },
   "highlightTexts": {
     "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Alle tolwegen, brandstof, parkeergelden en bagagehulp inbegrepen in de vaste prijs",
@@ -309,14 +303,14 @@
     "Direct drop-off at your mountain lodge, kasbah, or trek trailhead": "Rechtstreekse rit tot bij uw berglodge, kasbah of beginpunt van de wandelroute",
     "Direct nonstop travel along Morocco's modern A7 expressway": "Rechtstreekse non-stop rit over de moderne Marokkaanse A7-snelweg",
     "Door-to-door luggage assistance directly to your medina riad or oceanfront hotel": "Bagagehulp tot aan de receptie van uw strandhotel of poort van uw medina-riad",
-    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Privétransfer van Marrakech rechtstreeks tot aan uw woestijnkamp of hotel in Merzouga (~560 km)",
+    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Privétransfer van Marrakech rechtstreeks tot aan uw woestijnkamp of hotel in Merzouga",
     "Experienced mountain-route chauffeur trained in alpine curves and safety": "Ervaren bergchauffeur getraind in veilig rijden over steile bergpassen",
     "Flexible departure timing adapted to your flight arrival or hotel checkout": "Flexibele vertrektijd afgestemd op uw vluchtaankomst of hotel check-out",
     "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Vrije fotostops bij uitzichtpunten over de vallei en traditionele berbercafés",
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexibele privé-excursie met retourvervoer en vrij te kiezen fotomomenten",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Gratis vluchtmonitoring — automatische aanpassing en 45 minuten vrije wachttijd",
     "Free infant, toddler, or child booster seats available on request": "Gratis baby- en kinderzitjes op voorhand beschikbaar op aanvraag",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Vaste prijs €405 per sedan inclusief brandstof & logistiek (boven €300 30% aanbetaling)",
+    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparant tarief per sedan inclusief brandstof, berglogistiek en bagagehulp",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Gegarandeerde ontvangst in de aankomsthal met persoonlijk naambordje",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Robuuste 4x4 of ruime comfortvan gebouwd voor langere en hooggelegen routes",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Moderne gekoelde sedan, SUV of Mercedes-van met meertalige erkende chauffeur",

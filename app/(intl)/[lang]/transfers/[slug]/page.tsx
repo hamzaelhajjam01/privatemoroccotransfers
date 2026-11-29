@@ -14,6 +14,8 @@ import {
   type IntlLang,
   getRouteUiDict,
   getCityDescription,
+  formatDistanceForLang,
+  formatDurationForLang,
   interpolateTemplate,
   translateHighway,
   translateHighlight,
@@ -137,13 +139,15 @@ export default async function LocalizedRoutePage({ params }: Props) {
   const fromName = getLocalizedPlace(route.from, intlLang as LanguageCode);
   const toName = getLocalizedPlace(route.to, intlLang as LanguageCode);
   const highwayLocal = translateHighway(route.highway, intlLang);
+  const distanceLocal = formatDistanceForLang(route.distance, intlLang);
+  const durationLocal = formatDurationForLang(route.duration, intlLang);
   const i18nContent = getLocalizedRouteContent(intlLang, route.slug, route);
 
   const tplVars = {
     from: fromName,
     to: toName,
-    distance: route.distance,
-    duration: route.duration,
+    distance: distanceLocal,
+    duration: durationLocal,
     highway: highwayLocal,
     price: route.price_sedan,
     price_sedan: route.price_sedan,
@@ -334,13 +338,13 @@ export default async function LocalizedRoutePage({ params }: Props) {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="clock" size={16} />
               <span style={{ fontSize: "15px", color: "var(--muted)" }}>
-                {u.hero.durBadge}: <strong style={{ color: "var(--white)" }}>~{route.duration}</strong>
+                {u.hero.durBadge}: <strong style={{ color: "var(--white)" }}>~{durationLocal}</strong>
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="map-pin" size={16} />
               <span style={{ fontSize: "15px", color: "var(--muted)" }}>
-                {u.hero.distBadge}: <strong style={{ color: "var(--white)" }}>{route.distance}</strong>
+                {u.hero.distBadge}: <strong style={{ color: "var(--white)" }}>{distanceLocal}</strong>
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
@@ -581,168 +585,171 @@ export default async function LocalizedRoutePage({ params }: Props) {
         </div>
       </section>
 
-      {/* 4A. Journey Highlights */}
-      {(i18nContent?.highlights?.length || translatedHighlights.length > 0) && (
-        <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
-          <div className="container">
-            <div className="section-header">
-              <div>
-                <span className="section-label">
-                  {i18nContent ? i18nContent.highlightsTitle : u.journey.highlightsLabel}
-                </span>
-                <h2 className="heading-lg">
-                  {i18nContent ? `${fromName} → ${toName}` : u.journey.highlightsTitle}
-                </h2>
-              </div>
-            </div>
-            {!i18nContent && (
-              <p style={{ fontSize: "16px", color: "var(--muted)", maxWidth: "820px", marginBottom: "28px", lineHeight: 1.65 }}>
-                {interpolateTemplate(u.journey.roadDescTemplate, tplVars)}
-              </p>
-            )}
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-                gap: "24px",
-              }}
-            >
-              {(i18nContent?.highlights || translatedHighlights).map((highlight, idx) => (
+      {/* 4. Journey Details & Door-to-Door Route (Merged single section for template routes; preserves 20 hand-written routes intact) */}
+      {i18nContent ? (
+        <>
+          {i18nContent.highlights && i18nContent.highlights.length > 0 && (
+            <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+              <div className="container">
+                <div className="section-header">
+                  <div>
+                    <span className="section-label">{i18nContent.highlightsTitle}</span>
+                    <h2 className="heading-lg">{`${fromName} → ${toName}`}</h2>
+                  </div>
+                </div>
                 <div
-                  key={idx}
                   style={{
-                    padding: "24px",
-                    background: "var(--sand)",
-                    border: "1px solid var(--rule)",
-                    display: "flex",
-                    alignItems: "flex-start",
-                    gap: "16px",
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+                    gap: "24px",
                   }}
                 >
-                  <span
-                    style={{
-                      fontFamily: "var(--mono)",
-                      fontSize: "14px",
-                      color: "var(--gold-ink)",
-                      flexShrink: 0,
-                      marginTop: "2px",
-                    }}
-                  >
-                    0{idx + 1}
-                  </span>
-                  <p style={{ fontSize: "15px", color: "var(--ink)", margin: 0, lineHeight: 1.5 }}>
-                    {highlight}
-                  </p>
+                  {i18nContent.highlights.map((highlight, idx) => (
+                    <div
+                      key={idx}
+                      style={{
+                        padding: "24px",
+                        background: "var(--sand)",
+                        border: "1px solid var(--rule)",
+                        display: "flex",
+                        alignItems: "flex-start",
+                        gap: "16px",
+                      }}
+                    >
+                      <span
+                        style={{
+                          fontFamily: "var(--mono)",
+                          fontSize: "14px",
+                          color: "var(--gold-ink)",
+                          flexShrink: 0,
+                          marginTop: "2px",
+                        }}
+                      >
+                        0{idx + 1}
+                      </span>
+                      <p style={{ fontSize: "15px", color: "var(--ink)", margin: 0, lineHeight: 1.5 }}>
+                        {highlight}
+                      </p>
+                    </div>
+                  ))}
                 </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* 4B. Route Overview & Directional Logistics */}
-      <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
-        <div className="container">
-          <div style={{ maxWidth: "820px", marginBottom: "28px" }}>
-            <span className="section-label">
-              {i18nContent ? u.journey.overviewLabel : dirBlock.sectionLabel}
-            </span>
-            <h2 className="heading-lg mt-12">
-              {i18nContent ? i18nContent.routeOverviewTitle : interpolateTemplate(dirBlock.heading, tplVars)}
-            </h2>
-            {i18nContent ? (
-              <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginTop: "18px" }}>
-                {i18nContent.routeOverview.map((paragraph, idx) => (
-                  <p key={idx} style={{ fontSize: "16px", color: "var(--muted)", lineHeight: 1.7, margin: 0 }}>
-                    {paragraph}
-                  </p>
-                ))}
               </div>
-            ) : (
+            </section>
+          )}
+
+          <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+            <div className="container">
+              <div style={{ maxWidth: "820px", marginBottom: "28px" }}>
+                <span className="section-label">{u.journey.overviewLabel}</span>
+                <h2 className="heading-lg mt-12">{i18nContent.routeOverviewTitle}</h2>
+                <div style={{ display: "flex", flexDirection: "column", gap: "16px", marginTop: "18px" }}>
+                  {i18nContent.routeOverview.map((paragraph, idx) => (
+                    <p key={idx} style={{ fontSize: "16px", color: "var(--muted)", lineHeight: 1.7, margin: 0 }}>
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {i18nContent.whatToSeeItems && i18nContent.whatToSeeItems.length > 0 && (
+            <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+              <div className="container">
+                <div className="section-header">
+                  <div>
+                    <span className="section-label">{u.journey.highlightsLabel}</span>
+                    <h2 className="heading-lg">{i18nContent.whatToSeeTitle}</h2>
+                  </div>
+                </div>
+                {i18nContent.whatToSeeIntro && (
+                  <p style={{ fontSize: "16px", color: "var(--muted)", maxWidth: "820px", marginBottom: "28px", lineHeight: 1.65 }}>
+                    {i18nContent.whatToSeeIntro}
+                  </p>
+                )}
+                <div
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+                    gap: "24px",
+                  }}
+                >
+                  {i18nContent.whatToSeeItems.map((item, idx) => (
+                    <div
+                      key={idx}
+                      style={{
+                        padding: "24px",
+                        background: "var(--sand)",
+                        border: "1px solid var(--rule)",
+                        display: "flex",
+                        flexDirection: "column",
+                        gap: "10px",
+                      }}
+                    >
+                      <span style={{ fontFamily: "var(--mono)", fontSize: "13px", color: "var(--gold-ink)" }}>
+                        0{idx + 1}
+                      </span>
+                      <h3 style={{ fontSize: "17px", fontWeight: 500, color: "var(--ink)", margin: 0 }}>
+                        {item.title}
+                      </h3>
+                      <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.55, margin: 0 }}>
+                        {item.description}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </section>
+          )}
+        </>
+      ) : (
+        <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+          <div className="container">
+            <div style={{ maxWidth: "820px", marginBottom: "28px" }}>
+              <span className="section-label">{dirBlock.sectionLabel}</span>
+              <h2 className="heading-lg mt-12">{interpolateTemplate(dirBlock.heading, tplVars)}</h2>
               <p style={{ fontSize: "16px", color: "var(--muted)", lineHeight: 1.65, marginTop: "14px" }}>
                 {interpolateTemplate(dirBlock.introParagraph, tplVars)}
               </p>
-            )}
-          </div>
-          {!i18nContent && (
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
-                gap: "20px",
-              }}
-            >
-              {dirBlock.bullets.map((item, idx) => (
-                <div
-                  key={idx}
-                  style={{
-                    padding: "22px",
-                    background: "var(--sand)",
-                    border: "1px solid var(--rule)",
-                    display: "flex",
-                    alignItems: "flex-start",
-                    gap: "14px",
-                  }}
-                >
-                  <span style={{ fontFamily: "var(--mono)", fontSize: "13px", color: "var(--gold-ink)", flexShrink: 0, marginTop: "2px" }}>
-                    0{idx + 1}
-                  </span>
-                  <p style={{ fontSize: "15px", color: "var(--ink)", margin: 0, lineHeight: 1.55 }}>
-                    {interpolateTemplate(item, tplVars)}
-                  </p>
-                </div>
-              ))}
             </div>
-          )}
-        </div>
-      </section>
-
-      {/* 4C. What to See on the Way (Preserved intact for the 20 priority routes) */}
-      {i18nContent?.whatToSeeItems && i18nContent.whatToSeeItems.length > 0 && (
-        <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
-          <div className="container">
-            <div className="section-header">
-              <div>
-                <span className="section-label">{u.journey.highlightsLabel}</span>
-                <h2 className="heading-lg">{i18nContent.whatToSeeTitle}</h2>
+            {translatedHighlights.length > 0 && (
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+                  gap: "24px",
+                }}
+              >
+                {translatedHighlights.map((highlight, idx) => (
+                  <div
+                    key={idx}
+                    style={{
+                      padding: "24px",
+                      background: "var(--sand)",
+                      border: "1px solid var(--rule)",
+                      display: "flex",
+                      alignItems: "flex-start",
+                      gap: "16px",
+                    }}
+                  >
+                    <span
+                      style={{
+                        fontFamily: "var(--mono)",
+                        fontSize: "14px",
+                        color: "var(--gold-ink)",
+                        flexShrink: 0,
+                        marginTop: "2px",
+                      }}
+                    >
+                      0{idx + 1}
+                    </span>
+                    <p style={{ fontSize: "15px", color: "var(--ink)", margin: 0, lineHeight: 1.5 }}>
+                      {highlight}
+                    </p>
+                  </div>
+                ))}
               </div>
-            </div>
-            {i18nContent.whatToSeeIntro && (
-              <p style={{ fontSize: "16px", color: "var(--muted)", maxWidth: "820px", marginBottom: "28px", lineHeight: 1.65 }}>
-                {i18nContent.whatToSeeIntro}
-              </p>
             )}
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
-                gap: "24px",
-              }}
-            >
-              {i18nContent.whatToSeeItems.map((item, idx) => (
-                <div
-                  key={idx}
-                  style={{
-                    padding: "24px",
-                    background: "var(--sand)",
-                    border: "1px solid var(--rule)",
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "10px",
-                  }}
-                >
-                  <span style={{ fontFamily: "var(--mono)", fontSize: "13px", color: "var(--gold-ink)" }}>
-                    0{idx + 1}
-                  </span>
-                  <h3 style={{ fontSize: "17px", fontWeight: 500, color: "var(--ink)", margin: 0 }}>
-                    {item.title}
-                  </h3>
-                  <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.55, margin: 0 }}>
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
           </div>
         </section>
       )}
@@ -1008,8 +1015,8 @@ export default async function LocalizedRoutePage({ params }: Props) {
                         </Link>
                       </h3>
                       <div className="listing-features">
-                        <span className="feature-tag">{rel.distance}</span>
-                        <span className="feature-tag">~{rel.duration}</span>
+                        <span className="feature-tag">{formatDistanceForLang(rel.distance, intlLang)}</span>
+                        <span className="feature-tag">~{formatDurationForLang(rel.duration, intlLang)}</span>
                         <span className="feature-tag">{u.related.vanSedanTag}</span>
                       </div>
                       <ul className="listing-includes">

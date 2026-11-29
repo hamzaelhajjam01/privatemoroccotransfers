@@ -15,7 +15,7 @@
   "hero": {
     "tag": "Transfer Privato a Prezzo Fisso · 100% Porta a Porta",
     "h1": "Transfer Privato da {from} a {to}",
-    "sub": "Collegamento privato diretto da {from} a {to} (~{duration}, {distance}) con autista professionale abilitato. Prelievo porta a porta, carburante, pedaggi autostradali e assistenza bagagli inclusi.",
+    "sub": "Collegamento privato diretto da {from} a {to} con autista professionale abilitato. Prelievo porta a porta, carburante, pedaggi autostradali e assistenza bagagli inclusi.",
     "durBadge": "Durata stimata",
     "distBadge": "Distanza",
     "priceBadge": "Tariffa fissa",
@@ -36,17 +36,29 @@
     "sedan": "Berlina Comfort",
     "sedanPax": "1–4 Passeggeri",
     "sedanDesc": "Skoda Octavia, Toyota Corolla o berlina moderna equivalente. Ideale per coppie e viaggiatori con bagaglio standard.",
-    "sedanSpecs": ["1–4 passeggeri", "3 valigie", "Aria condizionata e acqua"],
+    "sedanSpecs": [
+      "1–4 passeggeri",
+      "3 valigie",
+      "Aria condizionata e acqua"
+    ],
     "vanCat": "Van Spazioso",
     "van": "Van Spazioso / SUV",
     "vanPax": "5–7 Passeggeri",
     "vanDesc": "Mercedes-Benz Vito, Classe V o Hyundai H1. Tetto alto, ampio spazio per le gambe e bagagliaio capiente per famiglie.",
-    "vanSpecs": ["5–7 passeggeri", "6 valigie grandi", "Clima bizona e USB"],
+    "vanSpecs": [
+      "5–7 passeggeri",
+      "6 valigie grandi",
+      "Clima bizona e USB"
+    ],
     "minibusCat": "Minibus",
     "minibus": "Minibus Privato",
     "minibusPax": "8–14 Passeggeri",
     "minibusDesc": "Mercedes Sprinter VIP o Ford Transit. Per comitive, gruppi di amici, golfisti ed escursioni organizzate.",
-    "minibusSpecs": ["8–14 passeggeri", "14 valigie", "Climatizzazione e sedili reclinabili"],
+    "minibusSpecs": [
+      "8–14 passeggeri",
+      "14 valigie",
+      "Climatizzazione e sedili reclinabili"
+    ],
     "bookSedan": "Prenota Berlina",
     "bookVan": "Prenota Van",
     "bookMinibus": "Prenota Minibus",
@@ -58,7 +70,7 @@
       },
       {
         "title": "Condizioni di Pagamento Chiare",
-        "desc": "Sotto €300 zero anticipo: pagate direttamente all'autista in Marocco. Oltre €300 è richiesto un acconto del 30% con saldo in Marocco."
+        "desc": "Sotto €300 nessun anticipo e pagamento diretto all'autista in Marocco; oltre tale soglia è richiesto un acconto del 30% con saldo in Marocco."
       },
       {
         "title": "Accoglienza Porta a Porta",
@@ -72,53 +84,29 @@
   },
   "journey": {
     "highlightsLabel": "Dettagli del Viaggio",
-    "highlightsTitle": "Punti di forza e tappe del percorso",
+    "highlightsTitle": "Dettagli del percorso, strada e soste possibili",
     "overviewLabel": "Logistica di Partenza e Percorso",
     "roadDescTemplate": "Questo collegamento di {distance} tra {from} e {to} si svolge principalmente lungo {highway}, con tempo medio di guida di {duration} e possibilità di soste panoramiche concordate con il vostro autista.",
     "directionCopy": {
       "airport_arrival": {
-        "sectionLabel": "Protocollo Arrivi in Aeroporto",
-        "heading": "Atterraggio a {from} → Trasferimento diretto a {to}",
-        "introParagraph": "Al vostro atterraggio a {from}, il nostro autista monitora in tempo reale lo stato del volo fino allo sbarco. Vi accogliamo nella sala arrivi con un cartello nominativo, carichiamo i bagagli e percorriamo {distance} (~{duration}) lungo {highway} fino al vostro hotel, villa o varco carrabile del riad a {to}.",
-        "bullets": [
-          "Monitoraggio del volo in tempo reale a {from} con 45 minuti di attesa gratuita inclusi dopo l'atterraggio.",
-          "Accoglienza nominale all'uscita degli arrivi senza maggiorazioni per ritardi del controllo passaporti o bagagli.",
-          "Accompagnamento porta a porta a {to}, con coordinamento del facchino per riad nelle vie pedonali.",
-          "Tariffa fissa di €{price_sedan} in berlina tutto incluso; nessuna caparra richiesta sotto €300 (acconto 30% oltre €300)."
-        ]
+        "sectionLabel": "Dettagli del Percorso e Accoglienza",
+        "heading": "Da {from} a {to}: itinerario e accoglienza",
+        "introParagraph": "All'atterraggio a {from}, il nostro team segue l'orario del volo in tempo reale. Il vostro autista vi accoglie nell'area arrivi con cartello nominativo, gestisce i bagagli e prosegue su strada veloce fino all'ingresso del vostro hotel o al varco carrabile del riad a {to}, offrendo su richiesta brevi soste per caffè o fotografie."
       },
       "airport_departure": {
-        "sectionLabel": "Protocollo Partenze in Aeroporto",
-        "heading": "Partenza puntuale da {from} verso {to}",
-        "introParagraph": "Per il volo in partenza da {to}, l'autista si presenta al vostro alloggio o al varco carrabile del riad a {from} con 10 minuti di anticipo rispetto all'orario concordato. Considerate circa {duration} per coprire i {distance} su {highway}, oltre al margine per il check-in.",
-        "bullets": [
-          "Prelievo puntuale ovunque a {from}, compresi i varchi di accesso alle porte della medina.",
-          "Pianificazione dell'orario su {distance} (~{duration}) per arrivare serenamente al controllo sicurezza di {to}.",
-          "Discesa diretta davanti all'ingresso Partenze del terminal con scarico completo dei bagagli.",
-          "Tariffa chiara di €{price_sedan} per veicolo: pagate all'autista sotto €300 o con acconto del 30% sopra €300."
-        ]
+        "sectionLabel": "Dettagli del Percorso e Partenza",
+        "heading": "Da {from} a {to}: viaggio puntuale verso il terminal",
+        "introParagraph": "Per la partenza da {from} verso {to}, l'autista si presenta davanti al vostro hotel o all'accesso carrabile del riad dieci minuti prima dell'orario concordato. Il percorso si svolge lungo assi stradali rapidi e ben tenuti fino all'area Partenze, con possibili brevi fermate lungo il tragitto se desiderate."
       },
       "port_transfer": {
-        "sectionLabel": "Collegamento Marittimo e Portuale",
-        "heading": "Transfer portuale diretto: da {from} a {to}",
-        "introParagraph": "Evitate le attese disordinate ai taxi fuori dal terminal traghetti tra {from} e {to}. Lungo {distance} in circa {duration} tramite {highway}, sincronizziamo la presa in carico con l'orario effettivo della nave e ospitiamo tutti i bagagli in veicolo climatizzato.",
-        "bullets": [
-          "Coordinamento della partenza con gli orari reali di sbarco o imbarco dei traghetti tra {from} e {to}.",
-          "Veicoli con ampio vano bagagli adatti a famiglie e attrezzature ingombranti.",
-          "Tariffa fissa di €{price_sedan} a veicolo comprensiva di pedaggi e carburante, senza sovrapprezzi portuali.",
-          "Saldo diretto in Marocco per tratte sotto €300; sopra €300 si versa un acconto del 30% con saldo all'arrivo."
-        ]
+        "sectionLabel": "Dettagli del Percorso Portuale",
+        "heading": "Collegamento diretto tra {from} e {to}",
+        "introParagraph": "Evitate code disordinate ai taxi fuori dal terminal traghetti: coordiniamo la partenza tra {from} e {to} in base all'orario effettivo della nave. La guida su strada moderna offre ampio spazio per i bagagli familiari e permette pause caffè o panoramiche lungo l'itinerario."
       },
       "intercity": {
-        "sectionLabel": "Logistica Interurbana Porta a Porta",
-        "heading": "Viaggiare da {from} a {to} senza scali intermedi",
-        "introParagraph": "Collegare {from} a {to} in auto privata elimina coincidenze in stazione, attese alle autostazioni e cambi di taxi con i bagagli. Il percorso di {distance} richiede circa {duration} lungo {highway} con libertà di scegliere orario e brevi soste panoramiche.",
-        "bullets": [
-          "Orario di partenza su misura direttamente dal vostro hotel, riad o indirizzo privato a {from}.",
-          "Guida scorrevole su {distance} lungo {highway} fino al vostro indirizzo finale a {to}.",
-          "Soste libere lungo il tragitto per fotografie panoramiche, tè marocchino o pausa caffè.",
-          "Tariffa fissa da €{price_sedan} in berlina con zero anticipo sotto €300 (30% oltre €300, saldo in Marocco)."
-        ]
+        "sectionLabel": "Dettagli del Percorso Interurbano",
+        "heading": "Viaggiare su strada da {from} a {to}",
+        "introParagraph": "Scegliere l'auto privata tra {from} e {to} elimina cambi tra stazioni e attese alle autostazioni con le valigie. Viaggiate su strade moderne e autostrade panoramiche all'orario che preferite, potendo concordare liberamente soste fotografiche, caffè o pause ristoro nelle aree di servizio lungo il cammino."
       }
     }
   },
@@ -128,7 +116,7 @@
     "steps": [
       {
         "title": "Richiesta su WhatsApp",
-        "desc": "Inviateci la data del viaggio, l'indirizzo di prelievo a {from} e il numero di passeggeri. Nessun modulo complesso e zero anticipo richiesto sotto €300."
+        "desc": "Inviateci la data del viaggio, l'indirizzo di prelievo a {from} e il numero di passeggeri tramite WhatsApp, senza lunghi moduli."
       },
       {
         "title": "Conferma Immediata",
@@ -136,19 +124,25 @@
       },
       {
         "title": "Porta a Porta e Pagamento",
-        "desc": "Il vostro autista vi incontra agli arrivi o in hotel e vi accompagna fino a {to}. Le corse sotto €300 si pagano direttamente all'autista; oltre €300 è previsto un acconto del 30% con saldo in Marocco."
+        "desc": "Il vostro autista vi incontra agli arrivi o davanti al vostro alloggio e vi accompagna fino a {to}; pagate l'autista o il saldo in Marocco secondo le condizioni di prenotazione sopra indicate."
       }
     ]
   },
   "comparison": {
     "label": "Confronto dei Trasporti",
     "title": "Come spostarsi da {from} a {to}",
-    "columns": ["Modalità", "Partenza e Arrivo", "Tempi e Flessibilità", "Costo Indicativo", "Comfort e Soste"],
+    "columns": [
+      "Modalità",
+      "Partenza e Arrivo",
+      "Tempi e Flessibilità",
+      "Costo Indicativo",
+      "Comfort e Soste"
+    ],
     "rows": {
       "private": {
         "name": "Transfer Privato (Private Morocco Transfers)",
         "pickup": "100% Porta a porta (hotel, riad o terminal)",
-        "schedule": "Diretto (~{duration}) all'orario scelto da voi",
+        "schedule": "Diretto e flessibile all'orario scelto da voi",
         "pricing": "Tariffa fissa per veicolo (€{price_sedan} berlina / €{price_van} van / €{price_minibus} minibus)",
         "comfort": "Veicolo privato climatizzato, bagagliaio ampio e soste libere su richiesta"
       },
@@ -233,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Come si prenota e come funziona il pagamento?",
-        "a": "Potete prenotare su WhatsApp comunicando data, orario, passeggeri e punto di prelievo. Le tratte sotto €300 non richiedono anticipo e si pagano direttamente all'autista; oltre €300 serve un acconto del 30% con saldo in Marocco. Prenotando andata e ritorno avete il 10% di sconto sul rientro."
+        "a": "Potete prenotare su WhatsApp comunicando data, orario, passeggeri e punto di prelievo. Le tratte sotto €300 si pagano direttamente all'autista senza anticipo; oltre questa soglia serve un acconto del 30% con saldo in Marocco. Prenotando andata e ritorno avete il 10% di sconto sul rientro."
       }
     ]
   },
@@ -247,14 +241,14 @@
     "bullets": [
       "Autista privato abilitato",
       "Porta a porta, carburante e pedaggi inclusi",
-      "Sotto €300 paghi l'autista · 30% acconto > €300"
+      "Tariffa trasparente per veicolo"
     ],
     "fromLabel": "Da",
     "detailsBtn": "Dettagli e Tariffe"
   },
   "cta": {
     "title": "Pronti a prenotare il vostro transfer?",
-    "sub": "Sotto €300 pagate direttamente all'autista in Marocco (oltre €300 acconto del 30% e saldo in loco). Scriveteci su WhatsApp per conferma immediata.",
+    "sub": "Inviateci data e punto di prelievo su WhatsApp per ricevere conferma immediata e dettagli del vostro autista.",
     "btn": "Prenota su WhatsApp",
     "all": "Esplora Tutte le Tratte",
     "stickyFromLabel": "Da",
@@ -289,11 +283,11 @@
     "N9 High Atlas Tizi n'Tichka Pass & Draa-Tafilalet Valley": "Strada N9 (Passo Tizi n'Tichka e Valle del Draa-Tafilalet)"
   },
   "highlightPatterns": {
-    "doorToDoor": "Transfer privato porta a porta tra {from} e {to} ({distance}, ~{duration})",
-    "smoothHighway": "Percorso scorrevole su {highway} con soste panoramiche o caffè facoltative",
+    "doorToDoor": "Transfer privato porta a porta tra {from} e {to}",
+    "smoothHighway": "Guida fluida su autostrada a pedaggio con soste panoramiche o caffè facoltative",
     "directToPlace": "Servizio privato diretto fino al vostro hotel, riad o residenza a {to}",
-    "fixedRateVehicle": "Tariffa fissa garantita di €{price} per veicolo — nessun costo nascosto; sotto €300 pagate direttamente all'autista (oltre €300 acconto del 30%)",
-    "fixedRateAllTaxes": "Tariffa fissa di €{price} per veicolo — tasse aeroportuali, parcheggi e bagagli inclusi"
+    "fixedRateVehicle": "Tariffa trasparente per l'intero veicolo senza costi nascosti né tassametri",
+    "fixedRateAllTaxes": "Tasse aeroportuali, parcheggi e assistenza bagagli inclusi nel servizio"
   },
   "highlightTexts": {
     "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Tutti i pedaggi autostradali, carburante, parcheggi e assistenza bagagli inclusi nella tariffa fissa",
@@ -309,14 +303,14 @@
     "Direct drop-off at your mountain lodge, kasbah, or trek trailhead": "Arrivo diretto al vostro lodge di montagna, kasbah o punto di partenza per il trekking",
     "Direct nonstop travel along Morocco's modern A7 expressway": "Collegamento diretto senza cambi lungo la moderna autostrada marocchina A7",
     "Door-to-door luggage assistance directly to your medina riad or oceanfront hotel": "Assistenza bagagli porta a porta fino al vostro riad nella medina o hotel fronte oceano",
-    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Transfer privato porta a porta da Marrakech direttamente al vostro campo o hotel a Merzouga (~560 km)",
+    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Transfer privato porta a porta da Marrakech fino al vostro campo o hotel a Merzouga",
     "Experienced mountain-route chauffeur trained in alpine curves and safety": "Autista esperto nella guida su strade di montagna e tornanti dell'Atlante",
     "Flexible departure timing adapted to your flight arrival or hotel checkout": "Orario di partenza flessibile adattato al vostro atterraggio o check-out in hotel",
     "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Soste fotografiche libere presso belvedere sulle valli e caffè tradizionali",
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Escursione privata flessibile con trasporto andata e ritorno e soste panoramiche",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Monitoraggio gratuito dei ritardi aerei con 45 minuti di attesa gratuita inclusi",
     "Free infant, toddler, or child booster seats available on request": "Seggiolini per neonati e rialzi per bambini disponibili gratuitamente su richiesta",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tariffa fissa di €405 in berlina inclusa logistica stradale, carburante e cura bagagli (30% acconto > €300)",
+    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tariffa trasparente per berlina comprensiva di logistica stradale, carburante e cura bagagli",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Accoglienza garantita nella sala arrivi aeroportuale con cartello recante il vostro nome",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Veicolo 4x4 o van spazioso adatto a tragitti lunghi e strade d'alta quota",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Berlina moderna climatizzata, SUV o van Mercedes con autista qualificato bilingue",

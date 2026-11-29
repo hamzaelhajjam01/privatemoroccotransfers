@@ -15,7 +15,7 @@
   "hero": {
     "tag": "Garantierter Festpreis · 100% Tür-zu-Tür Privattransfer",
     "h1": "Privattransfer von {from} nach {to}",
-    "sub": "Direkter Privattransfer von {from} nach {to} (ca. {duration}, {distance}) mit lizenziertem Chauffeur. Tür-zu-Tür-Abholung, Kraftstoff, Maut und Gepäckservice inklusive.",
+    "sub": "Direkter Privattransfer von {from} nach {to} mit lizenziertem Chauffeur. Tür-zu-Tür-Abholung, Kraftstoff, Autobahnmaut und Gepäckservice inklusive.",
     "durBadge": "Fahrzeit ca.",
     "distBadge": "Entfernung",
     "priceBadge": "Festpreis",
@@ -36,17 +36,29 @@
     "sedan": "Komfort-Limousine",
     "sedanPax": "1–4 Passagiere",
     "sedanDesc": "Skoda Octavia, Toyota Corolla oder vergleichbare moderne Limousine. Ideal für Paare und Einzelreisende mit Normalgepäck.",
-    "sedanSpecs": ["1–4 Passagiere", "3 Koffer", "Klimaanlage & Wasser"],
+    "sedanSpecs": [
+      "1–4 Passagiere",
+      "3 Koffer",
+      "Klimaanlage & Wasser"
+    ],
     "vanCat": "Geräumiger Van",
     "van": "Geräumiger Van / SUV",
     "vanPax": "5–7 Passagiere",
     "vanDesc": "Mercedes-Benz Vito, V-Klasse oder Hyundai H1. Hohes Dach, viel Beinfreiheit und großzügiger Kofferraum für Familien.",
-    "vanSpecs": ["5–7 Passagiere", "6 große Koffer", "2-Zonen-Klima & USB"],
+    "vanSpecs": [
+      "5–7 Passagiere",
+      "6 große Koffer",
+      "2-Zonen-Klima & USB"
+    ],
     "minibusCat": "Minibus",
     "minibus": "Privater Minibus",
     "minibusPax": "8–14 Passagiere",
     "minibusDesc": "Mercedes Sprinter VIP oder Ford Transit. Optimal für größere Reisegruppen, Hochzeiten, Golfreisen und Gruppenausflüge.",
-    "minibusSpecs": ["8–14 Passagiere", "14 Koffer", "Klimaanlage & verstellbare Sitze"],
+    "minibusSpecs": [
+      "8–14 Passagiere",
+      "14 Koffer",
+      "Klimaanlage & verstellbare Sitze"
+    ],
     "bookSedan": "Limousine Buchen",
     "bookVan": "Van Buchen",
     "bookMinibus": "Minibus Buchen",
@@ -58,7 +70,7 @@
       },
       {
         "title": "Klare Zahlungsregelung",
-        "desc": "Unter €300 ohne Anzahlung direkt beim Fahrer zahlbar. Ab €300 ist eine Anzahlung von 30% nötig, der Rest erfolgt vor Ort in Marokko."
+        "desc": "Unter €300 ohne Anzahlung direkt beim Fahrer zahlbar; darüber hinaus ist eine Anzahlung von 30% fällig, der Rest erfolgt vor Ort in Marokko."
       },
       {
         "title": "Tür-zu-Tür-Abholung",
@@ -72,53 +84,29 @@
   },
   "journey": {
     "highlightsLabel": "Strecken-Highlights",
-    "highlightsTitle": "Reisedetails & Zwischenstopps",
+    "highlightsTitle": "Streckenverlauf, Straße & mögliche Stopps",
     "overviewLabel": "Abhol- & Streckenlogistik",
     "roadDescTemplate": "Diese {distance} lange Verbindung zwischen {from} und {to} verläuft überwiegend über {highway} bei einer Fahrzeit von rund {duration} inklusive flexibler Pausen nach Wunsch.",
     "directionCopy": {
       "airport_arrival": {
-        "sectionLabel": "Flughafen-Ankunftsablauf",
-        "heading": "Landung am {from} → Direkte Fahrt nach {to}",
-        "introParagraph": "Nach Ihrer Landung am {from} verfolgt unser Team Ihren Flugstatus in Echtzeit. Ihr Chauffeur empfängt Sie hinter der Zollkontrolle mit Namensschild, verstaut das Gepäck und fährt Sie über {highway} ({distance}, ca. {duration}) direkt zu Ihrem Hotel oder Riad-Zugang in {to}.",
-        "bullets": [
-          "Echtzeit-Flugverfolgung am {from} mit 45 Minuten kostenloser Wartezeit nach der Landung.",
-          "Persönlicher Empfang mit Namensschild — keine Zuschläge bei verzögerter Gepäckausgabe.",
-          "Direktes Absetzen in {to}, inklusive Koordination eines Gepäckträgers bei autofreien Gassen.",
-          "Festpreis €{price_sedan} je Limousine; unter €300 Zahlung direkt beim Fahrer, über €300 mit 30% Anzahlung."
-        ]
+        "sectionLabel": "Streckenverlauf & Ankunft",
+        "heading": "Von {from} nach {to}: Route & Empfang",
+        "introParagraph": "Nach Ihrer Landung am {from} überwachen wir Ihre Flugzeit live. Ihr Fahrer empfängt Sie mit Namensschild in der Ankunftshalle und bringt Sie auf zügigen, modernen Straßen bis vor Ihr Hotel oder das nächste Zufahrtstor Ihres Riads in {to}, gern auch mit kurzen Kaffee- oder Fotostopps unterwegs."
       },
       "airport_departure": {
-        "sectionLabel": "Abflug-Logistik",
-        "heading": "Pünktliche Abfahrt von {from} zum {to}",
-        "introParagraph": "Für Ihren Rückflug ab {to} wartet Ihr Fahrer 10 Minuten vor der vereinbarten Zeit an Ihrem Hotel oder nächsten Riad-Tor in {from}. Planen Sie ca. {duration} für die {distance} über {highway} zuzüglich Check-in-Zeit ein.",
-        "bullets": [
-          "Pünktliche Abholung überall in {from} inklusive der Zufahrtstore rund um die Medina.",
-          "Ausreichender Zeitpuffer für die {distance} (~{duration}) bis zu Ihrem Terminal am {to}.",
-          "Halt direkt vor der Abflughalle inklusive vollständigem Ausladen aller Koffer.",
-          "€{price_sedan} Festpreis pro Fahrzeug: unter €300 direkt beim Fahrer, über €300 gegen 30% Anzahlung."
-        ]
+        "sectionLabel": "Streckenverlauf & Abflug",
+        "heading": "Von {from} nach {to}: pünktlich zum Terminal",
+        "introParagraph": "Für die Fahrt von {from} nach {to} erwartet Sie Ihr Chauffeur zehn Minuten vor der vereinbarten Abfahrt am Hotel oder Riad-Zugang. Über gut ausgebaute Straßen geht es direkt vor die Abflughalle, wobei auf Wunsch auch kurze Rastpausen eingelegt werden können."
       },
       "port_transfer": {
-        "sectionLabel": "Fährhafen-Transfer",
-        "heading": "Nahtloser Hafentransfer: {from} nach {to}",
-        "introParagraph": "Vermeiden Sie unübersichtliche Taxipreise am Fährterminal zwischen {from} und {to}. Auf {distance} (~{duration} über {highway}) richten wir die Abholung exakt nach der Anlegezeit Ihrer Fähre.",
-        "bullets": [
-          "Abgestimmte Abholzeiten passend zur tatsächlichen Ankunft oder Abfahrt Ihres Fährschiffs.",
-          "Geräumige Fahrzeuge mit viel Stauraum für großes Reise- und Familiengepäck.",
-          "All-inclusive €{price_sedan} pro Wagen ohne Hafenaufpreise oder Gepäckgebühren.",
-          "Unter €300 direkte Bezahlung beim Fahrer; über €300 gilt 30% Anzahlung und Restbetrag in Marokko."
-        ]
+        "sectionLabel": "Streckenverlauf Hafen",
+        "heading": "Direkte Verbindung zwischen {from} und {to}",
+        "introParagraph": "Ohne Wartezeiten vor dem Fährterminal passen wir die Abholung zwischen {from} und {to} an das reale Anlegen des Schiffs an. Moderne Straßen, viel Gepäckraum und optionale Pausen für einen Tee machen den Transfer besonders angenehm."
       },
       "intercity": {
-        "sectionLabel": "Direkte Überland-Logistik",
-        "heading": "Komfortable Fahrt von {from} nach {to} ohne Umstieg",
-        "introParagraph": "Eine Privatfahrt von {from} nach {to} erspart Umstiege an Bahnhöfen, Busbahnhöfe und den Transport schwerer Koffer. Sie fahren {distance} in etwa {duration} über {highway} zu Ihrer Wunschzeit.",
-        "bullets": [
-          "Frei wählbare Abfahrtszeit direkt von Ihrem Hotel, Riad oder Apartment in {from}.",
-          "Ruhige Fahrt über {distance} auf der {highway} bis vor Ihr Ziel in {to}.",
-          "Jederzeit Zeit für Fotostopps, Espresso oder eine erholsame Rast unterwegs.",
-          "Ab €{price_sedan} je Limousine; unter €300 ohne Anzahlung, ab €300 mit 30% Anzahlung und Rest vor Ort."
-        ]
+        "sectionLabel": "Streckenverlauf Überland",
+        "heading": "Unterwegs von {from} nach {to}",
+        "introParagraph": "Die Privatfahrt zwischen {from} und {to} erspart Ihnen Umstiege an Bahnhöfen oder Busbahnhöfen samt schwerem Gepäck. Sie starten zur Wunschzeit über ruhige Schnell- oder Panoramastraßen und können jederzeit kurz für ein Foto, einen Kaffee oder eine Rast anhalten."
       }
     }
   },
@@ -128,7 +116,7 @@
     "steps": [
       {
         "title": "Anfrage per WhatsApp",
-        "desc": "Senden Sie uns Reisedatum, Abholadresse in {from} und Personenzahl. Keine Formulare und keine Anzahlung für Fahrten unter €300."
+        "desc": "Senden Sie uns Reisedatum, Abholadresse in {from} und Personenzahl per WhatsApp — schnell und ohne lange Formulare."
       },
       {
         "title": "Schnelle Bestätigung",
@@ -136,19 +124,25 @@
       },
       {
         "title": "Tür-zu-Tür & Bezahlung",
-        "desc": "Ihr Chauffeur holt Sie pünktlich ab und bringt Sie bis nach {to}. Fahrten unter €300 zahlen Sie direkt beim Fahrer; ab €300 sind 30% Anzahlung und der Restbetrag in Marokko fällig."
+        "desc": "Ihr Chauffeur empfängt Sie pünktlich und fährt Sie direkt nach {to}; die Zahlung erfolgt an den Fahrer bzw. als Restbetrag in Marokko gemäß den genannten Buchungsbedingungen."
       }
     ]
   },
   "comparison": {
     "label": "Reisevergleich",
     "title": "Von {from} nach {to} gelangen",
-    "columns": ["Verkehrsmittel", "Abholung & Ziel", "Fahrplan & Zeit", "Preisstruktur", "Komfort & Stopps"],
+    "columns": [
+      "Verkehrsmittel",
+      "Abholung & Ziel",
+      "Fahrplan & Zeit",
+      "Preisstruktur",
+      "Komfort & Stopps"
+    ],
     "rows": {
       "private": {
         "name": "Privattransfer (Private Morocco Transfers)",
         "pickup": "100% Tür-zu-Tür (Hotel, Riad oder Flughafen)",
-        "schedule": "Direkt (~{duration}) zur frei gewählten Uhrzeit",
+        "schedule": "Direkt & flexibel zur frei gewählten Uhrzeit",
         "pricing": "Festpreis pro Fahrzeug (€{price_sedan} Limousine / €{price_van} Van / €{price_minibus} Minibus)",
         "comfort": "Modernes klimatisiertes Fahrzeug, viel Gepäckplatz, flexible Fotostopps"
       },
@@ -233,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Wie funktioniert die Buchung und Bezahlung?",
-        "a": "Die Buchung erfolgt unkompliziert über WhatsApp mit Datum, Uhrzeit, Personenzahl und Abholort. Fahrten unter €300 benötigen keine Anzahlung und werden direkt beim Fahrer bezahlt; über €300 fällt eine Anzahlung von 30% an, der Rest wird in Marokko gezahlt. Bei Hin- und Rückfahrt erhalten Sie 10% Rabatt auf die Rückfahrt."
+        "a": "Die Buchung erfolgt unkompliziert über WhatsApp mit Datum, Uhrzeit, Personenzahl und Abholort. Fahrten unter €300 werden ohne Anzahlung direkt beim Fahrer bezahlt; bei höheren Beträgen fällt eine Anzahlung von 30% an, der Rest wird in Marokko gezahlt. Bei Hin- und Rückfahrt erhalten Sie 10% Rabatt auf die Rückfahrt."
       }
     ]
   },
@@ -247,14 +241,14 @@
     "bullets": [
       "Lizenzierter Privatfahrer",
       "Tür-zu-Tür, Sprit & Maut inklusive",
-      "Unter €300 beim Fahrer · 30% ab €300"
+      "Transparenter Fahrzeugpreis"
     ],
     "fromLabel": "Ab",
     "detailsBtn": "Details & Preise"
   },
   "cta": {
     "title": "Bereit für Ihren Privattransfer?",
-    "sub": "Unter €300 zahlen Sie direkt beim Fahrer in Marokko (ab €300 30% Anzahlung, Rest vor Ort). Schreiben Sie uns per WhatsApp.",
+    "sub": "Senden Sie uns Ihr Reisedatum und den Abholort per WhatsApp für eine schnelle Bestätigung Ihres Fahrers.",
     "btn": "Per WhatsApp buchen",
     "all": "Alle Routen entdecken",
     "stickyFromLabel": "Ab",
@@ -289,11 +283,11 @@
     "N9 High Atlas Tizi n'Tichka Pass & Draa-Tafilalet Valley": "Nationalstraße N9 (Tizi-n'Tichka-Pass & Draa-Tafilalet)"
   },
   "highlightPatterns": {
-    "doorToDoor": "Privater Tür-zu-Tür-Transfer zwischen {from} und {to} ({distance}, ca. {duration})",
-    "smoothHighway": "Ruhige Fahrt über die {highway} mit optionalen Panorama- oder Kaffeepausen",
-    "directToPlace": "Direkter Privatservice direkt bis vor Ihr Hotel, Riad oder Ihre Unterkunft in {to}",
-    "fixedRateVehicle": "Garantierter Festpreis €{price} pro Fahrzeug — keine versteckten Gebühren; unter €300 Zahlung beim Fahrer (über €300 mit 30% Anzahlung)",
-    "fixedRateAllTaxes": "Festpreis €{price} pro Fahrzeug — Flughafengebühren, Parken und Gepäck inklusive"
+    "doorToDoor": "Privater Tür-zu-Tür-Transfer zwischen {from} und {to}",
+    "smoothHighway": "Ruhige Fahrt über moderne Straßen mit optionalen Panorama- oder Kaffeepausen",
+    "directToPlace": "Direkter Privatservice bis vor Ihr Hotel, Riad oder Ihre Unterkunft in {to}",
+    "fixedRateVehicle": "Transparenter Gesamtpreis pro Fahrzeug ohne versteckte Zusatzgebühren",
+    "fixedRateAllTaxes": "Flughafengebühren, Parken und Gepäckhilfe im Service enthalten"
   },
   "highlightTexts": {
     "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Alle Autobahngebühren, Kraftstoff, Parken und Gepäckhilfe im Festpreis enthalten",
@@ -309,14 +303,14 @@
     "Direct drop-off at your mountain lodge, kasbah, or trek trailhead": "Anfahrt direkt bis zu Ihrer Berglodge, Kasbah oder dem Startpunkt Ihrer Wanderung",
     "Direct nonstop travel along Morocco's modern A7 expressway": "Direkte Durchfahrt ohne Umwege auf der modernen marokkanischen Autobahn A7",
     "Door-to-door luggage assistance directly to your medina riad or oceanfront hotel": "Gepäckhilfe bis an Ihr Strandhotel oder zum nächsten Zugangspunkt Ihres Riads",
-    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Direkter Privattransfer von Marrakesch bis vor Ihr Wüstencamp oder Hotel in Merzouga (~560 km)",
+    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Direkter Privattransfer von Marrakesch bis vor Ihr Wüstencamp oder Hotel in Merzouga",
     "Experienced mountain-route chauffeur trained in alpine curves and safety": "Erfahrener Bergchauffeur mit sicherer Fahrweise auf anspruchsvollen Passstraßen",
     "Flexible departure timing adapted to your flight arrival or hotel checkout": "Flexible Abfahrtszeit abgestimmt auf Ihren Flug oder Hotel-Check-out",
     "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Flexible Fotostopps an Tal-Aussichtspunkten und landestypischen Cafés",
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexible Privattour inklusive Hin- und Rückfahrt sowie frei wählbaren Fotostopps",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Kostenlose Flugüberwachung — automatische Anpassung mit 45 Minuten Gratis-Wartezeit",
     "Free infant, toddler, or child booster seats available on request": "Kostenlose Babyschalen und Kindersitze auf vorherigen Wunsch verfügbar",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Festpreis €405 in der Limousine inkl. Kraftstoff & Logistik (30% Anzahlung ab €300)",
+    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparenter Limousinen-Tarif inklusive Kraftstoff, Berglogistik und Gepäckservice",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Zuverlässiger Empfang direkt in der Ankunftshalle mit persönlichem Namensschild",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Robustes Allradfahrzeug oder geräumiger Komfort-Van für Bergstrecken",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Moderne klimatisierte Limousine, SUV oder Mercedes-Van mit qualifiziertem Fahrer",

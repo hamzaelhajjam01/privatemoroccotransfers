@@ -87,14 +87,14 @@ export type RouteUiDict = {
     highlightsLabel: string;
     highlightsTitle: string;
     overviewLabel: string;
-    roadDescTemplate: string;
+    roadDescTemplate?: string;
     directionCopy: Record<
       RouteDirection,
       {
         sectionLabel: string;
         heading: string;
         introParagraph: string;
-        bullets: string[];
+        bullets?: string[];
       }
     >;
   };
@@ -228,6 +228,43 @@ const PLACE_TO_CITY_KEY: Record<string, string> = {
 
 export function getRouteUiDict(lang: IntlLang): RouteUiDict {
   return UI_CATALOGS[lang] || UI_CATALOGS.es;
+}
+
+export function formatDistanceForLang(distanceEn: string, lang: IntlLang): string {
+  if (lang !== "ar") return distanceEn;
+  const m = distanceEn.trim().match(/^(\d+)\s*km$/i);
+  return m ? `${m[1]} كم` : distanceEn.replace(/\bkm\b/gi, "كم");
+}
+
+function arabicHoursLabel(hours: number): string {
+  if (hours === 1) return "1 ساعة";
+  if (hours === 2) return "2 ساعتان";
+  if (hours >= 3 && hours <= 10) return `${hours} ساعات`;
+  return `${hours} ساعة`;
+}
+
+function arabicMinutesLabel(mins: number): string {
+  if (mins === 1) return "1 دقيقة";
+  if (mins === 2) return "2 دقيقتان";
+  if (mins >= 3 && mins <= 10) return `${mins} دقائق`;
+  return `${mins} دقيقة`;
+}
+
+export function formatDurationForLang(durationEn: string, lang: IntlLang): string {
+  if (lang !== "ar") return durationEn;
+  const clean = durationEn.trim();
+  const minMatch = clean.match(/^(\d+)\s*min$/i);
+  if (minMatch) {
+    return arabicMinutesLabel(Number(minMatch[1]));
+  }
+  const hmMatch = clean.match(/^(\d+)h(?:(\d{2}))?$/i);
+  if (hmMatch) {
+    const h = Number(hmMatch[1]);
+    const m = hmMatch[2] ? Number(hmMatch[2]) : 0;
+    const hStr = arabicHoursLabel(h);
+    return m > 0 ? `${hStr} و${arabicMinutesLabel(m)}` : hStr;
+  }
+  return clean;
 }
 
 export function getCityDescription(placeEn: string, lang: IntlLang): CityEntry | null {
@@ -419,6 +456,8 @@ export function buildIntlMetaDescription(params: {
   lang: IntlLang;
 }): string {
   const dict = getRouteUiDict(params.lang);
+  const formattedDistance = formatDistanceForLang(params.distance, params.lang);
+  const formattedDuration = formatDurationForLang(params.duration, params.lang);
   const placeVariants: Array<[string, string]> = [
     [params.fromLocal, params.toLocal],
     [compactPlace(params.fromLocal), compactPlace(params.toLocal)],
@@ -431,8 +470,8 @@ export function buildIntlMetaDescription(params: {
         interpolateTemplate(tpl, {
           from: f,
           to: t,
-          distance: params.distance,
-          duration: params.duration,
+          distance: formattedDistance,
+          duration: formattedDuration,
           price: params.priceSedan,
         })
       );
@@ -584,8 +623,8 @@ export function buildMergedFaqs(params: {
   const vars = {
     from: params.fromLocal,
     to: params.toLocal,
-    distance: params.distance,
-    duration: params.duration,
+    distance: formatDistanceForLang(params.distance, params.lang),
+    duration: formatDurationForLang(params.duration, params.lang),
     highway: highwayLocal,
     price_sedan: params.priceSedan,
     price_van: params.priceVan,
