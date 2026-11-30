@@ -1,0 +1,332 @@
+{
+  "breadcrumbHome": "Startseite",
+  "breadcrumbTransfers": "Transfers",
+  "meta": {
+    "titleLong": "Privattransfer {from} nach {to} | €{price}",
+    "titleMedium": "Transfer {from} – {to} | €{price}",
+    "titleShort": "{from} → {to} | €{price}",
+    "descCandidates": [
+      "Privattransfer von {from} nach {to}: {distance}, Fahrzeit ca. {duration}, Festpreis €{price} pro Fahrzeug. Fahrer, Kraftstoff und Maut inklusive.",
+      "Transfer {from} nach {to} ({distance}, ca. {duration}) mit Privatchauffeur für €{price} je Fahrzeug. Maut und Sprit inklusive. WhatsApp-Buchung.",
+      "Privatwagen {from} nach {to}: {distance}, ca. {duration}, €{price} je Fahrzeug inklusive Fahrer, Maut, Kraftstoff und Abholung am Hotel.",
+      "{from} → {to}: {distance} in ca. {duration} ab €{price} mit privatem Chauffeur, Kraftstoff und Maut inklusive."
+    ]
+  },
+  "hero": {
+    "tag": "Garantierter Festpreis · 100% Tür-zu-Tür Privattransfer",
+    "h1": "Privattransfer von {from} nach {to}",
+    "sub": "Direkter Privattransfer von {from} nach {to} mit lizenziertem Chauffeur. Tür-zu-Tür-Abholung, Kraftstoff, Autobahnmaut und Gepäckservice inklusive.",
+    "durBadge": "Fahrzeit ca.",
+    "distBadge": "Entfernung",
+    "priceBadge": "Festpreis",
+    "routeBadge": "Strecke",
+    "insuredBadge": "Lizenzierter & versicherter Fahrer"
+  },
+  "directAnswer": "Ein Privattransfer von {from} nach {to} legt rund {distance} über {highway} in durchschnittlich {duration} zurück. Der Festpreis gilt pro Fahrzeug ab €{price_sedan} in der Limousine (€{price_van} im Van, €{price_minibus} im Minibus) und beinhaltet einen lizenzierten Privatfahrer, Kraftstoff, sämtliche Autobahnmaut sowie Abholung direkt am Hotel, Riad oder Flughafen.",
+  "pricing": {
+    "vehicleLabel": "Fahrzeug wählen",
+    "ratesTitle": "Festpreise von {from} nach {to}",
+    "flatRateNote": "Pauschalpreis pro Fahrzeug (nicht pro Person)",
+    "returnDiscountNote": "10% Rabatt auf die Rückfahrt",
+    "perVehicle": "Garantierter Gesamtpreis",
+    "priceBadge": "Festpreis",
+    "popularBadge": "Beliebt / Familien",
+    "fromLabel": "Ab",
+    "sedanCat": "Limousine",
+    "sedan": "Komfort-Limousine",
+    "sedanPax": "1–4 Passagiere",
+    "sedanDesc": "Skoda Octavia, Toyota Corolla oder vergleichbare moderne Limousine. Ideal für Paare und Einzelreisende mit Normalgepäck.",
+    "sedanSpecs": [
+      "1–4 Passagiere",
+      "3 Koffer",
+      "Klimaanlage & Wasser"
+    ],
+    "vanCat": "Geräumiger Van",
+    "van": "Geräumiger Van / SUV",
+    "vanPax": "5–7 Passagiere",
+    "vanDesc": "Mercedes-Benz Vito, V-Klasse oder Hyundai H1. Hohes Dach, viel Beinfreiheit und großzügiger Kofferraum für Familien.",
+    "vanSpecs": [
+      "5–7 Passagiere",
+      "6 große Koffer",
+      "2-Zonen-Klima & USB"
+    ],
+    "minibusCat": "Minibus",
+    "minibus": "Privater Minibus",
+    "minibusPax": "8–14 Passagiere",
+    "minibusDesc": "Mercedes Sprinter VIP oder Ford Transit. Optimal für größere Reisegruppen, Hochzeiten, Golfreisen und Gruppenausflüge.",
+    "minibusSpecs": [
+      "8–14 Passagiere",
+      "14 Koffer",
+      "Klimaanlage & verstellbare Sitze"
+    ],
+    "bookSedan": "Limousine Buchen",
+    "bookVan": "Van Buchen",
+    "bookMinibus": "Minibus Buchen",
+    "waMsg": "Guten Tag! Ich möchte einen Privattransfer von {from} nach {to} buchen ({veh} - €{price}). Können Sie mir die Verfügbarkeit bestätigen?",
+    "guarantees": [
+      {
+        "title": "All-Inclusive-Festpreis",
+        "desc": "Enthält lizenzierten Privatfahrer, alle Autobahngebühren, Kraftstoff und Gepäckservice ohne versteckte Zusatzkosten."
+      },
+      {
+        "title": "Klare Zahlungsregelung",
+        "desc": "Unter €300 ohne Anzahlung direkt beim Fahrer zahlbar; darüber hinaus ist eine Anzahlung von 30% fällig, der Rest erfolgt vor Ort in Marokko."
+      },
+      {
+        "title": "Tür-zu-Tür-Abholung",
+        "desc": "Abholung am Hotel, Riad oder Flughafenterminal inklusive 45 Minuten kostenloser Wartezeit nach Landung."
+      },
+      {
+        "title": "Flexible Fotostopps",
+        "desc": "Jederzeit spontane Stopps entlang der Strecke für Landschaftsfotos, Kaffee oder Rastpausen."
+      }
+    ]
+  },
+  "journey": {
+    "highlightsLabel": "Strecken-Highlights",
+    "highlightsTitle": "Streckenverlauf, Straße & mögliche Stopps",
+    "overviewLabel": "Abhol- & Streckenlogistik",
+    "roadDescTemplate": "Diese {distance} lange Verbindung zwischen {from} und {to} verläuft überwiegend über {highway} bei einer Fahrzeit von rund {duration} inklusive flexibler Pausen nach Wunsch.",
+    "directionCopy": {
+      "airport_arrival": {
+        "sectionLabel": "Streckenverlauf & Ankunft",
+        "heading": "Von {from} nach {to}: Route & Empfang",
+        "introParagraph": "Nach Ihrer Landung am {from} überwachen wir Ihre Flugzeit live. Ihr Fahrer empfängt Sie mit Namensschild in der Ankunftshalle und bringt Sie auf zügigen, modernen Straßen bis vor Ihr Hotel oder das nächste Zufahrtstor Ihres Riads in {to}, gern auch mit kurzen Kaffee- oder Fotostopps unterwegs."
+      },
+      "airport_departure": {
+        "sectionLabel": "Streckenverlauf & Abflug",
+        "heading": "Von {from} nach {to}: pünktlich zum Terminal",
+        "introParagraph": "Für die Fahrt von {from} nach {to} erwartet Sie Ihr Chauffeur zehn Minuten vor der vereinbarten Abfahrt am Hotel oder Riad-Zugang. Über gut ausgebaute Straßen geht es direkt vor die Abflughalle, wobei auf Wunsch auch kurze Rastpausen eingelegt werden können."
+      },
+      "port_transfer": {
+        "sectionLabel": "Streckenverlauf Hafen",
+        "heading": "Direkte Verbindung zwischen {from} und {to}",
+        "introParagraph": "Ohne Wartezeiten vor dem Fährterminal passen wir die Abholung zwischen {from} und {to} an das reale Anlegen des Schiffs an. Moderne Straßen, viel Gepäckraum und optionale Pausen für einen Tee machen den Transfer besonders angenehm."
+      },
+      "intercity": {
+        "sectionLabel": "Streckenverlauf Überland",
+        "heading": "Unterwegs von {from} nach {to}",
+        "introParagraph": "Die Privatfahrt zwischen {from} und {to} erspart Ihnen Umstiege an Bahnhöfen oder Busbahnhöfen samt schwerem Gepäck. Sie starten zur Wunschzeit über ruhige Schnell- oder Panoramastraßen und können jederzeit kurz für ein Foto, einen Kaffee oder eine Rast anhalten."
+      }
+    }
+  },
+  "howItWorks": {
+    "label": "Reibungsloser Ablauf",
+    "title": "So funktioniert Ihr Transfer",
+    "steps": [
+      {
+        "title": "Anfrage per WhatsApp",
+        "desc": "Senden Sie uns Reisedatum, Abholadresse in {from} und Personenzahl per WhatsApp — schnell und ohne lange Formulare."
+      },
+      {
+        "title": "Schnelle Bestätigung",
+        "desc": "Wir bestätigen Ihren Fahrer, das Fahrzeugmodell und den festen Gesamtpreis innerhalb von 15 Minuten. Flugverspätungen werden live berücksichtigt."
+      },
+      {
+        "title": "Tür-zu-Tür & Bezahlung",
+        "desc": "Ihr Chauffeur empfängt Sie pünktlich und fährt Sie direkt nach {to}; die Zahlung erfolgt an den Fahrer bzw. als Restbetrag in Marokko gemäß den genannten Buchungsbedingungen."
+      }
+    ]
+  },
+  "comparison": {
+    "label": "Reisevergleich",
+    "title": "Von {from} nach {to} gelangen",
+    "columns": [
+      "Verkehrsmittel",
+      "Abholung & Ziel",
+      "Fahrplan & Zeit",
+      "Preisstruktur",
+      "Komfort & Stopps"
+    ],
+    "rows": {
+      "private": {
+        "name": "Privattransfer (Private Morocco Transfers)",
+        "pickup": "100% Tür-zu-Tür (Hotel, Riad oder Flughafen)",
+        "schedule": "Direkt & flexibel zur frei gewählten Uhrzeit",
+        "pricing": "Festpreis pro Fahrzeug (€{price_sedan} Limousine / €{price_van} Van / €{price_minibus} Minibus)",
+        "comfort": "Modernes klimatisiertes Fahrzeug, viel Gepäckplatz, flexible Fotostopps"
+      },
+      "coach": {
+        "name": "Überlandbus (CTM / Supratours)",
+        "pickup": "Nur Busbahnhof zu Busbahnhof (zusätzliche Stadttaxis nötig)",
+        "schedule": "Fester Fahrplan und längere Zwischenhalte an Terminals",
+        "pricing": "Günstigster Preis pro Person (+ Aufpreis für Koffer und Anschlusstaxis)",
+        "comfort": "Geteilter Reisebus ohne individuelle Zwischenhalte"
+      },
+      "taxi": {
+        "name": "Sammeltaxi (Grand Taxi)",
+        "pickup": "Zwischen Taxi-Sammelplätzen außerhalb der Altstadt",
+        "schedule": "Abfahrt erst bei voll belegten 6 Sitzplätzen",
+        "pricing": "Verhandelter Sitzplatzpreis oder Zuzahlung für freie Plätze",
+        "comfort": "Eng besetzter Innenraum zu sechst, Gepäck oft auf dem Dach"
+      },
+      "train": {
+        "name": "Zug (ONCF)",
+        "railAvailable": {
+          "pickup": "Nur Bahnhof zu Bahnhof (Stadttaxi zum Hotel oder Riad nötig)",
+          "schedule": "Fester Fahrplan der staatlichen ONCF-Bahn",
+          "pricing": "Preis pro Einzelfahrkarte (+ lokale Anschlussfahrten)",
+          "comfort": "Geteilte Zugabteile ohne private Zwischenstopps unterwegs"
+        },
+        "railUnavailable": {
+          "pickup": "Keine direkte Zugverbindung zwischen diesen Orten",
+          "schedule": "Keine Bahnstrecke zwischen {from} und {to}",
+          "pricing": "Per Zug nicht verfügbar (Straßenverkehr erforderlich)",
+          "comfort": "Ohne Bahnanschluss bis zu diesem Reiseziel oder Flughafen"
+        }
+      }
+    }
+  },
+  "cities": {
+    "label": "Start & Ziel im Überblick",
+    "heading": "Von {from} nach {to}: Hinweise zu beiden Orten",
+    "originBadge": "Startort",
+    "destBadge": "Zielort"
+  },
+  "multiDay": {
+    "label": "Sahara-Touren · Individuelle Rundreisen",
+    "title": "Planen Sie eine Wüstentour oder mehrtägige Rundreise?",
+    "body": "Über einzelne Transfers hinaus organisieren wir private 3- bis 10-tägige Rundreisen durch den Hohen Atlas, nach Aït Ben Haddou und zu den Dünen von Merzouga.",
+    "cta": "Mehrtägige Rundreisen ansehen"
+  },
+  "faqs": {
+    "label": "Häufig gestellte Fragen",
+    "title": "FAQ für {from} → {to}",
+    "templates": [
+      {
+        "key": "distance_duration",
+        "q": "Wie weit ist es von {from} nach {to} und wie lange dauert die Fahrt?",
+        "a": "Die Strecke zwischen {from} und {to} misst rund {distance}. Mit dem Privatchauffeur beträgt die reguläre Fahrzeit etwa {duration} über {highway}, abhängig vom Stadtverkehr und Ihren gewünschten Stopps."
+      },
+      {
+        "key": "price",
+        "q": "Was kostet ein Privattransfer von {from} nach {to}?",
+        "a": "Der garantierte Festpreis beträgt €{price_sedan} für eine Komfort-Limousine (1–4 Personen), €{price_van} für einen geräumigen Van (5–7 Personen) und €{price_minibus} für einen privaten Minibus (8–14 Personen)."
+      },
+      {
+        "key": "rail",
+        "q": "Gibt es eine Zugverbindung von {from} nach {to}?",
+        "a": "Ja, auf dieser Strecke verkehren Züge der marokkanischen Bahn ONCF von Bahnhof zu Bahnhof nach festem Fahrplan; für die Weiterfahrt zum Riad oder Hotel fallen lokale Taxis an. Ein Privattransfer bringt Sie durchgehend von Tür zu Tür.",
+        "aNoRail": "Nein, zwischen {from} und {to} besteht keine direkte Zugverbindung. Alternativen zum Privattransfer über die Straße sind lediglich Überlandbusse nach festem Fahrplan oder geteilte Grand Taxis."
+      },
+      {
+        "key": "per_vehicle",
+        "q": "Gilt der Preis pro Person oder pro Fahrzeug?",
+        "a": "Alle genannten Preise gelten stets als Festpreis für das gesamte private Fahrzeug, niemals pro Kopf. Ob Sie allein reisen oder mit bis zu vier Personen in der Limousine, bleibt der Preis identisch."
+      },
+      {
+        "key": "included",
+        "q": "Was ist im Transferpreis enthalten?",
+        "a": "Inbegriffen sind der lizenzierte Privatfahrer, ein modernes klimatisiertes Fahrzeug, Kraftstoff, sämtliche Autobahnmautgebühren, Gepäckhilfe und Versicherung. Bei Flughafenabholungen sind Flugüberwachung, Namensschild und 45 Minuten freie Wartezeit inklusive."
+      },
+      {
+        "key": "stops",
+        "q": "Können wir auf dem Weg zwischen {from} und {to} anhalten?",
+        "a": "Ja. Da Sie ein privates Fahrzeug exklusiv nutzen, können Sie jederzeit mit Ihrem Fahrer kurze Foto-, Kaffee- oder Raststopps entlang der Strecke vereinbaren."
+      },
+      {
+        "key": "booking_payment",
+        "q": "Wie funktioniert die Buchung und Bezahlung?",
+        "a": "Die Buchung erfolgt unkompliziert über WhatsApp mit Datum, Uhrzeit, Personenzahl und Abholort. Fahrten unter €300 werden ohne Anzahlung direkt beim Fahrer bezahlt; bei höheren Beträgen fällt eine Anzahlung von 30% an, der Rest wird in Marokko gezahlt. Bei Hin- und Rückfahrt erhalten Sie 10% Rabatt auf die Rückfahrt."
+      }
+    ]
+  },
+  "related": {
+    "label": "Passende Verbindungen",
+    "title": "Weitere Transfers ab {from}",
+    "viewAll": "Alle 150+ Strecken ansehen",
+    "badge": "Privattransfer",
+    "fixedBadge": "Festpreis",
+    "vanSedanTag": "Limousine / Van",
+    "bullets": [
+      "Lizenzierter Privatfahrer",
+      "Tür-zu-Tür, Sprit & Maut inklusive",
+      "Transparenter Fahrzeugpreis"
+    ],
+    "fromLabel": "Ab",
+    "detailsBtn": "Details & Preise"
+  },
+  "cta": {
+    "title": "Bereit für Ihren Privattransfer?",
+    "sub": "Senden Sie uns Ihr Reisedatum und den Abholort per WhatsApp für eine schnelle Bestätigung Ihres Fahrers.",
+    "btn": "Per WhatsApp buchen",
+    "all": "Alle Routen entdecken",
+    "stickyFromLabel": "Ab",
+    "stickyBookLabel": "Buchen",
+    "stickyAriaLabel": "Schnellbuchung"
+  },
+  "highways": {
+    "Scenic Moroccan Highway": "Landschaftlich reizvolle Nationalstraße",
+    "Highway R207 & N8": "Regionalstraße R207 & Nationalstraße N8",
+    "Motorway A7": "Autobahn A7",
+    "Motorway A7 (Atlas Mountain Route)": "Autobahn A7 (Atlas-Route)",
+    "Motorway A7 & Coastal Route N1": "Autobahn A7 & Küstenstraße N1",
+    "Route R203 (High Atlas Valley)": "Bergstraße R203 (Hohes Atlas-Tal)",
+    "National Route N2": "Nationalstraße N2",
+    "National Route N13 & N2 (Rif Mountains)": "Nationalstraßen N13 & N2 (Rif-Gebirge)",
+    "A2 Highway (via Rabat)": "Autobahn A2 (über Rabat)",
+    "Motorway A1": "Autobahn A1",
+    "National Route N9 (Tizi n'Tichka Pass)": "Nationalstraße N9 (Tizi-n'Tichka-Pass)",
+    "A3 Casablanca Airport Highway": "Flughafenautobahn A3 Casablanca",
+    "N8 Airport Expressway": "Flughafen-Schnellstraße N8",
+    "N1 Airport Road": "Flughafenstraße N1",
+    "A1 / N6 Salé Expressway": "Autobahn A1 / Schnellstraße N6 Salé",
+    "A5 Tangier Med Port Motorway": "Hafenautobahn A5 Tanger Med",
+    "A1 Coastal Highway": "Küstenautobahn A1",
+    "A3 & A7 Southern Motorway (via Marrakech)": "Südautobahn A3 & A7 (über Marrakesch)",
+    "A3 / A1 / N13 Mountain Highway": "Autobahn A3 / A1 & Bergstraße N13",
+    "N13 Scenic Atlas & Ziz Valley Highway": "Nationalstraße N13 (Atlas & Ziz-Tal)",
+    "A1 Northern Coastal Motorway": "Nördliche Küstenautobahn A1",
+    "R208 Scenic High Atlas Foothills": "Panoramastraße R208 (Atlas-Vorgebirge)",
+    "P1001 Honey Road & Gorge Pass": "Honigstraße P1001 & Schluchtenpass",
+    "N4 & P7014 Imperial Valley Route": "Routen N4 & P7014 (Königstal)",
+    "N9 High Atlas Tizi n'Tichka Pass & Draa-Tafilalet Valley": "Nationalstraße N9 (Tizi-n'Tichka-Pass & Draa-Tafilalet)"
+  },
+  "highlightPatterns": {
+    "doorToDoor": "Privater Tür-zu-Tür-Transfer zwischen {from} und {to}",
+    "smoothHighway": "Ruhige Fahrt über moderne Straßen mit optionalen Panorama- oder Kaffeepausen",
+    "directToPlace": "Direkter Privatservice bis vor Ihr Hotel, Riad oder Ihre Unterkunft in {to}",
+    "fixedRateVehicle": "Transparenter Gesamtpreis pro Fahrzeug ohne versteckte Zusatzgebühren",
+    "fixedRateAllTaxes": "Flughafengebühren, Parken und Gepäckhilfe im Service enthalten"
+  },
+  "highlightTexts": {
+    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Alle Autobahngebühren, Kraftstoff, Parken und Gepäckhilfe im Festpreis enthalten",
+    "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Mineralwasser in Flaschen, komfortable Klimatisierung und ruhiger Fahrkomfort",
+    "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Beeindruckende Bergfahrt durch das Asni-Tal und traditionelle Berberdörfer",
+    "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Gepflegte Rastpausen für marokkanischen Minztee, Espresso und saubere Pausen",
+    "Comfortable highway cruising with fresh Atlantic breeze on arrival": "Entspannte Autobahnfahrt bis zur frischen Atlantikbrise am Zielort",
+    "Complimentary airport meet & greet with flight tracking at CMN": "Kostenlose Abholung am Flughafen CMN mit Live-Flugverfolgung inklusive",
+    "Crossing the legendary Tizi n'Tichka mountain pass at 2,260 meters elevation": "Überquerung des berühmten Gebirgspasses Tizi n'Tichka auf 2.260 Metern Höhe",
+    "Dedicated professional driver at your service for the entire duration of your visit": "Qualifizierter Privatchauffeur für die gesamte Dauer Ihrer Fahrt zu Ihren Diensten",
+    "Direct arrival at the blue gates of Bab Bou Jeloud or Bab El Ain": "Direkte Zufahrt bis vor die historischen Stadttore Bab Bou Jeloud oder Bab El Ain",
+    "Direct delivery to your surf camp, beachfront resort, or private villa": "Direktes Absetzen vor Ihrem Surf-Camp, Strandresort oder Ihrer privaten Villa",
+    "Direct drop-off at your mountain lodge, kasbah, or trek trailhead": "Anfahrt direkt bis zu Ihrer Berglodge, Kasbah oder dem Startpunkt Ihrer Wanderung",
+    "Direct nonstop travel along Morocco's modern A7 expressway": "Direkte Durchfahrt ohne Umwege auf der modernen marokkanischen Autobahn A7",
+    "Door-to-door luggage assistance directly to your medina riad or oceanfront hotel": "Gepäckhilfe bis an Ihr Strandhotel oder zum nächsten Zugangspunkt Ihres Riads",
+    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Direkter Privattransfer von Marrakesch bis vor Ihr Wüstencamp oder Hotel in Merzouga",
+    "Experienced mountain-route chauffeur trained in alpine curves and safety": "Erfahrener Bergchauffeur mit sicherer Fahrweise auf anspruchsvollen Passstraßen",
+    "Flexible departure timing adapted to your flight arrival or hotel checkout": "Flexible Abfahrtszeit abgestimmt auf Ihren Flug oder Hotel-Check-out",
+    "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Flexible Fotostopps an Tal-Aussichtspunkten und landestypischen Cafés",
+    "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexible Privattour inklusive Hin- und Rückfahrt sowie frei wählbaren Fotostopps",
+    "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Kostenlose Flugüberwachung — automatische Anpassung mit 45 Minuten Gratis-Wartezeit",
+    "Free infant, toddler, or child booster seats available on request": "Kostenlose Babyschalen und Kindersitze auf vorherigen Wunsch verfügbar",
+    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparenter Limousinen-Tarif inklusive Kraftstoff, Berglogistik und Gepäckservice",
+    "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Zuverlässiger Empfang direkt in der Ankunftshalle mit persönlichem Namensschild",
+    "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Robustes Allradfahrzeug oder geräumiger Komfort-Van für Bergstrecken",
+    "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Moderne klimatisierte Limousine, SUV oder Mercedes-Van mit qualifiziertem Fahrer",
+    "Modern air-conditioned fleet with licensed, English & French-speaking professional drivers": "Moderne klimatisierte Fahrzeugflotte mit lizenzierten Berufs-Chauffeuren",
+    "Optional photo rest stop at a certified women's argan oil cooperative": "Optionaler Halt bei einer zertifizierten Frauenkooperative für Arganöl",
+    "Panoramas of ancient red-clay kasbahs and fortified adobe ksour": "Ausblicke auf historische Lehmkasbahs und befestigte Lehmdörfer",
+    "Private door-to-door transfer in a dedicated, air-conditioned vehicle": "Privater Tür-zu-Tür-Transfer im exklusiv für Sie reservierten Fahrzeug",
+    "Professional licensed Moroccan chauffeur with fluent English and French": "Lizenzierter marokkanischer Berufschauffeur mit fundierter Sprachkompetenz",
+    "Punctual, professional driver with local northern route expertise": "Pünktlicher Fahrer mit genauer Ortskenntnis im Norden Marokkos",
+    "Scenic crossing over the High Atlas Tizi n'Tichka Pass with flexible photo and lunch stops (Ouarzazate, Dades)": "Panoramafahrt über den Hohen Atlas (Tizi n'Tichka) mit freien Foto- und Essenspausen",
+    "Scenic drive through the endemic Moroccan argan tree groves": "Reizvolle Fahrt durch die einzigartigen Arganbaumwälder Südwestmarokkos",
+    "Smooth transit avoiding confusing local buses and shared grand taxi stops": "Entspanntes Reisen ohne Umstiege an Busbahnhöfen oder Warten auf Sammeltaxis",
+    "Spacious luggage capacity for surfboards and family luggage": "Großzügiges Ladevolumen für Familiengepäck sowie Surfboard-Taschen",
+    "Spectacular descent from the western High Atlas foothills to the Atlantic coast": "Beeindruckende Abfahrt aus dem westlichen Hohen Atlas bis hinab an den Atlantik",
+    "Travel at your own relaxed pace without crowded tour buses or fixed schedules": "Individuelles Reisetempo ganz ohne volle Reisebusse oder starre Zeiten",
+    "Views of walnut groves, terraced apple orchards, and snow-capped Mount Toubkal": "Panoramen auf Walnusshaine, Obstterrassen und den schneebedeckten Toubkal",
+    "Winding through the lush green peaks and cedar forests of the Rif Mountains": "Kurvenreiche Panoramaroute durch grüne Gipfel und Zedernwälder des Rif-Gebirges"
+  }
+}

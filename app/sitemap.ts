@@ -63,9 +63,10 @@ const BLOG_SLUGS = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Real dates per URL: today for updated routes/hubs, stable date for unchanged pages.
+  // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
   const TODAY = new Date("2026-11-21");
+  const INTL_ROUTE_UPDATE_DATE = new Date("2026-11-29");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
     url: `${SITE_URL}${h.path}`,
@@ -133,7 +134,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...PRIORITY_ROUTE_SLUGS.map((slug) => ({
       url: `${SITE_URL}/${lang}/transfers/${slug}`,
-      lastModified: TODAY,
+      lastModified: INTL_ROUTE_UPDATE_DATE,
       changeFrequency: "weekly" as const,
       priority: 0.85,
     })),

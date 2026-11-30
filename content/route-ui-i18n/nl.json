@@ -1,0 +1,332 @@
+{
+  "breadcrumbHome": "Home",
+  "breadcrumbTransfers": "Transfers",
+  "meta": {
+    "titleLong": "Privétransfer {from} naar {to} | €{price}",
+    "titleMedium": "Transfer {from} – {to} | €{price}",
+    "titleShort": "{from} → {to} | €{price}",
+    "descCandidates": [
+      "Privétransfer van {from} naar {to}: {distance}, reistijd ca. {duration} voor €{price} per voertuig. Chauffeur, brandstof en tolwegen inbegrepen.",
+      "Transfer {from} naar {to} ({distance}, {duration}) met privéchauffeur vanaf €{price} per auto. Tol en brandstof inbegrepen. Boek op WhatsApp.",
+      "Privéauto {from} naar {to}: {distance}, {duration}, €{price} per voertuig inclusief chauffeur, tol en brandstof. Geen aanbetaling onder €300.",
+      "{from} → {to}: {distance} in {duration} voor €{price} per privévoertuig inclusief chauffeur, brandstof en tolwegen."
+    ]
+  },
+  "hero": {
+    "tag": "Privétransfer tegen Vaste Prijs · 100% Deur-tot-Deur",
+    "h1": "Privétransfer van {from} naar {to}",
+    "sub": "Rechtstreekse privétransfer van {from} naar {to} met een gecertificeerde chauffeur. Deur-tot-deur ophaalservice, brandstof, tolwegen en bagagehulp inbegrepen.",
+    "durBadge": "Reistijd ca.",
+    "distBadge": "Afstand",
+    "priceBadge": "Vaste prijs",
+    "routeBadge": "Route",
+    "insuredBadge": "Gecertificeerd & verzekerd"
+  },
+  "directAnswer": "Een privétransfer van {from} naar {to} legt ongeveer {distance} af via {highway} met een gemiddelde rijtijd van {duration}. De vaste prijs per voertuig start vanaf €{price_sedan} voor een sedan (€{price_van} voor een van, €{price_minibus} voor een minibus) en omvat een erkende privéchauffeur, brandstof, alle tolwegen en rechtstreeks ophalen bij hotel, riad of luchthaven.",
+  "pricing": {
+    "vehicleLabel": "Kies uw voertuig",
+    "ratesTitle": "Vaste prijzen van {from} naar {to}",
+    "flatRateNote": "Vaste prijs per voertuig (niet per persoon)",
+    "returnDiscountNote": "10% korting op de terugreis",
+    "perVehicle": "Totale vaste prijs",
+    "priceBadge": "Vaste prijs",
+    "popularBadge": "Meest gekozen / Gezinnen",
+    "fromLabel": "Vanaf",
+    "sedanCat": "Sedan",
+    "sedan": "Comfort Sedan",
+    "sedanPax": "1–4 Passagiers",
+    "sedanDesc": "Skoda Octavia, Toyota Corolla of vergelijkbare moderne sedan. Ideaal voor stellen en soloreizigers met standaard bagage.",
+    "sedanSpecs": [
+      "1–4 passagiers",
+      "3 koffers",
+      "Airco & mineraalwater"
+    ],
+    "vanCat": "Ruime Van",
+    "van": "Ruime Van / SUV",
+    "vanPax": "5–7 Passagiers",
+    "vanDesc": "Mercedes-Benz Vito, V-Klasse of Hyundai H1. Hoog dak, royale beenruimte en veel bagageruimte voor gezinnen.",
+    "vanSpecs": [
+      "5–7 passagiers",
+      "6 grote koffers",
+      "Dual-zone airco & USB"
+    ],
+    "minibusCat": "Minibus",
+    "minibus": "Privé Minibus",
+    "minibusPax": "8–14 Passagiers",
+    "minibusDesc": "Mercedes Sprinter VIP of Ford Transit. Geschikt voor grotere gezelschappen, bruiloftsgasten, golfgroepen en rondreizen.",
+    "minibusSpecs": [
+      "8–14 passagiers",
+      "14 koffers",
+      "Klimaatregeling & verstelbare stoelen"
+    ],
+    "bookSedan": "Boek Sedan",
+    "bookVan": "Boek Van",
+    "bookMinibus": "Boek Minibus",
+    "waMsg": "Hallo! Ik wil graag een privétransfer boeken van {from} naar {to} ({veh} - €{price}). Kunt u de beschikbaarheid bevestigen?",
+    "guarantees": [
+      {
+        "title": "All-Inclusive Vaste Prijs",
+        "desc": "Inclusief erkende privéchauffeur, alle snelwegtol, brandstof en bagagehulp zonder verborgen toeslagen."
+      },
+      {
+        "title": "Duidelijke Betaalvoorwaarden",
+        "desc": "Onder €300 geen aanbetaling en rechtstreeks te betalen aan de chauffeur; daarboven geldt een aanbetaling van 30% en de rest in Marokko."
+      },
+      {
+        "title": "Deur-tot-Deur Service",
+        "desc": "Ophaalservice bij uw hotel, riad of luchthaventerminal met standaard 45 minuten gratis wachttijd na landing."
+      },
+      {
+        "title": "Vrije Fotostops Onderweg",
+        "desc": "Stop onderweg op elk gewenst moment voor panoramische foto's, koffie of een korte pauze langs de weg."
+      }
+    ]
+  },
+  "journey": {
+    "highlightsLabel": "Reisdetails",
+    "highlightsTitle": "Routedetails, wegtraject & tussenstops",
+    "overviewLabel": "Ophaal- & Routelogistiek",
+    "roadDescTemplate": "Deze verbinding van {distance} tussen {from} en {to} loopt grotendeels over {highway}, met een gemiddelde reistijd van {duration} en flexibele tussenstops op verzoek.",
+    "directionCopy": {
+      "airport_arrival": {
+        "sectionLabel": "Routedetails & Aankomst",
+        "heading": "Van {from} naar {to}: route en ontvangst",
+        "introParagraph": "Bij uw landing op {from} volgen wij uw vlucht live en wacht uw chauffeur u op in de aankomsthal met een naambordje. Via vlotte, moderne wegen rijdt u rechtstreeks naar uw hotel of de dichtstbijzijnde riadpoort in {to}, met alle vrijheid voor een korte koffie- of fotostop."
+      },
+      "airport_departure": {
+        "sectionLabel": "Routedetails & Vertrek",
+        "heading": "Van {from} naar {to}: stipt naar de terminal",
+        "introParagraph": "Voor vertrek vanuit {from} naar {to} staat de chauffeur tien minuten vóór het afgesproken tijdstip bij uw accommodatie of riadpoort. De rit verloopt over goed onderhouden hoofdwegen tot aan de vertrekhal, met ruimte voor een korte pauze indien gewenst."
+      },
+      "port_transfer": {
+        "sectionLabel": "Routedetails Veerhaven",
+        "heading": "Rechtstreekse verbinding tussen {from} en {to}",
+        "introParagraph": "Zonder wachttijd bij de veerterminal stemmen wij de rit tussen {from} en {to} exact af op de aankomsttijd van de boot. U reist ontspannen met veel kofferruimte en de mogelijkheid om onderweg even te pauzeren."
+      },
+      "intercity": {
+        "sectionLabel": "Routedetails Intercity",
+        "heading": "Comfortabel over de weg van {from} naar {to}",
+        "introParagraph": "Met een privéchauffeur van {from} naar {to} voorkomt u overstappen op trein- of busstations met zware koffers. U vertrekt op het tijdstip dat u uitkomt via moderne snelwegen of mooie routes, met onderweg vrije tussenstops voor koffie, uitzichtpunten of een lunchpauze."
+      }
+    }
+  },
+  "howItWorks": {
+    "label": "Eenvoudig Proces",
+    "title": "Zo werkt uw transfer",
+    "steps": [
+      {
+        "title": "Aanvraag via WhatsApp",
+        "desc": "Stuur uw reisdatum, ophaallocatie in {from} en aantal passagiers via WhatsApp — snel en zonder ingewikkelde formulieren."
+      },
+      {
+        "title": "Directe Bevestiging",
+        "desc": "Wij bevestigen binnen 15 minuten uw chauffeur, voertuigmodel en vaste all-in prijs. Eventuele vluchtvertragingen volgen wij automatisch."
+      },
+      {
+        "title": "Deur-tot-Deur & Betaling",
+        "desc": "Uw chauffeur haalt u op en brengt u rechtstreeks naar {to}; u betaalt aan de chauffeur of voldoet het restbedrag in Marokko volgens de boekingsvoorwaarden hierboven."
+      }
+    ]
+  },
+  "comparison": {
+    "label": "Vervoersvergelijking",
+    "title": "Reizen van {from} naar {to}",
+    "columns": [
+      "Vervoermiddel",
+      "Vertrek & Aankomst",
+      "Tijd & Flexibiliteit",
+      "Relatieve Kosten",
+      "Comfort & Stops"
+    ],
+    "rows": {
+      "private": {
+        "name": "Privétransfer (Private Morocco Transfers)",
+        "pickup": "100% Deur-tot-deur (hotel, riad of luchthaven)",
+        "schedule": "Rechtstreeks en flexibel op uw gekozen vertrektijd",
+        "pricing": "Vaste prijs per voertuig (€{price_sedan} sedan / €{price_van} van / €{price_minibus} minibus)",
+        "comfort": "Eigen voertuig met airco, ruime kofferbak en flexibele stops"
+      },
+      "coach": {
+        "name": "Lijnbus (CTM / Supratours)",
+        "pickup": "Alleen van busstation naar busstation (lokale taxi's extra nodig)",
+        "schedule": "Vaste dienstregeling met langere tussenstops bij terminals",
+        "pricing": "Laagste prijs per persoon (+ bagagetoeslag en stadsrit naar hotel)",
+        "comfort": "Gedeelde zitplaatsen zonder persoonlijke pauzes onderweg"
+      },
+      "taxi": {
+        "name": "Gedeelde Grand Taxi",
+        "pickup": "Van taxistandplaats buiten het centrum naar standplaats",
+        "schedule": "Wachten totdat alle 6 zitplaatsen zijn gevuld",
+        "pricing": "Onderhandelen per stoel of bijbetalen voor lege plekken",
+        "comfort": "6 passagiers dicht op elkaar met koffers vaak op het dak"
+      },
+      "train": {
+        "name": "Trein (ONCF)",
+        "railAvailable": {
+          "pickup": "Alleen van treinstation naar treinstation (taxi nodig naar riad/hotel)",
+          "schedule": "Vaste dienstregeling op het nationale ONCF-spoorwegnet",
+          "pricing": "Voordelig treinkaartje per persoon (+ aansluitende taxi's)",
+          "comfort": "Gedeelde treincoupé zonder mogelijkheid tot eigen tussenstops"
+        },
+        "railUnavailable": {
+          "pickup": "Geen rechtstreekse treinverbinding op dit traject",
+          "schedule": "Geen treinverkeer tussen {from} en {to}",
+          "pricing": "Niet beschikbaar per spoor (wegvervoer noodzakelijk)",
+          "comfort": "Deze bestemming of luchthaven heeft geen directe spooraansluiting"
+        }
+      }
+    }
+  },
+  "cities": {
+    "label": "Lokale Bestemmingsinformatie",
+    "heading": "Van {from} naar {to}: wat u ter plaatse kunt verwachten",
+    "originBadge": "Vertrek",
+    "destBadge": "Bestemming"
+  },
+  "multiDay": {
+    "label": "Sahara-Expedities · Rondreizen op Maat",
+    "title": "Plant u een woestijntour of meerdaagse rondreis?",
+    "body": "Naast losse transfers organiseren wij 3- tot 10-daagse privérondreizen door de Hoge Atlas, Aït Ben Haddou en de duinen van Merzouga met eigen privéchauffeur.",
+    "cta": "Bekijk Meerdaagse Tours"
+  },
+  "faqs": {
+    "label": "Veelgestelde Vragen",
+    "title": "Veelgestelde vragen: {from} → {to}",
+    "templates": [
+      {
+        "key": "distance_duration",
+        "q": "Hoe ver ligt {to} van {from} en hoe lang duurt de rit?",
+        "a": "De rijafstand tussen {from} en {to} bedraagt ongeveer {distance}. Met een privéchauffeur duurt de rit gemiddeld {duration} via {highway}, afhankelijk van stadsverkeer en gewenste rustpauzes."
+      },
+      {
+        "key": "price",
+        "q": "Wat kost een privétransfer van {from} naar {to}?",
+        "a": "De vaste prijs per voertuig is €{price_sedan} voor een comfort sedan (1–4 personen), €{price_van} voor een ruime van (5–7 personen) en €{price_minibus} voor een privé minibus (8–14 personen)."
+      },
+      {
+        "key": "rail",
+        "q": "Rijdt er een trein tussen {from} en {to}?",
+        "a": "Ja, ONCF-treinen verbinden de stations van {from} en {to} volgens een vaste dienstregeling van station naar station; vanaf het station is nog een taxi naar het hotel nodig. Onze privétransfer brengt u direct deur-tot-deur.",
+        "aNoRail": "Nee, er is geen directe treinverbinding tussen {from} en {to}. Naast vervoer per privéchauffeur zijn de enige alternatieven over de weg streekbussen met vaste dienstregeling of gedeelde grand taxi's."
+      },
+      {
+        "key": "per_vehicle",
+        "q": "Is de prijs per persoon of per voertuig?",
+        "a": "Al onze prijzen zijn vaste tarieven per compleet voertuig, nooit per persoon. Of u nu alleen reist of met vier passagiers in de sedan, de totaalprijs blijft gelijk."
+      },
+      {
+        "key": "included",
+        "q": "Wat is inbegrepen in de transferprijs?",
+        "a": "De prijs is inclusief erkende privéchauffeur, moderne gekoelde auto, brandstof, alle tolwegen, bagagehulp en verzekering. Bij luchthavens zijn vluchtmonitoring, ontvangst met naambordje en 45 minuten gratis wachttijd inbegrepen."
+      },
+      {
+        "key": "stops",
+        "q": "Kunnen we onderweg tussen {from} en {to} stoppen?",
+        "a": "Zeker. U beschikt privé over het voertuig, dus u kunt de chauffeur gerust vragen te stoppen voor panoramafoto's, koffie of een korte pauze zonder extra kosten."
+      },
+      {
+        "key": "booking_payment",
+        "q": "Hoe werkt het boeken en betalen?",
+        "a": "U boekt eenvoudig via WhatsApp met datum, tijd, aantal passagiers en adres. Ritten onder €300 betaalt u direct aan de chauffeur zonder aanbetaling; boven dit bedrag geldt 30% aanbetaling met de rest in Marokko. Bij heen- en terugreis krijgt u 10% korting op de terugweg."
+      }
+    ]
+  },
+  "related": {
+    "label": "Overige Routes",
+    "title": "Andere transfers vanuit {from}",
+    "viewAll": "Bekijk alle 150+ routes",
+    "badge": "Privétransfer",
+    "fixedBadge": "Vaste Prijs",
+    "vanSedanTag": "Sedan / Van",
+    "bullets": [
+      "Erkende privéchauffeur",
+      "Deur-tot-deur, brandstof & tol inbegrepen",
+      "Transparante prijs per voertuig"
+    ],
+    "fromLabel": "Vanaf",
+    "detailsBtn": "Details & Tarieven"
+  },
+  "cta": {
+    "title": "Klaar om uw transfer te reserveren?",
+    "sub": "Stuur uw reisdatum en ophaaladres via WhatsApp voor snelle bevestiging en gegevens van uw chauffeur.",
+    "btn": "Boeken via WhatsApp",
+    "all": "Alle Routes Bekijken",
+    "stickyFromLabel": "Vanaf",
+    "stickyBookLabel": "Boek",
+    "stickyAriaLabel": "Snelle boeking"
+  },
+  "highways": {
+    "Scenic Moroccan Highway": "Schilderachtige Marokkaanse hoofdweg",
+    "Highway R207 & N8": "Verbindingsweg R207 & N8",
+    "Motorway A7": "Snelweg A7",
+    "Motorway A7 (Atlas Mountain Route)": "Snelweg A7 (Atlas-route)",
+    "Motorway A7 & Coastal Route N1": "Snelweg A7 & Kustweg N1",
+    "Route R203 (High Atlas Valley)": "Bergweg R203 (Hoge Atlas-vallei)",
+    "National Route N2": "Nationale weg N2",
+    "National Route N13 & N2 (Rif Mountains)": "Nationale wegen N13 & N2 (Rifgebergte)",
+    "A2 Highway (via Rabat)": "Snelweg A2 (via Rabat)",
+    "Motorway A1": "Snelweg A1",
+    "National Route N9 (Tizi n'Tichka Pass)": "Nationale weg N9 (Tizi n'Tichka-pas)",
+    "A3 Casablanca Airport Highway": "Snelweg A3 Luchthaven Casablanca",
+    "N8 Airport Expressway": "Luchthavensnelweg N8",
+    "N1 Airport Road": "Luchthavenweg N1",
+    "A1 / N6 Salé Expressway": "Snelweg A1 / Salé-weg N6",
+    "A5 Tangier Med Port Motorway": "Havensnelweg A5 Tanger Med",
+    "A1 Coastal Highway": "Kustsnelweg A1",
+    "A3 & A7 Southern Motorway (via Marrakech)": "Snelwegen A3 & A7 (via Marrakech)",
+    "A3 / A1 / N13 Mountain Highway": "Snelwegen A3 / A1 & Bergroute N13",
+    "N13 Scenic Atlas & Ziz Valley Highway": "Nationale weg N13 (Atlas & Ziz-vallei)",
+    "A1 Northern Coastal Motorway": "Noordelijke Kustsnelweg A1",
+    "R208 Scenic High Atlas Foothills": "Panoramaroute R208 (Uitlopers Atlas)",
+    "P1001 Honey Road & Gorge Pass": "Honingroute P1001 & Kloofpas",
+    "N4 & P7014 Imperial Valley Route": "Routes N4 & P7014 (Koningsstedenroute)",
+    "N9 High Atlas Tizi n'Tichka Pass & Draa-Tafilalet Valley": "Nationale weg N9 (Tizi n'Tichka & Draa-Tafilalet)"
+  },
+  "highlightPatterns": {
+    "doorToDoor": "Deur-tot-deur privétransfer tussen {from} en {to}",
+    "smoothHighway": "Vlotte rit over de snelweg met optionele foto- of koffiestops",
+    "directToPlace": "Rechtstreekse privérit tot aan uw hotel, riad of verblijf in {to}",
+    "fixedRateVehicle": "Transparant tarief voor het volledige voertuig zonder verborgen kosten",
+    "fixedRateAllTaxes": "Luchthavengelden, parkeren en bagagehulp inbegrepen"
+  },
+  "highlightTexts": {
+    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Alle tolwegen, brandstof, parkeergelden en bagagehulp inbegrepen in de vaste prijs",
+    "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Flesjes mineraalwater, aangename klimaatregeling en verzorgd comfort aan boord",
+    "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Adembenemende klim door de Asni-vallei langs authentieke Berberdorpjes",
+    "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Nette moderne tussenstops voor Marokkaanse muntthee, espresso en schone voorzieningen",
+    "Comfortable highway cruising with fresh Atlantic breeze on arrival": "Ontspannen snelwegrit eindigend in de verfrissende zeebries van de Atlantische Oceaan",
+    "Complimentary airport meet & greet with flight tracking at CMN": "Gratis ontvangst op luchthaven CMN inclusief realtime vluchttracking",
+    "Crossing the legendary Tizi n'Tichka mountain pass at 2,260 meters elevation": "Oversteek van de indrukwekkende Tizi n'Tichka-bergpas op 2.260 meter hoogte",
+    "Dedicated professional driver at your service for the entire duration of your visit": "Erkende privéchauffeur gedurende uw volledige reis exclusief tot uw beschikking",
+    "Direct arrival at the blue gates of Bab Bou Jeloud or Bab El Ain": "Rechtstreekse aankomst bij de historische stadspoorten Bab Bou Jeloud of Bab El Ain",
+    "Direct delivery to your surf camp, beachfront resort, or private villa": "Directe afzetting bij uw surfcamp, strandresort of privé-villa",
+    "Direct drop-off at your mountain lodge, kasbah, or trek trailhead": "Rechtstreekse rit tot bij uw berglodge, kasbah of beginpunt van de wandelroute",
+    "Direct nonstop travel along Morocco's modern A7 expressway": "Rechtstreekse non-stop rit over de moderne Marokkaanse A7-snelweg",
+    "Door-to-door luggage assistance directly to your medina riad or oceanfront hotel": "Bagagehulp tot aan de receptie van uw strandhotel of poort van uw medina-riad",
+    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "Privétransfer van Marrakech rechtstreeks tot aan uw woestijnkamp of hotel in Merzouga",
+    "Experienced mountain-route chauffeur trained in alpine curves and safety": "Ervaren bergchauffeur getraind in veilig rijden over steile bergpassen",
+    "Flexible departure timing adapted to your flight arrival or hotel checkout": "Flexibele vertrektijd afgestemd op uw vluchtaankomst of hotel check-out",
+    "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Vrije fotostops bij uitzichtpunten over de vallei en traditionele berbercafés",
+    "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexibele privé-excursie met retourvervoer en vrij te kiezen fotomomenten",
+    "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Gratis vluchtmonitoring — automatische aanpassing en 45 minuten vrije wachttijd",
+    "Free infant, toddler, or child booster seats available on request": "Gratis baby- en kinderzitjes op voorhand beschikbaar op aanvraag",
+    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparant tarief per sedan inclusief brandstof, berglogistiek en bagagehulp",
+    "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Gegarandeerde ontvangst in de aankomsthal met persoonlijk naambordje",
+    "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Robuuste 4x4 of ruime comfortvan gebouwd voor langere en hooggelegen routes",
+    "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Moderne gekoelde sedan, SUV of Mercedes-van met meertalige erkende chauffeur",
+    "Modern air-conditioned fleet with licensed, English & French-speaking professional drivers": "Moderne wagens met airconditioning en ervaren, gecertificeerde privéchauffeurs",
+    "Optional photo rest stop at a certified women's argan oil cooperative": "Optionele fotostop bij een erkende vrouwencoöperatie voor arganolie",
+    "Panoramas of ancient red-clay kasbahs and fortified adobe ksour": "Uitzichten over historische roodaarden kasbahs en versterkte lemen dorpen",
+    "Private door-to-door transfer in a dedicated, air-conditioned vehicle": "Privétransfer van deur tot deur in een eigen geklimatiseerd voertuig",
+    "Professional licensed Moroccan chauffeur with fluent English and French": "Erkende Marokkaanse beroepschauffeur met vlotte taalbeheersing",
+    "Punctual, professional driver with local northern route expertise": "Stipte chauffeur met diepgaande kennis van alle noordelijke wegen",
+    "Scenic crossing over the High Atlas Tizi n'Tichka Pass with flexible photo and lunch stops (Ouarzazate, Dades)": "Panoramische oversteek over Tizi n'Tichka met vrije foto- en lunchstops richting Ouarzazate",
+    "Scenic drive through the endemic Moroccan argan tree groves": "Schilderachtige rit dwars door de beschermde Marokkaanse arganbossen",
+    "Smooth transit avoiding confusing local buses and shared grand taxi stops": "Vlotte doorreis zonder onoverzichtelijke busstations of wachten op gedeelde taxi's",
+    "Spacious luggage capacity for surfboards and family luggage": "Ruime laadruimte geschikt voor familiekoffers en surfboardtassen",
+    "Spectacular descent from the western High Atlas foothills to the Atlantic coast": "Indrukwekkende afdaling vanuit de Hoge Atlas naar de Atlantische Oceaan",
+    "Travel at your own relaxed pace without crowded tour buses or fixed schedules": "Reis in uw eigen ontspannen tempo zonder drukke bussen of vaste tijden",
+    "Views of walnut groves, terraced apple orchards, and snow-capped Mount Toubkal": "Zicht op walnootbomen, appelterrassen en de besneeuwde top van de Toubkal",
+    "Winding through the lush green peaks and cedar forests of the Rif Mountains": "Kronkelende route door de groene toppen en cederbossen van het Rifgebergte"
+  }
+}

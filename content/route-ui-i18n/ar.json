@@ -1,0 +1,332 @@
+{
+  "breadcrumbHome": "الرئيسية",
+  "breadcrumbTransfers": "التنقلات",
+  "meta": {
+    "titleLong": "توصيل خاص من {from} إلى {to} | €{price}",
+    "titleMedium": "توصيل {from} – {to} | €{price}",
+    "titleShort": "{from} ← {to} | €{price}",
+    "descCandidates": [
+      "توصيل خاص وسائق خاص من {from} إلى {to} لمسافة {distance} في حوالي {duration} بسعر ثابت €{price} للسيارة. يشمل الوقود ورسوم الطريق السريع والخدمة من الباب للباب.",
+      "احجز توصيل خاص من {from} إلى {to} ({distance}، {duration}) بسعر ثابت €{price} للسيارة شاملة السائق والوقود والطريق السريع والاستقبال من الباب للباب.",
+      "سائق خاص {from} إلى {to}: مسافة {distance}، مدة {duration}، سعر €{price} للسيارة شاملاً الوقود والرسوم. بدون عربون تحت €300 عبر واتساب.",
+      "{from} ← {to}: {distance} خلال {duration} بسعر €{price} للسيارة الخاصة مع سائق مرخص والوقود ورسوم الطرق."
+    ]
+  },
+  "hero": {
+    "tag": "توصيل خاص بسعر ثابت · خدمة من الباب إلى الباب",
+    "h1": "توصيل خاص وسائق من {from} إلى {to}",
+    "sub": "توصيل خاص مباشر من {from} إلى {to} مع سائق مرخص ومحترف. يشمل الاستقبال من الباب للباب والوقود ورسوم الطريق السريع ومساعدة الأمتعة.",
+    "durBadge": "الوقت المقدر",
+    "distBadge": "المسافة",
+    "priceBadge": "سعر ثابت",
+    "routeBadge": "المسار",
+    "insuredBadge": "سائق مرخص ومؤمّن"
+  },
+  "directAnswer": "تغطي رحلة التوصيل الخاص من {from} إلى {to} مسافة تقارب {distance} عبر {highway} بمدة قيادة متوسطة تبلغ {duration}. السعر ثابت للمركبة بالكامل ابتداءً من €{price_sedan} لسيارة الصالون (€{price_van} للفان، و€{price_minibus} للميني باص)، ويشمل سائقاً خاصاً مرخصاً، والوقود، ورسوم الطرق السريعة، والاستقبال المباشر من الفندق أو الرياض أو المطار.",
+  "pricing": {
+    "vehicleLabel": "اختر مركبتك",
+    "ratesTitle": "الأسعار الثابتة من {from} إلى {to}",
+    "flatRateNote": "سعر ثابت للسيارة بالكامل (وليس للفرد)",
+    "returnDiscountNote": "خصم 10% على رحلة العودة",
+    "perVehicle": "السعر الإجمالي الثابت",
+    "priceBadge": "سعر ثابت",
+    "popularBadge": "الأكثر طلباً / للعائلات",
+    "fromLabel": "ابتداءً من",
+    "sedanCat": "صالون",
+    "sedan": "سيارة صالون مريحة",
+    "sedanPax": "1–4 ركاب",
+    "sedanDesc": "سكودا أوكتافيا أو تويوتا كورولا أو سيارة سيدان حديثة مماثلة. مثالية للأزواج والمسافرين مع أمتعة قياسية.",
+    "sedanSpecs": [
+      "1–4 ركاب",
+      "3 حقائب",
+      "تكييف ومياه شرب"
+    ],
+    "vanCat": "فان عائلي واسع",
+    "van": "فان عائلي / SUV",
+    "vanPax": "5–7 ركاب",
+    "vanDesc": "مرسيدس فيتو أو الفئة V أو هيونداي H1. سقف مرتفع، مساحة أرجل رحبة وصندوق أمتعة كبير يناسب العائلات.",
+    "vanSpecs": [
+      "5–7 ركاب",
+      "6 حقائب كبيرة",
+      "تكييف مزدوج ومنافذ USB"
+    ],
+    "minibusCat": "ميني باص",
+    "minibus": "ميني باص خاص",
+    "minibusPax": "8–14 راكباً",
+    "minibusDesc": "مرسيدس سبرينتر VIP أو فورد ترانزيت. مصمم للمجموعات الكبيرة، الوفود العائلية، ولاعبي الغولف.",
+    "minibusSpecs": [
+      "8–14 راكباً",
+      "14 حقيبة",
+      "تكييف مركزي ومقاعد مريحة"
+    ],
+    "bookSedan": "احجز سيارة صالون",
+    "bookVan": "احجز فان",
+    "bookMinibus": "احجز ميني باص",
+    "waMsg": "السلام عليكم! أود حجز توصيل خاص من {from} إلى {to} ({veh} - €{price}). هل يمكنكم تأكيد التوافر؟",
+    "guarantees": [
+      {
+        "title": "سعر ثابت شامل بالكامل",
+        "desc": "يشمل السائق الخاص المرخص وجميع رسوم الطرق السريعة والوقود والمساعدة بالأمتعة دون مصاريف خفية."
+      },
+      {
+        "title": "شروط دفع واضحة",
+        "desc": "للرحلات أقل من €300 لا يلزم عربون ويتم الدفع مباشرة للسائق؛ أما ما يتجاوز هذا المبلغ فيتطلب عربون 30% مع سداد الباقي في المغرب."
+      },
+      {
+        "title": "استقبال من الباب إلى الباب",
+        "desc": "لقاء في الفندق أو الرياض أو صالة وصول المطار مع مهلة انتظار مجانية لمدة 45 دقيقة عند الوصول الجوي."
+      },
+      {
+        "title": "وقفات مرنة على الطريق",
+        "desc": "حرية التوقف في أي وقت لالتقاط الصور أو احتساء القهوة أو الاستراحة في محطات الطريق السريع."
+      }
+    ]
+  },
+  "journey": {
+    "highlightsLabel": "تفاصيل المسار",
+    "highlightsTitle": "تفاصيل المسار والطريق والتوقفات الممكنة",
+    "overviewLabel": "تنظيم الاستقبال والمسار",
+    "roadDescTemplate": "تمتد هذه الرحلة لمسافة {distance} بين {from} و{to} عبر {highway} بمدة قيادة متوسطة قدرها {duration} مع إمكانية التوقف المرن حسب رغبتكم.",
+    "directionCopy": {
+      "airport_arrival": {
+        "sectionLabel": "تفاصيل المسار والاستقبال",
+        "heading": "من {from} إلى {to}: تنظيم الرحلة والطريق",
+        "introParagraph": "عند وصول رحلتكم إلى {from} نتابع توقيت الهبوط لحظة بلحظة، ويستقبلكم السائق في الصالة بلوحة تحمل اسمكم. تنطلق السيارة عبر طرق حديثة ومريحة نحو فندقكم أو أقرب بوابة للرياض في {to}، مع حرية التوقف القصير لشرب القهوة أو الاستراحة عند الرغبة."
+      },
+      "airport_departure": {
+        "sectionLabel": "تفاصيل المسار والمغادرة",
+        "heading": "من {from} إلى {to}: انطلاق منضبط إلى المطار",
+        "introParagraph": "للرحلات المتجهة من {from} إلى {to} يلتقي بكم السائق أمام فندقكم أو مدخل الرياض قبل الموعد بعشر دقائق. تسير الرحلة عبر مسارات مريحة ومنظمة حتى بوابة المغادرة، مع مرونة كاملة للتوقف القصير على الطريق متى شئتم."
+      },
+      "port_transfer": {
+        "sectionLabel": "تفاصيل المسار البحري",
+        "heading": "تنقل مباشر بين {from} و{to}",
+        "introParagraph": "لتفادي زحام سيارات الأجرة عند ميناء العبارات بين {from} و{to}، ننسق موعد الاستقبال وفق توقيت الرسو الفعلي للباخرة. توفر الطريق السريعة قيادة هادئة ومساحة رحبة للحقائب مع إمكانية التوقف للاستراحة."
+      },
+      "intercity": {
+        "sectionLabel": "تفاصيل المسار بين المدن",
+        "heading": "السفر براً من {from} إلى {to}",
+        "introParagraph": "يغنيكم السائق الخاص بين {from} و{to} عن تبديل المحطات أو حمل الأمتعة في الحافلات. تنطلقون في الساعة التي تناسبكم عبر شبكة طرق عصرية وآمنة مع إمكانية طلب وقفات قصيرة للتصوير أو تناول الشاي المغربي على طول المسار."
+      }
+    }
+  },
+  "howItWorks": {
+    "label": "خطوات بسيطة",
+    "title": "كيف تتم رحلتكم معنا",
+    "steps": [
+      {
+        "title": "طلب عبر واتساب",
+        "desc": "أرسلوا لنا تاريخ السفر ومكان الانطلاق في {from} وعدد المسافرين عبر واتساب بسهولة ودون نماذج معقدة."
+      },
+      {
+        "title": "تأكيد فوري",
+        "desc": "نؤكد لكم بيانات السائق وفئة السيارة والسعر الإجمالي الثابت خلال 15 دقيقة، مع تتبع مباشر لتأخر الرحلات الجوية."
+      },
+      {
+        "title": "من الباب للباب والدفع",
+        "desc": "يلتقي بكم السائق عند الوصول أو أمام مكان إقامتكم ليوصلكم إلى {to}؛ ويتم الدفع مباشرة للسائق أو تسديد الرصيد في المغرب وفق شروط الحجز الموضحة أعلاه."
+      }
+    ]
+  },
+  "comparison": {
+    "label": "مقارنة وسائل التنقل",
+    "title": "كيفية الوصول من {from} إلى {to}",
+    "columns": [
+      "الوسيلة",
+      "نقطة الانطلاق والوصول",
+      "التوقيت والمرونة",
+      "التكلفة النسبية",
+      "الراحة والتوقفات"
+    ],
+    "rows": {
+      "private": {
+        "name": "توصيل خاص (Private Morocco Transfers)",
+        "pickup": "من الباب إلى الباب 100% (الفندق، الرياض أو المطار)",
+        "schedule": "مباشر ومرن حسب التوقيت الذي تختارونه",
+        "pricing": "سعر ثابت للمركبة (€{price_sedan} صالون / €{price_van} فان / €{price_minibus} ميني باص)",
+        "comfort": "سيارة حديثة مكيفة، مساحة أمتعة واسعة وتوقفات مرنة على الطريق"
+      },
+      "coach": {
+        "name": "الحافلة العمومية (CTM / Supratours)",
+        "pickup": "من محطة الحافلات إلى محطة الحافلات فقط (تتطلب سيارات أجرة إضافية)",
+        "schedule": "مواعيد محددة سلفاً ووقفات أطول في المحطات",
+        "pricing": "أقل تكلفة للفرد الواحد (+ رسوم إضافية للأمتعة والتنقل المحلي)",
+        "comfort": "مقاعد مشتركة دون إمكانية لطلب توقفات شخصية"
+      },
+      "taxi": {
+        "name": "طاكسي كبير مشترك (Grand Taxi)",
+        "pickup": "بين مواقف سيارات الأجرة خارج الوسط",
+        "schedule": "ينتظر السائق امتلاء جميع المقاعد الستة قبل الانطلاق",
+        "pricing": "تفاوض على المقعد أو دفع ثمن المقاعد الشاغرة للانطلاق الفوري",
+        "comfort": "6 ركاب في مقصورة مشتركة مع وضع الحقائب على السقف غالباً"
+      },
+      "train": {
+        "name": "القطار (المكتب الوطني للسكك الحديدية ONCF)",
+        "railAvailable": {
+          "pickup": "من محطة القطار إلى محطة القطار فقط (يحتاج طاكسي للفندق أو الرياض)",
+          "schedule": "مواعيد رسمية ثابتة على شبكة القطارات الوطنية ONCF",
+          "pricing": "سعر تذكرة للفرد (+ أجرة سيارات النقل من وإلى المحطة)",
+          "comfort": "مقصورات مشتركة دون إمكانية للتوقف السياحي في الطريق"
+        },
+        "railUnavailable": {
+          "pickup": "لا يتوفر ربط سككي مباشر بين هاتين النقطتين",
+          "schedule": "لا توجد خدمة قطار بين {from} و{to}",
+          "pricing": "غير متاح بالقطار (يتطلب نقلاً برياً عبر الطريق)",
+          "comfort": "لا تصل السكة الحديدية إلى هذه الوجهة أو هذا المطار"
+        }
+      }
+    }
+  },
+  "cities": {
+    "label": "معلومات الانطلاق والوجهة",
+    "heading": "من {from} إلى {to}: لمحة عن نقطتي الرحلة",
+    "originBadge": "نقطة الانطلاق",
+    "destBadge": "الوجهة"
+  },
+  "multiDay": {
+    "label": "رحلات الصحراء · جولات متعددة الأيام",
+    "title": "هل تخططون لرحلة إلى الصحراء أو جولة لعدة أيام في المغرب؟",
+    "body": "إلى جانب التنقلات المفردة، ننظم رحلات خاصة تمتد من 3 إلى 10 أيام عبر الأطلس الكبير وآيت بن حدو وكثبان مرزوكة مع سائق خاص متفرغ.",
+    "cta": "استكشاف الجولات متعددة الأيام"
+  },
+  "faqs": {
+    "label": "الأسئلة الشائعة",
+    "title": "أسئلة متكررة: {from} ← {to}",
+    "templates": [
+      {
+        "key": "distance_duration",
+        "q": "كم تبلغ المسافة من {from} إلى {to} وما هي مدة الرحلة؟",
+        "a": "تبلغ المسافة البرية بين {from} و{to} حوالي {distance}. تستغرق الرحلة بالسيارة الخاصة مع سائق نحو {duration} عبر {highway}، تبعاً لحركة المرور والتوقفات التي تختارونها."
+      },
+      {
+        "key": "price",
+        "q": "كم سعر التوصيل الخاص من {from} إلى {to}؟",
+        "a": "السعر الثابت للمركبة بالكامل هو €{price_sedan} لسيارة صالون مريحة (1–4 ركاب)، و€{price_van} لفان عائلي واسع (5–7 ركاب)، و€{price_minibus} لميني باص خاص (8–14 راكباً)."
+      },
+      {
+        "key": "rail",
+        "q": "هل يوجد قطار مباشر بين {from} و{to}؟",
+        "a": "نعم، تربط شبكة القطارات المغربية ONCF محطتي {from} و{to} وفق مواعيد ثابتة من محطة إلى محطة، مع الحاجة لسيارة أجرة للوصول إلى الفندق أو الرياض. أما التوصيل الخاص فينقلكم مباشرة من الباب إلى الباب.",
+        "aNoRail": "لا، لا يوجد خط قطار يربط بين {from} و{to}. بعيداً عن السائق الخاص، تقتصر البدائل البرية على الحافلات بين المحطات بمواعيد محددة أو سيارات الأجرة الكبيرة المشتركة."
+      },
+      {
+        "key": "per_vehicle",
+        "q": "هل السعر المعروض للشخص الواحد أم للسيارة بالكامل؟",
+        "a": "جميع أسعارنا ثابتة للسيارة الخاصة بالكامل وليست للفرد. سواء سافرتم بمفردكم أو ضمن مجموعة حتى 4 ركاب في الصالون أو 7 في الفان، يبقى السعر الإجمالي نفسه."
+      },
+      {
+        "key": "included",
+        "q": "ما الذي يشمله سعر التوصيل الخاص؟",
+        "a": "يشمل السعر سائقاً خاصاً مرخصاً، سيارة حديثة مكيفة، الوقود، جميع رسوم الطرق السريعة، المساعدة في حمل الأمتعة والتأمين. وعند الاستقبال في المطار يشمل أيضاً متابعة الرحلة ولافتة بالاسم و45 دقيقة انتظار مجاني."
+      },
+      {
+        "key": "stops",
+        "q": "هل يمكننا التوقف في الطريق بين {from} و{to}؟",
+        "a": "بكل تأكيد. نظراً لكون المركبة محجوزة لكم وحدكم، يمكنكم الطلب من السائق التوقف على الطريق لالتقاط الصور أو شرب الشاي أو الاستراحة دون تكاليف إضافية على التوقفات القصيرة."
+      },
+      {
+        "key": "booking_payment",
+        "q": "كيف يتم الحجز وما هي طريقة الدفع؟",
+        "a": "يتم الحجز عبر واتساب بتحديد التاريخ والساعة وعدد الركاب ومكان الاستقبال. تُدفع الرحلات الأقل من €300 مباشرة للسائق دون عربون؛ وفوق هذه القيمة يلزم عربون 30% ودفع الباقي في المغرب. كما نوفر خصماً بنسبة 10% لرحلة العودة."
+      }
+    ]
+  },
+  "related": {
+    "label": "مسارات مقترحة",
+    "title": "تنقلات أخرى انطلاقاً من {from}",
+    "viewAll": "عرض جميع المسارات (+150)",
+    "badge": "توصيل خاص",
+    "fixedBadge": "سعر ثابت",
+    "vanSedanTag": "صالون / فان",
+    "bullets": [
+      "سائق خاص مرخص ومحترف",
+      "من الباب للباب شامل الوقود والرسوم",
+      "سعر واضح للمركبة دون تكاليف خفية"
+    ],
+    "fromLabel": "ابتداءً من",
+    "detailsBtn": "التفاصيل والأسعار"
+  },
+  "cta": {
+    "title": "هل أنتم مستعدون لتأكيد رحلتكم؟",
+    "sub": "أرسلوا لنا تاريخ الرحلة وموقع الانطلاق عبر واتساب لتأكيد الحجز وإرسال تفاصيل السائق فوراً.",
+    "btn": "احجز عبر واتساب",
+    "all": "استعراض كافة المسارات",
+    "stickyFromLabel": "من",
+    "stickyBookLabel": "احجز",
+    "stickyAriaLabel": "حجز سريع"
+  },
+  "highways": {
+    "Scenic Moroccan Highway": "طريق مغربي ذو مناظر طبيعية",
+    "Highway R207 & N8": "الطريق الجهوي R207 والطريق الوطني N8",
+    "Motorway A7": "الطريق السيار A7",
+    "Motorway A7 (Atlas Mountain Route)": "الطريق السيار A7 (محور جبال الأطلس)",
+    "Motorway A7 & Coastal Route N1": "الطريق السيار A7 والطريق الساحلي N1",
+    "Route R203 (High Atlas Valley)": "الطريق الجبلي R203 (وادي الأطلس الكبير)",
+    "National Route N2": "الطريق الوطني N2",
+    "National Route N13 & N2 (Rif Mountains)": "الطريقان الوطنيان N13 وN2 (جبال الريف)",
+    "A2 Highway (via Rabat)": "الطريق السيار A2 (عبر الرباط)",
+    "Motorway A1": "الطريق السيار A1",
+    "National Route N9 (Tizi n'Tichka Pass)": "الطريق الوطني N9 (ممر تيزي نتيشكا)",
+    "A3 Casablanca Airport Highway": "الطريق السيار A3 مطار الدار البيضاء",
+    "N8 Airport Expressway": "الطريق السريع N8 المطار",
+    "N1 Airport Road": "طريق المطار N1",
+    "A1 / N6 Salé Expressway": "الطريق السيار A1 / محور سلا N6",
+    "A5 Tangier Med Port Motorway": "الطريق السيار A5 ميناء طنجة المتوسط",
+    "A1 Coastal Highway": "الطريق السيار الساحلي A1",
+    "A3 & A7 Southern Motorway (via Marrakech)": "الطريقان السياران A3 وA7 (عبر مراكش)",
+    "A3 / A1 / N13 Mountain Highway": "الطريق السيار A3 / A1 والمحور الجبلي N13",
+    "N13 Scenic Atlas & Ziz Valley Highway": "الطريق الوطني N13 (الأطلس ووادي زيز)",
+    "A1 Northern Coastal Motorway": "الطريق السيار الساحلي الشمالي A1",
+    "R208 Scenic High Atlas Foothills": "الطريق السياحي R208 (سفوح الأطلس الكبير)",
+    "P1001 Honey Road & Gorge Pass": "طريق العسل P1001 وممر المضائق",
+    "N4 & P7014 Imperial Valley Route": "الطريقان N4 وP7014 (وادي المدن الإمبراطورية)",
+    "N9 High Atlas Tizi n'Tichka Pass & Draa-Tafilalet Valley": "الطريق الوطني N9 (ممر تيزي نتيشكا ووادي درعة تافيلالت)"
+  },
+  "highlightPatterns": {
+    "doorToDoor": "توصيل خاص من الباب إلى الباب بين {from} و{to}",
+    "smoothHighway": "قيادة سلسة عبر الطريق السريع مع وقفات اختيارية للراحة أو التصوير",
+    "directToPlace": "خدمة خاصة مباشرة حتى باب الفندق أو الرياض أو الإقامة في {to}",
+    "fixedRateVehicle": "سعر واضح للمركبة بالكامل دون أي مصاريف خفية أو زيادات",
+    "fixedRateAllTaxes": "يشمل رسوم المطار ومواقف السيارات ومساعدة نقل الأمتعة"
+  },
+  "highlightTexts": {
+    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "يشمل السعر الثابت جميع رسوم الطرق السريعة والوقود والمواقف ومساعدة الأمتعة",
+    "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "مياه معدنية معبأة وتكييف مركزي مريح طوال الرحلة",
+    "Breathtaking climb through the Asni valley and High Atlas Berber villages": "صعود جبلي رائع عبر وادي أسني والقرى الأمازيغية بالأطلس الكبير",
+    "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "توقفات في استراحات حديثة ونظيفة لتناول الشاي المغربي أو القهوة",
+    "Comfortable highway cruising with fresh Atlantic breeze on arrival": "قيادة مريحة على الطريق السريع وصولاً إلى نسيم المحيط الأطلسي المنعش",
+    "Complimentary airport meet & greet with flight tracking at CMN": "استقبال مجاني في مطار محمد الخامس (CMN) مع متابعة فورية لموعد الطائرة",
+    "Crossing the legendary Tizi n'Tichka mountain pass at 2,260 meters elevation": "عبور ممر تيزي نتيشكا الجبلي الشهير على ارتفاع 2260 متراً",
+    "Dedicated professional driver at your service for the entire duration of your visit": "سائق خاص متفرغ ومؤهل في خدمتكم طوال فترة التنقل",
+    "Direct arrival at the blue gates of Bab Bou Jeloud or Bab El Ain": "وصول مباشر إلى البوابات التاريخية في باب بوجلود أو باب العين",
+    "Direct delivery to your surf camp, beachfront resort, or private villa": "توصيل مباشر أمام مخيم السيرف أو المنتجع الشاطئي أو الفيلا الخاصة بكم",
+    "Direct drop-off at your mountain lodge, kasbah, or trek trailhead": "وصول مباشر إلى النُزل الجبلي أو القصبة أو نقطة بداية مسار المشي",
+    "Direct nonstop travel along Morocco's modern A7 expressway": "سفر مباشر بدون تبديل عبر الطريق السيار المغربي الحديث A7",
+    "Door-to-door luggage assistance directly to your medina riad or oceanfront hotel": "مساعدة في حمل الحقائب حتى فندقكم البحري أو أقرب نقطة للرياض بالمدينة العتيقة",
+    "Door-to-door private transfer from Marrakech directly to your Merzouga desert camp or hotel (~560 km)": "توصيل خاص من مراكش مباشرة إلى مخيمكم الصحراوي أو فندقكم في مرزوكة",
+    "Experienced mountain-route chauffeur trained in alpine curves and safety": "سائق متمرس في المسارات الجبلية والمنعرجات الأطلسية بأعلى معايير السلامة",
+    "Flexible departure timing adapted to your flight arrival or hotel checkout": "مرونة تامة في موعد الانطلاق بما يلائم هبوط الطائرة أو مغادرة الفندق",
+    "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "توقفات مرنة للتصوير في نقاط الإطلالة الجبلية والمقاهي التقليدية",
+    "Flexible private excursion with round-trip transportation and scenic photo stops": "رحلة خاصة مرنة ذهاباً وإياباً مع وقفات تصوير على الطريق",
+    "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "متابعة مجانية لتأخر الرحلات الجوية مع 45 دقيقة انتظار مجاني عند الوصول",
+    "Free infant, toddler, or child booster seats available on request": "مقاعد أطفال ورضع متوفرة مجاناً عند الطلب المسبق",
+    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "سعر واضح للصالون شامل الوقود واللوجستيات الجبلية والمساعدة بالأمتعة",
+    "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "استقبال مضمون داخل صالة الوصول بالمطار مع لافتة تحمل اسمكم",
+    "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "سيارة دفع رباعي متينة أو فان واسع مهيأ للراحة في الطرق الجبلية الطويلة",
+    "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "سيارة صالون حديثة مكيفة أو رباعية الدفع أو فان مرسيدس مع سائق محترف",
+    "Modern air-conditioned fleet with licensed, English & French-speaking professional drivers": "أسطول سيارات حديثة ومكيفة مع سائقين محترفين مرخصين",
+    "Optional photo rest stop at a certified women's argan oil cooperative": "توقف اختياري في تعاونية نسائية معتمدة لإنتاج زيت الأركان",
+    "Panoramas of ancient red-clay kasbahs and fortified adobe ksour": "إطلالات خلابة على القصبات الطينية القديمة والقصور الصحراوية المحصنة",
+    "Private door-to-door transfer in a dedicated, air-conditioned vehicle": "توصيل خاص من الباب إلى الباب في مركبة مكيفة مخصصة لكم حصرياً",
+    "Professional licensed Moroccan chauffeur with fluent English and French": "سائق مغربي مرخص ومحترف بخبرة عالية في مسارات السياحة الوطنية",
+    "Punctual, professional driver with local northern route expertise": "سائق ملتزم بالمواعيد وذو معرفة دقيقة بمسارات شمال المغرب",
+    "Scenic crossing over the High Atlas Tizi n'Tichka Pass with flexible photo and lunch stops (Ouarzazate, Dades)": "عبور ساحر لجبال الأطلس الكبير عبر ممر تيزي نتيشكا مع وقفات نحو ورزازات ودادس",
+    "Scenic drive through the endemic Moroccan argan tree groves": "رحلة طبيعية عبر غابات شجر الأركان النادر المتوطنة في المغرب",
+    "Smooth transit avoiding confusing local buses and shared grand taxi stops": "تنقل سلس يغنيكم عن تعقيدات الحافلات ومحطات الطاكسي الجماعي",
+    "Spacious luggage capacity for surfboards and family luggage": "سعة أمتعة رحبة تناسب حقائب العائلات وألواح ركوب الأمواج",
+    "Spectacular descent from the western High Atlas foothills to the Atlantic coast": "انحدار بانورامي بديع من سفوح الأطلس الكبير الغربية نحو ساحل المحيط الأطلسي",
+    "Travel at your own relaxed pace without crowded tour buses or fixed schedules": "السفر بالوتيرة التي تريحكم بعيداً عن الحافلات المزدحمة والمواعيد المقيدة",
+    "Views of walnut groves, terraced apple orchards, and snow-capped Mount Toubkal": "مناظر لبساتين الجوز ومدرجات التفاح وقمم جبل توبقال المغطاة بالثلوج",
+    "Winding through the lush green peaks and cedar forests of the Rif Mountains": "طريق متعرج عبر القمم الخضراء وغابات الأرز الكثيفة في جبال الريف"
+  }
+}
