@@ -238,14 +238,14 @@ export function formatDistanceForLang(distanceEn: string, lang: IntlLang): strin
 
 function arabicHoursLabel(hours: number): string {
   if (hours === 1) return "1 ساعة";
-  if (hours === 2) return "2 ساعتان";
+  if (hours === 2) return "ساعتان";
   if (hours >= 3 && hours <= 10) return `${hours} ساعات`;
   return `${hours} ساعة`;
 }
 
 function arabicMinutesLabel(mins: number): string {
   if (mins === 1) return "1 دقيقة";
-  if (mins === 2) return "2 دقيقتان";
+  if (mins === 2) return "دقيقتان";
   if (mins >= 3 && mins <= 10) return `${mins} دقائق`;
   return `${mins} دقيقة`;
 }
