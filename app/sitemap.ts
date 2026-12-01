@@ -60,6 +60,7 @@ const BLOG_SLUGS = [
   "ourika-valley",
   "casablanca-to-marrakech",
   "marrakech-to-fes",
+  "how-to-get-to-chefchaouen",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

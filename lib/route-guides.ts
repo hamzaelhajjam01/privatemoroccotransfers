@@ -57,6 +57,13 @@ const G: Record<string, RouteGuide> = {
     title: "7 best day trips from Marrakech with a private driver",
     excerpt: "Essaouira, Ourika, Ait Benhaddou, Imlil, Ouzoud, Agafay and Ouarzazate.",
   },
+  chefchaouen: {
+    href: "/blog/how-to-get-to-chefchaouen",
+    img: "/img/blog/how-to-get-to-chefchaouen-card.webp",
+    tag: "Route Guides",
+    title: "How to get to Chefchaouen from Tangier, Fes or Casablanca",
+    excerpt: "No train to the blue city: coach or private driver, times and prices.",
+  },
   marrakechFes: {
     href: "/blog/marrakech-to-fes",
     img: "/img/blog/marrakech-to-fes-card.webp",
@@ -95,6 +102,7 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara
     : /essaouira/.test(s) && /marrakech/.test(s) ? G.essaouira
     : /imlil|ouzoud|ouarzazate|ait-ben|oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
+    : /chefchaouen/.test(s) ? G.chefchaouen
     : /marrakech/.test(s) && /(^|-)fes(-|$)/.test(s) ? G.marrakechFes
     : /(^|-)fes(-|$)/.test(s) && !/airport/.test(s) ? G.fes
     : /casablanca/.test(s) && /marrakech/.test(s) ? G.casablanca

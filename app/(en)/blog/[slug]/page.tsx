@@ -14,6 +14,7 @@ import * as AgafayDesert from "@/content/blog/agafay-desert";
 import * as OurikaValley from "@/content/blog/ourika-valley";
 import * as CasablancaToMarrakech from "@/content/blog/casablanca-to-marrakech";
 import * as MarrakechToFes from "@/content/blog/marrakech-to-fes";
+import * as HowToGetToChefchaouen from "@/content/blog/how-to-get-to-chefchaouen";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -28,6 +29,7 @@ const PAGES = {
   "ourika-valley": OurikaValley,
   "casablanca-to-marrakech": CasablancaToMarrakech,
   "marrakech-to-fes": MarrakechToFes,
+  "how-to-get-to-chefchaouen": HowToGetToChefchaouen,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -50,6 +52,7 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "ourika-valley": { published: "2026-11-14", modified: "2026-11-14", section: "Day Trips" },
   "casablanca-to-marrakech": { published: "2026-11-26", modified: "2026-11-26", section: "Route Guides" },
   "marrakech-to-fes": { published: "2026-11-29", modified: "2026-11-29", section: "Route Guides" },
+  "how-to-get-to-chefchaouen": { published: "2026-12-01", modified: "2026-12-01", section: "Route Guides" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;
