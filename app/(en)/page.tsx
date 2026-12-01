@@ -9,8 +9,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Driver in Morocco & Airport Transfers — Fixed Prices" },
-  description: "Reliable private driver and transfers across Morocco at guaranteed fixed prices. Airport pickups, intercity routes, and day trips. Licensed English-speaking drivers, 24/7 WhatsApp booking.",
+  title: { absolute: "Private Morocco Transfers | Private Driver & Airport Transfers" },
+  description: "Private Morocco Transfers: private drivers and airport transfers across Morocco at fixed prices. Intercity routes, day trips and English-speaking drivers.",
   alternates: {
     canonical: SITE_URL,
     languages: {
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Private Driver in Morocco & Airport Transfers — Fixed Prices",
+    title: "Private Morocco Transfers | Private Driver & Airport Transfers",
     description: "Reliable private driver and transfers across Morocco at guaranteed fixed prices. Airport pickups, intercity routes, and day trips. Licensed English-speaking drivers, 24/7 WhatsApp booking.",
     url: SITE_URL,
     siteName: SITE_NAME,
