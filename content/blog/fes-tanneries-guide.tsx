@@ -1,191 +1,168 @@
 import Link from "next/link";
-import TableOfContents from "@/components/TableOfContents";
+import GuidePost, { type GuideFaq } from "@/components/GuidePost";
+import routeData from "@/content/route-prices.json";
+
+type RoutePrice = { slug: string; price_sedan: number };
+const routes = routeData as RoutePrice[];
+const eur = (slug: string, fallback: number) => routes.find((r) => r.slug === slug)?.price_sedan ?? fallback;
+const volubilis = eur("fes-to-meknes-volubilis", 105);
+const chefchaouen = eur("fes-to-chefchaouen", 220);
+const merzouga = eur("fes-to-merzouga", 295);
+const fesAirport = eur("fes-airport-to-fes", 40);
+const marrakech = eur("fes-to-marrakech", 300);
 
 export const title = "Fes Tanneries Guide: Visiting Chouara Tannery in 2026 | Private Morocco Transfers";
-export const description = "How to visit the Chouara Tannery in Fes in 2026: best terraces, avoiding scams, mint-leaf tips, and the best day trips from Fes with a private driver.";
+export const description = "How to visit the Chouara Tannery in Fes in 2026: best terraces and time of day, how the dyeing works, avoiding touts, and day trips from Fes.";
+
+export const faqs: GuideFaq[] = [
+  {
+    q: "How much does it cost to visit the Chouara Tannery?",
+    a: "There is no official ticket. You watch the tannery from the terraces of the leather shops around it. Entry to the terraces is free, but you are expected to look around the shop, and a small tip for the person who shows you the view is customary if you don't buy anything.",
+  },
+  {
+    q: "What is the best time to visit the Fes tanneries?",
+    a: "Morning, ideally from about 9 to 11 am. The workers are busy in the vats, the light is better for photos and it's cooler. In summer the smell is stronger in the afternoon heat.",
+  },
+  {
+    q: "Do the Fes tanneries smell bad?",
+    a: "Yes, the smell can be strong, especially on hot days, because traditional tanning uses natural materials such as pigeon droppings and lime. Shops hand out sprigs of fresh mint to hold under your nose, which helps a lot.",
+  },
+  {
+    q: "How do I find the Chouara Tannery?",
+    a: "It's in the heart of the Fes el-Bali medina, near Place Seffarine and the Rue Chouara. The alleys are confusing, so follow signs to the tanneries, use an offline map, or visit with a licensed guide. Politely ignore people who say the tannery is closed or offer to lead you somewhere else.",
+  },
+  {
+    q: "Should I hire a guide in Fes?",
+    a: "For a first visit, a licensed guide is worth it. The Fes medina is one of the largest car-free medieval cities in the world, and a guide saves time, explains what you're seeing and keeps touts away. Ask for an official guide through your riad.",
+  },
+  {
+    q: "What are the best day trips from Fes?",
+    a: `Volubilis and Meknes are the classic day trip, about 1h15 away (private transfer from €${volubilis}). The Middle Atlas towns of Ifrane and Azrou are another favourite. Chefchaouen is 3.5 hours away, so it's better as an overnight stop (from €${chefchaouen}).`,
+  },
+];
 
 export default function Content() {
   return (
-    <>
-      <div className="post-hero">
-        <div className="container">
-          <div className="breadcrumb">
-            <Link href="/">Home</Link>
-            <span className="breadcrumb-sep">/</span>
-            <Link href="/blog">Blog</Link>
-            <span className="breadcrumb-sep">/</span>
-            <span>Morocco Tips</span>
-          </div>
-          <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
-          <span className="section-label" style={{ color: "var(--gold)" }}>
-            Fes Travel Guide · Cultural Landmarks · Day Trips
-          </span>
-          <h1 className="heading-xl mt-16" style={{ color: "var(--white)", maxWidth: "920px" }}>
-            Visiting the Fes Chouara Tanneries: 2026 Guide, Scams to Avoid & Best Day Trips
-          </h1>
-          <div className="post-meta">
-            <span>2026-11-06</span>
-            <span>8 min read</span>
-            <div className="share-row">
-              <button className="share-btn" data-share="whatsapp">
-                Share on WhatsApp
-              </button>
-              <button className="share-btn" data-share="copy">
-                Copy Link
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
+    <GuidePost
+      category="Morocco Tips"
+      h1="Fes Tanneries Guide: How to Visit the Chouara Tannery"
+      date="2026-11-06"
+      readTime="8 min read"
+      image="/img/blog/fes-tanneries-guide.webp"
+      imageAlt="The Chouara Tannery in Fes seen from a rooftop terrace, with round stone dye vats and the old medina houses around it"
+      faqs={faqs}
+      cta={{
+        title: "Travelling to or from Fes?",
+        sub: `Fes airport pickups from €${fesAirport}, day trips and transfers across Morocco at fixed prices.`,
+        routeHref: "/transfers/fes-to-chefchaouen",
+        routeLabel: "Fes to Chefchaouen Transfer",
+        wa: "Hello! I read your Fes tanneries guide and would like a price for a transfer from Fes.",
+      }}
+      related={[
+        { href: "/blog/marrakech-to-fes", img: "/img/blog/marrakech-to-fes-card.webp", tag: "Route Guides", title: "Marrakech to Fes: Train, Bus or Private Driver?", excerpt: "Every way to get to Fes, including the Middle Atlas route.", date: "2026-11-29" },
+        { href: "/blog/sahara-merzouga", img: "/img/blog/sahara-merzouga-card.webp", tag: "Route Guides", title: "Marrakech to Merzouga: Route, Stops and Prices", excerpt: "Heading to the Sahara from Fes or Marrakech.", date: "2026-10-15" },
+        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
+      ]}
+    >
+      <p>
+        {"Deep inside Fes el-Bali, the medieval medina of Fes and a UNESCO World Heritage site, the Chouara Tannery is one of Morocco's most famous sights: hundreds of round stone vats filled with dyes, where leather has been made by hand in much the same way for centuries. It's spectacular, but it can also be overwhelming, with touts, shop pressure and a strong smell. Here's how to enjoy it."}
+      </p>
+      <p>
+        <strong>{"In short: "}</strong>
+        {"you see the Chouara Tannery from the terraces of the surrounding leather shops. There's no ticket; go in the morning, accept the mint sprig for the smell, leave a small tip if you don't buy, and ignore anyone who says the tannery is closed. A licensed guide makes the visit much easier."}
+      </p>
 
-      <div className="wrap">
-        <div
-          className="ph post-feature"
-          role="img"
-          aria-label="Chouara Leather Tanneries in Fes Medina Morocco"
-          style={{ backgroundImage: "url(/img/blog/fes-tanneries-guide.webp)" }}
-        ></div>
-      </div>
+      <h2>{"The tanneries of Fes"}</h2>
+      <p>{"Fes has three historic tanneries:"}</p>
+      <ul>
+        <li>
+          <strong>{"Chouara: "}</strong>
+          {"the largest, oldest and most photographed, next to the Oued Fes river, with its famous honeycomb of dye vats."}
+        </li>
+        <li>
+          <strong>{"Sidi Moussa: "}</strong>
+          {"smaller and quieter, with far fewer tour groups."}
+        </li>
+        <li>
+          <strong>{"Ain Azliten: "}</strong>
+          {"in the northern part of the medina, also less visited."}
+        </li>
+      </ul>
 
-      <div className="post-body">
-        <div className="container-sm">
-          <TableOfContents items={[{"id": "the-timeless-wonder-of-the-fes-leather-tanneries", "title": "The Timeless Wonder of the Fes Leather Tanneries"}, {"id": "understanding-the-tanneries-chouara-vs-sidi-moussa", "title": "Understanding the Tanneries: Chouara vs. Sidi Moussa"}, {"id": "how-the-tanning-process-works", "title": "How the Tanning Process Works"}, {"id": "5-essential-tips-for-visiting-without-stress", "title": "5 Essential Tips for Visiting Without Stress"}, {"id": "top-day-trips-from-fes-with-a-private-driver", "title": "Top Day Trips from Fes with a Private Driver"}]} />
-          <h2 id="the-timeless-wonder-of-the-fes-leather-tanneries">The Timeless Wonder of the Fes Leather Tanneries</h2>
-          <p>
-            Tucked deep within the car-free labyrinth of <strong>Fes el-Bali</strong> (the medieval UNESCO World Heritage
-            medina of Fes) lies one of the most recognizable visual spectacles on earth: the <strong>Chouara Tanneries</strong>.
-            Operating continuously since the 11th century, hundreds of stone vats filled with natural dyes and softening
-            solutions produce some of the finest leather in the world—crafted using centuries-old methods virtually unchanged
-            since medieval times.
-          </p>
-          <p>
-            Yet for all their visual drama, the tanneries can be an overwhelming experience for first-time visitors due to
-            aggressive street touts, rooftop shopkeepers, and the pungent smell of the curing process. Here is your practical
-            2026 insider guide to visiting the tanneries smoothly, followed by the best excursions and day trips from Fes.
-          </p>
+      <h2>{"How traditional tanning works"}</h2>
+      <ol>
+        <li>
+          <strong>{"Cleaning and softening: "}</strong>
+          {"raw hides are soaked for days in the white vats, in a mixture that traditionally includes lime and pigeon droppings, which loosens the hair and softens the skin. Workers tread the hides by hand and foot."}
+        </li>
+        <li>
+          <strong>{"Dyeing: "}</strong>
+          {"the hides then go into the coloured vats. Natural dyes have long been used, such as poppy for red, indigo for blue, saffron for yellow and henna for orange-brown, although some colours today use modern dyes."}
+        </li>
+        <li>
+          <strong>{"Drying and crafting: "}</strong>
+          {"the dyed leather dries in the sun on the surrounding roofs before artisans turn it into babouche slippers, bags, poufs and jackets."}
+        </li>
+      </ol>
 
-          <h2 id="understanding-the-tanneries-chouara-vs-sidi-moussa">Understanding the Tanneries: Chouara vs. Sidi Moussa</h2>
-          <p>
-            Fes actually houses three ancient tanneries, each with its own character:
-          </p>
-          <ul style={{ paddingLeft: "20px", marginBottom: "20px", lineHeight: "1.7" }}>
-            <li>
-              <strong>Chouara Tannery:</strong> The largest, oldest, and most photogenic. Bordered by the Oued Fes river, this
-              is the iconic scene of round honeycombed clay vats where hides from cattle, sheep, goats, and camels are cured.
-            </li>
-            <li>
-              <strong>Sidi Moussa Tannery:</strong> Located near Bab Guissa in the northern medina. Smaller, quieter, and
-              less frequented by tourist groups, producing primarily goat and sheep leather.
-            </li>
-            <li>
-              <strong>Ain Nokbi Tannery:</strong> Modernized workshop outside the medina walls where heavier mechanical tanning
-              is conducted to protect the old medina’s water quality.
-            </li>
-          </ul>
+      <h2>{"Tips for visiting without stress"}</h2>
+      <ul>
+        <li>
+          <strong>{"Take the mint: "}</strong>
+          {"shops hand you a sprig of fresh mint at the door. Hold it under your nose; it really helps."}
+        </li>
+        <li>
+          <strong>{"Viewing is free, buying is not required: "}</strong>
+          {"you'll be shown around the shop after the terrace. Say no politely if you don't want anything, and leave a small tip for the view."}
+        </li>
+        <li>
+          <strong>{"Go in the morning: "}</strong>
+          {"the vats are busiest, the light is best and it's cooler."}
+        </li>
+        <li>
+          <strong>{"Ignore touts: "}</strong>
+          {"anyone who says the tannery is closed, or that there's a special festival today, wants to take you somewhere else. Keep walking towards Rue Chouara."}
+        </li>
+        <li>
+          <strong>{"Check prices in more than one shop "}</strong>
+          {"before buying leather, and expect to bargain."}
+        </li>
+      </ul>
 
-          <h2 id="how-the-tanning-process-works">How the Tanning Process Works</h2>
-          <p>
-            The process is 100% natural and manual:
-          </p>
-          <ol style={{ paddingLeft: "20px", marginBottom: "24px", lineHeight: "1.7" }}>
-            <li>
-              <strong>Cleaning & Softening (White Vats):</strong> Raw hides are submerged in stone vats containing a mixture
-              of cow urine, pigeon droppings (rich in ammonia that breaks down tough fibers), water, and salt for two to three days.
-              Tannery workers tread the hides barefoot to ensure full absorption.
-            </li>
-            <li>
-              <strong>Natural Dyeing (Colored Vats):</strong> Softened hides are soaked in deep vats infused with natural vegetable
-              pigments: <em>poppy flowers</em> for crimson red, <em>saffron and turmeric</em> for warm yellows, <em>indigo</em> for
-              deep blue, <em>cedar wood</em> for rich brown, and <em>mint</em> for green.
-            </li>
-            <li>
-              <strong>Sun Drying & Crafting:</strong> The dyed skins are laid across the surrounding medina rooftops and hillsides
-              to dry under the Moroccan sun before master artisans stitch them into babouche slippers, jackets, and bags.
-            </li>
-          </ol>
+      <h2>{"Getting to Fes"}</h2>
+      <p>
+        {"The Fes medina is car-free, so taxis and drivers stop at the nearest gate, such as Bab Boujloud. Fes is about 6 to 6.5 hours from Marrakech by road; our "}
+        <Link href="/blog/marrakech-to-fes">{"Marrakech to Fes guide"}</Link>
+        {` compares the train, coach and a private driver (from €${marrakech}). Flying in? A `}
+        <Link href="/transfers/fes-airport-to-fes">{"Fes airport transfer"}</Link>
+        {` costs from €${fesAirport}.`}
+      </p>
 
-          <h2 id="5-essential-tips-for-visiting-without-stress">5 Essential Tips for Visiting Without Stress</h2>
-          <div className="purpose-grid" style={{ display: "grid", gap: "18px", margin: "24px 0" }}>
-            <div style={{ padding: "18px", border: "1px solid var(--rule)", background: "var(--sand-1)" }}>
-              <h3 style={{ margin: "0 0 6px 0", fontSize: "1em" }}>1. Accept the Mint Sprig</h3>
-              <p style={{ margin: 0, fontSize: "14px", color: "var(--muted)" }}>
-                Upon entering any rooftop leather cooperative, attendants will hand you fresh sprigs of Moroccan spearmint.
-                Hold this close to your nose—it effectively masks the strong ammonia aroma from the pigeon guano vats.
-              </p>
-            </div>
-            <div style={{ padding: "18px", border: "1px solid var(--rule)", background: "var(--sand-1)" }}>
-              <h3 style={{ margin: "0 0 6px 0", fontSize: "1em" }}>2. Rooftop Viewing is Free (Tip Respectfully)</h3>
-              <p style={{ margin: 0, fontSize: "14px", color: "var(--muted)" }}>
-                You view the tanneries from leather store terraces overlooking the vats. You are never obligated to buy a leather
-                jacket or pouf. If you only take photos, tipping the attendant 10 to 20 MAD (~€1–2) is customary and appreciated.
-              </p>
-            </div>
-            <div style={{ padding: "18px", border: "1px solid var(--rule)", background: "var(--sand-1)" }}>
-              <h3 style={{ margin: "0 0 6px 0", fontSize: "1em" }}>3. Visit in the Morning</h3>
-              <p style={{ margin: 0, fontSize: "14px", color: "var(--muted)" }}>
-                Workers fill the dye vats and wash hides between 9:00 AM and 11:30 AM. Morning light also produces the best
-                photographs, and temperatures are much cooler than during hot mid-day hours.
-              </p>
-            </div>
-            <div style={{ padding: "18px", border: "1px solid var(--rule)", background: "var(--sand-1)" }}>
-              <h3 style={{ margin: "0 0 6px 0", fontSize: "1em" }}>4. Ignore Unofficial Street Touts</h3>
-              <p style={{ margin: 0, fontSize: "14px", color: "var(--muted)" }}>
-                Never follow aggressive young men in the alleys insisting the &quot;tanneries are closed on this side&quot; or
-                &quot;there is a special festival today.&quot; Walk confidently toward Rue Chouara or have an official guide arrange your visit.
-              </p>
-            </div>
-          </div>
-
-          <h2 id="top-day-trips-from-fes-with-a-private-driver">Top Day Trips from Fes with a Private Driver</h2>
-          <p>
-            Fes is the spiritual and cultural heart of Morocco, making it the premier launchpad for unforgettable day excursions
-            across Northern and Central Morocco. Heading south afterwards? See our{" "}
-            <Link href="/blog/sahara-merzouga">Sahara road trip guide</Link> and the <Link href="/transfers/fes-to-merzouga">Fes to Merzouga transfer</Link>:
-          </p>
-
-          <h3>1. Volubilis Roman Ruins, Moulay Idriss & Meknes (Full Day)</h3>
-          <p>
-            Explore the best-preserved UNESCO Roman mosaics in North Africa at Volubilis, visit the sacred holy hilltop town of
-            Moulay Idriss Zerhoun, and admire the monumental Bab Mansour gateway in imperial Meknes.
-          </p>
-          <p>
-            <strong>Distance:</strong> ~75 km from Fes · <strong>Private Sedan:</strong> <Link href="/transfers/fes-to-meknes-volubilis">From €95 (~1,050 MAD) fixed</Link>.
-          </p>
-
-          <h3>2. Chefchaouen &quot;The Blue Pearl&quot; from Fes</h3>
-          <p>
-            Journey north through the picturesque olive groves of the Rif Mountains to the dreamlike indigo-blue streets of
-            Chefchaouen. Spend 4 to 5 hours exploring the medina, hiking up to the Spanish Mosque, and return to Fes by evening.
-          </p>
-          <p>
-            <strong>Distance:</strong> ~200 km · <strong>Private Car:</strong> <Link href="/transfers/fes-to-chefchaouen">Fixed €202 per vehicle</Link>.
-          </p>
-
-          <h3>3. Middle Atlas Cedars: Ifrane & Azrou</h3>
-          <p>
-            Ascend to &quot;Little Switzerland&quot; (Ifrane) with its alpine chalets, followed by the ancient Cedar Forest of Azrou
-            where you can observe wild Barbary macaque monkeys in their natural habitat.
-          </p>
-          <p>
-            <strong>Distance:</strong> ~65 km · <strong>Private Vehicle:</strong> From €85 (~935 MAD) return.
-          </p>
-
-          <div style={{ padding: "28px", border: "1px solid var(--gold)", textAlign: "center", margin: "40px 0", background: "var(--black)", color: "var(--white)" }}>
-            <h3 style={{ color: "var(--gold)", margin: "0 0 12px 0" }}>Planning a Trip to Fes?</h3>
-            <p style={{ maxWidth: "600px", margin: "0 auto 20px auto", color: "#ccc" }}>
-              Book your private chauffeur for Fes Saïss Airport (FEZ) pickups, city-to-city transfers, or custom multi-day desert circuits with fixed, upfront pricing.
-            </p>
-            <div style={{ display: "flex", gap: "12px", justifyContent: "center", flexWrap: "wrap" }}>
-              <Link href="/transfers/fes-to-chefchaouen" className="btn btn-gold">
-                Fes to Chefchaouen Transfer
-              </Link>
-              <Link href="/airport-transfers" className="btn btn-white">
-                Fes Airport Pickups
-              </Link>
-            </div>
-          </div>
-        </div>
-      </div>
-    </>
+      <h2>{"Day trips and onward journeys from Fes"}</h2>
+      <h3>{"Volubilis and Meknes"}</h3>
+      <p>
+        {"The best-preserved Roman ruins in Morocco, with beautiful mosaics, plus the holy town of Moulay Idriss and the imperial city of Meknes with its monumental Bab Mansour gate. About 80 km from Fes. A "}
+        <Link href="/transfers/fes-to-meknes-volubilis">{"private transfer to Meknes and Volubilis"}</Link>
+        {` costs from €${volubilis} one way; ask us for a full-day return price.`}
+      </p>
+      <h3>{"Ifrane and the Azrou cedar forest"}</h3>
+      <p>
+        {"A Middle Atlas day out: Ifrane, a mountain town with chalet-style houses, and the cedar forest near Azrou, where Barbary macaques often come close to the road. Ask us for a fixed day-trip price."}
+      </p>
+      <h3>{"Chefchaouen, the blue city"}</h3>
+      <p>
+        {"About 200 km and 3.5 hours north through the Rif mountains. It's possible as a long day trip, but most travellers stay a night or two. A "}
+        <Link href="/transfers/fes-to-chefchaouen">{"Fes to Chefchaouen transfer"}</Link>
+        {` costs from €${chefchaouen} per vehicle.`}
+      </p>
+      <h3>{"The Sahara"}</h3>
+      <p>
+        {"Fes is closer to the Erg Chebbi dunes than Marrakech: about 7 hours via Ifrane, Midelt and the Ziz Valley. A "}
+        <Link href="/transfers/fes-to-merzouga">{"Fes to Merzouga transfer"}</Link>
+        {` costs from €${merzouga}; read our `}
+        <Link href="/blog/sahara-merzouga">{"Sahara guide"}</Link>
+        {" to plan the trip."}
+      </p>
+    </GuidePost>
   );
 }

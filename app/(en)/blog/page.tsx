@@ -199,7 +199,7 @@ export default function BlogPage() {
               </span>
               <h2 className="blog-title">
                 <Link href="/blog/fes-tanneries-guide">
-                  {"Visiting the Fes Chouara Tanneries: 2026 Guide, Scams to Avoid & Day Trips"}
+                  {"Fes Tanneries Guide: How to Visit the Chouara Tannery"}
                 </Link>
               </h2>
               <p className="blog-excerpt">
@@ -225,7 +225,7 @@ export default function BlogPage() {
               </span>
               <h2 className="blog-title">
                 <Link href="/blog/grand-taxi-vs-private-driver">
-                  {"Grand Taxi vs Private Driver in Morocco: The 2026 Honest Comparison"}
+                  {"Grand Taxi vs Private Driver in Morocco: Which Should You Choose?"}
                 </Link>
               </h2>
               <p className="blog-excerpt">

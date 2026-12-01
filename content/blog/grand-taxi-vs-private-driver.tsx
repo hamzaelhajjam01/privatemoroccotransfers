@@ -1,357 +1,220 @@
 import Link from "next/link";
-import TableOfContents from "@/components/TableOfContents";
+import GuidePost, { type GuideFaq } from "@/components/GuidePost";
+import routeData from "@/content/route-prices.json";
 
-export const title = "Grand Taxi vs Private Driver in Morocco: Full 2026 Comparison | Private Morocco Transfers";
-export const description = "Grand taxi vs private driver in Morocco: compare cost, comfort, luggage, safety and travel time, and see when a private chauffeur is worth it.";
+type RoutePrice = { slug: string; price_sedan: number; price_van: number };
+const routes = routeData as RoutePrice[];
+const find = (slug: string) => routes.find((r) => r.slug === slug);
+const essaouira = find("marrakech-to-essaouira")?.price_sedan ?? 170;
+const casaAirport = find("casablanca-airport-to-marrakech")?.price_sedan ?? 175;
+const agadir = find("marrakech-to-agadir")?.price_sedan ?? 170;
+const airportRak = find("marrakech-airport-to-marrakech")?.price_sedan ?? 40;
+const mad = (eur: number) => (eur * 11).toLocaleString("en-US");
+
+export const title = "Grand Taxi vs Private Driver in Morocco: Which to Choose? | Private Morocco Transfers";
+export const description = "Grand taxi vs private driver in Morocco: how shared taxis work, real costs, comfort, luggage and safety compared, and when a private driver is worth it.";
+
+export const faqs: GuideFaq[] = [
+  {
+    q: "What is a grand taxi in Morocco?",
+    a: "A grand taxi is a shared long-distance taxi that runs between towns and villages on fixed routes. It leaves from a taxi station when all six passenger seats are sold, so it is cheap per person but cramped, with little space for luggage.",
+  },
+  {
+    q: "What is the difference between a petit taxi and a grand taxi?",
+    a: "Petit taxis are small city taxis that carry up to three passengers within one city and should use a meter. Grand taxis are larger cars that travel between towns, usually shared by up to six passengers at a fixed price per seat.",
+  },
+  {
+    q: "Can I hire a whole grand taxi for myself?",
+    a: "Yes. You can pay for all six seats to have the car to yourself and leave straight away. You still depart from a taxi station, the car may have no air conditioning, and luggage space is limited, so for longer routes a private driver is often similar in price and far more comfortable.",
+  },
+  {
+    q: "Is a private driver much more expensive than a grand taxi?",
+    a: `For one person, yes. For a couple, family or group, the gap narrows quickly, because a private driver is priced per vehicle and goes door to door. For example, Marrakech to Essaouira costs €${essaouira} per sedan for up to four people, including fuel and tolls.`,
+  },
+  {
+    q: "Are grand taxis safe for tourists?",
+    a: "Grand taxis are an everyday form of transport for Moroccans and are generally safe, but cars vary a lot in age and comfort, and rear seatbelts are not always available. Families with children, travellers with luggage and anyone on long mountain roads usually feel more comfortable in a private vehicle.",
+  },
+  {
+    q: "How do I book a private driver in Morocco?",
+    a: "Send us a WhatsApp message with your route, date, number of passengers and luggage. We confirm a fixed price per vehicle. No deposit is needed for trips under €300; you pay the driver in cash in euros or dirhams.",
+  },
+];
+
+const cell = { padding: "12px 8px" } as const;
 
 export default function Content() {
   return (
-    <>
-      <div className="post-hero">
-        <div className="container">
-          <div className="breadcrumb">
-            <Link href="/">Home</Link>
-            <span className="breadcrumb-sep">/</span>
-            <Link href="/blog">Blog</Link>
-            <span className="breadcrumb-sep">/</span>
-            <span>Morocco Tips</span>
-          </div>
-          <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
-          <span className="section-label" style={{ color: "var(--gold)" }}>
-            Transport Comparison · Travel Advice · Morocco
-          </span>
-          <h1 className="heading-xl mt-16" style={{ color: "var(--white)", maxWidth: "920px" }}>
-            Grand Taxi vs Private Driver in Morocco: The 2026 Honest Comparison
-          </h1>
-          <div className="post-meta">
-            <span>2026-11-06</span>
-            <span>7 min read</span>
-            <div className="share-row">
-              <button className="share-btn" data-share="whatsapp">
-                Share on WhatsApp
-              </button>
-              <button className="share-btn" data-share="copy">
-                Copy Link
-              </button>
-            </div>
-          </div>
-        </div>
+    <GuidePost
+      category="Morocco Tips"
+      h1="Grand Taxi vs Private Driver in Morocco: Which Should You Choose?"
+      date="2026-11-06"
+      readTime="8 min read"
+      image="/img/blog/grand-taxi-vs-private-driver.webp"
+      imageAlt="Black Mercedes private-transfer van with suitcases outside a hotel entrance in Marrakech at sunset"
+      faqs={faqs}
+      cta={{
+        title: "Compare it with a fixed-price private driver",
+        sub: "Per vehicle, door to door, with fuel and tolls included.",
+        routeHref: "/city-to-city",
+        routeLabel: "See City-to-City Prices",
+        wa: "Hello! I read your grand taxi vs private driver guide and would like a price for a private transfer.",
+      }}
+      related={[
+        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/driver-cost", img: "/img/blog/driver-cost-card.webp", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
+        { href: "/blog/airport-transfer", img: "/img/blog/airport-transfer-card.webp", tag: "Airport Guides", title: "Marrakech Airport Transfer: Taxi, Bus or Private Driver?", excerpt: "Every way from RAK to your riad.", date: "2026-10-10" },
+      ]}
+    >
+      <p>
+        {"Sooner or later every traveller in Morocco faces the same choice: squeeze into a shared grand taxi, or book a private driver? Both will get you between cities, but the experience, comfort and real cost are very different. Here is how they compare, so you can pick the right one for each leg of your trip."}
+      </p>
+      <p>
+        <strong>{"In short: "}</strong>
+        {`a grand taxi is the cheapest way for a solo traveller with a small bag to make a short trip between towns. A private driver costs more per trip but is priced per vehicle, goes door to door, has air conditioning and space for luggage, and lets you stop on the way. For couples, families and anyone arriving with suitcases, the difference in price per person is often small: Marrakech to Essaouira is €${essaouira} for the whole car.`}
+      </p>
+
+      <h2>{"Petit taxis and grand taxis explained"}</h2>
+      <p>{"Morocco has two kinds of taxi, and first-time visitors often mix them up:"}</p>
+      <ul>
+        <li>
+          <strong>{"Petit taxi: "}</strong>
+          {"a small car for trips inside one city, carrying up to three passengers. Each city has its own colour (beige in Marrakech, red in Casablanca and Fes, blue in Rabat and Chefchaouen). Ask for the meter (le compteur) or agree the price before you get in."}
+        </li>
+        <li>
+          <strong>{"Grand taxi: "}</strong>
+          {"a larger car for trips between towns and villages. Older Mercedes saloons are being replaced by seven-seat Dacia and similar models. They run on fixed routes from grand taxi stations and are usually shared."}
+        </li>
+      </ul>
+
+      <h2>{"How a grand taxi works"}</h2>
+      <p>
+        {"You go to the grand taxi station for your destination, which is often on the edge of the city, and buy a seat. The car leaves when all six passenger seats are taken: two passengers in the front, four in the back. On busy routes that can be minutes; on quiet ones it can be an hour or more."}
+      </p>
+      <p>
+        {"If you don't want to wait or share, you can buy all six seats and leave straight away. Even then, the car may have no working air conditioning, rear seatbelts are not always available, and there is little room for modern suitcases, which sometimes go on the roof."}
+      </p>
+
+      <h2>{"How a private driver works"}</h2>
+      <p>
+        {"A private driver is booked in advance at a fixed price for your group only. Your driver collects you at your hotel, riad or the airport, helps with your luggage and takes you directly to your destination."}
+      </p>
+      <ul>
+        <li>{"Door to door: from your accommodation or the arrivals hall, with a name sign for airport pickups."}</li>
+        <li>{"Modern, air-conditioned vehicles: sedans for up to four passengers, vans for five to seven, minibuses for larger groups."}</li>
+        <li>{"Space for luggage, strollers and child seats."}</li>
+        <li>{"Stops whenever you like for photos, coffee or lunch."}</li>
+        <li>{"A fixed price agreed before you travel, with no meter and no bargaining."}</li>
+      </ul>
+
+      <h2>{"Grand taxi vs private driver at a glance"}</h2>
+      <div style={{ overflowX: "auto", margin: "24px 0" }}>
+        <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px" }}>
+          <thead>
+            <tr style={{ borderBottom: "2px solid var(--gold)", textAlign: "left" }}>
+              <th style={cell}>{""}</th>
+              <th style={cell}>{"Grand taxi"}</th>
+              <th style={cell}>{"Private driver"}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+              <td style={cell}>{"Booking"}</td>
+              <td style={cell}>{"Turn up at the station"}</td>
+              <td style={cell}>{"In advance, on WhatsApp"}</td>
+            </tr>
+            <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+              <td style={cell}>{"Pickup"}</td>
+              <td style={cell}>{"Taxi station"}</td>
+              <td style={cell}>{"Your hotel, riad or airport arrivals"}</td>
+            </tr>
+            <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+              <td style={cell}>{"Departure"}</td>
+              <td style={cell}>{"When all six seats are sold"}</td>
+              <td style={cell}>{"At the time you choose"}</td>
+            </tr>
+            <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+              <td style={cell}>{"Space"}</td>
+              <td style={cell}>{"Shared, six passengers"}</td>
+              <td style={cell}>{"Private to your group"}</td>
+            </tr>
+            <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+              <td style={cell}>{"Luggage"}</td>
+              <td style={cell}>{"Very limited"}</td>
+              <td style={cell}>{"Suitcases, strollers, child seats"}</td>
+            </tr>
+            <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+              <td style={cell}>{"Air conditioning"}</td>
+              <td style={cell}>{"Not guaranteed"}</td>
+              <td style={cell}>{"Yes"}</td>
+            </tr>
+            <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+              <td style={cell}>{"Stops on the way"}</td>
+              <td style={cell}>{"No"}</td>
+              <td style={cell}>{"Whenever you like"}</td>
+            </tr>
+            <tr>
+              <td style={cell}>{"Price"}</td>
+              <td style={cell}>{"Low, per seat, cash"}</td>
+              <td style={cell}>{"Fixed, per vehicle"}</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
 
-      <div className="wrap">
-        <div
-          className="ph post-feature"
-          role="img"
-          aria-label="Grand Taxi vs Private Chauffeur in Morocco"
-          style={{ backgroundImage: "url(/img/blog/grand-taxi-vs-private-driver.webp)" }}
-        ></div>
-      </div>
+      <h2>{"What it really costs: three example routes"}</h2>
+      <p>
+        {"Grand taxi fares are set per seat and vary by route and season, so check locally. Remember to add the petit taxi to and from the stations. Private prices below are our fixed prices per sedan (1 to 4 passengers)."}
+      </p>
+      <h3>{"Marrakech to Essaouira (about 180 km)"}</h3>
+      <p>
+        {"A grand taxi seat is cheap, but you start from a station outside the medina and arrive at one in Essaouira. A "}
+        <Link href="/transfers/marrakech-to-essaouira">{"private transfer"}</Link>
+        {` costs €${essaouira} (about ${mad(essaouira)} MAD) for the whole car, from your riad to your hotel, with a stop at an argan cooperative if you like.`}
+      </p>
+      <h3>{"Casablanca airport to Marrakech (about 220 km)"}</h3>
+      <p>
+        {"Grand taxis rarely make this trip directly from the airport, and the train means changing in Casablanca with your luggage. A "}
+        <Link href="/transfers/casablanca-airport-to-marrakech">{"private transfer"}</Link>
+        {` costs €${casaAirport} (about ${mad(casaAirport)} MAD), with a driver waiting in arrivals and tracking your flight. See our `}
+        <Link href="/blog/casablanca-to-marrakech">{"Casablanca to Marrakech guide"}</Link>
+        {" for every option."}
+      </p>
+      <h3>{"Marrakech to Agadir (about 240 km)"}</h3>
+      <p>
+        {"Grand taxis between the two cities are possible but not always direct. A "}
+        <Link href="/transfers/marrakech-to-agadir">{"private transfer"}</Link>
+        {` costs €${agadir} (about ${mad(agadir)} MAD) along the motorway, straight to your hotel in Agadir or Taghazout.`}
+      </p>
 
-      <div className="post-body">
-        <div className="container-sm">
-          <TableOfContents items={[{"id": "the-big-moroccan-transportation-dilemma", "title": "The Big Moroccan Transportation Dilemma"}, {"id": "moroccan-taxis-explained-petit-taxi-vs-grand-taxi", "title": "Moroccan Taxis Explained: Petit Taxi vs Grand Taxi"}, {"id": "how-a-grand-taxi-works-in-practice", "title": "How a Grand Taxi Works in Practice"}, {"id": "how-a-private-driver-chauffeur-prive-operates", "title": "How a Private Driver (Chauffeur Privé) Operates"}, {"id": "direct-comparison-matrix-grand-taxi-vs-private-chauffeur", "title": "Direct Comparison Matrix: Grand Taxi vs Private Chauffeur"}, {"id": "route-and-amp-price-comparisons-2026", "title": "Route & Price Comparisons (2026)"}, {"id": "safety-and-tourist-transport-regulations", "title": "Safety and Tourist Transport Regulations"}, {"id": "the-verdict-when-should-you-choose-which", "title": "The Verdict: When Should You Choose Which?"}]} />
-          <h2 id="the-big-moroccan-transportation-dilemma">The Big Moroccan Transportation Dilemma</h2>
-          <p>
-            When planning a trip across Morocco—whether heading from Marrakech to the coastal breeze of Essaouira,
-            landing at Casablanca Airport, or journeying through the High Atlas Mountains—travelers are consistently
-            faced with a major choice: <strong>should you take a local Grand Taxi or hire a Private Driver?</strong>
-          </p>
-          <p>
-            Both are everywhere across Morocco, yet the experience, comfort, luggage limits, and safety standards could
-            not be more different. Here is the realistic, unvarnished breakdown of how both services compare in 2026.
-          </p>
+      <h2>{"Safety"}</h2>
+      <p>
+        {"Grand taxis are part of everyday life in Morocco and are generally safe, but cars vary widely in age and condition, and long mountain or night drives in a crowded car are tiring. Licensed private drivers use maintained vehicles with seatbelts for every passenger, drive at your pace and can provide child seats on request. For families, long distances and airport arrivals, that peace of mind is usually worth it."}
+      </p>
 
-          <h2 id="moroccan-taxis-explained-petit-taxi-vs-grand-taxi">Moroccan Taxis Explained: Petit Taxi vs Grand Taxi</h2>
-          <p>
-            First-time visitors to Morocco often confuse the two types of traditional taxis:
-          </p>
-          <ul style={{ paddingLeft: "20px", marginBottom: "24px", lineHeight: "1.7" }}>
-            <li>
-              <strong>Petit Taxi (Small City Taxi):</strong> Compact hatchbacks (Peugeot 208, Dacia Logan, Fiat Uno)
-              licensed strictly for travel <em>within city limits</em>. They carry up to 3 passengers, use a meter
-              (compteur), and each city has its own signature color (ochre red in Marrakech, white in Casablanca, blue in
-              Chefchaouen, turquoise in Tangier).
-            </li>
-            <li>
-              <strong>Grand Taxi (Intercity Shared Taxi):</strong> Larger vehicles (traditionally vintage Mercedes 240D
-              sedans, increasingly replaced by 7-seater Dacia Lodgy or Renault minivans) licensed to transport passengers
-              <em>between cities</em>, villages, or from city centres to distant suburban airports.
-            </li>
-          </ul>
-
-          <h2 id="how-a-grand-taxi-works-in-practice">How a Grand Taxi Works in Practice</h2>
-          <p>
-            Grand Taxis operate primarily on a <strong>shared, fixed-route, station-to-station model</strong>. You make your
-            way to the local grand taxi rank (often located on the dusty outskirts near a central bus station, such as Bab
-            Doukkala in Marrakech).
-          </p>
-          <p>
-            Here is the crucial reality: <strong>a grand taxi will not leave until every single seat is filled and paid for</strong>.
-            Under Moroccan taxi regulations, a standard grand taxi carries <strong>6 passengers plus the driver</strong>:
-            two people share the front passenger seat side-by-side next to the driver, and four passengers sit shoulder-to-shoulder
-            in the back bench.
-          </p>
-          <p>
-            If you want privacy or space, you have to "buy out" the remaining unoccupied seats (e.g. paying 6 times the individual
-            ticket price). Even then, the vehicle may lack functioning air conditioning, seatbelts in the rear, or sufficient boot
-            space for modern hard-shell luggage, which is frequently strapped to an open roof rack with ropes.
-          </p>
-
-          <h2 id="how-a-private-driver-chauffeur-prive-operates">How a Private Driver (Chauffeur Privé) Operates</h2>
-          <p>
-            A <strong>licensed private driver</strong> operates under Morocco’s Ministry of Tourism and Transport
-            (<em>Transport Touristique</em>). Unlike taxis, private transfers are pre-booked at guaranteed fixed rates
-            and are 100% private to your party:
-          </p>
-          <ul style={{ paddingLeft: "20px", marginBottom: "24px", lineHeight: "1.7" }}>
-            <li>
-              <strong>Door-to-door convenience:</strong> Your chauffeur meets you directly in the airport arrivals hall with a
-              personalized sign, or right outside your riad or hotel gate.
-            </li>
-            <li>
-              <strong>Modern, premium fleet:</strong> Vehicles are late-model air-conditioned sedans (Skoda Octavia, Toyota
-              Corolla), luxury vans (Mercedes-Benz Vito, V-Class), or 4x4s, inspected regularly for safety and passenger comfort.
-            </li>
-            <li>
-              <strong>Luggage care:</strong> Dedicated luggage compartments ensure your valuables are safe from rain, dust, and
-              highway winds.
-            </li>
-            <li>
-              <strong>Scenic photo stops:</strong> Travel at your own pace. Want to photograph tree-climbing goats on the road
-              to Essaouira, stop for fresh orange juice at a mountain panoramic viewpoint, or take a clean restroom break? Your
-              driver accommodates your schedule.
-            </li>
-          </ul>
-
-          <h2 id="direct-comparison-matrix-grand-taxi-vs-private-chauffeur">Direct Comparison Matrix: Grand Taxi vs Private Chauffeur</h2>
-          <div
-            style={{
-              overflowX: "auto",
-              margin: "32px 0",
-              border: "1px solid var(--rule)",
-              borderRadius: "4px",
-            }}
-          >
-            <table
-              style={{
-                width: "100%",
-                borderCollapse: "collapse",
-                fontSize: "14px",
-                lineHeight: "1.5",
-              }}
-            >
-              <thead>
-                <tr style={{ background: "var(--sand)", borderBottom: "1px solid var(--rule)" }}>
-                  <th style={{ padding: "14px 16px", textAlign: "left", fontWeight: 600 }}>Feature</th>
-                  <th style={{ padding: "14px 16px", textAlign: "left", fontWeight: 600 }}>Grand Taxi</th>
-                  <th style={{ padding: "14px 16px", textAlign: "left", fontWeight: 600, color: "var(--gold-ink)" }}>
-                    Private Driver (PMT)
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Booking</td>
-                  <td style={{ padding: "12px 16px" }}>Walk-up at station; wait for 6 seats to fill</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Instant WhatsApp reservation; driver waiting for you</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)", background: "rgba(0,0,0,0.02)" }}>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Pickup Point</td>
-                  <td style={{ padding: "12px 16px" }}>Taxi station (you must get there yourself)</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Door-to-door (hotel, riad, or airport arrivals)</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Seating &amp; Space</td>
-                  <td style={{ padding: "12px 16px" }}>6 passengers packed (2 in front, 4 back)</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>100% private to your group only</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)", background: "rgba(0,0,0,0.02)" }}>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Air Conditioning</td>
-                  <td style={{ padding: "12px 16px" }}>Rarely available (open windows in 40°C heat)</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Guaranteed high-output climate control</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Luggage Capacity</td>
-                  <td style={{ padding: "12px 16px" }}>Limited boot; bags tied to open roof rack</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Full trunk capacity + van options for large bags</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)", background: "rgba(0,0,0,0.02)" }}>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>En-Route Stops</td>
-                  <td style={{ padding: "12px 16px" }}>None (driver wants to return quickly for next run)</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Flexible scenic photo stops, coffee, &amp; breaks</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Language &amp; Driver</td>
-                  <td style={{ padding: "12px 16px" }}>Arabic / Darija; basic French only</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Fluent English, French &amp; Arabic speaking</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Payment &amp; Deposit</td>
-                  <td style={{ padding: "12px 16px" }}>Cash only, exact Dirhams required</td>
-                  <td style={{ padding: "12px 16px", fontWeight: 500 }}>Zero deposit under €300; pay EUR, USD, GBP, or MAD</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <h2 id="route-and-amp-price-comparisons-2026">Route &amp; Price Comparisons (2026)</h2>
-          <p>
-            Many travelers assume a private driver is drastically more expensive. However, when traveling as a couple,
-            family, or small group, the price difference narrows dramatically—especially when factoring in the petit taxis
-            needed to reach grand taxi stations.
-          </p>
-
-          <h3>1. Marrakech to Essaouira (180 km / ~2.5 hrs)</h3>
-          <p>
-            <strong>Grand Taxi:</strong> ~80 to 100 MAD (€8–€10) per seat. If you are a couple and buy out all 6 seats for
-            privacy, you will pay 480 to 600 MAD (€45–€55). Add 50 MAD for a petit taxi to Bab Doukkala station, and you are
-            at ~€60 with no guaranteed air conditioning.
-            <br />
-            <strong>Private Transfer:</strong> <strong>€170 (1,870 MAD)</strong> all-inclusive for the entire car. Riad pickup,
-            free argan tree photo stop, bottle of cold water, luggage care, and direct drop at your Essaouira accommodation. See the{" "}
-            <Link href="/transfers/marrakech-to-essaouira">Marrakech to Essaouira transfer</Link>.
-          </p>
-
-          <h3>2. Casablanca Airport (CMN) to Marrakech (220 km / ~2.5 hrs)</h3>
-          <p>
-            <strong>Grand Taxi:</strong> Grand taxis rarely wait for direct long-distance airport pickups without aggressive
-            curbside bargaining (often demanding 1,500 to 2,000 MAD in cash with no receipts). Alternatively, taking the train
-            requires changing at Casa Oasis, carrying luggage across platforms, and adding 2 extra hours.
-            <br />
-            <strong>Private Transfer:</strong> <strong>€175 (1,920 MAD)</strong> fixed flat rate. Flight delay tracking, driver
-            waiting at international exit with name board, highway tolls included, direct delivery to your Marrakech riad. See the{" "}
-            <Link href="/transfers/casablanca-airport-to-marrakech">Casablanca Airport to Marrakech transfer</Link>.
-          </p>
-
-          <h3>3. Marrakech to Agadir / Taghazout (250 km / ~3 hrs)</h3>
-          <p>
-            <strong>Grand Taxi:</strong> ~120 to 150 MAD (€12–€15) per seat, often involving a car swap in Chichaoua.
-            <br />
-            <strong>Private Transfer:</strong> <strong>€170 (1,870 MAD)</strong> straight down the A3 highway through the Argan
-            valleys. Comfortable leather seating, surfboard-friendly vans available, door-to-door.
-          </p>
-
-          <h2 id="safety-and-tourist-transport-regulations">Safety and Tourist Transport Regulations</h2>
-          <p>
-            In Morocco, safety regulations differ substantially between standard urban transit and registered tourist transport:
-          </p>
-          <p>
-            Private tourist drivers operate under an official <em>Agrément de Transport Touristique</em> granted by the Ministry
-            of Transport. This requires annual vehicle roadworthiness tests, commercial passenger liability insurance, and certified
-            professional driver background checks.
-          </p>
-          <p>
-            Grand taxis, while legal, are licensed under municipal taxi permits with basic minimum passenger insurance. On mountainous
-            or high-speed motorway routes, the additional safety margin of modern ABS, airbags, and careful defensive driving in a
-            private vehicle provides invaluable peace of mind.
-          </p>
-
-          <h2 id="the-verdict-when-should-you-choose-which">The Verdict: When Should You Choose Which?</h2>
-          <p>
-            <strong>Choose a Grand Taxi if:</strong>
-          </p>
-          <ul style={{ paddingLeft: "20px", marginBottom: "18px", lineHeight: "1.7" }}>
-            <li>You are a solo backpacker traveling on a strict shoestring budget.</li>
-            <li>You only have a small daypack and don't mind shared cramped seating.</li>
-            <li>You are doing a short regional hop between neighboring towns (e.g., Fes to Sefrou, or Tangier to Asilah).</li>
-            <li>You speak conversational French or Darija and enjoy chaotic station bargaining.</li>
-          </ul>
-
-          <p>
-            <strong>Choose a Private Chauffeur if:</strong>
-          </p>
-          <ul style={{ paddingLeft: "20px", marginBottom: "24px", lineHeight: "1.7" }}>
-            <li>You are arriving at the airport with luggage after a flight.</li>
-            <li>You are traveling as a couple, family, or group with children or elderly companions.</li>
-            <li>You value working air conditioning, reliable seatbelts, and clean interior comfort.</li>
-            <li>You want door-to-door convenience without lugging bags across dusty taxi ranks.</li>
-            <li>You want to enjoy Morocco's dramatic landscapes with scenic photo stops along the way.</li>
-          </ul>
-
-          <p>
-            Ready to compare real prices? See fixed rates for <Link href="/city-to-city">city-to-city transfers</Link>,{" "}
-            <Link href="/airport-transfers">airport pickups</Link>, or <Link href="/private-driver">hire a private driver by the day</Link>.
-          </p>
-        </div>
-      </div>
-
-      <div
-        className="post-cta-inline"
-        style={{
-          maxWidth: "800px",
-          margin: "0 auto",
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          flexWrap: "wrap",
-          gap: "16px",
-        }}
-      >
-        <div>
-          <p style={{ margin: 0, fontWeight: 500 }}>
-            Planning your Morocco transfer?
-          </p>
-          <span style={{ fontSize: "14px", color: "var(--muted)" }}>
-            Guaranteed fixed prices, zero deposit under €300, and instant WhatsApp booking.
-          </span>
-        </div>
-        <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
-          <Link href="/transfers" className="btn btn-white" style={{ minWidth: "0", padding: "12px 20px" }}>
-            Explore 150+ Routes
-          </Link>
-          <Link href="/calculator" className="btn btn-gold" style={{ minWidth: "0", padding: "12px 20px" }}>
-            Calculate Fixed Price
-          </Link>
-        </div>
-      </div>
-
-      <section className="section" style={{ background: "var(--grey-100)", marginTop: "60px" }}>
-        <div className="container">
-          <div className="section-header">
-            <div>
-              <span className="section-label">Keep Reading</span>
-              <h2 className="heading-lg">Related travel guides</h2>
-            </div>
-          </div>
-          <div className="blog-grid">
-            <div className="blog-card">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/driver-cost-card.webp)" }}></div>
-              <span className="blog-tag">Driver FAQ</span>
-              <h3 className="blog-title">
-                <Link href="/blog/driver-cost">How Much Does a Private Driver Cost in Morocco? 2026 Guide</Link>
-              </h3>
-              <p className="blog-excerpt">A complete breakdown of private driver prices, day rates, and inclusions.</p>
-              <div className="blog-meta">
-                <span>2026-10-28</span>
-              </div>
-            </div>
-
-            <div className="blog-card">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/marrakech-essaouira-card.webp)" }}></div>
-              <span className="blog-tag">Route Guides</span>
-              <h3 className="blog-title">
-                <Link href="/blog/marrakech-essaouira">Marrakech to Essaouira by Private Driver</Link>
-              </h3>
-              <p className="blog-excerpt">Distance, road conditions, argan tree stops, and seaside transfer tips.</p>
-              <div className="blog-meta">
-                <span>2026-11-01</span>
-              </div>
-            </div>
-
-            <div className="blog-card">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/airport-transfer-card.webp)" }}></div>
-              <span className="blog-tag">Airport Guides</span>
-              <h3 className="blog-title">
-                <Link href="/blog/airport-transfer">Morocco Airport Transfers: Complete Arrival Guide</Link>
-              </h3>
-              <p className="blog-excerpt">Meet-and-greet, flight delay tracking, and navigating Moroccan arrivals.</p>
-              <div className="blog-meta">
-                <span>2026-10-18</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </>
+      <h2>{"Which should you choose?"}</h2>
+      <p><strong>{"Choose a grand taxi if:"}</strong></p>
+      <ul>
+        <li>{"you travel alone on a tight budget with a small bag;"}</li>
+        <li>{"it's a short hop between nearby towns, such as Fes to Sefrou or Tangier to Asilah;"}</li>
+        <li>{"you speak some French or Darija and don't mind waiting at the station."}</li>
+      </ul>
+      <p><strong>{"Choose a private driver if:"}</strong></p>
+      <ul>
+        <li>{"you're arriving at an airport with luggage;"}</li>
+        <li>{"you travel as a couple, family or group, especially with children;"}</li>
+        <li>{"you want air conditioning, space and seatbelts on long drives;"}</li>
+        <li>{"you'd like to stop on the way for photos or lunch."}</li>
+      </ul>
+      <p>
+        {`Arriving in Marrakech? A private airport transfer to the medina costs from €${airportRak}. See all `}
+        <Link href="/city-to-city">{"city-to-city transfers"}</Link>
+        {", "}
+        <Link href="/airport-transfers">{"airport pickups"}</Link>
+        {", or "}
+        <Link href="/private-driver">{"hire a driver by the day"}</Link>
+        {"."}
+      </p>
+    </GuidePost>
   );
 }
