@@ -105,8 +105,8 @@ export default function Home() {
               {"Private Morocco Transfers is a premier private chauffeur service for travelers who want Morocco to feel effortless — transparent estimated prices, licensed drivers and calm, comfortable door-to-door journeys from the airport to the Sahara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
-              <Link href="/transfers" className="btn btn-gold">
-                {"Browse All Routes"}
+              <Link href="/car-rental" className="btn btn-gold">
+                {"Rent a Car"}
               </Link>
               <div className="cta-tooltip-wrapper">
                 <Link

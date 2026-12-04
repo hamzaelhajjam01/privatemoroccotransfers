@@ -7,7 +7,7 @@
  * so it works on every route without per-page wiring.
  */
 import { useEffect } from "react";
-import { openWhatsApp, trackWhatsAppLead } from "@/lib/site";
+import { openWhatsApp, trackWhatsAppLead, type RentalInfo } from "@/lib/site";
 
 const val = (root: ParentNode, sel: string) =>
   ((root.querySelector(sel) as HTMLInputElement | null)?.value ?? "").trim();
@@ -127,9 +127,18 @@ export default function SiteScripts() {
       const wa = t.closest<HTMLElement>("[data-wa]");
       if (wa) {
         e.preventDefault();
+        let rental: RentalInfo | undefined;
+        if (wa.dataset.rental) {
+          try {
+            rental = JSON.parse(wa.dataset.rental) as RentalInfo;
+          } catch {
+            rental = undefined;
+          }
+        }
         openWhatsApp(
           wa.dataset.wa || "Hello, I would like a quote for a private driver in Morocco.",
-          { label: wa.textContent?.trim() || "Button WhatsApp Click", route: window.location.pathname }
+          { label: wa.textContent?.trim() || "Button WhatsApp Click", route: window.location.pathname },
+          { rental }
         );
         return;
       }

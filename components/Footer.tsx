@@ -255,6 +255,11 @@ export default function Footer({ lang }: { lang: LanguageCode }) {
                 <Link href="/private-driver">{"Private Driver"}</Link>
               </li>
             )}
+            {currentLang === "en" && (
+              <li>
+                <Link href="/car-rental">{"Car Rental"}</Link>
+              </li>
+            )}
             <li>
               <Link href={getUrl("/airport-transfers")}>{t.airportTransfers}</Link>
             </li>

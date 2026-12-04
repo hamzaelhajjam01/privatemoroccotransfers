@@ -21,6 +21,7 @@ const STATIC_HUBS = [
   { path: "/city-to-city", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/day-trips", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/private-driver", priority: 0.9, changeFrequency: "weekly" as const },
+  { path: "/car-rental", priority: 0.85, changeFrequency: "weekly" as const },
   { path: "/multi-day-tours", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/calculator", priority: 0.9, changeFrequency: "weekly" as const },
   { path: "/fleet", priority: 0.8, changeFrequency: "monthly" as const },

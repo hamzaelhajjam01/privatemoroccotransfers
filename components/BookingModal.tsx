@@ -154,6 +154,27 @@ const Check = ({ size = 14 }: { size?: number }) => (
 type View = "choose" | "email" | "sent";
 type Details = { date: string; time: string; pax: string; pickup: string; flight: string };
 const NO_DETAILS: Details = { date: "", time: "", pax: "", pickup: "", flight: "" };
+type RentalPlace = "marrakech" | "airport" | "other";
+type RentalForm = { start: string; end: string; time: string; place: RentalPlace; city: string };
+const NO_RENTAL: RentalForm = { start: "", end: "", time: "", place: "marrakech", city: "" };
+const RENTAL_PLACE_LABEL: Record<RentalPlace, string> = {
+  marrakech: "Marrakech (hotel / riad)",
+  airport: "Marrakech airport (RAK)",
+  other: "Another city",
+};
+/** yyyy-mm-dd plus n days (local calendar). */
+function addDays(v: string, n: number): string {
+  const d = new Date(`${v}T12:00:00`);
+  if (Number.isNaN(d.getTime())) return "";
+  d.setDate(d.getDate() + n);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+/** Whole days between two yyyy-mm-dd dates (0 if invalid). */
+function daysBetween(a: string, b: string): number {
+  if (!a || !b) return 0;
+  const d = (new Date(`${b}T12:00:00`).getTime() - new Date(`${a}T12:00:00`).getTime()) / 86400000;
+  return Number.isFinite(d) && d > 0 ? Math.round(d) : 0;
+}
 
 export default function BookingModal() {
   const [req, setReq] = useState<BookingRequest | null>(null);
@@ -161,6 +182,7 @@ export default function BookingModal() {
   const [lang, setLang] = useState("en");
   const [touch, setTouch] = useState(false);
   const [details, setDetails] = useState<Details>(NO_DETAILS);
+  const [rentalForm, setRentalForm] = useState<RentalForm>(NO_RENTAL);
   const [detailsOpen, setDetailsOpen] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", phone: "", trip: "" });
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
@@ -201,6 +223,7 @@ export default function BookingModal() {
       setQuickState("idle");
       setCopied(false);
       setDetails(NO_DETAILS);
+      setRentalForm(NO_RENTAL);
       setDetailsOpen(false);
       const c = readContact();
       setForm({ ...c, trip: detail.message });
@@ -263,8 +286,43 @@ export default function BookingModal() {
   const s = BOOKING_T[lang] || BOOKING_T.en;
 
   /** The WhatsApp/QR/email message: the CTA's text plus any trip details the visitor added. */
+  const rentalCalc = useMemo(() => {
+    const r = req?.rental;
+    if (!r) return null;
+    const days = daysBetween(rentalForm.start, rentalForm.end);
+    const billedDays = days > 0 ? Math.max(days, r.minDays) : 0;
+    const deliveryMad = rentalForm.place === "other" ? r.deliveryOutsideMad : 0;
+    return { days, billedDays, total: billedDays * r.priceEur, deliveryMad, tooShort: days > 0 && days < r.minDays };
+  }, [req, rentalForm]);
+
   const message = useMemo(() => {
     if (!req) return "";
+    if (req.rental && rentalCalc) {
+      const r = req.rental;
+      const fmt = (v: string) => {
+        try {
+          return new Date(`${v}T12:00:00`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+        } catch {
+          return v;
+        }
+      };
+      const place =
+        rentalForm.place === "other"
+          ? `${rentalForm.city.trim() || "another city"} (delivery ${r.deliveryOutsideMad} MAD)`
+          : RENTAL_PLACE_LABEL[rentalForm.place];
+      const lines = [
+        `Hello! I'd like to rent the ${r.model} (${r.colour}, €${r.priceEur}/day).`,
+        "",
+        `• Pickup: ${rentalForm.start ? fmt(rentalForm.start) : "TBD"}${rentalForm.time ? ` at ${rentalForm.time}` : ""}`,
+        `• Return: ${rentalForm.end ? fmt(rentalForm.end) : "TBD"}`,
+        `• Pickup place: ${place}`,
+      ];
+      if (rentalCalc.billedDays > 0) {
+        lines.push(`• Rental: ${rentalCalc.billedDays} days × €${r.priceEur} = €${rentalCalc.total}${rentalCalc.deliveryMad ? ` + ${rentalCalc.deliveryMad} MAD delivery` : ""}`);
+      }
+      lines.push("", "Is this car available? Thank you!");
+      return lines.join("\n");
+    }
     let base = req.message;
     const lines: string[] = [];
     const add = (key: keyof Details, label: string, value: string) => {
@@ -303,11 +361,13 @@ export default function BookingModal() {
       return rows.join("\n");
     }
     return `${base}\n\n${lines.join("\n")}`;
-  }, [req, details, lang, s]);
+  }, [req, details, lang, s, rentalForm, rentalCalc]);
 
   if (!req) return null;
 
-  const { route, price } = summarize(req);
+  const summary = summarize(req);
+  const route = req.rental ? `${req.rental.model} · ${req.rental.colour}` : summary.route;
+  const price = req.rental ? (rentalCalc && rentalCalc.total > 0 ? rentalCalc.total : undefined) : summary.price;
   const known = readKnown(req.message);
   const leg = airportLeg(route, req.message);
   const missing = {
@@ -317,8 +377,8 @@ export default function BookingModal() {
     pickup: !known.pickup,
     flight: leg !== null && !known.flight,
   };
-  const anyMissing = missing.date || missing.time || missing.pax || missing.pickup || missing.flight;
-  const knownChips = [
+  const anyMissing = !req.rental && (missing.date || missing.time || missing.pax || missing.pickup || missing.flight);
+  const knownChips = req.rental ? [] : [
     known.date ? prettyDate(known.date, lang) : "",
     known.time && known.time !== known.date ? known.time : "",
     known.pax ? `${s.mPax}: ${known.pax}` : "",
@@ -337,7 +397,9 @@ export default function BookingModal() {
     route: route || undefined,
     priceEUR: price,
     trip: message,
-    when: [details.date, details.time].filter(Boolean).join(" ") || undefined,
+    when: req.rental
+      ? [rentalForm.start, rentalForm.end].filter(Boolean).join(" → ") || undefined
+      : [details.date, details.time].filter(Boolean).join(" ") || undefined,
     travellers: details.pax ? Number(details.pax) : undefined,
   };
 
@@ -453,7 +515,8 @@ export default function BookingModal() {
                   {(route || price) && (
                     <p className="bk-trip">
                       {route && <span className="bk-trip-route">{route}</span>}
-                      {price ? <span className="bk-trip-price">€{price}</span> : null}
+                      {price ? <span className="bk-trip-price">€{price}{req.rental ? " total" : ""}</span> : null}
+                      {req.rental && !price ? <span className="bk-trip-price">€{req.rental.priceEur}/day</span> : null}
                     </p>
                   )}
                   {knownChips.length > 0 && (
@@ -468,6 +531,76 @@ export default function BookingModal() {
                   <CloseIcon />
                 </button>
               </div>
+
+              {req.rental && rentalCalc && (
+                <div className="bk-details open">
+                  <div className="bk-details-body" id="bk-rental-body">
+                    <label className="bk-mini">
+                      <span>{"Pickup date"}</span>
+                      <input
+                        type="date"
+                        min={today}
+                        value={rentalForm.start}
+                        onChange={(e) => {
+                          const start = e.target.value;
+                          const earliestEnd = start ? addDays(start, req.rental!.minDays) : "";
+                          // Keep the return date at least the minimum number of days after pickup.
+                          const end = start && (!rentalForm.end || rentalForm.end < earliestEnd) ? earliestEnd : rentalForm.end;
+                          setRentalForm({ ...rentalForm, start, end });
+                        }}
+                      />
+                    </label>
+                    <label className="bk-mini">
+                      <span>{"Return date"}</span>
+                      <input
+                        type="date"
+                        min={addDays(rentalForm.start || today, req.rental.minDays)}
+                        value={rentalForm.end}
+                        onChange={(e) => {
+                          const earliestEnd = addDays(rentalForm.start || today, req.rental!.minDays);
+                          const end = e.target.value && e.target.value < earliestEnd ? earliestEnd : e.target.value;
+                          setRentalForm({ ...rentalForm, end });
+                        }}
+                      />
+                    </label>
+                    <label className="bk-mini">
+                      <span>{"Pickup time"}</span>
+                      <input type="time" step={900} value={rentalForm.time} onChange={(e) => setRentalForm({ ...rentalForm, time: e.target.value })} />
+                    </label>
+                    <label className="bk-mini">
+                      <span>{"Pickup place"}</span>
+                      <select value={rentalForm.place} onChange={(e) => setRentalForm({ ...rentalForm, place: e.target.value as RentalPlace })}>
+                        {(Object.keys(RENTAL_PLACE_LABEL) as RentalPlace[]).map((k) => (
+                          <option key={k} value={k}>{RENTAL_PLACE_LABEL[k]}</option>
+                        ))}
+                      </select>
+                    </label>
+                    {rentalForm.place === "other" && (
+                      <label className="bk-mini bk-mini-wide">
+                        <span>{"City"}</span>
+                        <input
+                          type="text"
+                          placeholder="e.g. Agadir, Casablanca, Fes"
+                          maxLength={60}
+                          value={rentalForm.city}
+                          onChange={(e) => setRentalForm({ ...rentalForm, city: e.target.value })}
+                        />
+                      </label>
+                    )}
+                    <p className="bk-mini bk-mini-wide" style={{ margin: 0, fontSize: "14px", lineHeight: 1.5 }}>
+                      {rentalCalc.billedDays > 0 ? (
+                        <>
+                          <strong>{`${rentalCalc.billedDays} days × €${req.rental.priceEur} = €${rentalCalc.total}`}</strong>
+                          {rentalCalc.deliveryMad ? ` + ${rentalCalc.deliveryMad} MAD delivery` : " · free delivery in Marrakech"}
+                          {rentalCalc.tooShort ? ` (minimum ${req.rental.minDays} days)` : ""}
+                        </>
+                      ) : (
+                        `€${req.rental.priceEur}/day · minimum ${req.rental.minDays} days · full insurance & unlimited km included`
+                      )}
+                    </p>
+                  </div>
+                </div>
+              )}
 
               {anyMissing && (
               <div className={`bk-details${detailsOpen ? " open" : ""}`}>
@@ -592,11 +725,19 @@ export default function BookingModal() {
                 )}
               </div>
 
-              <ul className="bk-trust">
-                <li><Check /> {s.trustDeposit}</li>
-                <li><Check /> {s.trustCancel}</li>
-                <li><Check /> {s.trustFixed}</li>
-              </ul>
+              {req.rental ? (
+                <ul className="bk-trust">
+                  <li><Check /> {"Full insurance included"}</li>
+                  <li><Check /> {"Unlimited km"}</li>
+                  <li><Check /> {"Foreign licences accepted"}</li>
+                </ul>
+              ) : (
+                <ul className="bk-trust">
+                  <li><Check /> {s.trustDeposit}</li>
+                  <li><Check /> {s.trustCancel}</li>
+                  <li><Check /> {s.trustFixed}</li>
+                </ul>
+              )}
 
               <form className="bk-quick" onSubmit={submitQuick} noValidate>
                 <label htmlFor="bk-quick-email" className="bk-quick-label">{s.quickLabel}</label>

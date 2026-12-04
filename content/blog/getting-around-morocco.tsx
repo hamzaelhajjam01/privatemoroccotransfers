@@ -206,6 +206,11 @@ export default function Content() {
       <p>
         {"Motorways and main roads are in good condition, and a car gives you freedom in the countryside. But city traffic is busy, medinas are car-free, parking near riads is hard, police speed checks are frequent, and mountain roads such as the Tizi n'Tichka pass take concentration. Check whether your licence needs an International Driving Permit, and read the insurance terms carefully. One-way rentals usually cost extra."}
       </p>
+      <p>
+        {"Want to drive yourself? Our "}
+        <Link href="/car-rental">{"car rental in Marrakech and across Morocco"}</Link>
+        {" includes full insurance and unlimited kilometres, with free delivery in Marrakech."}
+      </p>
 
       <h2>{"Private drivers"}</h2>
       <p>

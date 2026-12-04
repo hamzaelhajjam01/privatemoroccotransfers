@@ -1,0 +1,305 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
+import {
+  RENTAL_CARS,
+  RENTAL_MIN_DAYS,
+  RENTAL_DEPOSIT_MAD,
+  RENTAL_DELIVERY_OUTSIDE_MAD,
+  type RentalCategory,
+} from "@/content/rental-cars";
+
+const MAD_PER_EUR = 11;
+const prices = RENTAL_CARS.map((c) => c.priceEur);
+const fromPrice = Math.min(...prices);
+const maxPrice = Math.max(...prices);
+const depositEur = Math.round(RENTAL_DEPOSIT_MAD / MAD_PER_EUR / 5) * 5;
+const fmtMad = (n: number) => n.toLocaleString("en-US");
+const deliveryEur = Math.round(RENTAL_DELIVERY_OUTSIDE_MAD / MAD_PER_EUR / 5) * 5;
+const deliveryText = `${fmtMad(RENTAL_DELIVERY_OUTSIDE_MAD)} MAD (about €${deliveryEur})`;
+
+export const metadata: Metadata = {
+  title: { absolute: "Car Rental Marrakech & Morocco – Full Insurance, Unlimited km" },
+  description: `Rent a car in Marrakech and across Morocco from €${fromPrice}/day: full insurance, unlimited km, free delivery at Marrakech airport. Foreign licences OK.`,
+  alternates: { canonical: `${SITE_URL}/car-rental` },
+  openGraph: {
+    title: "Car Rental Marrakech & Morocco – Full Insurance, Unlimited km",
+    description: `Rent a car in Marrakech and across Morocco from €${fromPrice}/day with full insurance, unlimited km and free delivery in Marrakech.`,
+    url: `${SITE_URL}/car-rental`,
+    siteName: SITE_NAME,
+    type: "website",
+    images: [{ url: "/img/rental/06-kia-sportage-silver.webp", width: 900, height: 600, alt: "Kia Sportage rental car in Morocco" }],
+  },
+};
+
+const faqs: { q: string; a: string }[] = [
+  {
+    q: "How much does it cost to rent a car in Morocco?",
+    a: `Our rental cars cost from €${fromPrice} per day for an economy car (Dacia Logan, Renault Clio 5, Renault Kardian, Dacia Sandero Stepway) up to €${maxPrice} per day for a Kia Sportage SUV. Prices include full insurance and unlimited kilometres. The minimum rental is ${RENTAL_MIN_DAYS} days.`,
+  },
+  {
+    q: "What is included in the rental price?",
+    a: "Full insurance, unlimited kilometres and free delivery anywhere in Marrakech, including Marrakech airport, your hotel or the nearest point to your riad. An agent meets you with the car, explains everything and completes the paperwork.",
+  },
+  {
+    q: "Is there a deposit?",
+    a: `Yes, a refundable deposit of ${fmtMad(RENTAL_DEPOSIT_MAD)} MAD (about €${depositEur}). It can be held on your credit card (blocked, not charged) or paid in cash, and it is released when you return the car.`,
+  },
+  {
+    q: "Can I rent a car in Morocco with a foreign driving licence?",
+    a: "Yes, foreign driving licences are accepted. Bring your licence and passport. If your licence is not in Latin script, an International Driving Permit is recommended. Ask us on WhatsApp about the minimum driver age.",
+  },
+  {
+    q: "Can the car be delivered outside Marrakech?",
+    a: `Yes. Delivery is free in Marrakech, including Marrakech airport. Anywhere else in Morocco, for example Casablanca, Agadir or Fes, delivery costs ${deliveryText}. Tell us the address and time when you book.`,
+  },
+  {
+    q: "What is the minimum rental period?",
+    a: `${RENTAL_MIN_DAYS} days. For longer rentals, ask us on WhatsApp for a price for your exact dates.`,
+  },
+  {
+    q: "Should I rent a car or hire a private driver in Morocco?",
+    a: "Rent a car if you are a confident driver and want full freedom on your own schedule. A private driver is easier in big cities, on long mountain roads and for airport arrivals, and you don't need to find parking near the medina. We offer both, so you can mix them, for example a driver from the airport and a rental car for the coast.",
+  },
+];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+        { "@type": "ListItem", position: 2, name: "Car Rental", item: `${SITE_URL}/car-rental` },
+      ],
+    },
+    {
+      "@type": "Service",
+      name: "Car Rental in Morocco",
+      serviceType: "Car rental",
+      description: "Self-drive car rental in Marrakech and across Morocco with full insurance, unlimited kilometres and delivery to Marrakech airport, hotels and riads.",
+      url: `${SITE_URL}/car-rental`,
+      areaServed: "Morocco",
+      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL },
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "EUR",
+        lowPrice: String(fromPrice),
+        highPrice: String(maxPrice),
+        offerCount: String(RENTAL_CARS.length),
+        availability: "https://schema.org/InStock",
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price: String(fromPrice),
+          priceCurrency: "EUR",
+          unitCode: "DAY",
+          referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "DAY" },
+        },
+      },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ],
+};
+
+const CATEGORIES: { key: RentalCategory; title: string; note: string }[] = [
+  { key: "Economy", title: "Economy cars", note: "Easy to drive and park, ideal for cities and the coast." },
+  { key: "Compact", title: "Compact", note: "The newest Renault Clio, comfortable on motorways." },
+  { key: "SUV", title: "SUV", note: "Higher driving position, great for the Atlas and rough roads." },
+  { key: "Large SUV", title: "Large SUV", note: "More space and comfort for families and long road trips." },
+];
+
+export default function CarRentalPage() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <div className="page-hero">
+        <div className="container">
+          <div className="breadcrumb">
+            <Link href="/">{"Home"}</Link>
+            <span className="breadcrumb-sep">{"/"}</span>
+            <span>{"Car Rental"}</span>
+          </div>
+          <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
+          <span className="section-label" style={{ color: "var(--gold)" }}>
+            {"Self-drive · Full insurance · Unlimited km"}
+          </span>
+          <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
+            {"Car Rental in Marrakech & Morocco"}
+          </h1>
+          <p className="hero-sub">
+            {`Rent a car from €${fromPrice} per day with full insurance and unlimited kilometres, delivered free to your hotel, riad or Marrakech airport.`}
+          </p>
+        </div>
+      </div>
+
+      <section className="section">
+        <div className="container">
+          <p style={{ maxWidth: "820px", fontSize: "17px", lineHeight: 1.7 }}>
+            {`Explore Morocco at your own pace. Rent a car in Marrakech and across Morocco from €${fromPrice} per day for a Dacia Logan or Renault Clio, up to €${maxPrice} per day for a Kia Sportage SUV. Full insurance and unlimited kilometres are always included, foreign driving licences are welcome, and we bring the car to you: an agent meets you at Marrakech airport, your hotel or your riad and hands over the keys.`}
+          </p>
+          <ul className="listing-includes" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "8px 24px", marginTop: "24px", maxWidth: "900px" }}>
+            <li>{"Full insurance included"}</li>
+            <li>{"Unlimited kilometres"}</li>
+            <li>{"Free delivery in Marrakech"}</li>
+            <li>{"Delivery anywhere in Morocco"}</li>
+            <li>{"Foreign licences accepted"}</li>
+            <li>{"Keys handed over by our agent"}</li>
+          </ul>
+        </div>
+      </section>
+
+      {CATEGORIES.map((cat) => {
+        const cars = RENTAL_CARS.filter((c) => c.category === cat.key);
+        if (cars.length === 0) return null;
+        return (
+          <section className="section" key={cat.key} style={{ paddingTop: 0 }}>
+            <div className="container">
+              <div className="section-header">
+                <div>
+                  <span className="section-label">{`From €${Math.min(...cars.map((c) => c.priceEur))} / day`}</span>
+                  <h2 className="heading-lg">{cat.title}</h2>
+                  <p style={{ color: "var(--muted)", marginTop: "8px" }}>{cat.note}</p>
+                </div>
+              </div>
+              <div className="listing-grid">
+                {cars.map((car) => (
+                  <div className="listing-card" key={car.id}>
+                    <div
+                      className="listing-img"
+                      style={{ backgroundColor: "#141414", overflow: "hidden" }}
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={car.img}
+                        alt={`${car.model} rental car in ${car.colour}, available in Marrakech`}
+                        width={900}
+                        height={600}
+                        loading="lazy"
+                        decoding="async"
+                        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
+                      />
+                      <span className="listing-badge" style={{ zIndex: 1 }}>{cat.title}</span>
+                    </div>
+                    <div className="listing-body">
+                      <h3 className="listing-title">{`${car.model} · ${car.colour}`}</h3>
+                      <div className="listing-features">
+                        <span className="feature-tag">{`${car.seats} seats`}</span>
+                        <span className="feature-tag">{car.colour}</span>
+                        <span className="feature-tag">{`Min. ${RENTAL_MIN_DAYS} days`}</span>
+                      </div>
+                      <ul className="listing-includes">
+                        <li>{"Full insurance"}</li>
+                        <li>{"Unlimited km"}</li>
+                        <li>{"Free delivery in Marrakech"}</li>
+                      </ul>
+                      <div className="listing-footer">
+                        <div>
+                          <div className="listing-price-from">{"From"}</div>
+                          <div className="listing-price-amount">{`€${car.priceEur} (${fmtMad(car.priceEur * MAD_PER_EUR)} MAD)`}</div>
+                          <div className="listing-price-unit">{`per day · ${RENTAL_MIN_DAYS} days: €${car.priceEur * RENTAL_MIN_DAYS}`}</div>
+                        </div>
+                        <button
+                          className="btn btn-black"
+                          data-wa={`Hello! I'd like to rent the ${car.model} (${car.colour}, €${car.priceEur}/day). My dates are: ... Pickup place: ...`}
+                          data-rental={JSON.stringify({
+                            model: car.model,
+                            colour: car.colour,
+                            priceEur: car.priceEur,
+                            minDays: RENTAL_MIN_DAYS,
+                            deliveryOutsideMad: RENTAL_DELIVERY_OUTSIDE_MAD,
+                          })}
+                        >
+                          {"Book"}
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      })}
+
+      <section className="section" style={{ background: "var(--grey-100)" }}>
+        <div className="container">
+          <div className="section-header">
+            <div>
+              <span className="section-label">{"Simple booking"}</span>
+              <h2 className="heading-lg">{"How renting with us works"}</h2>
+            </div>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "24px" }}>
+            <div>
+              <h3 style={{ fontSize: "1.05em", marginBottom: "8px" }}>{"1. Book on WhatsApp"}</h3>
+              <p style={{ color: "var(--muted)" }}>{"Send us the car you'd like, your dates and where you want to pick it up. We confirm availability and the total price."}</p>
+            </div>
+            <div>
+              <h3 style={{ fontSize: "1.05em", marginBottom: "8px" }}>{"2. Meet the agent"}</h3>
+              <p style={{ color: "var(--muted)" }}>{`An agent from our partner rental agency meets you with the car, checks it with you, signs the rental contract and takes the ${fmtMad(RENTAL_DEPOSIT_MAD)} MAD deposit (card hold or cash).`}</p>
+            </div>
+            <div>
+              <h3 style={{ fontSize: "1.05em", marginBottom: "8px" }}>{"3. Drive and return"}</h3>
+              <p style={{ color: "var(--muted)" }}>{"Enjoy unlimited kilometres with full insurance. Return the car at the agreed place and time, and your deposit is released."}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <div className="grid-2" style={{ gap: "60px", alignItems: "start" }}>
+            <div>
+              <span className="section-label">{"Rent or hire a driver?"}</span>
+              <h2 className="heading-lg">{"Not sure about driving in Morocco?"}</h2>
+              <p style={{ marginTop: "16px", lineHeight: 1.7 }}>
+                {"Main roads and motorways are good, but city traffic is busy, medinas are car-free and mountain roads take concentration. If you'd rather sit back, we also offer "}
+                <Link href="/private-driver">{"private drivers"}</Link>
+                {", "}
+                <Link href="/airport-transfers">{"airport transfers"}</Link>
+                {" and "}
+                <Link href="/day-trips">{"day trips"}</Link>
+                {" at fixed prices. Compare the options in our "}
+                <Link href="/blog/getting-around-morocco">{"guide to getting around Morocco"}</Link>
+                {"."}
+              </p>
+            </div>
+            <div>
+              <span className="section-label">{"Questions"}</span>
+              <div className="faq-list mt-24">
+                {faqs.map((f) => (
+                  <div className="faq-item" key={f.q}>
+                    <div className="faq-question">
+                      {f.q}
+                      <span className="faq-icon">{"+"}</span>
+                    </div>
+                    <div className="faq-answer">{f.a}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="cta-band">
+        <div className="container">
+          <h2 className="heading-xl">{"Ready to rent a car?"}</h2>
+          <p>{"Tell us the car, your dates and your pickup place on WhatsApp, and we'll confirm availability and your total price."}</p>
+          <div className="cta-buttons">
+            <button className="btn btn-gold btn-lg" data-wa="Hello! I'd like to rent a car in Morocco. My dates are: ... Pickup place: ...">
+              {"Book on WhatsApp"}
+            </button>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

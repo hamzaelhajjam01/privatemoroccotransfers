@@ -11,6 +11,9 @@ import {
   TRANSLATIONS,
   LanguageCode,
 } from "@/lib/i18n";
+import { RENTAL_CARS } from "@/content/rental-cars";
+
+const RENTAL_FROM_EUR = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 
 export default function Header() {
   const pathname = usePathname();
@@ -18,6 +21,7 @@ export default function Header() {
   const isHome = pathname === "/" || LANGUAGE_CODES.some((l) => pathname === `/${l}`);
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [rentBarClosed, setRentBarClosed] = useState(true);
   const [hidden, setHidden] = useState(false);
   const [currency, setCurrency] = useState<string>("EUR");
 
@@ -80,6 +84,14 @@ export default function Header() {
 
   useEffect(() => {
     try {
+      setRentBarClosed(sessionStorage.getItem("pmt_rent_bar_closed") === "1");
+    } catch {
+      setRentBarClosed(false);
+    }
+  }, []);
+
+  useEffect(() => {
+    try {
       const saved = localStorage.getItem("pmt_currency");
       if (saved) setCurrency(saved);
     } catch {
@@ -121,6 +133,31 @@ export default function Header() {
   return (
     <>
       <header className={cls}>
+        {currentLang === "en" && !rentBarClosed && !pathname.startsWith("/car-rental") && (
+          <div className="rent-bar">
+            <Link prefetch={false} href="/car-rental" className="rent-bar-link">
+              <span>{"Want to drive yourself? "}</span>
+              <strong>{`Rent a car from €${RENTAL_FROM_EUR}/day`}</strong>
+              <span className="rent-bar-extra">{" · full insurance · unlimited km"}</span>
+              <span aria-hidden="true">{" →"}</span>
+            </Link>
+            <button
+              type="button"
+              className="rent-bar-close"
+              aria-label="Close"
+              onClick={() => {
+                setRentBarClosed(true);
+                try {
+                  sessionStorage.setItem("pmt_rent_bar_closed", "1");
+                } catch {
+                  // ignore
+                }
+              }}
+            >
+              {"×"}
+            </button>
+          </div>
+        )}
         <nav className="nav-inner">
           <Link prefetch={false} href={homeUrl} className="logo" aria-label="Private Morocco Transfers — home">
             {/* eslint-disable-next-line @next/next/no-img-element */}

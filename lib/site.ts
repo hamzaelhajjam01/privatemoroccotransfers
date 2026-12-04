@@ -215,16 +215,18 @@ export function trackWhatsAppLead(details?: LeadDetails) {
 
 /** Event the booking popup (components/BookingModal.tsx) listens for. */
 export const BOOKING_EVENT = "pmt:book";
-export type BookingRequest = { message: string; details?: LeadDetails };
+/** A self-drive rental car, passed by the car rental page's Book buttons so the popup asks rental questions. */
+export type RentalInfo = { model: string; colour: string; priceEur: number; minDays: number; deliveryOutsideMad: number };
+export type BookingRequest = { message: string; details?: LeadDetails; rental?: RentalInfo };
 
 /**
  * Opens the "How would you like to book?" popup (WhatsApp / email / phone).
  * Pass { direct: true } to skip the popup and go straight to WhatsApp.
  */
-export function openWhatsApp(message: string, details?: LeadDetails, opts?: { direct?: boolean }) {
+export function openWhatsApp(message: string, details?: LeadDetails, opts?: { direct?: boolean; rental?: RentalInfo }) {
   const w = window as unknown as { __pmtBookingReady?: boolean };
   if (!opts?.direct && w.__pmtBookingReady) {
-    window.dispatchEvent(new CustomEvent<BookingRequest>(BOOKING_EVENT, { detail: { message, details } }));
+    window.dispatchEvent(new CustomEvent<BookingRequest>(BOOKING_EVENT, { detail: { message, details, rental: opts?.rental } }));
     return;
   }
   trackWhatsAppLead({
