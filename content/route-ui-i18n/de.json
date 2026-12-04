@@ -2,34 +2,34 @@
   "breadcrumbHome": "Startseite",
   "breadcrumbTransfers": "Transfers",
   "meta": {
-    "titleLong": "Privattransfer {from} nach {to} | €{price}",
-    "titleMedium": "Transfer {from} – {to} | €{price}",
-    "titleShort": "{from} → {to} | €{price}",
+    "titleLong": "Privattransfer {from} nach {to} | ca. €{price}",
+    "titleMedium": "Transfer {from} – {to} | ca. €{price}",
+    "titleShort": "{from} → {to} | ca. €{price}",
     "descCandidates": [
-      "Privattransfer von {from} nach {to}: {distance}, Fahrzeit ca. {duration}, Festpreis €{price} pro Fahrzeug. Fahrer, Kraftstoff und Maut inklusive.",
-      "Transfer {from} nach {to} ({distance}, ca. {duration}) mit Privatchauffeur für €{price} je Fahrzeug. Maut und Sprit inklusive. WhatsApp-Buchung.",
-      "Privatwagen {from} nach {to}: {distance}, ca. {duration}, €{price} je Fahrzeug inklusive Fahrer, Maut, Kraftstoff und Abholung am Hotel.",
-      "{from} → {to}: {distance} in ca. {duration} ab €{price} mit privatem Chauffeur, Kraftstoff und Maut inklusive."
+      "Privattransfer von {from} nach {to}: {distance}, Fahrzeit ca. {duration}, Richtpreis ca. €{price} pro Fahrzeug. Fahrer, Sprit & Maut inklusive.",
+      "Transfer {from} nach {to} ({distance}, ca. {duration}) mit Chauffeur für ca. €{price} je Fahrzeug. Maut & Sprit inklusive. WhatsApp-Buchung.",
+      "Privatwagen {from} nach {to}: {distance}, ca. {duration}, ca. €{price} je Fahrzeug inkl. Fahrer, Maut und Kraftstoff. Hotelabholung direkt.",
+      "{from} → {to}: {distance} in ca. {duration} ab ca. €{price} mit privatem Chauffeur, Kraftstoff und Maut inklusive."
     ]
   },
   "hero": {
-    "tag": "Garantierter Festpreis · 100% Tür-zu-Tür Privattransfer",
+    "tag": "Transparenter Richtpreis · 100% Tür-zu-Tür Privattransfer",
     "h1": "Privattransfer von {from} nach {to}",
     "sub": "Direkter Privattransfer von {from} nach {to} mit lizenziertem Chauffeur. Tür-zu-Tür-Abholung, Kraftstoff, Autobahnmaut und Gepäckservice inklusive.",
     "durBadge": "Fahrzeit ca.",
     "distBadge": "Entfernung",
-    "priceBadge": "Festpreis",
+    "priceBadge": "Richtpreis",
     "routeBadge": "Strecke",
     "insuredBadge": "Lizenzierter & versicherter Fahrer"
   },
-  "directAnswer": "Ein Privattransfer von {from} nach {to} legt rund {distance} über {highway} in durchschnittlich {duration} zurück. Der Festpreis gilt pro Fahrzeug ab €{price_sedan} in der Limousine (€{price_van} im Van, €{price_minibus} im Minibus) und beinhaltet einen lizenzierten Privatfahrer, Kraftstoff, sämtliche Autobahnmaut sowie Abholung direkt am Hotel, Riad oder Flughafen.",
+  "directAnswer": "Ein Privattransfer von {from} nach {to} legt rund {distance} über {highway} in durchschnittlich {duration} zurück. Der geschätzte Preis gilt pro Fahrzeug ab €{price_sedan} in der Limousine (€{price_van} im Van, €{price_minibus} im Minibus) und beinhaltet einen lizenzierten Privatfahrer, Kraftstoff, sämtliche Autobahnmaut sowie Abholung direkt am Hotel, Riad oder Flughafen.",
   "pricing": {
     "vehicleLabel": "Fahrzeug wählen",
-    "ratesTitle": "Festpreise von {from} nach {to}",
-    "flatRateNote": "Pauschalpreis pro Fahrzeug (nicht pro Person)",
+    "ratesTitle": "Richtpreise von {from} nach {to}",
+    "flatRateNote": "Richtpreis pro Fahrzeug (nicht pro Person)",
     "returnDiscountNote": "10% Rabatt auf die Rückfahrt",
-    "perVehicle": "Garantierter Gesamtpreis",
-    "priceBadge": "Festpreis",
+    "perVehicle": "Geschätzter Gesamtpreis",
+    "priceBadge": "Richtpreis",
     "popularBadge": "Beliebt / Familien",
     "fromLabel": "Ab",
     "sedanCat": "Limousine",
@@ -65,7 +65,7 @@
     "waMsg": "Guten Tag! Ich möchte einen Privattransfer von {from} nach {to} buchen ({veh} - €{price}). Können Sie mir die Verfügbarkeit bestätigen?",
     "guarantees": [
       {
-        "title": "All-Inclusive-Festpreis",
+        "title": "All-Inclusive-Richtpreis",
         "desc": "Enthält lizenzierten Privatfahrer, alle Autobahngebühren, Kraftstoff und Gepäckservice ohne versteckte Zusatzkosten."
       },
       {
@@ -120,7 +120,7 @@
       },
       {
         "title": "Schnelle Bestätigung",
-        "desc": "Wir bestätigen Ihren Fahrer, das Fahrzeugmodell und den festen Gesamtpreis innerhalb von 15 Minuten. Flugverspätungen werden live berücksichtigt."
+        "desc": "Wir bestätigen Ihren Fahrer, das Fahrzeugmodell und den geschätzten Gesamtpreis innerhalb von 15 Minuten. Flugverspätungen werden live berücksichtigt."
       },
       {
         "title": "Tür-zu-Tür & Bezahlung",
@@ -143,7 +143,7 @@
         "name": "Privattransfer (Private Morocco Transfers)",
         "pickup": "100% Tür-zu-Tür (Hotel, Riad oder Flughafen)",
         "schedule": "Direkt & flexibel zur frei gewählten Uhrzeit",
-        "pricing": "Festpreis pro Fahrzeug (€{price_sedan} Limousine / €{price_van} Van / €{price_minibus} Minibus)",
+        "pricing": "Richtpreis pro Fahrzeug (€{price_sedan} Limousine / €{price_van} Van / €{price_minibus} Minibus)",
         "comfort": "Modernes klimatisiertes Fahrzeug, viel Gepäckplatz, flexible Fotostopps"
       },
       "coach": {
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "Was kostet ein Privattransfer von {from} nach {to}?",
-        "a": "Der garantierte Festpreis beträgt €{price_sedan} für eine Komfort-Limousine (1–4 Personen), €{price_van} für einen geräumigen Van (5–7 Personen) und €{price_minibus} für einen privaten Minibus (8–14 Personen)."
+        "a": "Der geschätzte Preis beträgt €{price_sedan} für eine Komfort-Limousine (1–4 Personen), €{price_van} für einen geräumigen Van (5–7 Personen) und €{price_minibus} für einen privaten Minibus (8–14 Personen)."
       },
       {
         "key": "rail",
@@ -212,7 +212,7 @@
       {
         "key": "per_vehicle",
         "q": "Gilt der Preis pro Person oder pro Fahrzeug?",
-        "a": "Alle genannten Preise gelten stets als Festpreis für das gesamte private Fahrzeug, niemals pro Kopf. Ob Sie allein reisen oder mit bis zu vier Personen in der Limousine, bleibt der Preis identisch."
+        "a": "Alle genannten Preise gelten stets als Richtpreis für das gesamte private Fahrzeug, niemals pro Kopf. Ob Sie allein reisen oder mit bis zu vier Personen in der Limousine, bleibt der Gesamtpreis identisch."
       },
       {
         "key": "included",
@@ -236,7 +236,7 @@
     "title": "Weitere Transfers ab {from}",
     "viewAll": "Alle 150+ Strecken ansehen",
     "badge": "Privattransfer",
-    "fixedBadge": "Festpreis",
+    "fixedBadge": "Richtpreis",
     "vanSedanTag": "Limousine / Van",
     "bullets": [
       "Lizenzierter Privatfahrer",
@@ -290,7 +290,7 @@
     "fixedRateAllTaxes": "Flughafengebühren, Parken und Gepäckhilfe im Service enthalten"
   },
   "highlightTexts": {
-    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Alle Autobahngebühren, Kraftstoff, Parken und Gepäckhilfe im Festpreis enthalten",
+    "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Alle Autobahngebühren, Kraftstoff, Parken und Gepäckhilfe im Richtpreis enthalten",
     "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Mineralwasser in Flaschen, komfortable Klimatisierung und ruhiger Fahrkomfort",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Beeindruckende Bergfahrt durch das Asni-Tal und traditionelle Berberdörfer",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Gepflegte Rastpausen für marokkanischen Minztee, Espresso und saubere Pausen",
@@ -310,7 +310,7 @@
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexible Privattour inklusive Hin- und Rückfahrt sowie frei wählbaren Fotostopps",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Kostenlose Flugüberwachung — automatische Anpassung mit 45 Minuten Gratis-Wartezeit",
     "Free infant, toddler, or child booster seats available on request": "Kostenlose Babyschalen und Kindersitze auf vorherigen Wunsch verfügbar",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparenter Limousinen-Tarif inklusive Kraftstoff, Berglogistik und Gepäckservice",
+    "Estimated rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparenter Limousinen-Tarif inklusive Kraftstoff, Berglogistik und Gepäckservice",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Zuverlässiger Empfang direkt in der Ankunftshalle mit persönlichem Namensschild",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Robustes Allradfahrzeug oder geräumiger Komfort-Van für Bergstrecken",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Moderne klimatisierte Limousine, SUV oder Mercedes-Van mit qualifiziertem Fahrer",

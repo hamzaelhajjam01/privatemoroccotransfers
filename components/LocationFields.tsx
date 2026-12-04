@@ -299,8 +299,8 @@ function Combo({ id, name, placeholder, lang, exclude, priceFor, groups, onPick,
                   const pi = priceFor?.(it.loc);
                   if (!pi) return null;
                   return pi.fixed
-                    ? <span className="lc-price-tag">{c.from} €{pi.price}</span>
-                    : <span className="lc-price-tag est" title={c.est}>≈ €{pi.price}</span>;
+                    ? <span className="lc-price-tag">{c.from} €{pi.price} {c.estShort}</span>
+                    : <span className="lc-price-tag est" title={c.est}>≈ €{pi.price} {c.estShort}</span>;
                 })()}
               </li>
             ) : (
@@ -375,7 +375,7 @@ export default function LocationFields({
     if (!form) return;
     if (info) {
       form.dataset.price = String(info.price);
-      form.dataset.priceLine = `${info.fixed ? c.fixed : c.est}: ${info.fixed ? "" : "≈"}€${info.price} (${c.vehicles[Math.min(tier, 3)]})`;
+      form.dataset.priceLine = `${c.est}: ${info.fixed ? "" : "≈"}€${info.price} ${c.estShort} (${c.vehicles[Math.min(tier, 3)]})`;
     } else {
       delete form.dataset.price;
       delete form.dataset.priceLine;
@@ -390,14 +390,13 @@ export default function LocationFields({
       <Combo id="bw-from" name="from" placeholder={fromPlaceholder} lang={lang} exclude={to?.key} groups={FROM_GROUPS[service]} onPick={(l) => setFrom(l)} nextFocusId="bw-to" />
       <label className="field-label" htmlFor="bw-to">{toLabel}</label>
       <Combo id="bw-to" name="to" placeholder={toPlaceholder} lang={lang} exclude={from?.key} priceFor={priceFor} onPick={(l) => setTo(l)} />
-      <p className={`lc-quote${info ? " show" : ""}${info && !info.fixed ? " est" : ""}`} ref={priceRef} aria-live="polite">
+      <p className={`lc-quote${info ? " show" : ""} est`} ref={priceRef} aria-live="polite">
         {info ? (
           <>
-            <span className="lc-quote-label">{info.fixed ? c.fixed : c.est}</span>
-            <strong>{info.fixed ? "" : "≈ "}€{price}</strong>
+            <span className="lc-quote-label">{c.est}</span>
+            <strong>{info.fixed ? "" : "≈ "}€{price} {c.estShort}</strong>
             <span className="lc-quote-sub">
-              {c.perVehicle} · {c.vehicles[Math.min(tier, 3)]}
-              {!info.fixed && <> · {c.estNote}</>}
+              {c.perVehicle} · {c.vehicles[Math.min(tier, 3)]} · {c.estNote}
             </span>
           </>
         ) : null}

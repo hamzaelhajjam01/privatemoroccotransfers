@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 
 export const metadata: Metadata = {
   title: { absolute: "Day Trips from Marrakech & Morocco | Private Morocco Transfers" },
-  description: "Book a private driver for full-day excursions across Morocco: Atlas Mountains, Ourika Valley, Essaouira, Agafay Desert, Ouzoud Waterfalls. Fixed prices per vehicle.",
+  description: "Book a private driver for full-day excursions across Morocco: Atlas Mountains, Ourika Valley, Essaouira, Agafay Desert, Ouzoud Waterfalls. Estimated prices per vehicle.",
   alternates: buildMultilingualAlternates("/day-trips", "en"),
 };
 
@@ -100,7 +100,7 @@ export default function DayTripsPage() {
                   {"Day trip"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed price"}
+                  {"Estimated price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -132,7 +132,7 @@ export default function DayTripsPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€215 (2,360 MAD)"}
+                      {"€215 est. (2,360 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle, return"}
@@ -150,7 +150,7 @@ export default function DayTripsPage() {
                   {"Day trip"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed price"}
+                  {"Estimated price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -182,7 +182,7 @@ export default function DayTripsPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€140 (1,540 MAD)"}
+                      {"€140 est. (1,540 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle, return"}
@@ -200,7 +200,7 @@ export default function DayTripsPage() {
                   {"Day trip"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed price"}
+                  {"Estimated price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -232,7 +232,7 @@ export default function DayTripsPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€150 (1,650 MAD)"}
+                      {"€150 est. (1,650 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle, return"}
@@ -250,7 +250,7 @@ export default function DayTripsPage() {
                   {"Day trip"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed price"}
+                  {"Estimated price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -282,7 +282,7 @@ export default function DayTripsPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€285 (3,140 MAD)"}
+                      {"€285 est. (3,140 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle, return"}
@@ -300,7 +300,7 @@ export default function DayTripsPage() {
                   {"Day trip"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed price"}
+                  {"Estimated price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -332,7 +332,7 @@ export default function DayTripsPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€195 (2,140 MAD)"}
+                      {"€195 est. (2,140 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle, return"}
@@ -350,7 +350,7 @@ export default function DayTripsPage() {
                   {"Day trip"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed price"}
+                  {"Estimated price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -382,7 +382,7 @@ export default function DayTripsPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€140 (1,540 MAD)"}
+                      {"€140 est. (1,540 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle, return"}
@@ -408,7 +408,7 @@ export default function DayTripsPage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">
-            {"Get a fixed price now"}
+            {"Get an estimated price now"}
           </h2>
           <p>
             {"No obligation, no payment needed. We reply within 2 hours."}

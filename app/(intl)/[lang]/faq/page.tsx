@@ -31,7 +31,7 @@ const FAQ_ITEMS: Record<
 > = {
   fr: {
     title: `FAQ — Questions Fréquentes sur les Chauffeurs au Maroc`,
-    desc: "Réponses à vos questions : tarifs fixes, acompte, annulation gratuite, transferts aéroport et véhicules avec chauffeur au Maroc.",
+    desc: "Réponses à vos questions : tarifs estimés, acompte, annulation gratuite, transferts aéroport et véhicules avec chauffeur au Maroc.",
     home: "Accueil",
     breadcrumb: "FAQ",
     tag: "Aide & Questions Fréquentes",
@@ -40,7 +40,7 @@ const FAQ_ITEMS: Record<
     questions: [
       {
         q: "Comment obtenir un tarif pour mon trajet ?",
-        a: "Remplissez le formulaire de réservation sur la page d'accueil ou envoyez-nous un message sur WhatsApp avec vos dates, villes et nombre de passagers. Nous vous confirmons un tarif fixe immédiat.",
+        a: "Remplissez le formulaire de réservation sur la page d'accueil ou envoyez-nous un message sur WhatsApp avec vos dates, villes et nombre de passagers. Nous vous confirmons votre tarif estimé rapidement.",
       },
       {
         q: "Dois-je verser un acompte à la réservation ?",
@@ -56,13 +56,13 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Les prix sont-ils par personne ou par véhicule ?",
-        a: "Tous nos tarifs sont fermes et par véhicule, et non par passager. Le carburant, les péages et la climatisation sont entièrement inclus.",
+        a: "Tous nos tarifs estimés s'entendent par véhicule, et non par passager. Le carburant, les péages et la climatisation sont entièrement inclus.",
       },
     ],
   },
   es: {
     title: `Preguntas Frecuentes — Chófer Privado en Marruecos`,
-    desc: "Todo lo que necesita saber sobre precios fijos, cancelaciones, conductores, sillas infantiles y recogida en aeropuertos de Marruecos.",
+    desc: "Todo lo que necesita saber sobre precios estimados, cancelaciones, conductores, sillas infantiles y recogida en aeropuertos de Marruecos.",
     home: "Inicio",
     breadcrumb: "Preguntas Frecuentes",
     tag: "Centro de Ayuda y Preguntas Frecuentes",
@@ -70,8 +70,8 @@ const FAQ_ITEMS: Record<
     sub: "Información clara y transparente para planificar su transporte y excursiones privadas en Marruecos.",
     questions: [
       {
-        q: "¿Cómo recibo el precio exacto de mi traslado?",
-        a: "Envíenos un mensaje por WhatsApp con su origen, destino, fecha y número de pasajeros. Le responderemos en minutos con un precio cerrado todo incluido.",
+        q: "¿Cómo recibo el presupuesto de mi traslado?",
+        a: "Envíenos un mensaje por WhatsApp con su origen, destino, fecha y número de pasajeros. Le responderemos en minutos con una tarifa estimada todo incluido.",
       },
       {
         q: "¿Es necesario pagar un anticipo para reservar?",
@@ -87,13 +87,13 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "¿Los precios son por persona o por vehículo?",
-        a: "Todos nuestros precios son fijos por vehículo completo, e incluyen gasolina, peajes de autopista y aire acondicionado.",
+        a: "Todos nuestros precios son estimados por vehículo completo, e incluyen gasolina, peajes de autopista y aire acondicionado.",
       },
     ],
   },
   it: {
     title: `Domande Frequenti — Transfer Privati in Marocco`,
-    desc: "Risposte a tutte le domande: tariffe fisse, pagamenti, cancellazione gratuita, ritardi aerei e veicoli con autista in Marocco.",
+    desc: "Risposte a tutte le domande: tariffe stimate, pagamenti, cancellazione gratuita, ritardi aerei e veicoli con autista in Marocco.",
     home: "Home",
     breadcrumb: "FAQ",
     tag: "Domande Frequenti & Assistenza",
@@ -102,7 +102,7 @@ const FAQ_ITEMS: Record<
     questions: [
       {
         q: "Come ricevo il preventivo per la mia tratta?",
-        a: "Inviateci un messaggio su WhatsApp con partenza, destinazione, data e numero di passeggeri. Vi confermeremo subito una tariffa fissa garantita.",
+        a: "Inviateci un messaggio su WhatsApp con partenza, destinazione, data e numero di passeggeri. Vi confermeremo subito la tariffa stimata.",
       },
       {
         q: "Serve un anticipo con carta di credito?",
@@ -118,13 +118,13 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "I prezzi sono per persona o per auto?",
-        a: "Tutte le tariffe sono fisse per l'intero veicolo, non a persona. Carburante, pedaggi e aria condizionata sono sempre inclusi.",
+        a: "Tutte le tariffe sono stimate per l'intero veicolo, non a persona. Carburante, pedaggi e aria condizionata sono sempre inclusi.",
       },
     ],
   },
   de: {
     title: `FAQ — Häufige Fragen zu Privatchauffeur Marokko`,
-    desc: "Antworten zu Festpreisen, Anzahlung, Stornierung, Flugverfolgung und Fahrzeugen mit privatem Fahrer in Marokko.",
+    desc: "Antworten zu Richtpreisen, Anzahlung, Stornierung, Flugverfolgung und Fahrzeugen mit privatem Fahrer in Marokko.",
     home: "Startseite",
     breadcrumb: "FAQ",
     tag: "Hilfe & Häufig Gestellte Fragen",
@@ -133,7 +133,7 @@ const FAQ_ITEMS: Record<
     questions: [
       {
         q: "Wie erhalte ich ein Angebot für meine Strecke?",
-        a: "Senden Sie uns einfach eine kurze WhatsApp-Nachricht mit Startort, Zielort, Datum und Personenanzahl. Sie erhalten innerhalb von Minuten einen garantierten Festpreis.",
+        a: "Senden Sie uns einfach eine kurze WhatsApp-Nachricht mit Startort, Zielort, Datum und Personenanzahl. Sie erhalten innerhalb von Minuten eine geschätzte Preisauskunft.",
       },
       {
         q: "Muss ich bei der Buchung eine Anzahlung leisten?",
@@ -149,13 +149,13 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Gelten die Preise pro Person oder pro Fahrzeug?",
-        a: "Alle Preise sind Pauschalpreise pro Fahrzeug, nicht pro Person. Treibstoff, Autobahngebühren und Klimaanlage sind vollständig enthalten.",
+        a: "Alle Preise sind Richtpreise pro Fahrzeug, nicht pro Person. Treibstoff, Autobahngebühren und Klimaanlage sind vollständig enthalten.",
       },
     ],
   },
   ar: {
     title: `الأسئلة الشائعة — خدمات السائق الخاص بالمغرب`,
-    desc: "إجابات وافية حول الأسعار الثابتة، الدفع، الإلغاء المجاني، استقبال المطارات ومواصفات السيارات مع سائق خاص بالمغرب.",
+    desc: "إجابات وافية حول الأسعار التقديرية، الدفع، الإلغاء المجاني، استقبال المطارات ومواصفات السيارات مع سائق خاص بالمغرب.",
     home: "الرئيسية",
     breadcrumb: "الأسئلة الشائعة",
     tag: "مركز المساعدة والأسئلة المتكررة",
@@ -163,8 +163,8 @@ const FAQ_ITEMS: Record<
     sub: "كل ما تود معرفته لتنظيم رحلاتك وتوصيلك الخاص في المغرب بكل راحة واطمئنان.",
     questions: [
       {
-        q: "كيف يمكنني معرفة السعر الثابت لرحلتي؟",
-        a: "أرسل لنا رسالة واتساب بنقطة الانطلاق والوجهة والتاريخ وعدد الركاب. سنوافيك بالسعر الثابت الصافي في بضع دقائق.",
+        q: "كيف يمكنني معرفة السعر التقديري لرحلتي؟",
+        a: "أرسل لنا رسالة واتساب بنقطة الانطلاق والوجهة والتاريخ وعدد الركاب. سنوافيك بالسعر التقديري الشامل في بضع دقائق.",
       },
       {
         q: "هل يتطلب الحجز دفع أي عربون مسبق؟",
@@ -180,13 +180,13 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "هل السعر للشخص الواحد أم للسيارة بالكامل؟",
-        a: "السعر ثابت ومحدد للسيارة بالكامل وليس للشخص. يشمل السائق، الوقود، رسوم الطرق السريعة والتكييف.",
+        a: "السعر التقديري مخصص للسيارة بالكامل وليس للشخص. يشمل السائق، الوقود، رسوم الطرق السريعة والتكييف.",
       },
     ],
   },
   pt: {
     title: `Perguntas Frequentes — Motorista Privado em Marrocos`,
-    desc: "Tudo o que precisa de saber sobre preços fixos, cancelamentos, voos atrasados e transporte particular em Marrocos.",
+    desc: "Tudo o que precisa de saber sobre preços estimados, cancelamentos, voos atrasados e transporte particular em Marrocos.",
     home: "Início",
     breadcrumb: "FAQ",
     tag: "Dúvidas Frequentes",
@@ -195,7 +195,7 @@ const FAQ_ITEMS: Record<
     questions: [
       {
         q: "Como posso obter uma cotação para o meu percurso?",
-        a: "Envie-nos uma mensagem no WhatsApp com o local de partida, destino, data e passageiros. Confirmaremos de imediato o preço fixo com tudo incluído.",
+        a: "Envie-nos uma mensagem no WhatsApp com o local de partida, destino, data e passageiros. Confirmaremos de imediato o preço estimado com tudo incluído.",
       },
       {
         q: "É necessário adiantar algum valor para reservar?",
@@ -211,13 +211,13 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Os preços são por pessoa ou por veículo?",
-        a: "Todos os preços apresentados são por viatura completa, não por pessoa. O combustível, as portagens e o ar condicionado estão totalmente incluídos.",
+        a: "Todos os preços apresentados são estimados por viatura completa, não por pessoa. O combustível, as portagens e o ar condicionado estão totalmente incluídos.",
       },
     ],
   },
   nl: {
     title: `Veelgestelde Vragen — Privé Chauffeur Marokko`,
-    desc: "Antwoorden over all-in vaste prijzen, aanbetalingen, gratis annuleren, vliegveld pick-up en auto's met chauffeur in Marokko.",
+    desc: "Antwoorden over geschatte all-in prijzen, aanbetalingen, gratis annuleren, vliegveld pick-up en auto's met chauffeur in Marokko.",
     home: "Home",
     breadcrumb: "Veelgestelde Vragen",
     tag: "Hulp & Veelgestelde Vragen",
@@ -225,8 +225,8 @@ const FAQ_ITEMS: Record<
     sub: "Duidelijke informatie voor een zorgeloze voorbereiding van uw privéritten in Marokko.",
     questions: [
       {
-        q: "Hoe vraag ik een vaste prijs voor mijn rit aan?",
-        a: "Stuur ons eenvoudig een WhatsApp bericht met vertreklocatie, bestemming, datum en aantal passagiers. Wij reageren direct met een gegarandeerde all-in prijs.",
+        q: "Hoe vraag ik een geschatte prijs voor mijn rit aan?",
+        a: "Stuur ons eenvoudig een WhatsApp bericht met vertreklocatie, bestemming, datum en aantal passagiers. Wij reageren direct met een heldere all-in prijsopgave.",
       },
       {
         q: "Moet ik een aanbetaling doen bij boeking?",
@@ -242,7 +242,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Geldt de prijs per persoon of per auto?",
-        a: "Al onze tarieven zijn vaste all-in prijzen per auto, dus niet per persoon. Brandstof, tolwegen en airco zijn standaard inbegrepen.",
+        a: "Al onze tarieven zijn geschatte all-in prijzen per auto, dus niet per persoon. Brandstof, tolwegen en airco zijn standaard inbegrepen.",
       },
     ],
   },

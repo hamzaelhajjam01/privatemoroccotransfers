@@ -3,8 +3,8 @@ import Link from "next/link";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Airport Transfers Morocco — Fixed Rates & Flight Tracking" },
-  description: "Reliable airport transfers across Morocco with guaranteed fixed prices. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Fes (FEZ), Tangier (TNG). 45-min free wait time and flight tracking included.",
+  title: { absolute: "Airport Transfers Morocco — Estimated Rates & Flight Tracking" },
+  description: "Reliable airport transfers across Morocco with transparent estimated prices. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Fes (FEZ), Tangier (TNG). 45-min free wait time and flight tracking included.",
   alternates: buildMultilingualAlternates("/airport-transfers", "en"),
 };
 
@@ -21,7 +21,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Morocco Airport Transfers",
-      description: "Guaranteed fixed-price private airport transfers across Morocco with flight tracking and 45-min free wait time included.",
+      description: "Estimated-price private airport transfers across Morocco with flight tracking and 45-min free wait time included.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/airport-transfers`,
       provider: {
@@ -43,7 +43,7 @@ const jsonLd = {
       name: "Morocco Airport Chauffeur Service",
       provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
       areaServed: "Morocco",
-      description: "Fixed-price private airport transfers with flight tracking and 45-min free wait.",
+      description: "Estimated-price private airport transfers with flight tracking and 45-min free wait.",
     },
   ],
 };
@@ -67,7 +67,7 @@ export default function AirportTransfersPage() {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label" style={{ color: "var(--gold)" }}>
-            {"Fixed Price · Meet & Greet Included"}
+            {"Estimated Price · Meet & Greet Included"}
           </span>
           <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
             {"Airport Transfers"}
@@ -124,7 +124,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed Price"}
+                  {"Estimated Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -160,13 +160,13 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€40 (440 MAD)"}
+                      {"€40 est. (440 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
                     </div>
                   </div>
-                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa="Hello, I need an airport transfer: Marrakech Airport to Medina. Can you give me a fixed price?">
+                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa="Hello, I need an airport transfer: Marrakech Airport to Medina. Can you give me an estimated price?">
                     {"Book Now"}
                   </button>
                 </div>
@@ -178,7 +178,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed Price"}
+                  {"Estimated Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -216,7 +216,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€45 (500 MAD)"}
+                      {"€45 est. (500 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -234,7 +234,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed Price"}
+                  {"Estimated Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -270,7 +270,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€45 (500 MAD)"}
+                      {"€45 est. (500 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -288,7 +288,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed Price"}
+                  {"Estimated Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -324,7 +324,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€40 (440 MAD)"}
+                      {"€40 est. (440 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -342,7 +342,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed Price"}
+                  {"Estimated Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -378,7 +378,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€40 (440 MAD)"}
+                      {"€40 est. (440 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -396,7 +396,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Fixed Price"}
+                  {"Estimated Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -432,7 +432,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {"€40 (440 MAD)"}
+                      {"€40 est. (440 MAD)"}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -533,7 +533,7 @@ export default function AirportTransfersPage() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"Yes. Airport transfers require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). Flat rate per vehicle including luggage, meet & greet and flight delay monitoring."}
+                {"Yes. Airport transfers require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). Estimated rate per vehicle including luggage, meet & greet and flight delay monitoring."}
               </div>
             </div>
             <div className="faq-item">
@@ -556,11 +556,11 @@ export default function AirportTransfersPage() {
             {"Book your airport transfer"}
           </h2>
           <p>
-            {"Fixed price confirmed on WhatsApp — no payment needed upfront."}
+            {"Estimated price confirmed on WhatsApp — no payment needed upfront."}
           </p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I need an airport transfer in Morocco. Can you give me a fixed price?">
-              {"Get a Fixed Price on WhatsApp"}
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I need an airport transfer in Morocco. Can you give me an estimated price?">
+              {"Get an Estimated Price on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
               {"Try the Calculator"}

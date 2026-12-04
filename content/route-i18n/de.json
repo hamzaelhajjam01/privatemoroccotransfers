@@ -1,7 +1,7 @@
 {
   "marrakech-airport-to-marrakech": {
     "h1": "Privater Transfer Flughafen Marrakesch-Ménara zur Medina & Stadtzentrum",
-    "heroSub": "Exklusiver Chauffeurservice am Flughafen Marrakesch-Ménara (RAK). Genießen Sie einen persönlichen Empfang in der Ankunftshalle und eine direkte, komfortable Fahrt zu Ihrem Riad oder Luxushotel zum garantierten Festpreis.",
+    "heroSub": "Exklusiver Chauffeurservice am Flughafen Marrakesch-Ménara (RAK). Genießen Sie einen persönlichen Empfang in der Ankunftshalle und eine direkte, komfortable Fahrt zu Ihrem Riad oder Luxushotel zum geschätzten Preis.",
     "routeOverviewTitle": "Ihre Ankunft in Marrakesch: Entspannter Flughafentransfer mit persönlichem Chauffeur",
     "routeOverview": [
       "Der internationale Flughafen Marrakesch-Ménara (RAK) liegt nur rund sechs Kilometer südwestlich der geschäftigen historischen Altstadt der Ockerstadt. Obwohl die Fahrstrecke mit etwa 15 bis 25 Minuten Fahrdauer relativ überschaubar erscheint, gestaltet sich die Ankunft für viele Reisende ohne vorherige Organisation oft unübersichtlich und nervenaufreibend. Nach dem Verlassen des Sicherheitsbereichs erwarten Sie häufig aufdringliche Vermittler, lange Warteschlangen an den Taxiständen sowie zähe Preisverhandlungen um überteuerte Fahrpreise für meist betagte Standardtaxis. Mit der Buchung eines privaten Chauffeurs sichern Sie sich vom ersten Augenblick an eine vollkommen stressfreie, transparente und stilvolle Ankunft auf marokkanischem Boden.",
@@ -17,7 +17,7 @@
       "45 Minuten kostenfreie Wartezeit ab effektivem Aufsetzen des Flugzeugs für entspannte Gepäckabholung.",
       "Direkter Tür-zu-Tür-Service bis zu Ihrem Hotel oder zum nächstgelegenen Zugangstor Ihres Riads.",
       "Moderne, voll klimatisierte Nichtraucher-Fahrzeuge mit kostenlosem Mineralwasser und großzügigem Kofferraum.",
-      "Fester Pauschalpreis pro Fahrzeug ohne versteckte Zusatzgebühren, Nachtzuschläge oder Feilschen."
+      "Geschätzter Preis pro Fahrzeug ohne versteckte Zusatzgebühren, Nachtzuschläge oder Feilschen."
     ],
     "whatToSeeTitle": "Erste Eindrücke auf der Fahrt vom Flughafen nach Marrakesch",
     "whatToSeeIntro": "Bereits auf der kurzen Fahrt vom Flughafen Ménara in die Innenstadt eröffnet sich Ihnen die faszinierende Atmosphäre und die architektonische Vielfalt der marokkanischen Königsstadt.",
@@ -43,7 +43,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer vom Flughafen Marrakesch in die Stadt?",
-        "a": "Der garantierte Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Premium-Limousine (1 bis 4 Passagiere), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Preise gelten pro Fahrzeug inklusive Gepäcktransport, Parkgebühren und persönlichem Empfang."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Premium-Limousine (1 bis 4 Passagiere), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Preise gelten pro Fahrzeug inklusive Gepäcktransport, Parkgebühren und persönlichem Empfang."
       },
       {
         "q": "Wo genau treffe ich meinen privaten Chauffeur nach der Landung?",
@@ -67,7 +67,7 @@
       },
       {
         "q": "Gibt es zusätzliche Gebühren für Nachtfahrten oder frühmorgendliche Transfers?",
-        "a": "Nein, unsere Tarife sind echte Rund-um-die-Uhr-Festpreise. Ganz gleich, ob Ihr Flugzeug um 14:00 Uhr mittags, um 23:30 Uhr nachts oder um 04:00 Uhr morgens aufsetzt – es fallen niemals versteckte Nachtzuschläge oder zusätzliche Wochenendgebühren an."
+        "a": "Nein, unsere Tarife sind transparente Rund-um-die-Uhr-Richtpreise. Ganz gleich, ob Ihr Flugzeug um 14:00 Uhr mittags, um 23:30 Uhr nachts oder um 04:00 Uhr morgens aufsetzt – es fallen niemals versteckte Nachtzuschläge oder zusätzliche Wochenendgebühren an."
       }
     ]
   },
@@ -89,7 +89,7 @@
       "Optionaler Besuch einer traditionellen, bio-zertifizierten Frauenkooperative zur Arganölherstellung.",
       "Neuwertige, vollklimatisierte Fahrzeuge mit viel Beinfreiheit, WLAN und kostenfreiem Trinkwasser an Bord.",
       "Bequeme Ankunft direkt am Hotel an der Strandpromenade oder an den Toren der autofreien Medina.",
-      "Transparenter Festpreis pro Fahrzeug inklusive aller Kraftstoff- und Mautkosten ohne mühsames Verhandeln."
+      "Transparenter Richtpreis pro Fahrzeug inklusive aller Kraftstoff- und Mautkosten ohne mühsames Verhandeln."
     ],
     "whatToSeeTitle": "Sehenswürdigkeiten und Zwischenhalte entlang der Strecke nach Essaouira",
     "whatToSeeIntro": "Die Reise von Ost nach West von Marrakesch zum Atlantik offenbart einen faszinierenden Übergang der Landschaften und Vegetationszonen Marokkos.",
@@ -115,7 +115,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch nach Essaouira?",
-        "a": "Der verbindliche Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Minivan wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Der Preis versteht sich pro Fahrzeug und umfasst alle Gebühren."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Minivan wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Der Preis versteht sich pro Fahrzeug und umfasst alle Gebühren."
       },
       {
         "q": "Gibt es eine direkte Zugverbindung zwischen Marrakesch und Essaouira?",
@@ -145,7 +145,7 @@
   },
   "casablanca-airport-to-marrakech": {
     "h1": "Privater Transfer Flughafen Casablanca (CMN) nach Marrakesch",
-    "heroSub": "Direkter Chauffeur-Transfer vom Flughafen Casablanca Mohammed V (CMN) nach Marrakesch. Reisen Sie entspannt über die Autobahn A3 (230 km, 2h15) direkt zu Ihrem Hotel oder Riad zum garantierten Festpreis.",
+    "heroSub": "Direkter Chauffeur-Transfer vom Flughafen Casablanca Mohammed V (CMN) nach Marrakesch. Reisen Sie entspannt über die Autobahn A3 (230 km, 2h15) direkt zu Ihrem Hotel oder Riad zum geschätzten Preis.",
     "routeOverviewTitle": "Ihr direkter Anschluss von Casablanca nach Marrakesch ohne Zeitverlust",
     "routeOverview": [
       "Der internationale Großflughafen Casablanca Mohammed V (CMN) ist das bedeutendste internationale Luftfahrtdrehkreuz Marokkos und empfängt zahlreiche Interkontinentalflüge aus Europa, Nordamerika und den Golfstaaten. Für viele Reisende, deren Hauptreiseziel Marrakesch ist, bietet die Landung in Casablanca oft günstigere Flugverbindungen oder bessere Flugzeiten als ein Direktflug nach Marrakesch. Die Weiterreise über die 230 Kilometer lange Strecke nach Marrakesch über die moderne Mautautobahn A3 dauert mit dem privaten Chauffeur lediglich etwa 2 Stunden und 15 Minuten. Sie sparen sich den mühseligen Transfer in das Stadtzentrum von Casablanca und das lästige Umsteigen auf Inlandsflüge oder Züge.",
@@ -161,7 +161,7 @@
       "Permanente Flugverfolgung inklusive 45 Minuten gebührenfreier Wartezeit ab effektivem Aufsetzen.",
       "Bequeme Reise auf der Schnellautobahn A3 in modernen, voll klimatisierten Premiumfahrzeugen.",
       "Kostenlose Zwischenstopps an modernen Raststätten für Erfrischungen, Snacks und sanitäre Pausen.",
-      "Garantierter Festpreis pro Fahrzeug inklusive aller anfallenden Mautgebühren und Kraftstoffkosten."
+      "Geschätzter Preis pro Fahrzeug inklusive aller anfallenden Mautgebühren und Kraftstoffkosten."
     ],
     "whatToSeeTitle": "Landschaftsbilder entlang der Autobahn A3",
     "whatToSeeIntro": "Auf der zügigen Fahrt vom Atlantikbecken landeinwärts in die Haouz-Ebene erleben Sie den facettenreichen Wandel der marokkanischen Geografie.",
@@ -187,7 +187,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur vom Flughafen Casablanca nach Marrakesch?",
-        "a": "Der Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine elegante Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren und Mautgebühren sind vollständig enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine elegante Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren und Mautgebühren sind vollständig enthalten."
       },
       {
         "q": "Wie viel Fahrzeit muss man vom Flughafen CMN nach Marrakesch einplanen?",
@@ -221,7 +221,7 @@
   },
   "casablanca-to-marrakech": {
     "h1": "Privater Transfer Casablanca Innenstadt nach Marrakesch mit Chauffeur",
-    "heroSub": "Reisen Sie komfortabel von Ihrem Hotel, Büro oder Privathaus in Casablanca direkt nach Marrakesch (240 km, 2h30). Premium-Fahrzeuge, flexible Abfahrtszeiten und erstklassiger Tür-zu-Tür-Service zum Festpreis.",
+    "heroSub": "Reisen Sie komfortabel von Ihrem Hotel, Büro oder Privathaus in Casablanca direkt nach Marrakesch (240 km, 2h30). Premium-Fahrzeuge, flexible Abfahrtszeiten und erstklassiger Tür-zu-Tür-Service zum geschätzten Preis.",
     "routeOverviewTitle": "Zwischen Wirtschaftsmetropole und Ockerstadt: Bequeme Langstreckenfahrt",
     "routeOverview": [
       "Die Verbindung zwischen der vibrierenden Wirtschaftsmetropole Casablanca an der Atlantikküste und der faszinierenden Touristenhochburg Marrakesch gehört zu den meistfrequentierten Reiserouten Marokkos. Für Geschäftsreisende, Urlauber und Familien stellt ein privater Chauffeurservice die mit Abstand flexibelste, diskreteste und komfortabelste Art des Reisens dar. Anstatt sich an starre Zugfahrpläne zu binden oder sich mit schwerem Gepäck durch überfüllte Bahnhöfe zu drängen, genießen Sie eine exklusive Fahrt von Haustür zu Haustür ohne jeden Zwischenstopp, es sei denn, Sie wünschen es ausdrücklich.",
@@ -237,7 +237,7 @@
       "Kein mühsames Kofferschleppen, Umsteigen oder Anstehen an überfüllten Bahnhöfen wie Casa-Voyageurs.",
       "Hochwertige Flotte mit Klimaanlage, getönten Scheiben, WLAN und kostenlosem Mineralwasser.",
       "Ruhige und diskrete Atmosphäre – ideal für Geschäftsreisende zum Arbeiten während der Fahrt.",
-      "Transparenter Festpreis inklusive aller Autobahngebühren, Benzin und professionellem Fahrerservice."
+      "Transparenter Richtpreis inklusive aller Autobahngebühren, Benzin und professionellem Fahrerservice."
     ],
     "whatToSeeTitle": "Eindrücke entlang der Autobahnstrecke",
     "whatToSeeIntro": "Die Reise von Casablanca nach Marrakesch verbindet die maritime Atlantikküste mit der sonnenverwöhnten Ockerstadt am Fuß des Atlas.",
@@ -263,7 +263,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Casablanca nach Marrakesch?",
-        "a": "Der Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Maut und Treibstoff sind voll enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Maut und Treibstoff sind voll enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen von Stadt zu Stadt?",
@@ -297,7 +297,7 @@
   },
   "marrakech-to-fes": {
     "h1": "Privater Transfer Marrakesch nach Fès mit Chauffeur durch den Mittleren Atlas",
-    "heroSub": "Erleben Sie die spektakuläre Verbindung zweier Königsstädte von Marrakesch nach Fès (ca. 500 km, 7-8h). Grandiose Landschaften über Beni Mellal, Azrou und Ifrane im klimatisierten Premiumfahrzeug zum Festpreis.",
+    "heroSub": "Erleben Sie die spektakuläre Verbindung zweier Königsstädte von Marrakesch nach Fès (ca. 500 km, 7-8h). Grandiose Landschaften über Beni Mellal, Azrou und Ifrane im klimatisierten Premiumfahrzeug zum geschätzten Preis.",
     "routeOverviewTitle": "Die legendäre Route der Königsstädte: Von Marrakesch nach Fès",
     "routeOverview": [
       "Die Reise zwischen den beiden faszinierendsten Königsstädten Marokkos – dem lebendigen Marrakesch und der geschichtsträchtigen Kulturmetropole Fès – ist weit mehr als nur ein bloßer Transfer; sie ist eine monumentale Entdeckungsreise durch das Herz des Landes. Über rund 500 Kilometer führt die traditionsreiche Panoramastrecke entlang der Ausläufer des Hohen Atlas und durch die dichten Wälder des Mittleren Atlas. Die Fahrt im komfortablen Privatfahrzeug dauert rund 7,5 bis 8,5 Stunden und verwandelt einen Reisetag in ein unvergessliches marokkanisches Abenteuer voller landschaftlicher Höhepunkte.",
@@ -363,7 +363,7 @@
       },
       {
         "q": "Wie wird die Buchung bezahlt?",
-        "a": "Bei Fahrten unter 300 € zahlen Sie den Festpreis ganz entspannt bei der Ankunft am Zielort direkt an Ihren Chauffeur in bar (in Euro oder marokkanischen Dirham). Keine Vorauszahlung per Kreditkarte erforderlich."
+        "a": "Bei Fahrten unter 300 € zahlen Sie den Betrag ganz entspannt bei der Ankunft am Zielort direkt an Ihren Chauffeur in bar (in Euro oder marokkanischen Dirham). Keine Vorauszahlung per Kreditkarte erforderlich."
       },
       {
         "q": "Wie viel Gepäck können wir auf dieser langen Überlandreise mitnehmen?",
@@ -373,7 +373,7 @@
   },
   "fes-to-marrakech": {
     "h1": "Privater Transfer Fès nach Marrakesch mit Chauffeur durch den Mittleren Atlas",
-    "heroSub": "Reisen Sie stilvoll von der Kulturhauptstadt Fès in die Ockerstadt Marrakesch (ca. 500 km, 7-8h). Beeindruckende Überlandfahrt über Ifrane, Azrou und Beni Mellal im klimatisierten Fahrzeug zum garantierten Festpreis.",
+    "heroSub": "Reisen Sie stilvoll von der Kulturhauptstadt Fès in die Ockerstadt Marrakesch (ca. 500 km, 7-8h). Beeindruckende Überlandfahrt über Ifrane, Azrou und Beni Mellal im klimatisierten Fahrzeug zum geschätzten Preis.",
     "routeOverviewTitle": "Von der ältesten Königsstadt in die Ockerstadt: Reiseroute und Ablauf",
     "routeOverview": [
       "Die Verbindung von Fès nach Marrakesch gehört zu den faszinierendsten und landschaftlich eindrucksvollsten Reiserouten in ganz Nordafrika. Auf einer Distanz von rund 500 Kilometern überqueren Sie die Ausläufer des Mittleren Atlas und gleiten entlang der fruchtbaren Ebenen Marokkos. Ein privater Chauffeurservice verwandelt diese anspruchsvolle Ganztagesfahrt in ein unvergleichlich entspanntes, luxuriöses Reiseerlebnis, bei dem Sie die spektakuläre Vielfalt der marokkanischen Geografie hautnah und in völliger Privatsphäre genießen können.",
@@ -389,7 +389,7 @@
       "Erfrischende Pause im alpinen Luftkurort Ifrane mit seiner außergewöhnlichen Architektur.",
       "Entspannte marokkanische Mittagspause in ausgewählten Qualitätsrestaurants in Beni Mellal.",
       "Moderne Premium-Fahrzeuge mit Klimaanlage, viel Beinfreiheit, Bord-WLAN und gekühltem Wasser.",
-      "Transparenter Festpreis pro Fahrzeug inklusive aller Treibstoffkosten, Mautgebühren und Fahrerbetreuung."
+      "Transparenter Richtpreis pro Fahrzeug inklusive aller Treibstoffkosten, Mautgebühren und Fahrerbetreuung."
     ],
     "whatToSeeTitle": "Stationen und Sehenswürdigkeiten entlang der Route",
     "whatToSeeIntro": "Diese epische Überlandroute verbindet den Norden mit dem Süden Marokkos und bietet unvergessliche Naturpanoramen.",
@@ -414,8 +414,8 @@
     "faqsTitle": "Häufig gestellte Fragen zum Transfer von Fès nach Marrakesch",
     "faqs": [
       {
-        "q": "Wie hoch ist der Festpreis für einen privaten Chauffeur von Fès nach Marrakesch?",
-        "a": "Der garantierte Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Der Preis versteht sich pro Fahrzeug inklusive aller Mautgebühren und Treibstoff."
+        "q": "Wie hoch ist der geschätzte Preis für einen privaten Chauffeur von Fès nach Marrakesch?",
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Der Preis versteht sich pro Fahrzeug inklusive aller Mautgebühren und Treibstoff."
       },
       {
         "q": "Wie viel Reisezeit muss man für die Strecke zwischen Fès und Marrakesch veranschlagen?",
@@ -449,7 +449,7 @@
   },
   "marrakech-to-agadir": {
     "h1": "Privater Transfer Marrakesch nach Agadir & Taghazout Bay mit Chauffeur",
-    "heroSub": "Schnell, sicher und komfortabel von Marrakesch nach Agadir und Taghazout (ca. 260 km, 2h45). Exklusiver Chauffeurservice über die Autobahn A7 direkt zu Ihrem Strandhotel oder Surfresort zum garantierten Festpreis.",
+    "heroSub": "Schnell, sicher und komfortabel von Marrakesch nach Agadir und Taghazout (ca. 260 km, 2h45). Exklusiver Chauffeurservice über die Autobahn A7 direkt zu Ihrem Strandhotel oder Surfresort zum geschätzten Preis.",
     "routeOverviewTitle": "Von der Ockerstadt an die sonnige Atlantikküste: Streckenverlauf und Komfort",
     "routeOverview": [
       "Die Verbindung zwischen Marrakesch und der beliebten Küstenmetropole Agadir sowie den benachbarten Surferparadiesen Taghazout und Tamraght zählt zu den modernsten und bequemsten Reiserouten Marokkos. Über die Autobahn A7 überwinden Sie die rund 260 Kilometer Fahrstrecke in einer reinen Reisezeit von lediglich etwa 2 Stunden und 45 Minuten. Vor der Eröffnung dieser modernen Schnellstraße erforderte die kurvenreiche Überquerung des Atlas über den Tizi-n-Test-Pass noch über sechs strapaziöse Stunden. Heute reisen Sie vollkommen stressfrei auf internationalem Autobahnstandard.",
@@ -465,7 +465,7 @@
       "Spektakuläre Bergpanoramen des Hohen Atlas und Durchfahrt durch den Gebirgsschnellstraßentunnel.",
       "Kostenfreier Transport von Sportgepäck wie Surfbrettern, Kitesurf-Equipment oder Golftaschen.",
       "Gepflegte, voll klimatisierte Nichtraucherfahrzeuge mit viel Beinfreiheit, WLAN und Mineralwasser.",
-      "Verbindlicher Festpreis pro Fahrzeug inklusive aller Kraftstoffkosten und Autobahnmauten."
+      "Geschätzter Preis pro Fahrzeug inklusive aller Kraftstoffkosten und Autobahnmauten."
     ],
     "whatToSeeTitle": "Landschaftliche Höhepunkte entlang der Autobahn A7",
     "whatToSeeIntro": "Die Fahrt überquert den Hohen Atlas auf einer der modernsten Trassen des afrikanischen Kontinents.",
@@ -491,7 +491,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur von Marrakesch nach Agadir oder Taghazout?",
-        "a": "Der Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Autobahngebühren, Mautgebühren und Gepäcktransporte sind vollständig im Festpreis enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Autobahngebühren, Mautgebühren und Gepäcktransporte sind vollständig im Preis enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen?",
@@ -525,7 +525,7 @@
   },
   "marrakech-to-merzouga": {
     "h1": "Privater Transfer Marrakesch nach Merzouga & Erg Chebbi Sahara mit Chauffeur",
-    "heroSub": "Das ultimative Wüstenabenteuer von Marrakesch zu den goldenen Dünen von Erg Chebbi (ca. 560 km). Reisedienst im Allrad-Van oder Premiumfahrzeug über den Tizi n'Tichka, Ouarzazate, Dades und Todra zum Festpreis.",
+    "heroSub": "Das ultimative Wüstenabenteuer von Marrakesch zu den goldenen Dünen von Erg Chebbi (ca. 560 km). Reisedienst im Allrad-Van oder Premiumfahrzeug über den Tizi n'Tichka, Ouarzazate, Dades und Todra zum geschätzten Preis.",
     "routeOverviewTitle": "Die große Sahara-Expedition: Von der Ockerstadt zu den Dünen von Merzouga",
     "routeOverview": [
       "Die Überlandreise von Marrakesch in die Wüste von Merzouga und zu den majestätischen Sanddünen des Erg Chebbi ist eine der legendärsten und ergreifendsten Reiserouten der Welt. Auf einer Strecke von rund 560 Kilometern überqueren Sie das gewaltige Massiv des Hohen Atlas, durchmessen palmenbestandene Oasentäler, passieren uralte Lehmburgen und tauchen schließlich in die endlose Weite der echten Sahara ein. Ein privater Chauffeurservice ist der mit Abstand sicherste, flexibelste und komfortabelste Weg, diese monumentale Reise vollkommen entspannt und nach Ihren individuellen Wünschen zu erleben.",
@@ -541,7 +541,7 @@
       "Flexible Fotostopps und Spaziergänge an den gigantischen Felswänden der Todra-Schlucht.",
       "Erfahrene, wüstenerprobte Chauffeure mit umfassender Orts- und Geländekenntnis.",
       "Direkte Koordination mit Ihrem Wüstencamp für Dromedar-Trekkings oder 4x4-Dünen-Transfers.",
-      "Garantierter Festpreis ohne versteckte Gebühren inklusive aller Straßenmauten und Kraftstoffkosten."
+      "Geschätzter Preis ohne versteckte Gebühren inklusive aller Straßenmauten und Kraftstoffkosten."
     ],
     "whatToSeeTitle": "Einzigartige Natur- und Kulturwunder entlang der Reiseroute",
     "whatToSeeIntro": "Diese epische Wüstenroute führt durch einige der fotogensten und geschichtsträchtigsten Regionen Nordafrikas.",
@@ -601,7 +601,7 @@
   },
   "fes-to-merzouga": {
     "h1": "Privater Transfer Fès nach Merzouga (Sahara Wüste) mit Chauffeur",
-    "heroSub": "Von der Kulturmetropole Fès direkt in die Sahara zu den Dünen von Erg Chebbi (ca. 470 km, 7-8h). Beeindruckende Überlandreise über Azrou, Midelt, das Ziz-Tal und Erfoud zum garantierten Festpreis.",
+    "heroSub": "Von der Kulturmetropole Fès direkt in die Sahara zu den Dünen von Erg Chebbi (ca. 470 km, 7-8h). Beeindruckende Überlandreise über Azrou, Midelt, das Ziz-Tal und Erfoud zum geschätzten Preis.",
     "routeOverviewTitle": "Die klassische Karawanenroute: Von Fès in die Wüste nach Merzouga",
     "routeOverview": [
       "Die Verbindung von Fès nach Merzouga ist die klassische Nord-Süd-Achse in die marokkanische Sahara. Auf einer Strecke von rund 470 Kilometern durchqueren Sie in rund 7 bis 8 Stunden Fahrzeit eine verblüffende Abfolge völlig unterschiedlicher Klimazonen und Landschaftsformen. Von den grünen Hügeln und alpinen Zedernwäldern des Mittleren Atlas über die rauen Hochebenen um Midelt bis zu den gewaltigen Palmenoasen des Ziz-Tals und den rotgoldenen Sanddünen von Erg Chebbi erleben Sie ganz Marokko an einem einzigen Reisetag im klimatisierten Privatwagen.",
@@ -617,7 +617,7 @@
       "Genussvolle Mittagspause in der Apfel- und Bergstadt Midelt am Fuße des Djebel Ayachi.",
       "Atemberaubender Panoramastopp oberhalb der endlosen Palmenoase des Ziz-Tals.",
       "Reibungslose Übergabe an Ihr Wüstencamp in Merzouga für Kamelritte oder Geländewagentransfers.",
-      "Verbindlicher Festpreis inklusive aller Kraftstoffkosten, Mautgebühren und Fahrerbetreuung."
+      "Geschätzter Preis inklusive aller Kraftstoffkosten, Mautgebühren und Fahrerbetreuung."
     ],
     "whatToSeeTitle": "Stationen und Naturwunder entlang der Route nach Merzouga",
     "whatToSeeIntro": "Diese Route begeistert durch einen der dramatischsten landschaftlichen Übergänge des afrikanischen Kontinents.",
@@ -643,7 +643,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur von Fès nach Merzouga?",
-        "a": "Der Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Mauten, Benzin und Steuern sind enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Mauten, Benzin und Steuern sind enthalten."
       },
       {
         "q": "Wie viele Stunden dauert die Überlandfahrt von Fès nach Merzouga?",
@@ -677,7 +677,7 @@
   },
   "marrakech-to-chefchaouen": {
     "h1": "Privater Transfer Marrakesch nach Chefchaouen (Die Blaue Perle) mit Chauffeur",
-    "heroSub": "Reisen Sie bequem von Marrakesch in die weltberühmte Blaue Stadt Chefchaouen im Rif-Gebirge (ca. 570 km, 7-8h). Exklusiver Chauffeurservice von Haustür zu Haustür im klimatisierten Premiumfahrzeug zum Festpreis.",
+    "heroSub": "Reisen Sie bequem von Marrakesch in die weltberühmte Blaue Stadt Chefchaouen im Rif-Gebirge (ca. 570 km, 7-8h). Exklusiver Chauffeurservice von Haustür zu Haustür im klimatisierten Premiumfahrzeug zum geschätzten Preis.",
     "routeOverviewTitle": "Von der Ockerstadt in die Blaue Stadt: Reiseroute und Reisekomfort",
     "routeOverview": [
       "Die Verbindung von Marrakesch nach Chefchaouen verbindet zwei der ikonischsten und meistfotografierten Reiseziele Marokkos: die vibrierende Ockerstadt im Süden und das verträumte, himmelblau getünchte Bergstädtchen im nördlichen Rif-Gebirge. Aufgrund der beträchtlichen Distanz von rund 570 Kilometern stellt die Anreise mit öffentlichen Verkehrsmitteln wie Bus oder Sammeltaxis eine zähe, oft mehr als 11 bis 12 Stunden dauernde Geduldsprobe mit mehrfachem Umsteigen dar. Mit unserem privaten Chauffeurservice reisen Sie dagegen direkt, zügig und in maximalem Komfort in etwa 7,5 bis 8,5 Stunden von Haustür zu Haustür.",
@@ -693,7 +693,7 @@
       "Moderne Autobahnfahrt im ersten Abschnitt kombiniert mit malerischer Bergstrecke durch das Rif.",
       "Flexible Pausen für Kaffee, Mittagessen und Fotostopps an den schönsten Panoramapunkten.",
       "Bequeme Ankunft direkt an den Eingangstoren der weltberühmten blauen Medina von Chefchaouen.",
-      "Garantierter Festpreis pro Fahrzeug inklusive aller Treibstoffkosten und Autobahngebühren."
+      "Geschätzter Preis pro Fahrzeug inklusive aller Treibstoffkosten und Autobahngebühren."
     ],
     "whatToSeeTitle": "Landschaftliche Stationen entlang der Route in den Norden",
     "whatToSeeIntro": "Auf dem Weg von Marrakesch nach Chefchaouen erleben Sie den grandiosen Wandel von der Trockenebene zum grünen Norden.",
@@ -719,7 +719,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch nach Chefchaouen?",
-        "a": "Der verbindliche Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren und Mauten sind enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren und Mauten sind enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen?",
@@ -753,7 +753,7 @@
   },
   "tangier-to-chefchaouen": {
     "h1": "Privater Transfer Tanger nach Chefchaouen (Die Blaue Stadt) mit Chauffeur",
-    "heroSub": "Reisen Sie bequem und direkt von Tanger in die malerische Blaue Stadt Chefchaouen im Rif-Gebirge (ca. 115 km, 2h15). Exklusiver Chauffeurservice ab Flughafen, Fährhafen oder Hotel im klimatisierten Fahrzeug zum garantierten Festpreis.",
+    "heroSub": "Reisen Sie bequem und direkt von Tanger in die malerische Blaue Stadt Chefchaouen im Rif-Gebirge (ca. 115 km, 2h15). Exklusiver Chauffeurservice ab Flughafen, Fährhafen oder Hotel im klimatisierten Fahrzeug zum geschätzten Preis.",
     "routeOverviewTitle": "Vom Tor zu Afrika in die Blaue Perle des Rif: Streckenverlauf und Service",
     "routeOverview": [
       "Die Reiseroute zwischen der traditionsreichen Hafenmetropole Tanger an der Straße von Gibraltar und dem weltberühmten Bergstädtchen Chefchaouen ist eine der reizvollsten Strecken im Norden Marokkos. Auf einer Distanz von etwa 115 Kilometern führt die Fahrt in rund zwei Stunden und 15 Minuten durch die spektakulären Ausläufer des Rif-Gebirges. Für Reisende, die mit der Fähre aus Spanien oder per Flugzeug in Tanger ankommen, bietet unser privater Chauffeurservice die mit Abstand komfortabelste, schnellste und zuverlässigste Reisemöglichkeit ohne lästiges Umsteigen, langes Suchen nach Taxen oder Verhandlungsstress.",
@@ -769,7 +769,7 @@
       "Entspannte Fahrtzeit von nur rund 2 Stunden und 15 Minuten ohne lästige Sammeltaxiwarteschlangen.",
       "Malerische Bergstrecke mit optionalem Aussichtsstopp an der geschichtsträchtigen Medina von Tétouan.",
       "Moderne, voll klimatisierte Nichtraucherfahrzeuge mit viel Beinfreiheit, Bord-WLAN und Mineralwasser.",
-      "Verbindlicher Festpreis pro Fahrzeug inklusive aller Treibstoffkosten, Mautgebühren und Gepäckservice."
+      "Geschätzter Preis pro Fahrzeug inklusive aller Treibstoffkosten, Mautgebühren und Gepäckservice."
     ],
     "whatToSeeTitle": "Landschaftliche Höhepunkte zwischen Tanger und Chefchaouen",
     "whatToSeeIntro": "Der Übergang von der Meeresstraße von Gibraltar in das Rif-Gebirge offenbart grandiose Naturkulissen und faszinierende historische Stätten.",
@@ -795,7 +795,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Tanger nach Chefchaouen?",
-        "a": "Der garantierte Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Kosten für Benzin, Maut und Fahrerbetreuung sind voll enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Kosten für Benzin, Maut und Fahrerbetreuung sind voll enthalten."
       },
       {
         "q": "Können Sie uns auch am Fährhafen Tanger Med abholen?",
@@ -829,7 +829,7 @@
   },
   "fes-to-chefchaouen": {
     "h1": "Privater Transfer Fès nach Chefchaouen (Die Blaue Stadt) mit Chauffeur",
-    "heroSub": "Von der geschichtsträchtigen Königsstadt Fès in die zauberhafte Blaue Stadt Chefchaouen (ca. 200 km, 3h45). Erstklassiger Chauffeurservice durch die malerischen Rif-Ausläufer zum garantierten Festpreis.",
+    "heroSub": "Von der geschichtsträchtigen Königsstadt Fès in die zauberhafte Blaue Stadt Chefchaouen (ca. 200 km, 3h45). Erstklassiger Chauffeurservice durch die malerischen Rif-Ausläufer zum geschätzten Preis.",
     "routeOverviewTitle": "Zwischen zwei Kulturschätzen des Nordens: Reiseverlauf und Komfort",
     "routeOverview": [
       "Die Reiseroute von Fès nach Chefchaouen verbindet das spirituelle und handwerkliche Herz Marokkos mit dem romantischsten und fotogensten Bergdorf des Landes. Über eine Distanz von rund 200 Kilometern führt die Fahrt durch die sanft gewellten Landschaften des Vorgebirges und die grünen Ausläufer des Rif-Gebirges. Im privaten Reisefahrzeug dauert die Überlandfahrt etwa 3,5 bis knapp 4 Stunden, während überfüllte öffentliche Linienbusse aufgrund zahlreicher lokaler Haltepunkte oft fünf bis sechs Stunden benötigen.",
@@ -845,7 +845,7 @@
       "Flexible Pausen für Fotos, Kaffee und marokkanische Köstlichkeiten an aussichtsreichen Bergpunkten.",
       "Optionale Erweiterung mit Besichtigung der UNESCO-Welterbestätte Volubilis und Moulay Idriss.",
       "Moderne, sichere Nichtraucherfahrzeuge mit leistungsfähiger Klimaanlage und kostenlosem Mineralwasser.",
-      "Transparenter Festpreis pro Fahrzeug ohne versteckte Zusatzkosten, Mautgebühren inklusive."
+      "Transparenter Richtpreis pro Fahrzeug ohne versteckte Zusatzkosten, Mautgebühren inklusive."
     ],
     "whatToSeeTitle": "Sehenswürdigkeiten und Fotospots entlang der Route",
     "whatToSeeIntro": "Diese landschaftlich abwechslungsreiche Strecke offenbart das authentische ländliche Leben Nordmarokkos und reiche Naturkontraste.",
@@ -871,7 +871,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Fès nach Chefchaouen?",
-        "a": "Der garantierte Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Mauten und Treibstoffkosten sind vollumfänglich enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Mauten und Treibstoffkosten sind vollumfänglich enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen?",
@@ -905,12 +905,12 @@
   },
   "agadir-airport-to-taghazout": {
     "h1": "Privater Transfer Flughafen Agadir (AGA) nach Taghazout & Tamraght",
-    "heroSub": "Direkter Chauffeur-Transfer vom Flughafen Agadir-Al Massira (AGA) nach Taghazout und Tamraght (ca. 50 km, 50 Min). Bequemer Surfer- und Urlaubsshuttle im klimatisierten Van zum Festpreis mit Surfbrett-Transport.",
+    "heroSub": "Direkter Chauffeur-Transfer vom Flughafen Agadir-Al Massira (AGA) nach Taghazout und Tamraght (ca. 50 km, 50 Min). Bequemer Surfer- und Urlaubsshuttle im klimatisierten Van zum geschätzten Preis mit Surfbrett-Transport.",
     "routeOverviewTitle": "Ihre Ankunft im Surferparadies: Entspannter Transfer nach Taghazout Bay",
     "routeOverview": [
       "Der internationale Flughafen Agadir-Al Massira (AGA) liegt rund 25 Kilometer südöstlich von Agadir und etwa 50 Kilometer von den weltberühmten Surfrevieren Taghazout, Tamraght und Taghazout Bay entfernt. Für Surfer, Strandurlauber und Familien stellt die Weiterreise nach der Landung oft eine zeitraubende Herausforderung dar: Öffentliche Busse verkehren nicht direkt nach Taghazout, und gewöhnliche Flughafentaxis verlangen häufig überzogene Sonderpreise für sperrige Surfboard-Bags oder weigern sich schlicht, Gepäck dieser Größe mitzunehmen. Unser spezialisierter Chauffeurservice löst all diese Probleme elegant, pünktlich und absolut zuverlässig.",
       "Bereits vor dem Aufsetzen Ihrer Maschine überwacht unsere Einsatzleitung Ihren Flugstatus in Echtzeit. Ganz gleich, ob Ihr Flug pünktlich landet oder Verspätung hat: Ihr persönlicher Fahrer erwartet Sie direkt nach dem Zollbereich im Terminalgebäude mit einem gut sichtbaren Namensschild. Eine kostenlose Wartezeit von 45 Minuten ab tatsächlicher Landung ist stets inbegriffen, sodass Sie ohne jede Eile durch die Passkontrolle und Gepäckausgabe gehen können.",
-      "Unsere modernen Großraum-Vans wie der Mercedes-Benz Vito bieten reichlich Platz für bis zu 7 Personen samt großem Gepäck sowie spezielle Ladeflächen für mehrere Surfbrett-Bags, Kitesurf-Ausrüstungen oder Golftaschen. Der Transport Ihrer Sportgeräte ist bei uns selbstverständlich vollkommen kostenfrei und ohne versteckte Aufschläge im Festpreis inbegriffen, sodass Sie sich um keinerlei Nachverhandlungen sorgen müssen.",
+      "Unsere modernen Großraum-Vans wie der Mercedes-Benz Vito bieten reichlich Platz für bis zu 7 Personen samt großem Gepäck sowie spezielle Ladeflächen für mehrere Surfbrett-Bags, Kitesurf-Ausrüstungen oder Golftaschen. Der Transport Ihrer Sportgeräte ist bei uns selbstverständlich vollkommen kostenfrei und ohne versteckte Aufschläge im Preis inbegriffen, sodass Sie sich um keinerlei Nachverhandlungen sorgen müssen.",
       "Die Fahrt verläuft zügig über die neue Umgehungsstraße an Agadir vorbei und weiter entlang der malerischen Küstenstraße nach Norden. Sie genießen herrliche Ausblicke auf den tiefblauen Atlantik, die sanften Hänge der Arganberge und die bekannten Surfspots Banana Beach, Devil's Rock, Hash Point und Anchor Point, bevor Sie Ihr Reiseziel erreichen.",
       "Ihr Chauffeur bringt Sie direkt bis vor die Eingangstür Ihrer Unterkunft – ganz gleich, ob es sich um ein gemütliches Surfcamp in den engen Gassen von Taghazout, eine private Villa in Tamraght oder ein exklusives Luxusresort in Taghazout Bay wie das Fairmont, Hyatt Regency, Radisson Blu oder Hilton handelt. Wir unterstützen Sie aktiv beim Ausladen Ihres Equipments, damit Ihr wohlverdienter Surfurlaub vom ersten Moment an perfekt und entspannt beginnt."
     ],
@@ -921,7 +921,7 @@
       "Keine lästigen Verhandlungen oder Wartezeiten an den oft überteuerten Standardtaxiständen.",
       "Direkte Tür-zu-Tür-Beförderung zu allen Hotels, Surfcamps und Resorts in Taghazout und Tamraght.",
       "Geräumige, voll klimatisierte Mercedes-Benz Vans mit großem Stauraum, Bord-WLAN und Mineralwasser.",
-      "Garantierter Festpreis pro Fahrzeug inklusive Flugverfolgung, Steuern und 45 Minuten Wartezeit."
+      "Geschätzter Preis pro Fahrzeug inklusive Flugverfolgung, Steuern und 45 Minuten Wartezeit."
     ],
     "whatToSeeTitle": "Eindrücke auf der Fahrt vom Flughafen nach Taghazout",
     "whatToSeeIntro": "Schon auf der Fahrt vom Flughafen an die Küste spüren Sie den entspannten maritimen Lebensstil Südmarokkos.",
@@ -947,11 +947,11 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer vom Flughafen Agadir nach Taghazout?",
-        "a": "Der Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine bequeme Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren und Surfbrett-Transporte sind inklusive."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine bequeme Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren und Surfbrett-Transporte sind inklusive."
       },
       {
         "q": "Fallen zusätzliche Gebühren für den Transport von Surfbrettern an?",
-        "a": "Nein, überhaupt nicht. Der Transport von Surfboard-Bags, Neoprenanzügen und Sportgepäck ist in unseren Vans vollkommen kostenlos im Festpreis inbegriffen. Bitte teilen Sie uns lediglich vorab mit, wie viele Boards Sie mitführen, damit wir den Stauraum optimal disponieren."
+        "a": "Nein, überhaupt nicht. Der Transport von Surfboard-Bags, Neoprenanzügen und Sportgepäck ist in unseren Vans vollkommen kostenlos im Preis inbegriffen. Bitte teilen Sie uns lediglich vorab mit, wie viele Boards Sie mitführen, damit wir den Stauraum optimal disponieren."
       },
       {
         "q": "Wie lange dauert die Fahrt vom Flughafen AGA nach Taghazout?",
@@ -981,7 +981,7 @@
   },
   "agadir-airport-to-agadir": {
     "h1": "Privater Transfer Flughafen Agadir (AGA) nach Agadir Zentrum & Strandhotels",
-    "heroSub": "Zuverlässiger Flughafentransfer von Agadir-Al Massira (AGA) zu allen Hotels an der Strandpromenade, der Marina und ins Zentrum (ca. 25 km, 25-30 Min). Fester Pauschalpreis mit persönlichem Meet & Greet im Terminal.",
+    "heroSub": "Zuverlässiger Flughafentransfer von Agadir-Al Massira (AGA) zu allen Hotels an der Strandpromenade, der Marina und ins Zentrum (ca. 25 km, 25-30 Min). Geschätzter Preis mit persönlichem Meet & Greet im Terminal.",
     "routeOverviewTitle": "Ihr professioneller Flughafentransfer in Agadir: Pünktlich, sicher und komfortabel",
     "routeOverview": [
       "Der internationale Flughafen Agadir-Al Massira (AGA) empfängt ganzjährig Urlauber und Sonnenanbeter aus ganz Europa. Rund 25 Kilometer südöstlich der Stadt gelegen, trennen Sie nach der Landung nur etwa 25 bis 30 Minuten Fahrzeit von den sonnenverwöhnten Sandstränden, der modernen Marina und den erstklassigen Ferienresorts. Ein im Voraus gebuchter privater Chauffeurservice ist der beste Weg, Ihren wohlverdienten Urlaub sofort nach der Landung völlig entspannt und ohne die berüchtigten Ärgernisse an den lokalen Taxiständen zu beginnen.",
@@ -998,7 +998,7 @@
       "45 Minuten gebührenfreie Wartezeit ab effektivem Aufsetzen Ihrer Maschine.",
       "Direkte Anfahrt zu allen Hotels in Founty, an der Strandpromenade, der Marina und im Stadtzentrum.",
       "Gepflegte, voll klimatisierte Nichtraucherfahrzeuge mit viel Komfort und gratis Mineralwasser.",
-      "Garantierter Festpreis pro Fahrzeug ohne Nachtzuschläge, Feilschen oder versteckte Gebühren."
+      "Geschätzter Preis pro Fahrzeug ohne Nachtzuschläge, Feilschen oder versteckte Gebühren."
     ],
     "whatToSeeTitle": "Erste Eindrücke bei der Fahrt vom Flughafen nach Agadir",
     "whatToSeeIntro": "Auf der kurzen Fahrt vom Flughafen Al Massira in die Küstenstadt erleben Sie die moderne Seite Südmarokkos.",
@@ -1024,7 +1024,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer vom Flughafen Agadir in die Stadt?",
-        "a": "Der garantierte Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren, Gepäcktransport und Maut sind enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren, Gepäcktransport und Maut sind enthalten."
       },
       {
         "q": "Wo genau treffe ich meinen Fahrer nach der Landung am Flughafen AGA?",
@@ -1052,13 +1052,13 @@
       },
       {
         "q": "Gibt es zusätzliche Gebühren für Nachttransfers oder Golfgepäck?",
-        "a": "Nein, unsere Preise sind verbindliche Rund-um-die-Uhr-Festpreise ohne Nachtzuschläge. Auch für Golftaschen für die Plätze Golf du Soleil oder Golf des Dunes fallen keinerlei Extrakosten an."
+        "a": "Nein, unsere Preise sind transparente Rund-um-die-Uhr-Richtpreise ohne Nachtzuschläge. Auch für Golftaschen für die Plätze Golf du Soleil oder Golf des Dunes fallen keinerlei Extrakosten an."
       }
     ]
   },
   "marrakech-airport-to-essaouira": {
     "h1": "Privater Transfer Flughafen Marrakesch (RAK) nach Essaouira",
-    "heroSub": "Direkter Chauffeur-Transfer vom Flughafen Marrakesch-Ménara (RAK) nach Essaouira (ca. 180 km, 2h30). Starten Sie direkt nach der Landung ans Meer – ohne Umweg über Marrakesch zum garantierten Festpreis.",
+    "heroSub": "Direkter Chauffeur-Transfer vom Flughafen Marrakesch-Ménara (RAK) nach Essaouira (ca. 180 km, 2h30). Starten Sie direkt nach der Landung ans Meer – ohne Umweg über Marrakesch zum geschätzten Preis.",
     "routeOverviewTitle": "Vom Flugzeug direkt an den Atlantik: Ihr nahtloser Transfer nach Essaouira",
     "routeOverview": [
       "Für viele Urlauber ist die geschichtsträchtige Atlantikstadt Essaouira mit ihren windumwehten Festungsmauern und dem unvergleichlichen Flair das eigentliche Traumziel einer Marokkoreise. Da der kleine Regionalflughafen von Essaouira nur sehr wenige internationale Direktflüge empfängt, landen die meisten Reisenden am Flughafen Marrakesch-Ménara (RAK). Anstatt jedoch wertvolle Zeit mit einem Transfer ins Stadtzentrum von Marrakesch, einer Zwischenübernachtung oder der mühsamen Suche nach Reisebussen zu verlieren, bringt Sie unser privater Direkttransfer unmittelbar nach der Landung auf schnellstem Weg an die Küste.",
@@ -1075,7 +1075,7 @@
       "Permanente Flugüberwachung in Echtzeit inklusive 45 Minuten kostenloser Wartezeit ab Landung.",
       "Bequeme Reisezeit von ca. 2,5 Stunden in modernen, voll klimatisierten Premium-Fahrzeugen.",
       "Kostenlose Fotostopps bei den kletternden Argan-Ziegen und optionaler Besuch einer Kooperative.",
-      "Transparenter Festpreis pro Fahrzeug inklusive aller Straßensteuern, Treibstoff und Gepäckservice."
+      "Transparenter Richtpreis pro Fahrzeug inklusive aller Straßensteuern, Treibstoff und Gepäckservice."
     ],
     "whatToSeeTitle": "Stationen auf dem Weg vom Flughafen RAK nach Essaouira",
     "whatToSeeIntro": "Auf der Reise vom Binnenland an den Atlantik erleben Sie die faszinierenden Kontraste Westmarokkos und die Weite der Landschaft.",
@@ -1101,7 +1101,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur vom Flughafen Marrakesch nach Essaouira?",
-        "a": "Der verbindliche Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Kosten sind vollständig abgedeckt."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Kosten sind vollständig abgedeckt."
       },
       {
         "q": "Wie lange dauert die Fahrt vom Flughafen RAK nach Essaouira?",
@@ -1135,7 +1135,7 @@
   },
   "marrakech-to-agafay-desert": {
     "h1": "Privater Transfer Marrakesch zur Agafay-Wüste (Camps & Sonnenuntergang) mit Chauffeur",
-    "heroSub": "Erleben Sie die magische Steinwüste Agafay nahe Marrakesch (ca. 40 km, 45 Min). Exklusiver Chauffeur-Transfer direkt zu Ihrem Luxus-Wüstencamp, für ein romantisches Abendessen oder zum spektakulären Sonnenuntergang zum Festpreis.",
+    "heroSub": "Erleben Sie die magische Steinwüste Agafay nahe Marrakesch (ca. 40 km, 45 Min). Exklusiver Chauffeur-Transfer direkt zu Ihrem Luxus-Wüstencamp, für ein romantisches Abendessen oder zum spektakulären Sonnenuntergang zum geschätzten Preis.",
     "routeOverviewTitle": "Ihre Flucht in die Wüste: Von Marrakesch in die magische Agafay-Steinwüste",
     "routeOverview": [
       "Nur rund 40 Kilometer südwestlich der geschäftigen Medina von Marrakesch erstreckt sich eine vollkommen andere, archaische Welt: die faszinierende Steinwüste von Agafay (Désert d'Agafay). Im Gegensatz zu den fernen Sanddünen der Sahara besteht diese sogenannte 'Reg'-Wüste aus sanft gewellten, weißlich-ockerfarbenen Steinhügeln, die an eine surreale Mondlandschaft erinnern. Ein privater Chauffeurservice ist der ideale und komfortabelste Weg, um diese Oase der Stille für einen unvergesslichen Sonnenuntergang, ein exklusives Dinner unter dem Sternenhimmel oder einen mehrtägigen Aufenthalt in einem Luxuscamp zu besuchen.",
@@ -1151,7 +1151,7 @@
       "Spektakuläres Panorama auf die ockerfarbenen Dünenhügel vor der Kulisse des schneebedeckten Hohen Atlas.",
       "Flexible Abendoptionen mit Wartezeit des Fahrers während des Dinners und des Sonnenuntergangs.",
       "Moderne, pistentaugliche und vollklimatisierte Premiumfahrzeuge für maximalen Reisekomfort.",
-      "Transparenter Festpreis pro Fahrzeug inklusive aller Treibstoffkosten, Wartezeiten und Rückfahrt."
+      "Transparenter Richtpreis pro Fahrzeug inklusive aller Treibstoffkosten, Wartezeiten und Rückfahrt."
     ],
     "whatToSeeTitle": "Faszinierende Natur- und Lichterlebnisse in Agafay",
     "whatToSeeIntro": "Die Agafay-Wüste fasziniert durch ihr einzigartiges Lichtspiel und die Weite der mineralischen Landschaft.",
@@ -1177,7 +1177,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch in die Agafay-Wüste?",
-        "a": "Der Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Pistenfahrten, Treibstoff und Gebühren sind vollständig enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Pistenfahrten, Treibstoff und Gebühren sind vollständig enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Agafay?",
@@ -1211,7 +1211,7 @@
   },
   "marrakech-to-ourika-valley": {
     "h1": "Privater Transfer & Tagesausflug Marrakesch ins Ourika-Tal mit Chauffeur",
-    "heroSub": "Entfliehen Sie der Hitze von Marrakesch in das malerische Ourika-Tal im Hohen Atlas (ca. 60 km, 1h15). Privater Tagesausflug nach Setti Fatma, zu den Wasserfällen und traditionellen Berberdörfern zum garantierten Festpreis.",
+    "heroSub": "Entfliehen Sie der Hitze von Marrakesch in das malerische Ourika-Tal im Hohen Atlas (ca. 60 km, 1h15). Privater Tagesausflug nach Setti Fatma, zu den Wasserfällen und traditionellen Berberdörfern zum geschätzten Preis.",
     "routeOverviewTitle": "Natur pur am Fuße des Hohen Atlas: Ihr Ausflug ins Ourika-Tal",
     "routeOverview": [
       "Das Ourika-Tal (Vallée de l'Ourika) ist die beliebteste und reizvollste Oase der Frische in der unmittelbaren Umgebung von Marrakesch. Nur rund 60 Kilometer südlich der Königsstadt windet sich das Tal entlang des rauschenden Gebirgsflusses Oued Ourika tief in die mächtige Bergwelt des Hohen Atlas hinein. Mit einem privaten Chauffeurservice genießen Sie die vollkommene Freiheit eines maßgeschneiderten Tagesausflugs abseits überfüllter Touristenbusse und in Ihrem ganz eigenen Reisetempo.",
@@ -1228,7 +1228,7 @@
       "Besuch traditioneller Bio-Aromagärten und authentischer Frauen-Arganölkooperativen entlang der Strecke.",
       "Wandermöglichkeit zu den spektakulären Wasserfällen von Setti Fatma im Herzen des Hohen Atlas.",
       "Einzigartiges kulinarisches Erlebnis: Genuss traditioneller Tajines auf Terrassen direkt im Flussbett.",
-      "Verbindlicher All-Inclusive-Tagesfestpreis pro Fahrzeug inklusive aller Wartezeiten und Treibstoffkosten."
+      "Transparenter All-Inclusive-Richtpreis pro Fahrzeug inklusive aller Wartezeiten und Treibstoffkosten."
     ],
     "whatToSeeTitle": "Stationen und Naturerlebnisse im Ourika-Tal",
     "whatToSeeIntro": "Das Ourika-Tal verzaubert Besucher mit grandiosen Naturkontrasten und gelebter Berberkultur.",
@@ -1254,7 +1254,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur für den Tagesausflug ins Ourika-Tal?",
-        "a": "Der Festpreis für den gesamten Tagesausflug beträgt {price_sedan} ({price_sedan_mad}) für eine Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Hin- und Rückfahrt sowie die Wartezeit vor Ort sind voll enthalten."
+        "a": "Der geschätzte Preis für den gesamten Tagesausflug beträgt {price_sedan} ({price_sedan_mad}) für eine Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Hin- und Rückfahrt sowie die Wartezeit vor Ort sind voll enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch ins Ourika-Tal?",
@@ -1288,7 +1288,7 @@
   },
   "marrakech-to-imlil": {
     "h1": "Privater Transfer Marrakesch nach Imlil (Toubkal-Massiv) mit Chauffeur",
-    "heroSub": "Reisen Sie von Marrakesch nach Imlil am Fuße des Djebel Toubkal (ca. 65 km, 1h30). Der ideale Transferservice für Wanderer, Bergsteiger und Naturliebhaber in den Hohen Atlas zum garantierten Festpreis.",
+    "heroSub": "Reisen Sie von Marrakesch nach Imlil am Fuße des Djebel Toubkal (ca. 65 km, 1h30). Der ideale Transferservice für Wanderer, Bergsteiger und Naturliebhaber in den Hohen Atlas zum geschätzten Preis.",
     "routeOverviewTitle": "Hinauf zum Dach Nordafrikas: Ihr privater Bergtrip nach Imlil",
     "routeOverview": [
       "Das malerische Bergdorf Imlil auf rund 1.740 Metern Meereshöhe ist das unbestrittene Herzstück des Trekking- und Alpinismus-Tourismus im Hohen Atlas. Eingebettet in ein üppig grünes Tal und umrahmt von gewaltigen Felswänden dient Imlil als wichtigstes Basislager für die Besteigung des Djebel Toubkal – mit 4.167 Metern der höchste Berggipfel ganz Nordafrikas. Ein privater Chauffeurservice ist der mit Abstand sicherste, flexibelste und komfortabelste Weg, um von Marrakesch in diese erhabene Gebirgswelt zu gelangen.",
@@ -1304,7 +1304,7 @@
       "Idealer Transferservice für Toubkal-Besteigungen mit flexibler Rückholung nach mehrtägigen Treks.",
       "Kostenloser Transport von umfangreicher Trekking- und Alpinismus-Ausrüstung im großen Laderaum.",
       "Hilfe bei der Organisation von Lasttieren (Maultieren) für den Gepäcktransport zu Bergunterkünften.",
-      "Verbindlicher Festpreis pro Fahrzeug inklusive aller Treibstoffkosten und flexibler Fotostopps."
+      "Geschätzter Preis pro Fahrzeug inklusive aller Treibstoffkosten und flexibler Fotostopps."
     ],
     "whatToSeeTitle": "Spektakuläre Stationen auf dem Weg nach Imlil",
     "whatToSeeIntro": "Der Aufstieg von den Ebenen des Haouz in das Hochgebirge offenbart atemberaubende Naturpanoramen.",
@@ -1330,7 +1330,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch nach Imlil?",
-        "a": "Der verbindliche Festpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren, Bergfahrten, Treibstoff und Gepäcktransporte sind vollumfänglich im Preis enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren, Bergfahrten, Treibstoff und Gepäcktransporte sind vollumfänglich im Preis enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Imlil?",
@@ -1364,7 +1364,7 @@
   },
   "marrakech-to-ouzoud-waterfalls": {
     "h1": "Privater Transfer & Ausflug Marrakesch zu den Ouzoud-Wasserfällen mit Chauffeur",
-    "heroSub": "Entdecken Sie die spektakulären Cascades d'Ouzoud (110 m Fallhöhe) im Mittleren Atlas (ca. 155 km, 2h45). Ganztägiger privater Chauffeurservice mit freilebenden Berberaffen und Bootsfahrt zum garantierten Festpreis.",
+    "heroSub": "Entdecken Sie die spektakulären Cascades d'Ouzoud (110 m Fallhöhe) im Mittleren Atlas (ca. 155 km, 2h45). Ganztägiger privater Chauffeurservice mit freilebenden Berberaffen und Bootsfahrt zum geschätzten Preis.",
     "routeOverviewTitle": "Das monumentale Wasserschauspiel Marokkos: Tagesausflug nach Ouzoud",
     "routeOverview": [
       "Die Ouzoud-Wasserfälle (Cascades d'Ouzoud) im Mittleren Atlas sind die mit Abstand höchsten, beeindruckendsten und wasserreichsten Wasserfälle ganz Nordafrikas. Über drei gewaltige Kaskadenstufen stürzt das schäumende Wasser des Flusses Oued Tissakht über 110 Meter tief in einen atemberaubenden Felskessel hinab und erzeugt im ständigen Sprühnebel zauberhafte Regenbögen. Ein privater Chauffeurservice ist der mit Abstand komfortabelste und entspannteste Weg, um dieses großartige Naturwunder auf einem unvergesslichen Tagesausflug ab Marrakesch zu erkunden.",
@@ -1380,7 +1380,7 @@
       "Begegnung mit den zutraulichen, freilebenden Berberaffen (Magots) in den Olivenhainen.",
       "Optionale Bootsfahrt mit kleinen Holzflößen direkt unter die herabstürzenden Wasserkaskaden.",
       "Entspannte Einkehr in Panoramarestaurants mit Blick auf die tosenden Schluchten.",
-      "Verbindlicher Festpreis pro Fahrzeug für den gesamten Tag inklusive Wartezeit und Benzin."
+      "Geschätzter Preis pro Fahrzeug für den gesamten Tag inklusive Wartezeit und Benzin."
     ],
     "whatToSeeTitle": "Höhepunkte und Erlebnisse an den Cascades d'Ouzoud",
     "whatToSeeIntro": "Die Wasserfälle von Ouzoud bieten spektakuläre Fotomotive und faszinierende Naturerlebnisse.",
@@ -1406,7 +1406,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Tagesausflug von Marrakesch zu den Ouzoud-Wasserfällen?",
-        "a": "Der garantierte Festpreis für die gesamte Tagestour beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Hin- und Rückfahrt, alle Treibstoffkosten sowie die gesamte Wartezeit des Fahrers vor Ort sind vollständig im Preis enthalten."
+        "a": "Der geschätzte Preis für die gesamte Tagestour beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Hin- und Rückfahrt, alle Treibstoffkosten sowie die gesamte Wartezeit des Fahrers vor Ort sind vollständig im Preis enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Ouzoud?",
@@ -1440,7 +1440,7 @@
   },
   "marrakech-to-ait-ben-haddou": {
     "h1": "Privater Transfer & Ausflug Marrakesch nach Aït-Ben-Haddou mit Chauffeur",
-    "heroSub": "Monumentale Reise über den Hohen Atlas zur UNESCO-Weltkulturerbestätte Ksar Aït-Ben-Haddou (ca. 185 km, 3h30). Spektakuläre Gebirgsfahrt über den Tizi n'Tichka-Pass und das Ounila-Tal zum garantierten Festpreis.",
+    "heroSub": "Monumentale Reise über den Hohen Atlas zur UNESCO-Weltkulturerbestätte Ksar Aït-Ben-Haddou (ca. 185 km, 3h30). Spektakuläre Gebirgsfahrt über den Tizi n'Tichka-Pass und das Ounila-Tal zum geschätzten Preis.",
     "routeOverviewTitle": "Über die Bergpässe des Atlas zum Mythos von Aït-Ben-Haddou",
     "routeOverview": [
       "Die Überquerung des Hohen Atlas von Marrakesch zur legendären Lehmpalast-Festung Aït-Ben-Haddou gehört zu den spektakulärsten und geschichtsträchtigsten Reiserouten des gesamten afrikanischen Kontinents. Auf einer Distanz von rund 185 Kilometern führt die Fahrt in ca. 3,5 Stunden über den majestätischen Tizi n'Tichka-Pass hinweg in die sonnendurchfluteten Wüstenvorländer des Südens. Ein privater Chauffeurservice verwandelt diese anspruchsvolle Gebirgsfahrt in ein luxuriöses, sicheres und unvergessliches Reiseerlebnis voller kultureller Höhepunkte.",
@@ -1456,7 +1456,7 @@
       "Optionale Traumroute durch das Ounila-Tal mit Besuch der prachtvollen Kasbah Telouet.",
       "Erfahrene, gebirgserprobte Chauffeure mit sicherer, ruhiger Fahrweise auf Bergstrecken.",
       "Frei wählbare Fotostopps an dramatischen Aussichtspunkten und traditionellen Berberorten.",
-      "Transparenter Festpreis pro Fahrzeug inklusive aller Treibstoffkosten und flexibler Tagesplanung."
+      "Transparenter Richtpreis pro Fahrzeug inklusive aller Treibstoffkosten und flexibler Tagesplanung."
     ],
     "whatToSeeTitle": "Einzigartige Stationen entlang der historischen Karawanenroute",
     "whatToSeeIntro": "Diese Gebirgsroute offenbart einige der dramatischsten Architektur- und Landschaftsdenkmäler Marokkos.",
@@ -1482,7 +1482,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer oder Ausflug von Marrakesch nach Aït-Ben-Haddou?",
-        "a": "Der Pauschalpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren, Bergfahrten und Wartezeiten sind inklusive."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren, Bergfahrten und Wartezeiten sind inklusive."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Aït-Ben-Haddou?",

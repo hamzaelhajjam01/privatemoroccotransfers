@@ -53,7 +53,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Landing in Casablanca, heading to Marrakech?",
-        sub: `Fixed price from €${sedan} per vehicle, door to door, fuel and tolls included.`,
+        sub: `Estimated price from €${sedan} est. per vehicle, door to door, fuel and tolls included.`,
         routeHref: "/transfers/casablanca-airport-to-marrakech",
         routeLabel: "View Airport Transfer",
         wa: "Hello! I read your Casablanca to Marrakech guide and would like a private transfer to Marrakech.",
@@ -188,7 +188,7 @@ export default function Content() {
 
       <h2>{"How to book a private transfer"}</h2>
       <p>
-        {"Send us your flight number (or hotel address in Casablanca), your arrival time, the number of passengers and bags, and your address in Marrakech. We confirm a fixed price on WhatsApp, and your driver tracks your flight and waits in arrivals with a name sign. No deposit is needed for trips under €300."}
+        {"Send us your flight number (or hotel address in Casablanca), your arrival time, the number of passengers and bags, and your address in Marrakech. We confirm an estimated price on WhatsApp, and your driver tracks your flight and waits in arrivals with a name sign. No deposit is needed for trips under €300."}
       </p>
     </GuidePost>
   );

@@ -35,7 +35,7 @@ export default async function ListingPage({ params }: Props) {
   const others = listingsInCity(l.city).filter((o) => o.slug !== l.slug);
   const scene = (key: string) => `/img/fleet-scenes/${key}.jpg`;
   const body = l.bodyHtml.replace(/<td>0<\/td>/g, "<td>—</td>");
-  const waMsg = `Bonjour, je souhaite réserver un chauffeur privé avec un ${l.model} à ${l.cityFr}. Pouvez-vous m'envoyer un prix fixe ?`;
+  const waMsg = `Bonjour, je souhaite réserver un chauffeur privé avec un ${l.model} à ${l.cityFr}. Pouvez-vous m'envoyer un tarif estimé ?`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -66,7 +66,7 @@ export default async function ListingPage({ params }: Props) {
               <p className="hero-sub">{l.passengers} passagers · {l.bags} bagages · {CAT_FR[l.category] ?? l.category}</p>
               <div className="listing-hero-price">
                 <span>À partir de</span>
-                <strong>€{l.fromEur}</strong>
+                <strong>€{l.fromEur} est.</strong>
                 <span>/ trajet · ≈ {Math.round(l.fromEur * EUR_RATE)} MAD</span>
               </div>
               <button type="button" className="btn btn-gold btn-lg no-ring mt-24" data-wa={waMsg}><Icon name="whatsapp" size={18} />Réserver sur WhatsApp</button>
@@ -82,8 +82,8 @@ export default async function ListingPage({ params }: Props) {
           <aside className="detail-aside">
             <div className="detail-card">
               <div className="detail-studio" style={{ backgroundImage: `url(${l.images[0]})` }} role="img" aria-label={l.model} />
-              <span className="section-label">Prix fixe</span>
-              <p className="detail-price">€{l.fromEur} <small>/ trajet</small></p>
+              <span className="section-label">Tarif estimé</span>
+              <p className="detail-price">€{l.fromEur} est. <small>/ trajet</small></p>
               <p className="muted small">Transfert aéroport à {l.cityFr}, par véhicule. ≈ {Math.round(l.fromEur * EUR_RATE)} MAD.</p>
               <ul className="detail-specs">
                 <li><span><Icon name="users" size={16} />Passagers</span><span>{l.passengers}</span></li>
@@ -104,7 +104,7 @@ export default async function ListingPage({ params }: Props) {
           <div className="wrap">
             <div className="head">
               <h2 className="huge">Autres véhicules à {l.cityFr}</h2>
-              <p className="statement">Même service, même prix fixe : choisissez la taille du véhicule selon votre groupe et vos bagages.</p>
+              <p className="statement">Même service, même transparence sur les tarifs estimés : choisissez la taille du véhicule selon votre groupe et vos bagages.</p>
             </div>
             <div className="vehicle-grid">
               {others.map((o) => (
@@ -117,7 +117,7 @@ export default async function ListingPage({ params }: Props) {
                     <h3 className="vehicle-model"><Link href={`/fr/details/${o.slug}`}>{o.model}</Link></h3>
                     <ul className="vehicle-specs"><li><Icon name="users" size={14} />{o.passengers} passagers</li><li><Icon name="luggage" size={14} />{o.bags} bagages</li></ul>
                     <div className="vehicle-foot">
-                      <div><span className="vehicle-from">À partir de</span><span className="vehicle-price">€{o.fromEur}</span></div>
+                      <div><span className="vehicle-from">Est. dès</span><span className="vehicle-price">€{o.fromEur} est.</span></div>
                       <Link href={`/fr/details/${o.slug}`} className="btn btn-black">Voir</Link>
                     </div>
                   </div>

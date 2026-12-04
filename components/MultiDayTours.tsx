@@ -111,7 +111,7 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
                     <div>
                       <div className="listing-price-from">{c.from}</div>
                       <div className="listing-price-amount">
-                        {`€${fmt(t.priceEur)} (${fmt(t.priceMad)} MAD)`}
+                        {`€${fmt(t.priceEur)} ${lang === "ar" ? "تقديري" : lang === "de" ? "ca." : lang === "it" ? "stima" : lang === "nl" ? "gesch." : "est."} (${fmt(t.priceMad)} MAD)`}
                       </div>
                       <div className="listing-price-unit">{c.perVehicle}</div>
                     </div>

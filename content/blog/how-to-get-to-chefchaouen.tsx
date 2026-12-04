@@ -64,7 +64,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Travelling to Chefchaouen?",
-        sub: `Fixed prices from €${tangier} per vehicle from Tangier, door to door to the nearest gate to your guesthouse.`,
+        sub: `Estimated prices from €${tangier} est. per vehicle from Tangier, door to door to the nearest gate to your guesthouse.`,
         routeHref: "/transfers/tangier-to-chefchaouen",
         routeLabel: "Tangier to Chefchaouen Transfer",
         wa: "Hello! I read your Chefchaouen guide and would like a private transfer to Chefchaouen.",
@@ -184,14 +184,14 @@ export default function Content() {
       <p>
         {"A common plan is to land in Tangier, spend a night or two in Chefchaouen, then continue to Fes and on to the Sahara via "}
         <Link href="/transfers/fes-to-merzouga">{"Fes to Merzouga"}</Link>
-        {". Or do it in reverse, ending with a flight home from Tangier. Ask us for a fixed price for the whole route with one driver, or see our "}
+        {". Or do it in reverse, ending with a flight home from Tangier. Ask us for an estimated price for the whole route with one driver, or see our "}
         <Link href="/multi-day-tours">{"multi-day tours"}</Link>
         {"."}
       </p>
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your pickup point (hotel, airport or train station), your guesthouse in Chefchaouen, the date, and the number of passengers and bags. We confirm a fixed price per vehicle. No deposit is needed for trips under €300."}
+        {"Send us a WhatsApp message with your pickup point (hotel, airport or train station), your guesthouse in Chefchaouen, the date, and the number of passengers and bags. We confirm an estimated price per vehicle. No deposit is needed for trips under €300."}
       </p>
     </GuidePost>
   );

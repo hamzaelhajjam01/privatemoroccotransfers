@@ -125,6 +125,7 @@ const CONTENT: Record<
     btnCalc: string;
     badgeDayTrip: string;
     badgeFixed: string;
+    estShort: string;
     incDriver: string;
     incAc: string;
     incCancel: string;
@@ -139,7 +140,7 @@ const CONTENT: Record<
 > = {
   es: {
     title: `Excursiones de un Día en Marruecos con Chófer Privado`,
-    desc: "Excursiones privadas de un día en Marruecos: Valle de Ourika, Cascadas de Ouzoud, Essaouira, Desierto de Agafay, Aït Ben Haddou. Precios cerrados por vehículo.",
+    desc: "Excursiones privadas de un día en Marruecos: Valle de Ourika, Cascadas de Ouzoud, Essaouira, Desierto de Agafay, Aït Ben Haddou. Precios estimados por vehículo.",
     home: "Inicio",
     breadcrumb: "Excursiones de un Día",
     tag: "Chófer Exclusivo Todo el Día · Recogida en Riad",
@@ -150,11 +151,12 @@ const CONTENT: Record<
     sectionH2: "Excursiones disponibles",
     btnCalc: "Calculadora de Precios",
     badgeDayTrip: "Excursión",
-    badgeFixed: "Precio Fijo",
+    badgeFixed: "Precio Estimado",
+    estShort: "est.",
     incDriver: "Chófer, gasolina y peajes incluidos",
     incAc: "Vehículo con aire acondicionado",
     incCancel: "Cancelación gratuita hasta 48h",
-    from: "Desde",
+    from: "Est. desde",
     perVehicleReturn: "por vehículo, ida y vuelta",
     bookTrip: "Reservar",
     ctaH2: "¿Desea un día a su propio ritmo?",
@@ -164,7 +166,7 @@ const CONTENT: Record<
   },
   it: {
     title: `Escursioni Giornaliere in Marocco con Autista Privato`,
-    desc: "Escursioni giornaliere private in Marocco: Valle dell'Ourika, Cascate di Ouzoud, Essaouira, Deserto di Agafay, Aït Ben Haddou. Tariffe fisse per auto.",
+    desc: "Escursioni giornaliere private in Marocco: Valle dell'Ourika, Cascate di Ouzoud, Essaouira, Deserto di Agafay, Aït Ben Haddou. Tariffe stimate per auto.",
     home: "Home",
     breadcrumb: "Escursioni Giornaliere",
     tag: "Autista Dedicato per Tutta la Giornata · Presa in Riad",
@@ -175,11 +177,12 @@ const CONTENT: Record<
     sectionH2: "Escursioni disponibili",
     btnCalc: "Calcolatore Tariffe",
     badgeDayTrip: "Escursione",
-    badgeFixed: "Prezzo Fisso",
+    badgeFixed: "Prezzo Stimato",
+    estShort: "stima",
     incDriver: "Autista, carburante e pedaggi inclusi",
     incAc: "Aria condizionata",
     incCancel: "Cancellazione gratuita fino a 48h",
-    from: "Da",
+    from: "Stima da",
     perVehicleReturn: "per veicolo, andata e ritorno",
     bookTrip: "Prenota",
     ctaH2: "Volete organizzare una giornata personalizzata?",
@@ -189,7 +192,7 @@ const CONTENT: Record<
   },
   de: {
     title: `Tagesausflüge in Marokko mit Privatchauffeur`,
-    desc: "Private Ganztagesausflüge in Marokko: Ourika-Tal, Ouzoud-Wasserfälle, Essaouira, Agafay-Wüste, Aït Ben Haddou. Feste Pauschalpreise pro Fahrzeug.",
+    desc: "Private Ganztagesausflüge in Marokko: Ourika-Tal, Ouzoud-Wasserfälle, Essaouira, Agafay-Wüste, Aït Ben Haddou. Transparente Richtpreise pro Fahrzeug.",
     home: "Startseite",
     breadcrumb: "Tagesausflüge",
     tag: "Ganztägiger Chauffeurservice · Abholung am Riad",
@@ -200,11 +203,12 @@ const CONTENT: Record<
     sectionH2: "Verfügbare Ausflüge",
     btnCalc: "Tarifrechner",
     badgeDayTrip: "Tagesausflug",
-    badgeFixed: "Festpreis",
+    badgeFixed: "Richtpreis",
+    estShort: "ca.",
     incDriver: "Chauffeur, Treibstoff und Maut inklusive",
     incAc: "Klimatisiertes Fahrzeug",
     incCancel: "Kostenlose Stornierung bis 48 Std.",
-    from: "Ab",
+    from: "Ca. ab",
     perVehicleReturn: "pro Fahrzeug, Hin & Rückfahrt",
     bookTrip: "Buchen",
     ctaH2: "Möchten Sie Ihren eigenen Tag gestalten?",
@@ -214,7 +218,7 @@ const CONTENT: Record<
   },
   ar: {
     title: `رحلات وجولات يومية خاصة في المغرب مع سائق خاص`,
-    desc: "جولات سياحية يومية خاصة بالمغرب: وادي أوريكا، شلالات أوزود، الصويرة، صحراء أكافاي، قصر آيت بن حدو. أسعار ثابتة ومؤكدة للمركبة.",
+    desc: "جولات سياحية يومية خاصة بالمغرب: وادي أوريكا، شلالات أوزود، الصويرة، صحراء أكافاي، قصر آيت بن حدو. أسعار تقديرية شفافة للمركبة.",
     home: "الرئيسية",
     breadcrumb: "رحلات يومية خاصة",
     tag: "سائق خاص طوال اليوم · انطلاق وعودة للفندق",
@@ -225,7 +229,8 @@ const CONTENT: Record<
     sectionH2: "الرحلات اليومية المتاحة",
     btnCalc: "حاسبة الأسعار",
     badgeDayTrip: "جولة يومية",
-    badgeFixed: "سعر ثابت",
+    badgeFixed: "سعر تقديري",
+    estShort: "تقديري",
     incDriver: "السائق والوقود ورسوم الطرق مشمولة",
     incAc: "سيارة حديثة ومكيفة بالكامل",
     incCancel: "إلغاء مجاني حتى 48 ساعة",
@@ -239,7 +244,7 @@ const CONTENT: Record<
   },
   pt: {
     title: `Passeios de um Dia em Marrocos com Motorista Privado`,
-    desc: "Passeios particulares de um dia em Marrocos: Vale de Ourika, Cascatas de Ouzoud, Essaouira, Deserto de Agafay, Aït Ben Haddou. Preços fixos por viatura.",
+    desc: "Passeios particulares de um dia em Marrocos: Vale de Ourika, Cascatas de Ouzoud, Essaouira, Deserto de Agafay, Aït Ben Haddou. Preços estimados por viatura.",
     home: "Início",
     breadcrumb: "Passeios de um Dia",
     tag: "Motorista Dedicado Todo o Dia · Recolha no Riad",
@@ -250,11 +255,12 @@ const CONTENT: Record<
     sectionH2: "Passeios disponíveis",
     btnCalc: "Calculadora de Preços",
     badgeDayTrip: "Passeio de um dia",
-    badgeFixed: "Preço Fixo",
+    badgeFixed: "Preço Estimado",
+    estShort: "est.",
     incDriver: "Motorista, combustível e portagens",
     incAc: "Ar condicionado",
     incCancel: "Cancelamento gratuito até 48h",
-    from: "A partir de",
+    from: "Est. desde",
     perVehicleReturn: "por veículo, ida e volta",
     bookTrip: "Reservar",
     ctaH2: "Deseja um roteiro à sua medida?",
@@ -264,7 +270,7 @@ const CONTENT: Record<
   },
   nl: {
     title: `Dagtochten in Marokko met Privéchauffeur`,
-    desc: "Volledig verzorgde dagtrips in Marokko: Ourika-vallei, Ouzoud-watervallen, Essaouira, Agafay-woestijn, Aït Ben Haddou. Vaste prijzen per voertuig.",
+    desc: "Volledig verzorgde dagtrips in Marokko: Ourika-vallei, Ouzoud-watervallen, Essaouira, Agafay-woestijn, Aït Ben Haddou. Geschatte prijzen per voertuig.",
     home: "Home",
     breadcrumb: "Dagtochten",
     tag: "Chauffeur de Hele Dag Beschikbaar · Ophalen bij Riad",
@@ -275,11 +281,12 @@ const CONTENT: Record<
     sectionH2: "Beschikbare dagtochten",
     btnCalc: "Tarieven Calculator",
     badgeDayTrip: "Dagtocht",
-    badgeFixed: "Vaste Prijs",
+    badgeFixed: "Geschatte Prijs",
+    estShort: "gesch.",
     incDriver: "Chauffeur, brandstof en tolwegen",
     incAc: "Airconditioning inbegrepen",
     incCancel: "Gratis annuleren tot 48 uur",
-    from: "Vanaf",
+    from: "Gesch. vanaf",
     perVehicleReturn: "per voertuig, heen en terug",
     bookTrip: "Boeken",
     ctaH2: "Wilt u uw eigen dagindeling bepalen?",
@@ -397,7 +404,7 @@ export default async function LocalizedDayTripsPage({ params }: Props) {
                       <div>
                         <div className="listing-price-from">{c.from}</div>
                         <div className="listing-price-amount">
-                          €{item.priceEur} ({item.priceMad} MAD)
+                          €{item.priceEur} {c.estShort} ({item.priceMad} MAD)
                         </div>
                         <div className="listing-price-unit">{c.perVehicleReturn}</div>
                       </div>

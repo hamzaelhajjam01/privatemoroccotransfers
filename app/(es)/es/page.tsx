@@ -10,8 +10,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "Chófer Privado y Traslados en Marruecos — Precios Fijos" },
-  description: "Servicio de chófer privado y traslados en Marruecos a precios fijos garantizados. Recogidas en aeropuerto, traslados interurbanos y excursiones con conductores profesionales. WhatsApp 24/7.",
+  title: { absolute: "Chófer Privado y Traslados en Marruecos — Precios Estimados" },
+  description: "Servicio de chófer privado y traslados en Marruecos a precios estimados. Recogidas en aeropuerto, traslados interurbanos y excursiones con conductores profesionales. WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/es`,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Chófer Privado y Traslados en Marruecos — Precios Fijos Garantizados",
+    title: "Chófer Privado y Traslados en Marruecos — Precios Estimados",
     description: "Servicio prémium de traslados privados en Marruecos. Aeropuertos, rutas entre ciudades y tours por el desierto.",
     url: `${SITE_URL}/es`,
     siteName: SITE_NAME,
@@ -42,10 +42,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "¿Los precios son realmente fijos y cerrados?",
+      name: "¿Cómo funcionan los precios estimados?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sí. El precio acordado por WhatsApp antes de su viaje es definitivo e incluye conductor privado profesional, combustible, todos los peajes de autopista y aire acondicionado. Sin sorpresas ni costes ocultos.",
+        text: "Los precios mostrados son estimaciones transparentes por vehículo que se confirman por WhatsApp antes de su viaje e incluyen chófer privado profesional, combustible, todos los peajes de autopista y aire acondicionado.",
       },
     },
     {
@@ -71,7 +71,7 @@ const SPANISH_SERVICES = [
   {
     title: "Traslados de Aeropuerto",
     text: "Recibimiento con cartel con su nombre en la sala de llegadas de todos los aeropuertos marroquíes. Rastreio de vuelo en directo y 45 minutos de espera gratuita.",
-    meta: ["Desde 40 €", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Desde 40 € est.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
     image: "/img/blog/airport-transfer.webp",
     href: "/es/airport-transfers",
     cta: "Ver traslados de aeropuerto",
@@ -79,7 +79,7 @@ const SPANISH_SERVICES = [
   {
     title: "Rutas Entre Ciudades",
     text: "De Marrakech a Essaouira, de Casablanca a Fez, de Tánger a Chefchaouen. Servicio puerta a puerta en vehículos modernos con paradas panorámicas incluidas.",
-    meta: ["Precio fijo por coche", "Todo Marruecos"],
+    meta: ["Precio estimado por coche", "Todo Marruecos"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/es/city-to-city",
     cta: "Ver rutas interurbanas",
@@ -112,10 +112,10 @@ export default function SpanishHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Chófer Privado y Traslados en Marruecos — Tarifas Fijas Garantizadas"}</h1>
+            <h1 className="visually-hidden">{"Chófer Privado y Traslados en Marruecos — Precios Estimados"}</h1>
             <HeroLines />
             <p>
-              {"Private Morocco Transfers es el servicio de chófer privado de referencia para viajar por Marruecos con total tranquilidad — precios fijos garantizados, conductores profesionales y traslados cómodos puerta a puerta desde el aeropuerto hasta el Sahara."}
+              {"Private Morocco Transfers es el servicio de chófer privado de referencia para viajar por Marruecos con total tranquilidad — precios estimados transparentes, conductores profesionales y traslados cómodos puerta a puerta desde el aeropuerto hasta el Sahara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/es/transfers" className="btn btn-gold">
@@ -181,7 +181,7 @@ export default function SpanishHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Consultar precio fijo en WhatsApp"}
+                {"Consultar precio estimado en WhatsApp"}
               </button>
               <p className="field-note">
                 {"Abre WhatsApp con los datos de su viaje. Sin pagos previos para recibir presupuesto."}
@@ -231,7 +231,7 @@ export default function SpanishHomePage() {
           <div className="head">
             <h2 className="huge">{"Rutas populares"}</h2>
             <p className="statement">
-              {"Tarifas fijas por vehículo, combustible y peajes incluidos. Elija solo ida o ida y vuelta y reserve con un clic."}
+              {"Tarifas estimadas por vehículo, combustible y peajes incluidos. Elija solo ida o ida y vuelta y reserve con un clic."}
             </p>
           </div>
           <div className="route-cards">

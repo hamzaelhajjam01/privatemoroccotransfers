@@ -10,8 +10,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "Privé Chauffeur & Transfers in Marokko — Vaste Prijzen" },
-  description: "Betrouwbare transfers en privéchauffeur service in Marokko tegen gegarandeerde vaste prijzen. Vliegveldtransfers, stedenritten en woestijntrips met ervaren chauffeurs. WhatsApp 24/7.",
+  title: { absolute: "Privé Chauffeur & Transfers in Marokko — Geschatte Prijzen" },
+  description: "Betrouwbare transfers en privéchauffeur service in Marokko met transparante geschatte prijzen. Vliegveldtransfers, stedenritten en woestijntrips met ervaren chauffeurs. WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/nl`,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Privé Chauffeur & Transfers in Marokko — Gegarandeerde Vaste Tarieven",
+    title: "Privé Chauffeur & Transfers in Marokko — Geschatte Tarieven",
     description: "Deur-tot-deur transfers met privéchauffeur in Marokko. Vliegvelden, stedenverbindingen en dagtochten.",
     url: `${SITE_URL}/nl`,
     siteName: SITE_NAME,
@@ -42,10 +42,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Zijn de prijzen echt vast en inclusief?",
+      name: "Hoe werken de geschatte prijzen?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ja. De prijs die vooraf via WhatsApp wordt afgesproken is definitief inclusief privéchauffeur, brandstof, alle tolwegen en airconditioning. Geen verrassingen achteraf.",
+        text: "De getoonde prijzen zijn transparante richtprijzen per voertuig die voor vertrek via WhatsApp worden bevestigd, inclusief privéchauffeur, brandstof, alle tolwegen en airconditioning.",
       },
     },
     {
@@ -71,7 +71,7 @@ const DUTCH_SERVICES = [
   {
     title: "Luchthaven Transfers",
     text: "Persoonlijk welkom met naambord in de aankomsthal op alle Marokkaanse luchthavens. Live vluchtmonitoring en 45 minuten gratis wachttijd.",
-    meta: ["Vanaf €40", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Vanaf €40 gesch.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
     image: "/img/blog/airport-transfer.webp",
     href: "/nl/airport-transfers",
     cta: "Luchthaventransfers bekijken",
@@ -79,7 +79,7 @@ const DUTCH_SERVICES = [
   {
     title: "Stad naar Stad",
     text: "Van Marrakech naar Essaouira, Casablanca naar Fes, Agadir naar Marrakech. Deur-tot-deur in comfortabele auto's met fotostops naar keuze.",
-    meta: ["Vaste prijs per voertuig", "Heel Marokko"],
+    meta: ["Geschatte prijs per voertuig", "Heel Marokko"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/nl/city-to-city",
     cta: "Routes bekijken",
@@ -112,10 +112,10 @@ export default function DutchHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Privé Chauffeur & Transfers in Marokko — Gegarandeerde Vaste Prijzen"}</h1>
+            <h1 className="visually-hidden">{"Privé Chauffeur & Transfers in Marokko — Geschatte Prijzen"}</h1>
             <HeroLines />
             <p>
-              {"Private Morocco Transfers is dé toonaangevende privéchauffeur service voor reizigers in Marokko — gegarandeerde vaste prijzen, ervaren chauffeurs en comfortabele deur-tot-deur ritten van het vliegveld tot de Sahara."}
+              {"Private Morocco Transfers is dé toonaangevende privéchauffeur service voor reizigers in Marokko — transparante geschatte prijzen, ervaren chauffeurs en comfortabele deur-tot-deur ritten van het vliegveld tot de Sahara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/nl/transfers" className="btn btn-gold">
@@ -181,7 +181,7 @@ export default function DutchHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Vaste prijs aanvragen via WhatsApp"}
+                {"Geschatte prijs aanvragen via WhatsApp"}
               </button>
               <p className="field-note">
                 {"Opent WhatsApp met uw reisgegevens. Geen aanbetaling nodig voor een offerte."}
@@ -229,7 +229,7 @@ export default function DutchHomePage() {
           <div className="head">
             <h2 className="huge">{"Populaire routes"}</h2>
             <p className="statement">
-              {"Vaste prijzen per voertuig, brandstof en tol inbegrepen. Kies enkele reis of retour en boek met één klik."}
+              {"Geschatte prijzen per voertuig, brandstof en tol inbegrepen. Kies enkele reis of retour en boek met één klik."}
             </p>
           </div>
           <RoutePriceTable lang="nl" />

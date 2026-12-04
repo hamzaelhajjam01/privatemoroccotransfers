@@ -8,7 +8,7 @@ export const SERVICES = [
   {
     title: "Airport Transfers",
     text: "Meet and greet in the arrivals hall at every Moroccan airport. We follow your flight and wait 45 minutes free of charge.",
-    meta: ["From €40", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["From €40 est.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
     image: "/img/blog/airport-transfer.webp",
     href: "/airport-transfers",
     cta: "Explore transfers",
@@ -16,7 +16,7 @@ export const SERVICES = [
   {
     title: "City-to-City",
     text: "Marrakech to Essaouira, Casablanca to Fes, Agadir to Marrakech. Door to door between any two cities, with stops wherever you like.",
-    meta: ["Fixed price per vehicle", "Any route in Morocco"],
+    meta: ["Estimated price per vehicle", "Any route in Morocco"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/city-to-city",
     cta: "Explore routes",

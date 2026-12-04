@@ -10,7 +10,7 @@ import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
   title: { absolute: "Private Morocco Transfers | Private Driver & Airport Transfers" },
-  description: "Private Morocco Transfers: private drivers and airport transfers across Morocco at fixed prices. Intercity routes, day trips and English-speaking drivers.",
+  description: "Private Morocco Transfers: private drivers and airport transfers across Morocco with estimated prices. Intercity routes, day trips and English-speaking drivers.",
   alternates: {
     canonical: SITE_URL,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Private Morocco Transfers | Private Driver & Airport Transfers",
-    description: "Reliable private driver and transfers across Morocco at guaranteed fixed prices. Airport pickups, intercity routes, and day trips. Licensed English-speaking drivers, 24/7 WhatsApp booking.",
+    description: "Reliable private driver and transfers across Morocco with transparent estimated prices. Airport pickups, intercity routes, and day trips. Licensed English-speaking drivers, 24/7 WhatsApp booking.",
     url: SITE_URL,
     siteName: SITE_NAME,
     type: "website",
@@ -48,10 +48,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Are the prices fixed?",
+      name: "How do transfer prices work?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. The price is agreed on WhatsApp before your trip and includes the driver, fuel, tolls and air conditioning. Nothing is added at the end.",
+        text: "All prices shown are transparent estimates per vehicle and are confirmed on WhatsApp before your trip, covering the driver, fuel, tolls and air conditioning.",
       },
     },
     {
@@ -99,10 +99,10 @@ export default function Home() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Private Driver in Morocco & Fixed-Price Airport Transfers"}</h1>
+            <h1 className="visually-hidden">{"Private Driver in Morocco &amp; Estimated-Price Airport Transfers"}</h1>
             <HeroLines />
             <p>
-              {"Private Morocco Transfers is a premier private chauffeur service for travelers who want Morocco to feel effortless — guaranteed fixed prices, licensed drivers and calm, comfortable door-to-door journeys from the airport to the Sahara."}
+              {"Private Morocco Transfers is a premier private chauffeur service for travelers who want Morocco to feel effortless — transparent estimated prices, licensed drivers and calm, comfortable door-to-door journeys from the airport to the Sahara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/transfers" className="btn btn-gold">
@@ -174,10 +174,10 @@ export default function Home() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Get my fixed price on WhatsApp"}
+                {"Get my estimated price on WhatsApp"}
               </button>
               <p className="field-note">
-                {"Opens WhatsApp with your trip details. No payment needed to get a price."}
+                {"Opens WhatsApp with your trip details. No payment needed to get an estimate."}
               </p>
             </form>
           </div>
@@ -190,7 +190,7 @@ export default function Home() {
           </span>
           <div>
             <p className="statement">
-              {"We believe travel in Morocco should feel calm and certain. One driver, one vehicle, one price agreed before you leave — nothing added at the end of the road."}
+              {"We believe travel in Morocco should feel calm and certain. One driver, one vehicle, and transparent upfront price estimates confirmed on WhatsApp before you leave."}
             </p>
             <p className="statement muted">
               {"Every journey is planned around your flight, your hotel and your pace. Our drivers know the medinas, the mountain passes and the desert tracks, so you can simply look out of the window."}
@@ -210,7 +210,7 @@ export default function Home() {
               {"Popular routes"}
             </h2>
             <p className="statement">
-              {"Fixed prices per vehicle, fuel and tolls included. Pick one way or round trip and book in one tap."}
+              {"Estimated prices per vehicle, fuel and tolls included. Pick one way or round trip and book in one tap."}
             </p>
           </div>
           <div className="route-cards">
@@ -255,7 +255,7 @@ export default function Home() {
               {"Our services"}
             </h2>
             <p className="statement">
-              {"Four ways to travel with us — every one with a fixed price per vehicle, fuel, tolls and air conditioning included."}
+              {"Four ways to travel with us — every one with an estimated price per vehicle, fuel, tolls and air conditioning included."}
             </p>
           </div>
           <ServicesCarousel />
@@ -383,13 +383,13 @@ export default function Home() {
           <div className="faq-list">
             <div className="faq-item">
               <div className="faq-question">
-                {"Are the prices fixed?"}
+                {"How do transfer prices work?"}
                 <span className="faq-icon">
                   {"+"}
                 </span>
               </div>
               <div className="faq-answer">
-                {"Yes. The price is agreed on WhatsApp before your trip and includes the driver, fuel, tolls and air conditioning. Nothing is added at the end."}
+                {"All prices shown are transparent estimates per vehicle and are confirmed on WhatsApp before your trip, covering the driver, fuel, tolls and air conditioning."}
               </div>
             </div>
             <div className="faq-item">
@@ -449,7 +449,7 @@ export default function Home() {
               {"Start a conversation about your journey."}
             </h2>
             <p className="statement">
-              {"Whether you land tomorrow or are planning a week across Morocco, tell us the route and we'll reply on WhatsApp with a fixed price."}
+              {"Whether you land tomorrow or are planning a week across Morocco, tell us the route and we'll reply on WhatsApp with your quote."}
             </p>
           </div>
           <div className="split">

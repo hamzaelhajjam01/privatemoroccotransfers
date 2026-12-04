@@ -490,10 +490,10 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       matchingDriver: "Attribution de votre chauffeur",
       routeChecked: "Itinéraire validé",
       vehicleMatched: (car) => `${car} assigné`,
-      priceLocked: "Tarif ferme bloqué",
+      priceLocked: "Tarif estimé clair",
       done: "Terminé",
       roadDesc: "de route avec le même chauffeur",
-      doorToDoorDesc: "porte-à-porte, prix ferme garanti",
+      doorToDoorDesc: "porte-à-porte, tarif estimé",
     },
     result: {
       title: "Votre chauffeur est [prêt]",
@@ -587,7 +587,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     map: {
       t1: "MARRUECOS",
       t2: "+150 RUTAS A PRECIO ESTIMADO",
-      t3: "De Tánger a Dajla,<br>un chófer, un precio cerrado",
+      t3: "De Tánger a Dajla,<br>un chófer, un precio estimado",
     },
     inset: {
       country: "Marruecos",
@@ -693,7 +693,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       priceLocked: "Precio estimado calculado",
       done: "Listo",
       roadDesc: "de ruta con el mismo chófer",
-      doorToDoorDesc: "puerta a puerta, tarifa cerrada",
+      doorToDoorDesc: "puerta a puerta, tarifa estimada",
     },
     result: {
       title: "Tu chófer está [preparado]",
@@ -851,7 +851,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     steps: {
       s1: {
         title: "Che tipo di viaggio stai [organizzando?]",
-        subtitle: "Cinque rapide domande per abbinare autista, veicolo ideale e tariffa fissa garantita.",
+        subtitle: "Cinque rapide domande per abbinare autista, veicolo ideale e tariffa stimata trasparente.",
       },
       s2: {
         cityTitle: "Dove vuoi [andare?]",
@@ -893,7 +893,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       priceLocked: "Prezzo stimato calcolato",
       done: "Fatto",
       roadDesc: "di strada con lo stesso autista",
-      doorToDoorDesc: "porta a porta, tariffa fissa",
+      doorToDoorDesc: "porta a porta, tariffa stimata",
     },
     result: {
       title: "Il tuo autista è [pronto]",

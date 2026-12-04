@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 
 export const metadata: Metadata = {
   title: { absolute: "Excursions à la Journée Maroc — Chauffeur Privé" },
-  description: "Réservez un chauffeur privé pour vos excursions à la journée au Maroc : Haut Atlas, Vallée de l'Ourika, Cascades d'Ouzoud, Essaouira, Désert d'Agafay. Tarifs fixes par véhicule.",
+  description: "Réservez un chauffeur privé pour vos excursions à la journée au Maroc : Haut Atlas, Vallée de l'Ourika, Cascades d'Ouzoud, Essaouira, Désert d'Agafay. Tarifs estimés par véhicule.",
   alternates: buildMultilingualAlternates("/day-trips", "fr"),
 };
 
@@ -166,7 +166,7 @@ export default function FrenchDayTripsPage() {
               <div key={item.title} className="listing-card" data-category={item.category}>
                 <div className="listing-img" style={{ backgroundImage: `url(${item.bg})` }}>
                   <span className="listing-badge">Excursion Privée</span>
-                  <span className="listing-fixed-badge">Prix Fixe</span>
+                  <span className="listing-fixed-badge">Tarif Estimé</span>
                 </div>
                 <div className="listing-body">
                   <h3 className="listing-title">{item.title}</h3>
@@ -187,7 +187,7 @@ export default function FrenchDayTripsPage() {
                     <div>
                       <div className="listing-price-from">Forfait journée</div>
                       <div className="listing-price-amount">
-                        €{item.priceEur} ({item.priceMad} MAD)
+                        €{item.priceEur} est. ({item.priceMad} MAD)
                       </div>
                       <div className="listing-price-unit">par voiture (non par personne)</div>
                     </div>

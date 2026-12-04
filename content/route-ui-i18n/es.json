@@ -2,34 +2,34 @@
   "breadcrumbHome": "Inicio",
   "breadcrumbTransfers": "Traslados",
   "meta": {
-    "titleLong": "Traslado Privado {from} a {to} | €{price}",
-    "titleMedium": "Traslado {from} – {to} | €{price}",
-    "titleShort": "{from} → {to} | €{price}",
+    "titleLong": "Traslado Privado {from} a {to} | €{price} est.",
+    "titleMedium": "Traslado {from} – {to} | €{price} est.",
+    "titleShort": "{from} → {to} | €{price} est.",
     "descCandidates": [
-      "Traslado privado de {from} a {to}: {distance}, tiempo estimado {duration} por €{price} por vehículo. Chófer, combustible y peajes puerta a puerta incluidos.",
-      "Traslado de {from} a {to} ({distance}, {duration}) con conductor privado desde €{price} por vehículo. Combustible y peajes incluidos. Reserva por WhatsApp.",
-      "Coche privado {from} a {to}: {distance}, {duration}, €{price} por vehículo todo incluido. Chófer, peajes, gasolina incluidos. Sin anticipo bajo €300.",
-      "{from} → {to}: {distance} en {duration} por €{price} en vehículo privado con conductor, combustible y peajes incluidos."
+      "Traslado privado de {from} a {to}: {distance}, tiempo aprox. {duration}, €{price} est. por vehículo. Chófer, combustible y peajes incluidos.",
+      "Traslado {from} a {to} ({distance}, {duration}) con chófer privado desde €{price} est. por vehículo. Peajes incluidos. Reserve en WhatsApp.",
+      "Coche privado {from} a {to}: {distance}, {duration}, €{price} est. por vehículo todo incluido. Chófer y peajes. Sin anticipo bajo €300.",
+      "{from} → {to}: {distance} en {duration} por €{price} est. en vehículo privado con chófer, combustible y peajes incluidos."
     ]
   },
   "hero": {
-    "tag": "Traslado Privado a Precio Fijo · 100% Puerta a Puerta",
+    "tag": "Traslado Privado a Precio Estimado · 100% Puerta a Puerta",
     "h1": "Traslado Privado de {from} a {to}",
     "sub": "Servicio privado directo de {from} a {to} con chófer profesional autorizado. Recogida puerta a puerta, combustible, peajes y ayuda con el equipaje incluidos.",
     "durBadge": "Tiempo estimado",
     "distBadge": "Distancia",
-    "priceBadge": "Tarifa fija",
+    "priceBadge": "Tarifa estimada",
     "routeBadge": "Ruta",
     "insuredBadge": "Conductor autorizado y asegurado"
   },
-  "directAnswer": "Un traslado privado desde {from} hasta {to} recorre unos {distance} por {highway} en un tiempo medio de {duration}. El precio es fijo por vehículo desde €{price_sedan} en berlina (€{price_van} en van y €{price_minibus} en minibús), e incluye conductor privado autorizado, combustible, todos los peajes y recogida puerta a puerta en su hotel, riad o aeropuerto.",
+  "directAnswer": "Un traslado privado desde {from} hasta {to} recorre unos {distance} por {highway} en un tiempo medio de {duration}. El precio estimado es por vehículo desde €{price_sedan} en berlina (€{price_van} en van y €{price_minibus} en minibús), e incluye conductor privado autorizado, combustible, todos los peajes y recogida puerta a puerta en su hotel, riad o aeropuerto.",
   "pricing": {
     "vehicleLabel": "Elija su vehículo",
-    "ratesTitle": "Tarifas fijas de {from} a {to}",
-    "flatRateNote": "Precio cerrado por vehículo (no por persona)",
+    "ratesTitle": "Tarifas estimadas de {from} a {to}",
+    "flatRateNote": "Precio estimado por vehículo (no por persona)",
     "returnDiscountNote": "10% de descuento en el trayecto de vuelta",
-    "perVehicle": "Tarifa fija total",
-    "priceBadge": "Precio fijo",
+    "perVehicle": "Tarifa estimada total",
+    "priceBadge": "Precio estimado",
     "popularBadge": "Más popular / Familias",
     "fromLabel": "Desde",
     "sedanCat": "Berlina",
@@ -65,7 +65,7 @@
     "waMsg": "¡Hola! Deseo reservar un traslado privado de {from} a {to} ({veh} - €{price}). ¿Podrían confirmar disponibilidad?",
     "guarantees": [
       {
-        "title": "Precio Fijo Todo Incluido",
+        "title": "Precio Estimado Todo Incluido",
         "desc": "Incluye chófer privado con licencia, peajes de autopista, combustible y asistencia con el equipaje sin suplementos ocultos."
       },
       {
@@ -120,7 +120,7 @@
       },
       {
         "title": "Confirmación Inmediata",
-        "desc": "Confirmamos conductor, vehículo y tarifa cerrada todo incluido en menos de 15 minutos. Seguimos en vivo cualquier retraso de vuelo."
+        "desc": "Confirmamos conductor, vehículo y tarifa estimada todo incluido en menos de 15 minutos. Seguimos en vivo cualquier retraso de vuelo."
       },
       {
         "title": "Puerta a Puerta y Pago",
@@ -143,7 +143,7 @@
         "name": "Traslado Privado (Private Morocco Transfers)",
         "pickup": "100% Puerta a puerta (hotel, riad o aeropuerto)",
         "schedule": "Directo y flexible a la hora elegida por usted",
-        "pricing": "Tarifa fija por vehículo (€{price_sedan} berlina / €{price_van} van / €{price_minibus} minibús)",
+        "pricing": "Tarifa estimada por vehículo (€{price_sedan} berlina / €{price_van} van / €{price_minibus} minibús)",
         "comfort": "Vehículo climatizado exclusivo, amplio maletero y paradas flexibles"
       },
       "coach": {
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "¿Cuánto cuesta un traslado privado de {from} a {to}?",
-        "a": "El precio fijo por vehículo es de €{price_sedan} en berlina confort (1–4 pasajeros), €{price_van} en van espaciosa (5–7 pasajeros) y €{price_minibus} en minibús privado (8–14 pasajeros)."
+        "a": "El precio estimado por vehículo es de €{price_sedan} en berlina confort (1–4 pasajeros), €{price_van} en van espaciosa (5–7 pasajeros) y €{price_minibus} en minibús privado (8–14 pasajeros)."
       },
       {
         "key": "rail",
@@ -236,7 +236,7 @@
     "title": "Otros traslados desde {from}",
     "viewAll": "Ver las 150+ rutas",
     "badge": "Traslado Privado",
-    "fixedBadge": "Precio Fijo",
+    "fixedBadge": "Precio Estimado",
     "vanSedanTag": "Berlina / Van",
     "bullets": [
       "Conductor profesional autorizado",
@@ -290,7 +290,7 @@
     "fixedRateAllTaxes": "Tasas de aeropuerto, aparcamiento y asistencia con equipaje incluidos"
   },
   "highlightTexts": {
-    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Todos los peajes, combustible, aparcamiento y asistencia con equipaje incluidos",
+    "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Todos los peajes, combustible, aparcamiento y asistencia con equipaje incluidos",
     "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Agua mineral embotellada, climatización confortable y cuidado interior a bordo",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Espectacular ascenso por el valle de Asni y pintorescas aldeas bereberes del Alto Atlas",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Parada moderna en ruta para té morroquí, café espresso y aseos limpios",
@@ -310,7 +310,7 @@
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Excursión privada flexible de ida y vuelta con paradas panorámicas a su ritmo",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Seguimiento gratuito de retrasos aéreos con hasta 45 minutos de espera sin coste",
     "Free infant, toddler, or child booster seats available on request": "Sillas para bebés y elevadores infantiles gratuitos disponibles bajo petición",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tarifa transparente por berlina con combustible, logística y asistencia incluidos",
+    "Estimated rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tarifa transparente por berlina con combustible, logística y asistencia incluidos",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Recepción garantizada en el vestíbulo de llegadas con cartel con su nombre",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Vehículo 4x4 o van espaciosa preparados para confort en trayectos de montaña",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Berlina moderna climatizada, SUV o van Mercedes con conductor profesional cualificado",

@@ -15,7 +15,7 @@ const fesChefchaouen = find("fes-to-chefchaouen")?.price_sedan ?? 220;
 const fesVolubilis = find("fes-to-meknes-volubilis")?.price_sedan ?? 105;
 
 export const title = "Marrakech to Fes: Train, Bus or Private Driver? (2026) | Private Morocco Transfers";
-export const description = `Marrakech to Fes: about 530 km. Train, coach or private driver compared, the scenic Middle Atlas route via Ifrane, and fixed prices from €${sedan}.`;
+export const description = `Marrakech to Fes: about 530 km. Train, coach or private driver compared, the scenic Middle Atlas route via Ifrane, and estimated prices from €${sedan} est.`;
 
 export const faqs: GuideFaq[] = [
   {
@@ -56,7 +56,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Travelling from Marrakech to Fes?",
-        sub: `Fixed price from €${sedan} per vehicle, door to door, with stops wherever you like.`,
+        sub: `Estimated price from €${sedan} est. per vehicle, door to door, with stops wherever you like.`,
         routeHref: "/transfers/marrakech-to-fes",
         routeLabel: "View Route Details",
         wa: "Hello! I read your Marrakech to Fes guide and would like a private transfer to Fes.",
@@ -184,7 +184,7 @@ export default function Content() {
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your pickup address in Marrakech, your riad or hotel in Fes, your travel date, the number of passengers and bags, and whether you'd like the motorway, the Middle Atlas route or an overnight stop. We confirm a fixed price per vehicle. No deposit is needed for trips under €300; longer trips need a 30% deposit."}
+        {"Send us a WhatsApp message with your pickup address in Marrakech, your riad or hotel in Fes, your travel date, the number of passengers and bags, and whether you'd like the motorway, the Middle Atlas route or an overnight stop. We confirm an estimated price per vehicle. No deposit is needed for trips under €300; longer trips need a 30% deposit."}
       </p>
     </GuidePost>
   );

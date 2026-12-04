@@ -10,8 +10,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "Privatchauffeur & Transfers in Marokko — Festpreise" },
-  description: "Zuverlässiger Chauffeurservice und Transfers in Marokko zum garantierten Festpreis. Flughafen-Abholung, Fernstrecken und Wüstentouren mit lizenzierten Fahrern. 24/7 WhatsApp Buchung.",
+  title: { absolute: "Privatchauffeur & Transfers in Marokko — Richtpreise" },
+  description: "Zuverlässiger Chauffeurservice und Transfers in Marokko zu transparenten Richtpreisen. Flughafen-Abholung, Fernstrecken und Wüstentouren mit lizenzierten Fahrern. 24/7 WhatsApp Buchung.",
   alternates: {
     canonical: `${SITE_URL}/de`,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Privatchauffeur & Transfers in Marokko — Feste Pauschalpreise",
+    title: "Privatchauffeur & Transfers in Marokko — Transparente Richtpreise",
     description: "Premium Tür-zu-Tür Transfers in ganz Marokko. Flughäfen, Fernstrecken und Atlas-Touren.",
     url: `${SITE_URL}/de`,
     siteName: SITE_NAME,
@@ -42,10 +42,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Sind die Preise wirklich verbindliche Festpreise?",
+      name: "Wie funktionieren die geschätzten Preise?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Ja. Der vor der Fahrt über WhatsApp vereinbarte Preis ist endgültig und beinhaltet Chauffeur, Kraftstoff, alle Autobahngebühren und Klimaanlage. Keine versteckten Kosten.",
+        text: "Die gezeigten Preise sind transparente Richtwerte pro Fahrzeug, die vor Fahrtantritt über WhatsApp bestätigt werden und Chauffeur, Kraftstoff, alle Autobahngebühren und Klimaanlage beinhalten.",
       },
     },
     {
@@ -71,7 +71,7 @@ const GERMAN_SERVICES = [
   {
     title: "Flughafentransfer",
     text: "Persönlicher Empfang mit Namensschild in der Ankunftshalle aller marokkanischen Flughäfen. Live-Flugverfolgung und 45 Minuten kostenlose Wartezeit.",
-    meta: ["Ab 40 €", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Ab ca. 40 €", "RAK · CMN · AGA · FEZ · TNG · RBA"],
     image: "/img/blog/airport-transfer.webp",
     href: "/de/airport-transfers",
     cta: "Flughafentransfers ansehen",
@@ -79,7 +79,7 @@ const GERMAN_SERVICES = [
   {
     title: "Fernstrecken & Stadt-zu-Stadt",
     text: "Marrakesch nach Essaouira, Casablanca nach Fès, Agadir nach Marrakesch. Tür-zu-Tür-Service in modernen Fahrzeugen mit Fotostopps nach Wunsch.",
-    meta: ["Festpreis pro Auto", "Ganz Marokko"],
+    meta: ["Richtpreis pro Auto", "Ganz Marokko"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/de/city-to-city",
     cta: "Strecken ansehen",
@@ -112,10 +112,10 @@ export default function GermanHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Privatchauffeur und Transfers in Marokko — Garantierte Festpreise"}</h1>
+            <h1 className="visually-hidden">{"Privatchauffeur und Transfers in Marokko — Richtpreise"}</h1>
             <HeroLines />
             <p>
-              {"Private Morocco Transfers ist Ihr verlässlicher privater Chauffeurservice für entspanntes Reisen durch Marokko — garantierte Festpreise, lizenzierte Fahrer und erstklassiger Komfort von den Flughäfen bis in die Sahara."}
+              {"Private Morocco Transfers ist Ihr verlässlicher privater Chauffeurservice für entspanntes Reisen durch Marokko — transparente Richtpreise, lizenzierte Fahrer und erstklassiger Komfort von den Flughäfen bis in die Sahara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/de/transfers" className="btn btn-gold">
@@ -181,7 +181,7 @@ export default function GermanHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Festpreis auf WhatsApp anfragen"}
+                {"Richtpreis auf WhatsApp anfragen"}
               </button>
               <p className="field-note">
                 {"Öffnet WhatsApp mit Ihren Reisedaten. Keine Vorauszahlung für ein Angebot erforderlich."}
@@ -229,7 +229,7 @@ export default function GermanHomePage() {
           <div className="head">
             <h2 className="huge">{"Beliebte Routen"}</h2>
             <p className="statement">
-              {"Festpreise pro Fahrzeug, Treibstoff und Maut inklusive. Einfach oder Hin- und Rückfahrt wählen und mit einem Klick buchen."}
+              {"Geschätzte Preise pro Fahrzeug, Treibstoff und Maut inklusive. Einfach oder Hin- und Rückfahrt wählen und mit einem Klick buchen."}
             </p>
           </div>
           <RoutePriceTable lang="de" />

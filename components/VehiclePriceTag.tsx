@@ -5,9 +5,10 @@ import { convertPrice, type Currency, EUR_RATE } from "@/lib/currency";
 
 type Props = {
   priceEur: number;
+  estLabel?: string;
 };
 
-export default function VehiclePriceTag({ priceEur }: Props) {
+export default function VehiclePriceTag({ priceEur, estLabel = "est." }: Props) {
   const [currency, setCurrency] = useState<Currency>("EUR");
 
   useEffect(() => {
@@ -32,7 +33,14 @@ export default function VehiclePriceTag({ priceEur }: Props) {
 
   return (
     <>
-      <span className="vehicle-price">{converted.formatted}</span>
+      <span className="vehicle-price">
+        {converted.formatted}
+        {estLabel ? (
+          <small style={{ fontSize: "0.5em", fontWeight: 400, marginInlineStart: "6px" }}>
+            {estLabel}
+          </small>
+        ) : null}
+      </span>
       {currency !== "MAD" ? (
         <span className="vehicle-eur">≈ {madAmount.toLocaleString()} MAD</span>
       ) : (

@@ -33,28 +33,28 @@ type WidgetService = "airport" | "city" | "day";
 const WIDGET_SERVICES: WidgetService[] = ["airport", "city", "day"];
 type WidgetCopy = { q: string; from: string; to: string };
 const WIDGET_COPY: Record<string, Partial<Record<WidgetService, WidgetCopy>> & { service: string; missing: string; price: string }> = {
-  en: { price: "Fixed price", service: "Service", missing: "Please fill in where from and where to.",
+  en: { price: "Estimated price", service: "Service", missing: "Please fill in where from and where to.",
     city: { q: "Where are you travelling?", from: "e.g. Marrakech", to: "e.g. Essaouira" },
     day: { q: "Where would you like to go?", from: "e.g. Your hotel in Marrakech", to: "e.g. Ourika Valley" } },
-  fr: { price: "Prix fixe", service: "Service", missing: "Veuillez renseigner le départ et l'arrivée.",
+  fr: { price: "Tarif estimé", service: "Service", missing: "Veuillez renseigner le départ et l'arrivée.",
     city: { q: "Où allez-vous ?", from: "ex. Marrakech", to: "ex. Essaouira" },
     day: { q: "Où souhaitez-vous aller ?", from: "ex. Votre hôtel à Marrakech", to: "ex. Vallée de l'Ourika" } },
-  es: { price: "Precio fijo", service: "Servicio", missing: "Por favor complete el origen y el destino.",
+  es: { price: "Precio estimado", service: "Servicio", missing: "Por favor complete el origen y el destino.",
     city: { q: "¿Adónde viaja?", from: "p. ej. Marrakech", to: "p. ej. Esauira" },
     day: { q: "¿Adónde le gustaría ir?", from: "p. ej. Su hotel en Marrakech", to: "p. ej. Valle del Ourika" } },
-  it: { price: "Prezzo fisso", service: "Servizio", missing: "Si prega di indicare partenza e destinazione.",
+  it: { price: "Prezzo stimato", service: "Servizio", missing: "Si prega di indicare partenza e destinazione.",
     city: { q: "Dove siete diretti?", from: "es. Marrakech", to: "es. Essaouira" },
     day: { q: "Dove vorreste andare?", from: "es. Il vostro hotel a Marrakech", to: "es. Valle dell'Ourika" } },
-  de: { price: "Festpreis", service: "Leistung", missing: "Bitte geben Sie Abfahrtsort und Zielort an.",
+  de: { price: "Geschätzter Preis", service: "Leistung", missing: "Bitte geben Sie Abfahrtsort und Zielort an.",
     city: { q: "Wohin geht die Reise?", from: "z. B. Marrakesch", to: "z. B. Essaouira" },
     day: { q: "Wohin möchten Sie fahren?", from: "z. B. Ihr Hotel in Marrakesch", to: "z. B. Ourika-Tal" } },
-  ar: { price: "السعر الثابت", service: "الخدمة", missing: "يرجى تحديد مكان الانطلاق والوجهة.",
+  ar: { price: "السعر التقديري", service: "الخدمة", missing: "يرجى تحديد مكان الانطلاق والوجهة.",
     city: { q: "إلى أين تسافر؟", from: "مثال: مراكش", to: "مثال: الصويرة" },
     day: { q: "إلى أين تود الذهاب؟", from: "مثال: فندقك في مراكش", to: "مثال: وادي أوريكا" } },
-  pt: { price: "Preço fixo", service: "Serviço", missing: "Por favor preencha o local de partida e de destino.",
+  pt: { price: "Preço estimado", service: "Serviço", missing: "Por favor preencha o local de partida e de destino.",
     city: { q: "Para onde vai viajar?", from: "ex. Marraquexe", to: "ex. Essaouira" },
     day: { q: "Para onde gostaria de ir?", from: "ex. O seu hotel em Marraquexe", to: "ex. Vale de Ourika" } },
-  nl: { price: "Vaste prijs", service: "Dienst", missing: "Vul alstublieft vertrek en bestemming in.",
+  nl: { price: "Geschatte prijs", service: "Dienst", missing: "Vul alstublieft vertrek en bestemming in.",
     city: { q: "Waar reist u naartoe?", from: "bijv. Marrakech", to: "bijv. Essaouira" },
     day: { q: "Waar wilt u naartoe?", from: "bijv. Uw hotel in Marrakech", to: "bijv. Ourika-vallei" } },
 };
@@ -234,19 +234,19 @@ export default function SiteScripts() {
         const date = val(form, "[name=date]") || "TBD";
         const pass = val(form, "[name=passengers]") || "1–3";
 
-        let text = `Hello, I'd like a fixed price quote:\n\nFrom: ${from}\nTo: ${to}\nDate: ${date}\nPassengers: ${pass}\n\nThank you!`;
-        if (isFr) text = `Bonjour! Je souhaite obtenir un devis à tarif fixe:\n\nDépart: ${from}\nArrivée: ${to}\nDate: ${date}\nPassagers: ${pass}\n\nMerci!`;
-        else if (isEs) text = `¡Hola! Me gustaría consultar un precio fijo:\n\nOrigen: ${from}\nDestino: ${to}\nFecha: ${date}\nPasajeros: ${pass}\n\n¡Gracias!`;
-        else if (isIt) text = `Buongiorno! Vorrei un preventivo a prezzo fisso:\n\nPartenza: ${from}\nDestinazione: ${to}\nData: ${date}\nPasseggeri: ${pass}\n\nGrazie!`;
-        else if (isDe) text = `Guten Tag! Ich möchte ein Festpreisangebot anfragen:\n\nAbfahrtsort: ${from}\nZielort: ${to}\nDatum: ${date}\nPassagiere: ${pass}\n\nVielen Dank!`;
-        else if (isAr) text = `السلام عليكم! أود الاستفسار عن سعر ثابت لرحلة:\n\nالانطلاق: ${from}\nالوجهة: ${to}\nالتاريخ: ${date}\nالركاب: ${pass}\n\nشكراً لكم!`;
-        else if (isPt) text = `Olá! Gostaria de um orçamento com preço fixo:\n\nPartida: ${from}\nDestino: ${to}\nData: ${date}\nPassageiros: ${pass}\n\nObrigado!`;
-        else if (isNl) text = `Hallo! Ik wil graag een offerte voor een vaste prijs:\n\nVertrek: ${from}\nBestemming: ${to}\nDatum: ${date}\nPassagiers: ${pass}\n\nBedankt!`;
+        let text = `Hello, I'd like an estimated price quote:\n\nFrom: ${from}\nTo: ${to}\nDate: ${date}\nPassengers: ${pass}\n\nThank you!`;
+        if (isFr) text = `Bonjour! Je souhaite obtenir un devis estimé:\n\nDépart: ${from}\nArrivée: ${to}\nDate: ${date}\nPassagers: ${pass}\n\nMerci!`;
+        else if (isEs) text = `¡Hola! Me gustaría consultar un precio estimado:\n\nOrigen: ${from}\nDestino: ${to}\nFecha: ${date}\nPasajeros: ${pass}\n\n¡Gracias!`;
+        else if (isIt) text = `Buongiorno! Vorrei un preventivo stimato:\n\nPartenza: ${from}\nDestinazione: ${to}\nData: ${date}\nPasseggeri: ${pass}\n\nGrazie!`;
+        else if (isDe) text = `Guten Tag! Ich möchte einen Richtpreis anfragen:\n\nAbfahrtsort: ${from}\nZielort: ${to}\nDatum: ${date}\nPassagiere: ${pass}\n\nVielen Dank!`;
+        else if (isAr) text = `السلام عليكم! أود الاستفسار عن سعر تقديري لرحلة:\n\nالانطلاق: ${from}\nالوجهة: ${to}\nالتاريخ: ${date}\nالركاب: ${pass}\n\nشكراً لكم!`;
+        else if (isPt) text = `Olá! Gostaria de um orçamento estimado:\n\nPartida: ${from}\nDestino: ${to}\nData: ${date}\nPassageiros: ${pass}\n\nObrigado!`;
+        else if (isNl) text = `Hallo! Ik wil graag een offerte voor een geschatte prijs:\n\nVertrek: ${from}\nBestemming: ${to}\nDatum: ${date}\nPassagiers: ${pass}\n\nBedankt!`;
 
-        // Fixed price shown by the From/To dropdowns (components/LocationFields.tsx).
+        // Estimated price shown by the From/To dropdowns (components/LocationFields.tsx).
         if (form.dataset.price) {
           const cut = text.lastIndexOf("\n\n");
-          const line = form.dataset.priceLine || `${WIDGET_COPY[widgetLang()].price}: €${form.dataset.price}`;
+          const line = form.dataset.priceLine || `${WIDGET_COPY[widgetLang()].price}: €${form.dataset.price} est.`;
           text = cut > 0 ? `${text.slice(0, cut)}\n${line}${text.slice(cut)}` : `${text}\n${line}`;
         }
         const serviceLabel = form.dataset.serviceLabel;
@@ -259,7 +259,7 @@ export default function SiteScripts() {
         e.preventDefault();
         const v = (n: string) => val(form, `[name=${n}]`);
         openWhatsApp(
-          `Hello, I'd like a fixed price:\n\nName: ${v("name")}\nEmail: ${v("email") || "—"}\nService: ${v("service")}\nRoute: ${v("route")}\nDate / passengers: ${v("date") || "TBD"}\nNotes: ${v("notes") || "—"}`,
+          `Hello, I'd like an estimated price:\n\nName: ${v("name")}\nEmail: ${v("email") || "—"}\nService: ${v("service")}\nRoute: ${v("route")}\nDate / passengers: ${v("date") || "TBD"}\nNotes: ${v("notes") || "—"}`,
           { route: v("route") || "Trip Brief", label: "Trip Brief Form" }
         );
       } else if (form.id === "contactForm") {

@@ -1,7 +1,7 @@
 {
   "marrakech-airport-to-marrakech": {
     "h1": "Traslado Privado del Aeropuerto de Marrakech a Marrakech Medina y Ciudad",
-    "heroSub": "Recepción personalizada en el vestíbulo de llegadas del Aeropuerto de Marrakech-Menara (RAK) y traslado directo a su riad, hotel o residencia en sedán, monovolumen o minibús privado con tarifa fija garantizada.",
+    "heroSub": "Recepción personalizada en el vestíbulo de llegadas del Aeropuerto de Marrakech-Menara (RAK) y traslado directo a su riad, hotel o residencia en sedán, monovolumen o minibús privado con tarifa estimada.",
     "routeOverviewTitle": "Su Llegada a Marrakech con Chófer Privado: Organización y Logística",
     "routeOverview": [
       "El Aeropuerto Internacional de Marrakech-Menara (RAK) se encuentra situado a solo 6 kilómetros al suroeste del casco histórico de la emblemática ciudad roja. Aunque la distancia geográfica parece reducida, con un tiempo de trayecto medio de entre 15 y 25 minutos dependiendo de la ubicación exacta de su alojamiento, aterrizar en Marrakech puede resultar una experiencia abrumadora si no se cuenta con una reserva planificada con antelación. En el exterior de las terminales proliferan intensas negociaciones, largas colas de espera bajo el sol, vehículos anticuados carentes de aire acondicionado y tarifas excesivamente infladas según el criterio del conductor. Optar por un servicio de chófer privado profesional le proporciona la máxima tranquilidad y confort desde el mismo instante en que supera los controles de aduanas marroquíes.",
@@ -15,7 +15,7 @@
       "Monitorización de vuelos en directo con 45 minutos de cortesía incluidos ante posibles retrasos.",
       "Traslado puerta a puerta hasta su hotel o coordinación con mozo de maletas en el acceso al riad.",
       "Vehículos modernos, climatizados, muy espaciosos y dotados de amplios maleteros para todo su equipaje.",
-      "Tarifa fija oficial por vehículo completo, sin suplemento nocturno, sin taxímetro ni sorpresas.",
+      "Tarifa estimada por vehículo completo, sin suplemento nocturno, sin taxímetro ni sorpresas.",
       "Chóferes profesionales bilingües con acreditación oficial del Ministerio de Turismo y seguros completos."
     ],
     "whatToSeeTitle": "Qué Descubrirá en su Trayecto desde el Aeropuerto",
@@ -42,7 +42,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado desde el aeropuerto de Marrakech hasta el centro o la medina?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) para un sedán de confort estándar (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 14 plazas). El coste es totalmente cerrado por vehículo e incluye la espera en el aeropuerto, la gestión de equipajes, peajes y la asistencia de llegada."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) para un sedán de confort estándar (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 14 plazas). El coste es estimado por vehículo e incluye la espera en el aeropuerto, la gestión de equipajes, peajes y la asistencia de llegada."
       },
       {
         "q": "¿Dónde y cómo encontraré a mi chófer privado al salir del avión?",
@@ -66,7 +66,7 @@
       },
       {
         "q": "¿Existe algún recargo por vuelos nocturnos o llegadas a altas horas de la madrugada?",
-        "a": "No, nuestras tarifas fijas operan las 24 horas del día y los 7 días de la semana sin modificaciones. No cobramos ningún suplemento nocturno, tasa de festivo ni costes adicionales ocultos por aterrizar a medianoche o a primera hora de la mañana."
+        "a": "No, nuestras tarifas estimadas operan las 24 horas del día y los 7 días de la semana sin modificaciones. No cobramos ningún suplemento nocturno, tasa de festivo ni costes adicionales ocultos por aterrizar a medianoche o a primera hora de la mañana."
       }
     ]
   },
@@ -87,7 +87,7 @@
       "Posibilidad de parada cultural en una cooperativa femenina tradicional de aceite de argán puro.",
       "Flota moderna con climatización bizona, amplio espacio de carga para equipaje y sillas infantiles gratis.",
       "Llegada cómoda junto a las puertas de la medina de Esauira con asistencia completa en la descarga.",
-      "Tarifa fija garantizada por vehículo privado que incluye peajes, combustible e impuestos."
+      "Tarifa estimada por vehículo privado que incluye peajes, combustible e impuestos."
     ],
     "whatToSeeTitle": "Lugares Destacados y Paisajes Durante el Viaje",
     "whatToSeeIntro": "El recorrido en dirección oeste desde Marrakech hacia el océano Atlántico ofrece una sorprendente transición natural por el corazón del campo marroquí.",
@@ -113,7 +113,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un traslado privado de Marrakech a Esauira?",
-        "a": "La tarifa fija cerrada es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio es íntegro por el vehículo reservado, independientemente del número de acompañantes dentro de su capacidad."
+        "a": "La tarifa estimada es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio es íntegro por el vehículo reservado, independientemente del número de acompañantes dentro de su capacidad."
       },
       {
         "q": "¿Se puede viajar en tren entre Marrakech y Esauira?",
@@ -184,7 +184,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta contratar un chófer privado desde el Aeropuerto de Casablanca hasta Marrakech?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán ejecutivo de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 personas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 14 plazas). El importe incluye todos los peajes de la autopista A3, el carburante y la atención personalizada."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán ejecutivo de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 personas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 14 plazas). El importe incluye todos los peajes de la autopista A3, el carburante y la atención personalizada."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Marrakech desde el aeropuerto de Casablanca (CMN)?",
@@ -229,7 +229,7 @@
       "Conexión directa por autopista A3 en 3 horas de puerta a puerta sin transbordos intermedios.",
       "Flota de primer nivel: sedanes modernos, monovolúmenes espaciosos Mercedes Vito y minibuses confortables.",
       "Paradas de descanso personalizadas en modernas áreas de servicio de la autopista para café y aperitivos.",
-      "Tarifa cerrada y totalmente transparente con todos los peajes e hidrocarburos incluidos en el precio.",
+      "Tarifa estimada y totalmente transparente con todos los peajes e hidrocarburos incluidos en el precio.",
       "Asistencia completa y dedicada para la carga y descarga de todo su equipaje en origen y destino."
     ],
     "whatToSeeTitle": "Puntos de Interés a lo Largo de la Ruta Casablanca - Marrakech",
@@ -256,7 +256,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un trayecto de ida en coche privado de Casablanca a Marrakech?",
-        "a": "El precio cerrado del servicio es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste incluye la totalidad de los peajes de la autopista y el combustible."
+        "a": "El precio estimado del servicio es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste incluye la totalidad de los peajes de la autopista y el combustible."
       },
       {
         "q": "¿Cuánto tiempo dura el viaje de centro a centro en coche particular?",
@@ -331,7 +331,7 @@
     "faqs": [
       {
         "q": "¿Qué precio tiene el traslado con chófer privado entre Marrakech y Fez?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la totalidad de los costes de combustible, peajes y seguros de viaje."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la totalidad de los costes de combustible, peajes y seguros de viaje."
       },
       {
         "q": "¿Cuántas horas de trayecto se deben prever para este itinerario?",
@@ -403,7 +403,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta el traslado privado de Fez a Marrakech?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un espacioso monovolumen tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El precio es fijo por vehículo e incluye combustible, peajes e impuestos."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un espacioso monovolumen tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El precio es estimado por vehículo e incluye combustible, peajes e impuestos."
       },
       {
         "q": "¿Cuál es la duración total del trayecto entre Fez y Marrakech?",
@@ -452,7 +452,7 @@
       "Posibilidad de traslado directo hasta Taghazout Bay, Tamraght o los campos de golf de Taghazout.",
       "Vehículos modernos y espaciosos con capacidad para transportar tablas de surf y equipajes voluminosos.",
       "Paradas de descanso flexibles en modernas áreas de servicio de autopista con cafeterías de calidad.",
-      "Tarifa fija oficial por vehículo que incluye todos los peajes de autopista, seguros y combustible.",
+      "Tarifa estimada por vehículo que incluye todos los peajes de autopista, seguros y combustible.",
       "Chóferes profesionales experimentados y expertos en la conducción en la red viaria marroquí."
     ],
     "whatToSeeTitle": "Hitos Visuales y Paisajes en la Ruta hacia el Atlántico",
@@ -479,7 +479,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta el traslado privado de Marrakech a Agadir?",
-        "a": "La tarifa cerrada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán confortable (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). Todos los peajes de la autopista A7 y el combustible están incluidos."
+        "a": "La tarifa estimada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán confortable (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). Todos los peajes de la autopista A7 y el combustible están incluidos."
       },
       {
         "q": "¿Cuánto tiempo se tarda en coche privado entre Marrakech y Agadir?",
@@ -555,7 +555,7 @@
     "faqs": [
       {
         "q": "¿Cuál es la tarifa de un traslado privado de Marrakech a Merzouga?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en sedán de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) en un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio incluye combustible, peajes y seguros de transporte."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en sedán de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) en un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio incluye combustible, peajes y seguros de transporte."
       },
       {
         "q": "¿Es posible realizar todo el trayecto de forma directa en un solo día?",
@@ -627,7 +627,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado de Fez a Merzouga?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio incluye el coche completo, combustible, tasas y seguros."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio incluye el coche completo, combustible, tasas y seguros."
       },
       {
         "q": "¿Cuál es la duración del viaje de Fez a Merzouga en vehículo privado?",
@@ -673,7 +673,7 @@
       "Horario de salida totalmente libre y adaptado a sus preferencias personales desde su alojamiento.",
       "Pausas de descanso a demanda para almorzar o tomar fotografías en la histórica ciudad de Uazzan.",
       "Llegada cómoda hasta las puertas peatonales de la medina azul de Chauen con auxilio para el equipaje.",
-      "Tarifa fija cerrada y garantizada por vehículo completo con combustible y peajes incluidos."
+      "Tarifa estimada por vehículo completo con combustible y peajes incluidos."
     ],
     "whatToSeeTitle": "Contrastes y Paisajes en la Ruta hacia el Rif",
     "whatToSeeIntro": "Este gran trayecto atraviesa Marruecos de sur a norte, ofreciendo una sorprendente sucesión de paisajes agrícolas, colinas verdes y perfiles montañosos.",
@@ -699,7 +699,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta el traslado privado directo de Marrakech a Chauen?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El coste incluye todos los peajes de autopista, combustible y seguros."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El coste incluye todos los peajes de autopista, combustible y seguros."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Chauen desde Marrakech?",
@@ -745,7 +745,7 @@
       "Paradas fotográficas panorámicas y descansos para café totalmente flexibles en los miradores del Rif.",
       "Vehículos modernos con aire acondicionado potente, gran capacidad de maletero y sillas infantiles gratuitas.",
       "Llegada cómoda hasta las puertas peatonales de la medina azul de Chauen con asistencia de equipaje.",
-      "Tarifa cerrada garantizada por vehículo completo con combustible, tasas e impuestos incluidos."
+      "Tarifa estimada por vehículo completo con combustible, tasas e impuestos incluidos."
     ],
     "whatToSeeTitle": "Puntos de Interés Panorámicos en la Ruta",
     "whatToSeeIntro": "El ascenso desde la costa del Estrecho de Gibraltar hacia las cumbres del Rif brinda paisajes de gran belleza natural y tradición artesanal.",
@@ -771,7 +771,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado de Tánger a Chauen?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la totalidad de tasas, combustible y asistencia."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la totalidad de tasas, combustible y asistencia."
       },
       {
         "q": "¿Pueden recogernos en el Puerto de Tánger Med o en el Puerto de Tánger Ville?",
@@ -821,7 +821,7 @@
       "Posibilidad de realizar paradas panorámicas en la ciudad de Uazzan y en el embalse de El Wahda.",
       "Vehículos modernos dotados de potente climatización y amplios maleteros para todo su equipaje.",
       "Llegada cómoda hasta las puertas peatonales de Chauen con ayuda directa para sus maletas.",
-      "Tarifa fija oficial por vehículo completo, con carburante, peajes y seguros de transporte incluidos."
+      "Tarifa estimada por vehículo completo, con carburante, peajes y seguros de transporte incluidos."
     ],
     "whatToSeeTitle": "Hitos Visuales y Paisajes en el Trayecto Fez - Chauen",
     "whatToSeeIntro": "El recorrido hacia el noroeste desde Fez hacia las montañas del Rif ofrece un mosaico de paisajes agrícolas y panorámicas montañosas.",
@@ -847,7 +847,7 @@
     "faqs": [
       {
         "q": "¿Cuál es la tarifa de un traslado privado de Fez a Chauen?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (para 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El coste incluye el vehículo completo, el conductor, el combustible y las tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (para 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El coste incluye el vehículo completo, el conductor, el combustible y las tasas."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Chauen desde Fez en coche privado?",
@@ -896,7 +896,7 @@
       "Traslado directo en 50 minutos hasta Taghazout, Tamraght o Taghazout Bay sin paradas intermedias.",
       "Vehículos de gran capacidad idóneos para transportar múltiples fundas de tablas de surf sin recargo.",
       "Seguimiento telemático de vuelos en directo con 45 minutos de cortesía incluidos ante posibles retrasos.",
-      "Tarifa fija oficial por vehículo completo, sin suplemento nocturno y con todos los costes incluidos.",
+      "Tarifa estimada por vehículo completo, sin suplemento nocturno y con todos los costes incluidos.",
       "Chóferes profesionales locales amables, con gran conocimiento de la zona y acreditación turística oficial."
     ],
     "whatToSeeTitle": "Hitos Costeros y Visuales en la Ruta",
@@ -923,7 +923,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado del Aeropuerto de Agadir a Taghazout?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es final por vehículo e incluye esperas, equipaje y tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es final por vehículo e incluye esperas, equipaje y tasas."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Taghazout desde el aeropuerto AGA?",
@@ -957,7 +957,7 @@
   },
   "agadir-airport-to-agadir": {
     "h1": "Traslado Privado del Aeropuerto de Agadir (AGA) a Agadir Centro y Paseo Marítimo",
-    "heroSub": "Recepción exclusiva en el Aeropuerto de Agadir-Al Massira (AGA) y traslado puerta a puerta a su hotel o resort frente al mar en sedán o monovolumen privado a precio fijo sin sorpresas.",
+    "heroSub": "Recepción exclusiva en el Aeropuerto de Agadir-Al Massira (AGA) y traslado puerta a puerta a su hotel o resort frente al mar en sedán o monovolumen privado a precio estimado sin sorpresas.",
     "routeOverviewTitle": "Su Llegada al Aeropuerto de Agadir: Traslado Cómodo y Sin Esperas",
     "routeOverview": [
       "El Aeropuerto Internacional Al Massira de Agadir (AGA) está emplazado a unos 25 kilómetros al sureste del centro metropolitano y de la magnífica bahía de playa dorada de Agadir. Al aterrizar en la principal terminal aérea del suroeste de Marruecos, muchos viajeros se encuentran con intensas negociaciones en las paradas de taxis, esperas prolongadas bajo las altas temperaturas del Souss y vehículos que no reúnen las condiciones deseables de confort, aire acondicionado o capacidad de carga para maletas familiares.",
@@ -972,7 +972,7 @@
       "Traslado rápido y directo de puerta a puerta en unos 30 minutos hasta cualquier hotel de Agadir.",
       "Seguimiento en directo del estado de su vuelo con 45 minutos de cortesía incluidos sin cargo.",
       "Flota moderna y climatizada: sedanes ejecutivos confortables y monovolúmenes espaciosos tipo van.",
-      "Tarifa fija oficial por vehículo completo, sin taxímetro, sin sorpresas y sin recargo nocturno.",
+      "Tarifa estimada por vehículo completo, sin taxímetro, sin sorpresas y sin recargo nocturno.",
       "Chóferes profesionales locales amables, con licencia turística del Ministerio y seguros integrales."
     ],
     "whatToSeeTitle": "Qué Descubrirá en su Trayecto hacia Agadir",
@@ -999,7 +999,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un traslado privado del Aeropuerto de Agadir al centro o paseo marítimo?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es fijo por vehículo e incluye maletas, bienvenida y tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es estimado por vehículo e incluye maletas, bienvenida y tasas."
       },
       {
         "q": "¿Cuánto tiempo dura el trayecto en coche privado hasta el hotel?",
@@ -1075,7 +1075,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un traslado privado directo del Aeropuerto de Marrakech a Esauira?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El precio es fijo por vehículo e incluye todos los peajes, gasolina y asistencia."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El precio es estimado por vehículo e incluye todos los peajes, gasolina y asistencia."
       },
       {
         "q": "¿Cuánto tiempo dura el trayecto entre el aeropuerto de Marrakech y Esauira?",
@@ -1125,7 +1125,7 @@
       "Acceso directo y garantizado hasta los campamentos más aislados y exclusivos de las colinas de Agafay.",
       "Opción de ida y vuelta con espera del conductor para disfrutar del atardecer y una cena bajo las estrellas.",
       "Posibilidad de coordinar paseos en dromedario con turbante tradicional o rutas guiadas en quad.",
-      "Tarifa fija oficial por vehículo completo sin suplementos nocturnos para el viaje de regreso."
+      "Tarifa estimada por vehículo completo sin suplementos nocturnos para el viaje de regreso."
     ],
     "whatToSeeTitle": "La Belleza Visual y Singular del Desierto de Agafay",
     "whatToSeeIntro": "A escasa distancia de los vergeles de Marrakech, el paisaje sufre una sobrecogedora transformación mineral.",
@@ -1151,7 +1151,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado de Marrakech al Desierto de Agafay?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre el vehículo completo, combustible y asistencia."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre el vehículo completo, combustible y asistencia."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Agafay desde el centro de Marrakech?",
@@ -1201,7 +1201,7 @@
       "Total libertad para programar descansos fotográficos en los puentes colgantes y pueblos de adobe.",
       "Posibilidad de visitar cooperativas tradicionales de argán y jardines bioaromáticos sin prisas.",
       "Tiempo libre amplio para subir a las cascadas de Setti Fatma y almorzar en las terrazas sobre el río.",
-      "Tarifa fija oficial por vehículo completo con combustible, peajes y espera del chófer incluidos."
+      "Tarifa estimada por vehículo completo con combustible, peajes y espera del chófer incluidos."
     ],
     "whatToSeeTitle": "Tesoros Naturales y Tradiciones en el Valle de Ourika",
     "whatToSeeIntro": "El recorrido a lo largo del río Ourika revela paisajes de montaña exuberantes y modos de vida ancestrales.",
@@ -1227,7 +1227,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un chófer privado para una jornada completa en el Valle de Ourika?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la jornada entera, traslados, combustible y la espera del conductor."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la jornada entera, traslados, combustible y la espera del conductor."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar al Valle de Ourika desde Marrakech?",
@@ -1277,7 +1277,7 @@
       "Chóferes profesionales experimentados y con amplio dominio de la conducción en puertos del Atlas.",
       "Coordinación opcional de mulas de carga y porteadores para el acceso a alojamientos en aldeas altas.",
       "Horarios de recogida 100 % flexibles adaptados a sus planes de trekking y ascensiones al Tubkal.",
-      "Tarifa fija garantizada por vehículo completo, con combustible e impuestos incluidos sin suplementos."
+      "Tarifa estimada por vehículo completo, con combustible e impuestos incluidos sin suplementos."
     ],
     "whatToSeeTitle": "Hitos Paisajísticos en la Ascensión al Macizo del Tubkal",
     "whatToSeeIntro": "El viaje desde Marrakech hacia el corazón del Atlas ofrece una sucesión de cañones rocosos y valles alpinos.",
@@ -1303,7 +1303,7 @@
     "faqs": [
       {
         "q": "¿Cuál es la tarifa de un traslado privado de Marrakech a Imlil?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es por el vehículo entero e incluye combustible y tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es por el vehículo entero e incluye combustible y tasas."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Imlil desde Marrakech?",
@@ -1353,7 +1353,7 @@
       "Flexibilidad total de horarios y paradas de descanso en la ruta sin imposiciones de grupos grandes.",
       "Tiempo libre amplio para recorrer los senderos, subir en barca y comer en terrazas panorámicas.",
       "Encuentro cercano en libertad con los macacos salvajes de Berbería que habitan en el cañón.",
-      "Tarifa fija oficial por vehículo completo que incluye combustible, peajes y la espera del chófer."
+      "Tarifa estimada por vehículo completo que incluye combustible, peajes y la espera del chófer."
     ],
     "whatToSeeTitle": "Atracciones Imprescindibles en las Cascadas de Ouzoud",
     "whatToSeeIntro": "El enclave natural de Ouzoud combina saltos de agua espectaculares, fauna salvaje y tradiciones rurales.",
@@ -1379,7 +1379,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta una excursión privada de día completo a las Cascadas de Ouzoud?",
-        "a": "La tarifa cerrada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio es completo por el vehículo y cubre gasolina, traslados y el tiempo de espera del conductor."
+        "a": "La tarifa estimada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio es completo por el vehículo y cubre gasolina, traslados y el tiempo de espera del conductor."
       },
       {
         "q": "¿Cuál es la duración de la ruta en coche entre Marrakech y Ouzoud?",
@@ -1429,7 +1429,7 @@
       "Posibilidad de incluir la visita cultural a la histórica Kasbah de Telouet y el Valle de Ounila.",
       "Tiempo libre amplio para recorrer sin prisas el ksar de Ait Ben Hadu y sus rincones cinematográficos.",
       "Flexibilidad total de horarios y almuerzo en restaurantes con vistas privilegiadas a la fortaleza.",
-      "Tarifa fija oficial por vehículo completo con combustible, peajes y tiempo de espera incluidos."
+      "Tarifa estimada por vehículo completo con combustible, peajes y tiempo de espera incluidos."
     ],
     "whatToSeeTitle": "Hitos Arquitectónicos y Paisajes en la Ruta del Atlas",
     "whatToSeeIntro": "El cruce de la gran cordillera hacia el sur desértico ofrece una de las experiencias visuales más impactantes de Marruecos.",
@@ -1455,7 +1455,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta una excursión o traslado privado de Marrakech a Ait Ben Hadu?",
-        "a": "El precio cerrado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es completo por el vehículo e incluye combustible, traslados y el tiempo de espera del chófer."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es completo por el vehículo e incluye combustible, traslados y el tiempo de espera del chófer."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Ait Ben Hadu desde Marrakech?",

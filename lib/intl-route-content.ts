@@ -340,18 +340,22 @@ export function translateHighlight(
     });
   }
 
-  // Pattern 4: Guaranteed fixed rate / Fixed price €X per vehicle with 0% deposit under €300
+  // Pattern 4: Guaranteed fixed rate / Estimated price €X per vehicle with 0% deposit under €300
   const mRate =
     rawHighlight.match(/^Guaranteed fixed rate of €(\d+) per vehicle/) ||
-    rawHighlight.match(/^Fixed price €(\d+) per vehicle with 0% deposit/);
+    rawHighlight.match(/^Estimated rate of €(\d+) per vehicle/) ||
+    rawHighlight.match(/^Fixed price €(\d+) per vehicle with 0% deposit/) ||
+    rawHighlight.match(/^Estimated price €(\d+) per vehicle with 0% deposit/);
   if (mRate) {
     return interpolateTemplate(dict.highlightPatterns.fixedRateVehicle, {
       price: mRate[1],
     });
   }
 
-  // Pattern 5: Fixed price €X per vehicle — all taxes, airport parking fees and luggage included
-  const mTax = rawHighlight.match(/^Fixed price €(\d+) per vehicle — all taxes/);
+  // Pattern 5: Estimated/Fixed price €X per vehicle — all taxes, airport parking fees and luggage included
+  const mTax =
+    rawHighlight.match(/^Fixed price €(\d+) per vehicle — all taxes/) ||
+    rawHighlight.match(/^Estimated price €(\d+) per vehicle — all taxes/);
   if (mTax) {
     return interpolateTemplate(dict.highlightPatterns.fixedRateAllTaxes, {
       price: mTax[1],
@@ -365,8 +369,21 @@ function compactPlace(name: string): string {
   return name.replace(/\s*\([^)]*\)/g, "").trim();
 }
 
+const INTL_TITLE_PRICE_TAG: Record<IntlLang, (p: number) => string> = {
+  es: (p) => `€${p} est.`,
+  it: (p) => `€${p} stima`,
+  de: (p) => `ca. €${p}`,
+  ar: (p) => `€${p} تقديري`,
+  pt: (p) => `€${p} est.`,
+  nl: (p) => `€${p} gesch.`,
+};
+
+export function formatIntlTitlePriceTag(price: number, lang: IntlLang): string {
+  return (INTL_TITLE_PRICE_TAG[lang] || INTL_TITLE_PRICE_TAG.es)(price);
+}
+
 /**
- * Formats <title> as "{H1} | €{price}" while keeping total character length <= 60.
+ * Formats <title> as "{H1} | {estimated price}" while keeping total character length <= 60.
  */
 export function buildIntlMetaTitle(params: {
   fromLocal: string;
@@ -377,9 +394,10 @@ export function buildIntlMetaTitle(params: {
 }): string {
   const dict = getRouteUiDict(params.lang);
   const price = params.priceSedan;
+  const priceTag = formatIntlTitlePriceTag(price, params.lang);
 
   if (params.customH1) {
-    const withH1 = `${params.customH1} | €${price}`;
+    const withH1 = `${params.customH1} | ${priceTag}`;
     if (withH1.length <= 60) return withH1;
   }
 
@@ -397,14 +415,14 @@ export function buildIntlMetaTitle(params: {
     }
   }
 
-  // Fallback: safely shorten the route part while preserving " | €{price}"
-  const suffix = ` | €${price}`;
+  // Fallback: safely shorten the route part while preserving " | {priceTag}"
+  const suffix = ` | ${priceTag}`;
   const rawShort = interpolateTemplate(dict.meta.titleShort, {
     from: compactPlace(params.fromLocal),
     to: compactPlace(params.toLocal),
     price,
   });
-  const base = rawShort.replace(suffix, "").trim();
+  const base = rawShort.replace(suffix, "").replace(` | €${price}`, "").trim();
   const maxBaseLen = 60 - suffix.length;
   const trimmed = base.slice(0, maxBaseLen).trim().replace(/[\s→–-]+$/, "");
   return `${trimmed}${suffix}`;

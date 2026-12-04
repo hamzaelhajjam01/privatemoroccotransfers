@@ -52,7 +52,7 @@ export default function SupportPage() {
                 {"Pricing"}
               </h3>
               <p style={{ fontSize: "0.85rem", color: "var(--grey-500)", marginTop: "8px" }}>
-                {"Fixed prices, what's included, payment methods"}
+                {"Estimated prices, what's included, payment methods"}
               </p>
             </Link>
             <Link href="/cancellation" style={{ display: "block", border: "1px solid var(--rule)", padding: "32px", textAlign: "center", transition: "border-color 0.2s" }} className="topic-card">
@@ -114,10 +114,10 @@ export default function SupportPage() {
           <div style={{ border: "1px solid var(--rule)", padding: "32px", marginBottom: "48px" }}>
             <span className="section-label">Driver Standards &amp; Guarantee</span>
             <h2 className="heading-md mt-12" style={{ marginBottom: "14px" }}>
-              Fixed All-Inclusive Pricing &amp; Peace-of-Mind Support
+              Transparent Estimated Pricing &amp; Peace-of-Mind Support
             </h2>
             <p style={{ fontSize: "0.95rem", color: "var(--muted)", lineHeight: 1.7, marginBottom: "12px" }}>
-              Every route quoted by Private Morocco Transfers is locked in advance per vehicle—never per passenger—and includes motorway tolls, fuel, air conditioning, airport parking, and door-to-door luggage assistance. Whether you book a late-night arrival at Marrakech Menara (RAK) or Casablanca Mohammed V (CMN), a cross-country ride to Fes, Tangier, or Chefchaouen, or a multi-day Sahara expedition, our team sends your driver&apos;s name, WhatsApp contact, and vehicle plate ahead of pickup.
+              Every route quoted by Private Morocco Transfers is estimated in advance per vehicle—never per passenger—and confirmed before pickup, covering motorway tolls, fuel, air conditioning, airport parking, and door-to-door luggage assistance. Whether you book a late-night arrival at Marrakech Menara (RAK) or Casablanca Mohammed V (CMN), a cross-country ride to Fes, Tangier, or Chefchaouen, or a multi-day Sahara expedition, our team sends your driver&apos;s name, WhatsApp contact, and vehicle plate ahead of pickup.
             </p>
             <p style={{ fontSize: "0.95rem", color: "var(--muted)", lineHeight: 1.7, margin: 0 }}>
               If your travel plans shift after landing or your group requires a larger Mercedes Vito van or certified infant seat, contact dispatch anytime on WhatsApp for priority itinerary adjustments without hidden surcharges.

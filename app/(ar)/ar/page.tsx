@@ -10,8 +10,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "سائق خاص وتوصيل VIP في المغرب — أسعار ثابتة ومضمونة" },
-  description: "خدمة سائق خاص وتوصيل فندقي ومطارات في المغرب بأسعار ثابتة ومؤكدة. استقبال بالمطارات، جولات سياحية بين المدن ورحلات صحراوية بسيارات فخمة وسائقين مرخصين. حجز فوري عبر واتساب.",
+  title: { absolute: "سائق خاص وتوصيل VIP في المغرب — أسعار تقديرية شفافة" },
+  description: "خدمة سائق خاص وتوصيل فندقي ومطارات في المغرب بأسعار تقديرية شفافة. استقبال بالمطارات، جولات سياحية بين المدن ورحلات صحراوية بسيارات فخمة وسائقين مرخصين. حجز فوري عبر واتساب.",
   alternates: {
     canonical: `${SITE_URL}/ar`,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "سائق خاص وتوصيل VIP في المغرب — أسعار ثابتة شاملة",
+    title: "سائق خاص وتوصيل VIP في المغرب — أسعار تقديرية شاملة",
     description: "خدمات التوصيل الخاص الفاخر وسيارات مرسيدس بسائق خاص في المغرب من المطار إلى الصحراء.",
     url: `${SITE_URL}/ar`,
     siteName: SITE_NAME,
@@ -40,7 +40,7 @@ const ARABIC_SERVICES = [
   {
     title: "استقبال وتوصيل المطارات",
     text: "استقبال شخصي مع لوحة باسمكم في صالة الوصول بجميع مطارات المغرب (مراكش، كازابلانكا، طنجة، أكادير، فاس). متابعة مباشرة للرحلات و45 دقيقة انتظار مجاني.",
-    meta: ["ابتداءً من 35€", "مراكش · كازا · طنجة · أكادير"],
+    meta: ["ابتداءً من 40€ تقديري", "مراكش · كازا · طنجة · أكادير"],
     image: "/img/blog/airport-transfer.webp",
     href: "/ar/airport-transfers",
     cta: "تفاصيل توصيل المطارات",
@@ -48,7 +48,7 @@ const ARABIC_SERVICES = [
   {
     title: "تنقلات خاصة بين المدن",
     text: "من مراكش إلى الصويرة، من الدار البيضاء إلى فاس، من طنجة إلى شفشاون. سيارات حديثة ومريحة من الباب إلى الباب مع وقفات استراحة وتصوير حسب رغبتكم.",
-    meta: ["سعر ثابت للسيارة بالكامل", "جميع مدن المغرب"],
+    meta: ["سعر تقديري للسيارة بالكامل", "جميع مدن المغرب"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/ar/city-to-city",
     cta: "عرض خطوط السير",
@@ -77,10 +77,10 @@ export default function ArabicHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"خدمة سائق خاص وتوصيل في المغرب — أسعار ثابتة مضمونة"}</h1>
+            <h1 className="visually-hidden">{"خدمة سائق خاص وتوصيل في المغرب — أسعار تقديرية شفافة"}</h1>
             <HeroLines />
             <p>
-              {"برايفت مورو ترانسفيرز هي وجهتكم الأولى لخدمات السائق الخاص والتوصيل الراقي في المغرب — أسعار ثابتة ومضمونة، سائقون محترفون ومرخصون، ورحلات مريحة وآمنة من المطارات إلى أعماق الصحراء."}
+              {"برايفت مورو ترانسفيرز هي وجهتكم الأولى لخدمات السائق الخاص والتوصيل الراقي في المغرب — أسعار تقديرية واضحة، سائقون محترفون ومرخصون، ورحلات مريحة وآمنة من المطارات إلى أعماق الصحراء."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/ar/transfers" className="btn btn-gold">
@@ -146,7 +146,7 @@ export default function ArabicHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"الحصول على سعر ثابت عبر واتساب"}
+                {"الحصول على سعر تقديري عبر واتساب"}
               </button>
               <p className="field-note">
                 {"يفتح واتساب مباشرة مع تفاصيل رحلتك. لا يلزم دفع أي عربون للحصول على السعر."}
@@ -194,7 +194,7 @@ export default function ArabicHomePage() {
           <div className="head">
             <h2 className="huge">{"أشهر المسارات والتنقلات"}</h2>
             <p className="statement">
-              {"أسعار ثابتة للمركبة بالكامل، شاملة الوقود ورسوم الطرق السيارة. اختر الذهاب فقط أو الذهاب والعودة واحجز بنقرة واحدة."}
+              {"أسعار تقديرية للمركبة بالكامل، شاملة الوقود ورسوم الطرق السيارة. اختر الذهاب فقط أو الذهاب والعودة واحجز بنقرة واحدة."}
             </p>
           </div>
           <RoutePriceTable lang="ar" />

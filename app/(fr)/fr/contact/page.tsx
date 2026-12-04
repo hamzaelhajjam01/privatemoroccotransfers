@@ -4,7 +4,7 @@ import { SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/si
 
 export const metadata: Metadata = {
   title: { absolute: "Contact & Réservation — Chauffeur Privé Maroc" },
-  description: "Réservez votre chauffeur privé au Maroc. Envoyez votre itinéraire et vos dates pour obtenir un tarif fixe immédiat sur WhatsApp. Aucun paiement requis à la réservation sous 300 €.",
+  description: "Réservez votre chauffeur privé au Maroc. Envoyez votre itinéraire et vos dates pour obtenir un tarif estimé sur WhatsApp. Aucun paiement requis à la réservation sous 300 €.",
   alternates: buildMultilingualAlternates("/contact", "fr"),
 };
 
@@ -28,7 +28,7 @@ export default function FrenchContactPage() {
             Chauffeur Privé
           </h1>
           <p className="hero-sub">
-            Indiquez-nous vos détails de voyage ci-dessous pour recevoir une confirmation immédiate de votre tarif fixe. Aucun paiement d'avance requis sous 300 €.
+            Indiquez-nous vos détails de voyage ci-dessous pour recevoir une confirmation rapide de votre tarif estimé. Aucun paiement d'avance requis sous 300 €.
           </p>
         </div>
       </div>

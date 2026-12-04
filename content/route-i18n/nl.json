@@ -43,7 +43,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer tussen Luchthaven Marrakesh en het stadscentrum of de medina?",
-        "a": "Het gegarandeerde vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime gezinsmonovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Deze prijzen gelden per voertuig en zijn inclusief wachttijd, bagageafhandeling en assistentie bij aankomst."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime gezinsmonovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Deze prijzen gelden per voertuig en zijn inclusief wachttijd, bagageafhandeling en assistentie bij aankomst."
       },
       {
         "q": "Waar ontmoet ik mijn privéchauffeur na de landing op de luchthaven?",
@@ -229,7 +229,7 @@
   },
   "casablanca-to-marrakech": {
     "h1": "Privétransfer Casablanca Stadscentrum naar Marrakesh",
-    "heroSub": "Reis comfortabel van deur tot deur tussen het centrum van Casablanca en Marrakesh (240 km, 3 uur) via de snelweg A3. Privévoertuigen met airconditioning, professionele chauffeurs en vaste all-inclusive tarieven.",
+    "heroSub": "Reis comfortabel van deur tot deur tussen het centrum van Casablanca en Marrakesh (240 km, 3 uur) via de snelweg A3. Privévoertuigen met airconditioning, professionele chauffeurs en geschatte all-inclusive tarieven.",
     "routeOverviewTitle": "Van de Economische Hoofdstad naar de Okerkleurige Stad: Exclusief Reiscomfort",
     "routeOverview": [
       "De route tussen het bruisende zakencentrum van Casablanca en het magische Marrakesh is een van de belangrijkste en meest bereisde corridors van het koninkrijk. Over een afstand van ongeveer 240 kilometer verbindt de moderne tolautosnelweg A3 de Atlantische metropool met de voet van het Hoge Atlasgebergte. Een privétransfer met eigen chauffeur biedt de ultieme combinatie van snelheid, comfort en persoonlijke flexibiliteit, met een gemiddelde reistijd van circa 3 uur van deur tot deur.",
@@ -245,7 +245,7 @@
       "Rechtstreekse snelwegrit A3 in circa 3 uur van deur tot deur zonder overstap of wachttijd.",
       "Hoogwaardig wagenpark: luxe berlines, Mercedes Vito vans en ruime VIP-minibussen.",
       "Flexibele pauzes op moderne snelwegstations voor verse koffie, broodjes en versnaperingen.",
-      "Transparant vast tarief per voertuig inclusief alle tolkosten, brandstof en belastingen.",
+      "Transparant geschat tarief per voertuig inclusief alle tolkosten, brandstof en belastingen.",
       "Volledige assistentie bij het in- en uitladen van uw bagage bij vertrek en aankomst."
     ],
     "whatToSeeTitle": "Het Landschap Tussen Casablanca en Marrakesh",
@@ -322,7 +322,7 @@
       "Fotostops bij de bronnen van Aïn Asserdoun en in het fotogenieke alpendorp Ifrane.",
       "Ontmoeting met de beroemde wilde berberapen in de uitgestrekte cederbossen van Azrou.",
       "Ruime, geklimatiseerde voertuigen met royale beenruimte voor maximaal reiscomfort.",
-      "Vaste all-inclusive prijs per voertuig inclusief brandstof, tolwegen en chauffeursservice.",
+      "Geschatte all-inclusive prijs per voertuig inclusief brandstof, tolwegen en chauffeursservice.",
       "Deur-tot-deur service met bagagebegeleiding tot aan de toegang van uw riad in Fez."
     ],
     "whatToSeeTitle": "Hoogtepunten Langs de Route tussen Marrakesh en Fez",
@@ -349,7 +349,7 @@
     "faqs": [
       {
         "q": "Wat kost een privéchauffeur tussen Marrakesh en Fez?",
-        "a": "Het vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Brandstof en tolgelden zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Brandstof en tolgelden zijn inbegrepen."
       },
       {
         "q": "Hoeveel uur duurt deze lange tocht door Marokko?",
@@ -425,7 +425,7 @@
     "faqs": [
       {
         "q": "Wat kost de privétransfer van Fez naar Marrakesh?",
-        "a": "Het gegarandeerde vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito monovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief tolwegen en brandstof."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito monovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief tolwegen en brandstof."
       },
       {
         "q": "Hoe lang duurt de rit en hoeveel pauzes zijn inbegrepen?",
@@ -767,7 +767,7 @@
   },
   "tangier-to-chefchaouen": {
     "h1": "Privétransfer Tanger naar Chefchaouen (De Blauwe Stad)",
-    "heroSub": "Reis ontspannen en rechtstreeks van Tanger naar Chefchaouen (ca. 115 km, 2-2,5 uur) via het spectaculaire Rifgebergte. Privévoertuigen met airconditioning en vaste all-inclusive tarieven vanaf luchthaven, haven of stad.",
+    "heroSub": "Reis ontspannen en rechtstreeks van Tanger naar Chefchaouen (ca. 115 km, 2-2,5 uur) via het spectaculaire Rifgebergte. Privévoertuigen met airconditioning en geschatte all-inclusive tarieven vanaf luchthaven, haven of stad.",
     "routeOverviewTitle": "Van de Straat van Gibraltar naar de Blauwe Parel van het Rif",
     "routeOverview": [
       "De route van Tanger naar het betoverende bergstadje Chefchaouen is een van de meest gevraagde transfers in Noord-Marokko. Over een afstand van circa 115 kilometer (ongeveer 130 kilometer vanaf de haven Tanger Med) slingert de weg door de weelderige heuvels en dramatische kalksteenformaties van het Rifgebergte. Een rechtstreekse privétransfer met een ervaren privéchauffeur biedt u de ideale reiservaring in circa 2 tot 2,5 uur, zonder overstappen of ongemakkelijke wachttijden.",
@@ -784,7 +784,7 @@
       "Vlucht- en ferrymonitoring in real time inclusief kosteloze wachttijd bij vertraging.",
       "Recente voertuigen met uitstekende airconditioning, royale kofferruimte en wifi.",
       "Flexibele fotostops bij panoramische uitkijkpunten over het Rifgebergte en stuwmeren.",
-      "Gegarandeerd vast tarief per voertuig inclusief alle brandstof, tolwegen en parkeergelden."
+      "Geschat tarief per voertuig inclusief alle brandstof, tolwegen en parkeergelden."
     ],
     "whatToSeeTitle": "Hoogtepunten Onderweg Tussen Tanger en Chefchaouen",
     "whatToSeeIntro": "De route slingert door het heuvelachtige achterland van Noord-Marokko en toont de rijke natuur en ambachten van de Rif-regio.",
@@ -810,7 +810,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Tanger naar Chefchaouen?",
-        "a": "Het vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief brandstof en belastingen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief brandstof en belastingen."
       },
       {
         "q": "Kunt u ons ook ophalen bij de haven van Tanger Med?",
@@ -887,7 +887,7 @@
     "faqs": [
       {
         "q": "Wat is het tarief van een privétransfer van Fez naar Chefchaouen?",
-        "a": "Het vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Alle kosten zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Alle kosten zijn inbegrepen."
       },
       {
         "q": "Hoeveel tijd neemt de autorit in beslag tussen Fez en Chefchaouen?",
@@ -921,7 +921,7 @@
   },
   "agadir-airport-to-taghazout": {
     "h1": "Privétransfer Luchthaven Agadir (AGA) naar Taghazout & Tamraght",
-    "heroSub": "Directe en ontspannen luchthaventransfer van Agadir-Al Massira naar de surfresorts van Taghazout, Taghazout Bay en Tamraght (ca. 45-50 km, 50-60 min). Gratis vervoer van surfplanken en vaste all-inclusive tarieven.",
+    "heroSub": "Directe en ontspannen luchthaventransfer van Agadir-Al Massira naar de surfresorts van Taghazout, Taghazout Bay en Tamraght (ca. 45-50 km, 50-60 min). Gratis vervoer van surfplanken en geschatte all-inclusive tarieven.",
     "routeOverviewTitle": "Van de Luchthaven naar de Atlantische Surfgolven: Zorgeloze Reislogistiek",
     "routeOverview": [
       "Luchthaven Agadir-Al Massira (AGA) is de belangrijkste toegangspoort tot het zonovergoten zuiden van Marokko en de wereldberoemde surfkust van Taghazout. De afstand tussen de luchthaven en de badplaats Taghazout bedraagt ongeveer 45 tot 50 kilometer noordwaarts langs de Atlantische kustlijn. Met een vooraf geboekte privéchauffeur overbrugt u dit traject in circa 50 tot 60 minuten in een comfortabele, geklimatiseerde wagen, zonder gedoe met taxi-onderhandelingen of overvolle pendelbussen.",
@@ -938,7 +938,7 @@
       "Gratis en veilig vervoer van grote surfplankhoezen, wetsuits en sportuitrusting.",
       "Vluchtmonitoring in real time inclusief 45 minuten kosteloze wachttijd bij vertraging.",
       "Ruime Mercedes-Benz Vito monovolumes en VIP-minibussen met uitstekende airconditioning.",
-      "Gegarandeerd vast tarief per voertuig zonder nachttarief, brandstoftoeslag of parkeerkosten."
+      "Geschat tarief per voertuig zonder nachttarief, brandstoftoeslag of parkeerkosten."
     ],
     "whatToSeeTitle": "Wat U Onderweg Ziet Tussen Agadir Airport en Taghazout",
     "whatToSeeIntro": "De rit combineert het agrarische binnenland van de Souss met een panoramische kustrit langs de beroemdste surfspots van Marokko.",
@@ -964,7 +964,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer tussen Luchthaven Agadir en Taghazout?",
-        "a": "Het gegarandeerde vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief bagage."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief bagage."
       },
       {
         "q": "Hoeveel reistijd moet ik rekenen vanaf de luchthaven naar Taghazout?",
@@ -1075,7 +1075,7 @@
   },
   "marrakech-airport-to-essaouira": {
     "h1": "Privétransfer Luchthaven Marrakesh (RAK) naar Essaouira",
-    "heroSub": "Directe privétransfer vanaf uw landing op Luchthaven Marrakesh-Ménara rechtstreeks naar Essaouira (ca. 185 km, 2,5 uur). All-inclusive vast tarief, vluchtmonitoring en meet & greet inbegrepen.",
+    "heroSub": "Directe privétransfer vanaf uw landing op Luchthaven Marrakesh-Ménara rechtstreeks naar Essaouira (ca. 185 km, 2,5 uur). All-inclusive geschat tarief, vluchtmonitoring en meet & greet inbegrepen.",
     "routeOverviewTitle": "Rechtstreeks van het Vliegtuig naar de Atlantische Kust: Slim en Comfortabel",
     "routeOverview": [
       "Voor veel internationale reizigers die landen op Luchthaven Marrakesh-Ménara (RAK) is de historische vestingstad Essaouira aan de Atlantische Oceaan de uiteindelijke vakantiebestemming. De afstand tussen de luchthaven van Marrakesh en Essaouira bedraagt circa 185 kilometer westwaarts. Een rechtstreekse privétransfer biedt het enorme voordeel dat u direct bij de terminal instapt en koers zet naar de kust in circa 2,5 uur, zonder dat u eerst een taxi naar het centrum van Marrakesh hoeft te nemen om daar over te stappen.",
@@ -1118,7 +1118,7 @@
     "faqs": [
       {
         "q": "Wat kost een directe privétransfer van Luchthaven Marrakesh naar Essaouira?",
-        "a": "Het vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief alle tolkosten en brandstof."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief alle tolkosten en brandstof."
       },
       {
         "q": "Hoeveel reistijd neemt de rit in beslag vanaf de luchthaven?",
@@ -1195,7 +1195,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Marrakesh naar de Agafay-woestijn?",
-        "a": "Het vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief brandstof."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief brandstof."
       },
       {
         "q": "Hoeveel tijd duurt de autorit naar Agafay vanaf Marrakesh?",
@@ -1246,7 +1246,7 @@
       "Chauffeur blijft de hele dag ter plaatse beschikbaar terwijl u wandelt en luncht.",
       "Bezoek aan de watervallen van Setti Fatma en traditionele lemen Berberdorpen.",
       "Unieke lunchervaring met tafeltjes direct met de voeten in het koele rivierwater.",
-      "Gegarandeerd all-inclusive vast tarief per voertuig inclusief brandstof en wachttijd."
+      "All-inclusive geschat tarief per voertuig inclusief brandstof en wachttijd."
     ],
     "whatToSeeTitle": "Hoogtepunten in de Schilderachtige Ourika-vallei",
     "whatToSeeIntro": "De vallei biedt een rijkdom aan natuurlijke schoonheid, authentieke Berbercultuur en verfrissende bergrivieren.",
@@ -1272,7 +1272,7 @@
     "faqs": [
       {
         "q": "Wat is de prijs van een privéchauffeur voor de dagtocht naar de Ourika-vallei?",
-        "a": "Het vaste all-inclusive dagtarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur en volledige wachttijd zijn inbegrepen."
+        "a": "Het geschatte all-inclusive dagtarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur en volledige wachttijd zijn inbegrepen."
       },
       {
         "q": "Hoeveel tijd duurt de rit van Marrakesh naar de Ourika-vallei?",
@@ -1323,7 +1323,7 @@
       "Mogelijkheid om aansluitend vervoer per muildier naar berghotels (zoals Kasbah du Toubkal) te coördineren.",
       "Panoramische fotostops in de Moulay Brahim-kloven en uitzichtpunten over het Toubkal-massief.",
       "Ervaren beroepschauffeurs die vertrouwd zijn met bergwegen in alle seizoenen.",
-      "Gegarandeerd vast tarief per voertuig inclusief brandstof, bergtoeslagen en belastingen."
+      "Geschat tarief per voertuig inclusief brandstof, bergtoeslagen en belastingen."
     ],
     "whatToSeeTitle": "Bezienswaardigheden Onderweg van Marrakesh naar Imlil",
     "whatToSeeIntro": "De klim naar het alpiene dak van Noord-Afrika biedt een adembenemende transformatie van rode heuvels naar dramatische bergpieken.",
@@ -1383,7 +1383,7 @@
   },
   "marrakech-to-ouzoud-waterfalls": {
     "h1": "Privétransfer & Excursie Marrakesh naar de Ouzoud-watervallen",
-    "heroSub": "Ontdek de spectaculaire 110 meter hoge Ouzoud-watervallen in het Midden-Atlasgebergte met een privé dagtocht vanuit Marrakesh (ca. 155 km, 2,5-3 uur). Vaste all-inclusive prijs met wachttijd ter plaatse.",
+    "heroSub": "Ontdek de spectaculaire 110 meter hoge Ouzoud-watervallen in het Midden-Atlasgebergte met een privé dagtocht vanuit Marrakesh (ca. 155 km, 2,5-3 uur). Geschatte all-inclusive prijs met wachttijd ter plaatse.",
     "routeOverviewTitle": "Van de Keizerstad naar de Hoogste Watervallen van Marokko: Complete Dagexcursie",
     "routeOverview": [
       "De beroemde watervallen van Ouzoud (Cascades d'Ouzoud) behoren tot de meest adembenemende natuurwonderen van Noord-Afrika. Gelegen in de provincie Azilal in het Midden-Atlasgebergte, storten de watervallen zich in drie spectaculaire etappes over een hoogte van meer dan 110 meter omlaag in een diepe kloof van rode klei en weelderig groen. De afstand vanaf Marrakesh bedraagt circa 155 kilometer noordoostwaarts, wat neerkomt op een ontspannen autorit van ongeveer 2,5 tot 3 uur in een comfortabel privévoertuig.",
@@ -1400,7 +1400,7 @@
       "Chauffeur blijft de hele dag beschikbaar terwijl u wandelt, vaart en luncht.",
       "Ontmoeting met wilde berberapen in hun natuurlijke leefomgeving rond de watervallen.",
       "Mogelijkheid voor een spectaculaire boottocht tot vlak bij het nevelgordijn van de val.",
-      "Gegarandeerd all-inclusive vast tarief per voertuig inclusief brandstof en parkeergelden."
+      "All-inclusive geschat tarief per voertuig inclusief brandstof en parkeergelden."
     ],
     "whatToSeeTitle": "Bezienswaardigheden bij de Watervallen van Ouzoud",
     "whatToSeeIntro": "Het natuurgebied rond Ouzoud biedt een unieke combinatie van waterkracht, biodiversiteit en traditionele Berberse ambachten.",
@@ -1426,7 +1426,7 @@
     "faqs": [
       {
         "q": "Wat kost een privé dagtocht met chauffeur naar de Ouzoud-watervallen?",
-        "a": "Het vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur, brandstof en volledige wachttijd ter plaatse zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur, brandstof en volledige wachttijd ter plaatse zijn inbegrepen."
       },
       {
         "q": "Hoe lang duurt de autorit tussen Marrakesh en Ouzoud?",
@@ -1477,7 +1477,7 @@
       "Mogelijkheid voor de panoramische route via de Kasbah van Télouet en de Ounila-vallei.",
       "Volledige vrijheid om de UNESCO-ksar van Aït Ben Haddou in uw eigen tempo te verkennen.",
       "Chauffeur blijft de hele dag ter plaatse beschikbaar inclusief veilige bagagebewaring.",
-      "Gegarandeerd all-inclusive vast tarief per voertuig inclusief brandstof en bergtoeslagen."
+      "All-inclusive geschat tarief per voertuig inclusief brandstof en bergtoeslagen."
     ],
     "whatToSeeTitle": "Bezienswaardigheden Langs de Route naar Aït Ben Haddou",
     "whatToSeeIntro": "De route verbindt het noordelijke berglandschap met de zuidelijke woestijnvalleien en biedt een ongeëvenaard visueel spektakel.",
@@ -1503,7 +1503,7 @@
     "faqs": [
       {
         "q": "Wat kost een privé dagtocht of transfer van Marrakesh naar Aït Ben Haddou?",
-        "a": "Het vaste all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur, brandstof en wachttijd zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur, brandstof en wachttijd zijn inbegrepen."
       },
       {
         "q": "Hoeveel reistijd moet ik rekenen voor de enkele rit naar Aït Ben Haddou?",

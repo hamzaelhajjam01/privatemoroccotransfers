@@ -12,6 +12,7 @@ type Props = {
   waUrl: string;
   isFr?: boolean;
   fromLabel?: string;
+  estLabel?: string;
   bookLabel?: string;
   ariaLabel?: string;
 };
@@ -23,6 +24,7 @@ export default function StickyMobileBookingBar({
   waUrl,
   isFr = false,
   fromLabel,
+  estLabel = "est.",
   bookLabel,
   ariaLabel,
 }: Props) {
@@ -88,7 +90,14 @@ export default function StickyMobileBookingBar({
           </span>
           <span className="sticky-booking-price">
             <span className="sticky-booking-from">{fromLabel || (isFr ? "Dès" : "From")}</span>
-            <strong>{converted.formatted}</strong>
+            <strong>
+              {converted.formatted}
+              {estLabel ? (
+                <small style={{ fontSize: "0.75em", fontWeight: 400, marginInlineStart: "4px" }}>
+                  {estLabel}
+                </small>
+              ) : null}
+            </strong>
             {currency !== "MAD" && (
               <small className="sticky-booking-mad">
                 ≈ {Math.round(priceSedan * 11)} MAD

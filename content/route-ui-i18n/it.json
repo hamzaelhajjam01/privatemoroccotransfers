@@ -2,34 +2,34 @@
   "breadcrumbHome": "Home",
   "breadcrumbTransfers": "Transfer",
   "meta": {
-    "titleLong": "Transfer Privato {from} a {to} | €{price}",
-    "titleMedium": "Transfer {from} – {to} | €{price}",
-    "titleShort": "{from} → {to} | €{price}",
+    "titleLong": "Transfer Privato {from} a {to} | €{price} stima",
+    "titleMedium": "Transfer {from} – {to} | €{price} stima",
+    "titleShort": "{from} → {to} | €{price} stima",
     "descCandidates": [
-      "Transfer privato da {from} a {to}: {distance}, durata stimata {duration} con autista privato a €{price} per veicolo. Carburante, pedaggi e servizio porta a porta inclusi.",
-      "Transfer da {from} a {to} ({distance}, {duration}) con autista privato a €{price} a veicolo. Carburante, pedaggi e accoglienza inclusi. Prenota su WhatsApp.",
-      "Auto privata {from} a {to}: {distance}, {duration}, €{price} tutto incluso a veicolo. Autista, pedaggi, carburante inclusi. Nessun anticipo sotto €300.",
-      "{from} → {to}: {distance} in {duration} a €{price} per auto privata con autista, carburante e pedaggi inclusi."
+      "Transfer privato da {from} a {to}: {distance}, durata {duration} con autista privato a €{price} stima a veicolo. Carburante e pedaggi inclusi.",
+      "Transfer da {from} a {to} ({distance}, {duration}) con autista privato a €{price} stima. Carburante e pedaggi inclusi.",
+      "Auto privata {from} a {to}: {distance}, {duration}, €{price} stima a veicolo. Autista, pedaggi, carburante inclusi. Zero anticipo < €300.",
+      "{from} → {to}: {distance} in {duration}, €{price} stima per auto privata con autista, carburante e pedaggi inclusi."
     ]
   },
   "hero": {
-    "tag": "Transfer Privato a Prezzo Fisso · 100% Porta a Porta",
+    "tag": "Transfer Privato a Prezzo Stimato · 100% Porta a Porta",
     "h1": "Transfer Privato da {from} a {to}",
     "sub": "Collegamento privato diretto da {from} a {to} con autista professionale abilitato. Prelievo porta a porta, carburante, pedaggi autostradali e assistenza bagagli inclusi.",
     "durBadge": "Durata stimata",
     "distBadge": "Distanza",
-    "priceBadge": "Tariffa fissa",
+    "priceBadge": "Tariffa stimata",
     "routeBadge": "Itinerario",
     "insuredBadge": "Autista con licenza e assicurato"
   },
-  "directAnswer": "Un transfer privato da {from} a {to} copre circa {distance} lungo {highway} con una durata media di {duration}. Il servizio ha una tariffa fissa per veicolo a partire da €{price_sedan} in berlina (€{price_van} in van, €{price_minibus} in minibus) e comprende autista privato abilitato, carburante, pedaggi autostradali e prelievo diretto porta a porta presso hotel, riad o aeroporto.",
+  "directAnswer": "Un transfer privato da {from} a {to} copre circa {distance} lungo {highway} con una durata media di {duration}. La tariffa stimata è per veicolo a partire da €{price_sedan} in berlina (€{price_van} in van, €{price_minibus} in minibus) e comprende autista privato abilitato, carburante, pedaggi autostradali e prelievo diretto porta a porta presso hotel, riad o aeroporto.",
   "pricing": {
     "vehicleLabel": "Scegli il veicolo",
-    "ratesTitle": "Tariffe fisse da {from} a {to}",
-    "flatRateNote": "Prezzo fisso per veicolo (non a persona)",
+    "ratesTitle": "Tariffe stimate da {from} a {to}",
+    "flatRateNote": "Prezzo stimato per veicolo (non a persona)",
     "returnDiscountNote": "10% di sconto sul viaggio di ritorno",
-    "perVehicle": "Tariffa fissa totale",
-    "priceBadge": "Prezzo fisso",
+    "perVehicle": "Tariffa stimata totale",
+    "priceBadge": "Prezzo stimato",
     "popularBadge": "Più richiesto / Famiglie",
     "fromLabel": "A partire da",
     "sedanCat": "Berlina",
@@ -65,7 +65,7 @@
     "waMsg": "Buongiorno! Vorrei prenotare un transfer privato da {from} a {to} ({veh} - €{price}). Potete confermare la disponibilità?",
     "guarantees": [
       {
-        "title": "Tariffa Fissa All-Inclusive",
+        "title": "Tariffa Stimata All-Inclusive",
         "desc": "Include autista privato con licenza, tutti i pedaggi autostradali, carburante e cura bagagli. Nessun costo nascosto."
       },
       {
@@ -120,7 +120,7 @@
       },
       {
         "title": "Conferma Immediata",
-        "desc": "Confermiamo autista, modello del veicolo e tariffa fissa tutto incluso entro 15 minuti. I ritardi aerei vengono monitorati automaticamente."
+        "desc": "Confermiamo autista, modello del veicolo e tariffa stimata tutto incluso entro 15 minuti. I ritardi aerei vengono monitorati automaticamente."
       },
       {
         "title": "Porta a Porta e Pagamento",
@@ -143,7 +143,7 @@
         "name": "Transfer Privato (Private Morocco Transfers)",
         "pickup": "100% Porta a porta (hotel, riad o terminal)",
         "schedule": "Diretto e flessibile all'orario scelto da voi",
-        "pricing": "Tariffa fissa per veicolo (€{price_sedan} berlina / €{price_van} van / €{price_minibus} minibus)",
+        "pricing": "Tariffa stimata per veicolo (€{price_sedan} berlina / €{price_van} van / €{price_minibus} minibus)",
         "comfort": "Veicolo privato climatizzato, bagagliaio ampio e soste libere su richiesta"
       },
       "coach": {
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "Quanto costa un transfer privato da {from} a {to}?",
-        "a": "La tariffa fissa è di €{price_sedan} per una berlina comfort (1–4 passeggeri), €{price_van} per un van spazioso (5–7 passeggeri) e €{price_minibus} per un minibus privato (8–14 passeggeri)."
+        "a": "La tariffa stimata è di €{price_sedan} per una berlina comfort (1–4 passeggeri), €{price_van} per un van spazioso (5–7 passeggeri) e €{price_minibus} per un minibus privato (8–14 passeggeri)."
       },
       {
         "key": "rail",
@@ -212,7 +212,7 @@
       {
         "key": "per_vehicle",
         "q": "La tariffa è a persona o per veicolo?",
-        "a": "Ogni tariffa indicata è fissa per l'intero veicolo privato, non a persona. Il prezzo resta identico sia per un singolo viaggiatore sia per un gruppo completo fino alla capienza massima del mezzo scelto."
+        "a": "Ogni tariffa indicata è stimata per l'intero veicolo privato, non a persona. Il prezzo resta identico sia per un singolo viaggiatore sia per un gruppo completo fino alla capienza massima del mezzo scelto."
       },
       {
         "key": "included",
@@ -236,7 +236,7 @@
     "title": "Altri transfer da {from}",
     "viewAll": "Vedi tutte le 150+ tratte",
     "badge": "Transfer Privato",
-    "fixedBadge": "Tariffa Fissa",
+    "fixedBadge": "Tariffa Stimata",
     "vanSedanTag": "Berlina / Van",
     "bullets": [
       "Autista privato abilitato",
@@ -290,7 +290,7 @@
     "fixedRateAllTaxes": "Tasse aeroportuali, parcheggi e assistenza bagagli inclusi nel servizio"
   },
   "highlightTexts": {
-    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Tutti i pedaggi autostradali, carburante, parcheggi e assistenza bagagli inclusi nella tariffa fissa",
+    "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Tutti i pedaggi autostradali, carburante, parcheggi e assistenza bagagli inclusi nella tariffa stimata",
     "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Acqua minerale in bottiglia, climatizzazione dedicata e massimo comfort a bordo",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Salita panoramica attraverso la valle di Asni e i villaggi berberi dell'Alto Atlante",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Soste selezionate lungo il percorso per tè marocchino, caffè e servizi igienici curati",
@@ -310,7 +310,7 @@
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Escursione privata flessibile con trasporto andata e ritorno e soste panoramiche",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Monitoraggio gratuito dei ritardi aerei con 45 minuti di attesa gratuita inclusi",
     "Free infant, toddler, or child booster seats available on request": "Seggiolini per neonati e rialzi per bambini disponibili gratuitamente su richiesta",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tariffa trasparente per berlina comprensiva di logistica stradale, carburante e cura bagagli",
+    "Estimated rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tariffa trasparente per berlina comprensiva di logistica stradale, carburante e cura bagagli",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Accoglienza garantita nella sala arrivi aeroportuale con cartello recante il vostro nome",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Veicolo 4x4 o van spazioso adatto a tragitti lunghi e strade d'alta quota",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Berlina moderna climatizzata, SUV o van Mercedes con autista qualificato bilingue",

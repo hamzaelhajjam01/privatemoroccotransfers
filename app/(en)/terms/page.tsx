@@ -47,13 +47,13 @@ export default function TermsPage() {
               {"2. Bookings"}
             </h2>
             <p>
-              {"Bookings are confirmed upon receipt of a booking confirmation via WhatsApp. Fixed prices quoted are valid for 48 hours from the time of quotation."}
+              {"Bookings are confirmed upon receipt of a booking confirmation via WhatsApp. Estimated prices quoted are valid for 48 hours from the time of quotation."}
             </p>
             <h2>
               {"3. Pricing"}
             </h2>
             <p>
-              {"All prices are fixed and agreed before the journey begins. Prices include driver, vehicle, fuel, tolls and A/C unless otherwise stated."}
+              {"All prices shown are estimates per vehicle and are confirmed on WhatsApp before the journey begins. Rates include driver, vehicle, fuel, tolls and A/C unless otherwise stated."}
             </p>
             <h2>
               {"4. Payment"}

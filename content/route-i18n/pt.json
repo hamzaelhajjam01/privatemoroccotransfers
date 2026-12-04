@@ -1,7 +1,7 @@
 {
   "marrakech-airport-to-marrakech": {
     "h1": "Transfer Privado do Aeroporto de Marraquexe para a Medina e Cidade",
-    "heroSub": "Boas-vindas personalizadas no átrio de chegadas de Marraquexe-Menara (RAK) e transporte direto até ao seu riad, hotel ou residência em sedan de conforto, carrinha familiar ou miniautocarro privado com preço fixo garantido.",
+    "heroSub": "Boas-vindas personalizadas no átrio de chegadas de Marraquexe-Menara (RAK) e transporte direto até ao seu riad, hotel ou residência em sedan de conforto, carrinha familiar ou miniautocarro privado com preço estimado.",
     "routeOverviewTitle": "A Sua Chegada a Marraquexe com Motorista Privado: Organização e Logística",
     "routeOverview": [
       "O Aeroporto Internacional de Marraquexe-Menara (RAK) localiza-se a cerca de 6 quilómetros a sudoeste do coração histórico da cidade ocre. Embora a distância pareça curta, com um tempo médio de viagem entre 15 e 25 minutos dependendo da localização exata do seu alojamento, a chegada a Marraquexe pode revelar-se confusa e cansativa sem uma reserva prévia. Entre as abordagens insistentes à saída dos terminais, as longas filas de espera para táxis urbanos antigos e a habitual instabilidade nos preços exigidos aos turistas, optar por um serviço de motorista privado profissional assegura um início de viagem tranquilo e seguro logo após ultrapassar o controlo aduaneiro marroquino.",
@@ -15,7 +15,7 @@
       "Acompanhamento telemétrico de voos em direto e 45 minutos de tolerância sem custos extra.",
       "Transporte porta a porta até ao hotel ou acompanhamento de bagagem ao ponto de acesso do riad.",
       "Veículos modernos, climatizados, espaçosos e dotados de ampla bagageira para todas as malas.",
-      "Preço fixo garantido por veículo, sem taxas noturnas, sem taxímetro e sem surpresas desagradáveis.",
+      "Preço estimado por veículo, sem taxas noturnas, sem taxímetro e sem surpresas desagradáveis.",
       "Motoristas profissionais certificados pelo Ministério do Turismo, experientes e perfeitamente segurados."
     ],
     "whatToSeeTitle": "O Que Poderá Avistar Durante o Seu Trajeto",
@@ -66,7 +66,7 @@
       },
       {
         "q": "Existe algum custo adicional para voos noturnos ou aterragens de madrugada?",
-        "a": "Não, a nossa política de preços é completamente transparente e opera com tarifa fixa 24 horas por dia e 7 dias por semana. Não cobramos taxas adicionais de serviço noturno, sobretaxas de fim de semana ou custos ocultos por atrasos alfandegários."
+        "a": "Não, a nossa política de preços é completamente transparente e opera com tarifa estimada 24 horas por dia e 7 dias por semana. Não cobramos taxas adicionais de serviço noturno, sobretaxas de fim de semana ou custos ocultos por atrasos alfandegários."
       }
     ]
   },
@@ -87,7 +87,7 @@
       "Visita facultativa e autêntica a uma cooperativa feminina de óleo de argão biológico.",
       "Veículos modernos, climatizados, com bagageiras amplas e cadeiras de criança gratuitas.",
       "Chegada despreocupada às portas da medina de Essaouira com assistência de bagagem.",
-      "Preço fixo garantido por viatura, incluindo combustível, portagens e motorista profissional."
+      "Preço estimado por viatura, incluindo combustível, portagens e motorista profissional."
     ],
     "whatToSeeTitle": "Pontos de Interesse e Paisagens Notáveis na Rota",
     "whatToSeeIntro": "A travessia de leste a oeste entre o sopé do Atlas e a costa atlântica revela uma transição geográfica fascinante através do interior marroquino.",
@@ -229,7 +229,7 @@
       "Percurso 100% confortável em 3h de viagem contínua através da autoestrada A3.",
       "Veículos de prestígio, silenciosos, higienizados e equipados com ar condicionado de alto rendimento.",
       "Paragens para café e descanso programadas ao ritmo e gosto pessoal dos clientes.",
-      "Preço fixo com todas as portagens, seguro de passageiros e combustível incluídos no serviço.",
+      "Preço estimado com todas as portagens, seguro de passageiros e combustível incluídos no serviço.",
       "Motoristas certificados, pontuais, discretos e com grande conhecimento das vias rodoviárias."
     ],
     "whatToSeeTitle": "O Que Conhecer no Trajeto entre as Duas Cidades",
@@ -332,7 +332,7 @@
     "faqs": [
       {
         "q": "Qual é o valor de um motorista privado entre Marraquexe e Fez?",
-        "a": "O preço fixo para esta grande rota de ligação é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de grande conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 14 pessoas). Inclui todos os custos de combustível, portagens, taxas rodoviárias e motorista profissional dedicado."
+        "a": "O preço estimado para esta grande rota de ligação é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de grande conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 14 pessoas). Inclui todos os custos de combustível, portagens, taxas rodoviárias e motorista profissional dedicado."
       },
       {
         "q": "Quantas horas dura o percurso de carro privado entre Marraquexe e Fez?",
@@ -378,7 +378,7 @@
       "Paragem panorâmica recomendada na elegante cidade de Ifrane e na sua arquitetura de estilo alpino.",
       "Veículos modernos de turismo com ar condicionado de alto débito e bagageiras amplas.",
       "Horários de partida totalmente flexíveis e total liberdade para pausas de refeição e repouso.",
-      "Tarifário fixo e transparente sem taxímetro, com portagens, combustível e seguro total incluídos."
+      "Tarifário estimado e transparente sem taxímetro, com portagens, combustível e seguro total incluídos."
     ],
     "whatToSeeTitle": "Etapas Imperdíveis entre Fez e Marraquexe",
     "whatToSeeIntro": "O caminho que une Fez a Marraquexe oferece um conjunto excecional de pontos de paragem no coração do património natural marroquino.",
@@ -454,7 +454,7 @@
       "Veículos modernos com ar condicionado digital e ampla capacidade para bagagens e pranchas de surf.",
       "Recolha no seu hotel em Marraquexe e desembarque direto no seu alojamento em Agadir ou Taghazout.",
       "Paragens para café e higiene pessoal ao seu ritmo nas modernas áreas de serviço de autoestrada.",
-      "Tarifário fixo garantido sem suplementos de portagens, combustível ou taxas de bagagem."
+      "Tarifário estimado sem suplementos de portagens, combustível ou taxas de bagagem."
     ],
     "whatToSeeTitle": "Pontos Marcantes no Percurso da Autoestrada A7",
     "whatToSeeIntro": "A autoestrada Marraquexe - Agadir é considerada uma das obras de engenharia rodoviária mais impressionantes do Norte de África.",
@@ -822,7 +822,7 @@
       "Viaturas de turismo recentes com ar condicionado digital e bagageiras de grande capacidade.",
       "Paragens para fotografias e pausas para café inteiramente ao seu gosto ao longo da rota.",
       "Motoristas corteses e experientes que conhecem perfeitamente as vias montanhosas do Rife.",
-      "Tarifa fixa garantida por veículo sem qualquer taxímetro, surpresas ou custos ocultos."
+      "Tarifa estimada por veículo sem qualquer taxímetro, surpresas ou custos ocultos."
     ],
     "whatToSeeTitle": "Marcos Cénicos e Culturais na Rota para a Cidade Azul",
     "whatToSeeIntro": "A viagem entre Fez e as montanhas do Rife desvenda um interior marroquino verdejante e repleto de tradição rural.",
@@ -882,7 +882,7 @@
   },
   "agadir-airport-to-taghazout": {
     "h1": "Transfer Privado do Aeroporto de Agadir (AGA) para Taghazout e Tamraght",
-    "heroSub": "Chegue às famosas ondas de Taghazout Bay a partir do Aeroporto Al Massira (AGA). Viagem direta de 45 km em 45 minutos em carrinha espaçosa com transporte gratuito de pranchas de surf e preço fixo.",
+    "heroSub": "Chegue às famosas ondas de Taghazout Bay a partir do Aeroporto Al Massira (AGA). Viagem direta de 45 km em 45 minutos em carrinha espaçosa com transporte gratuito de pranchas de surf e preço estimado.",
     "routeOverviewTitle": "A Sua Chegada Perfeita a Taghazout Bay e aos Spots de Surf",
     "routeOverview": [
       "O Aeroporto Internacional de Agadir-Al Massira (AGA) situa-se a aproximadamente 45 quilómetros a sudeste das mundialmente conceituadas praias e surf camps da baía de Taghazout e da localidade vizinha de Tamraght. Para surfistas que viajam com pranchas volumosas, famílias em busca de descanso à beira-mar ou viajantes hospedados em resorts balneares de prestígio, a chegada ao aeroporto pode tornar-se cansativa devido à escassez de táxis de grande porte e às habituais tentativas de cobrança abusiva por sacos de equipamento desportivo. O nosso serviço de transfer particular resolve essa logística de forma impecável e profissional logo após o desembarque.",
@@ -898,7 +898,7 @@
       "Transporte totalmente gratuito e seguro para sacos de pranchas de surf e malas grandes.",
       "Trajeto rápido e direto de 45 km em 45 minutos sem desvios coletivos nem paragens alheias.",
       "Desembarque porta a porta no seu surf camp, hotel, moradia ou resort de luxo em Taghazout.",
-      "Tarifário fixo garantido por veículo sem suplementos para horários noturnos nem taxas ocultas."
+      "Tarifário estimado por veículo sem suplementos para horários noturnos nem taxas ocultas."
     ],
     "whatToSeeTitle": "O Que Poderá Contemplar ao Longo da Estrada Costeira N1",
     "whatToSeeIntro": "A viagem entre o Aeroporto Al Massira e a baía de Taghazout proporciona uma transição atraente entre planícies interiores e cenários oceânicos vibrantes.",
@@ -958,14 +958,14 @@
   },
   "agadir-airport-to-agadir": {
     "h1": "Transfer Privado do Aeroporto de Agadir (AGA) para o Centro de Agadir e Marginal",
-    "heroSub": "O seu transfer privado com preço fixo do Aeroporto Al Massira (AGA) para o seu hotel ou residência em Agadir (25 km, 30 min). Receção com placa nominal, seguimento de voo e 0% de entrada.",
+    "heroSub": "O seu transfer privado com preço estimado do Aeroporto Al Massira (AGA) para o seu hotel ou residência em Agadir (25 km, 30 min). Receção com placa nominal, seguimento de voo e 0% de entrada.",
     "routeOverviewTitle": "A Sua Chegada Tranquila a Agadir com Motorista Privado Profissional",
     "routeOverview": [
       "O Aeroporto Internacional de Agadir-Al Massira (AGA) encontra-se situado a cerca de 25 quilómetros a sudeste do centro urbano e da ampla baía balnear da cidade de Agadir. Ao aterrar, muitos viajantes deparam-se com as filas caóticas de táxis partilhados, com a ausência de taxímetros ligados e as frequentes discussões sobre valores inflacionados, ou com a obrigação de dividir veículos exíguos sem ar condicionado funcional. Optar pelo nosso serviço de motorista privado exclusivo elimina todas essas preocupações, proporcionando-lhe uma chegada relaxante, calorosa e impecável logo após cruzar a alfândega.",
       "Assim que recolher as suas malas e passar a porta de vidro do átrio público de chegadas, o seu motorista privado estará à sua espera segurando uma placa de boas-vindas com o seu nome claramente visível. Ele encarregar-se-á do transporte de todas as suas bagagens e acompanhará o seu grupo até à viatura topo de gama estacionada no parque oficial reservado aos profissionais do turismo. Em caso de atraso na aterragem, o nosso sistema telemétrico reprograma a sua recolha sem qualquer custo adicional.",
       "A viagem tem uma duração de aproximadamente 30 minutos e percorre a estrada nacional N8 de duas vias, contornando a periferia de Aït Melloul antes de aceder às amplas avenidas arborizadas de palmeiras imperiais e buganvílias de Agadir. Desfrutará de uma condução suave e atenta, de um ambiente higienizado e climatizado, e de um percurso direto e sem imprevistos até ao seu hotel.",
       "Quer o seu alojamento esteja situado na movimentada zona hoteleira do Boulevard du 20 Août ao longo da praia de areia fina, no elegante bairro de Founty, na Marina de Agadir ou no moderno centro da cidade, o seu motorista transportá-lo-á diretamente até à porta da receção, prestando todo o auxílio com as suas malas.",
-      "Este serviço com tarifa fixa com tudo incluído é a opção predileta para casais, famílias com crianças e viajantes executivos que valorizam a pontualidade, a discrição, o conforto e a máxima segurança rodoviária."
+      "Este serviço com tarifa estimada tudo incluído é a opção predileta para casais, famílias com crianças e viajantes executivos que valorizam a pontualidade, a discrição, o conforto e a máxima segurança rodoviária."
     ],
     "highlightsTitle": "Destaques do Transfer Privado Aeroporto de Agadir",
     "highlights": [
@@ -974,7 +974,7 @@
       "Deslocação direta e rápida de 25 km em apenas 30 minutos sem partilha de viatura nem desvios.",
       "Veículos recentes, espaçosos e climatizados com generosa bagageira para todas as malas.",
       "Transporte porta a porta até à entrada do seu hotel, moradia ou apartamento em Agadir.",
-      "Preço fixo garantido por veículo, sem taxa noturna, sem taxímetro e sem surpresas desagradáveis."
+      "Preço estimado por veículo, sem taxa noturna, sem taxímetro e sem surpresas desagradáveis."
     ],
     "whatToSeeTitle": "O Que Conhecerá na Sua Entrada na Capital do Souss",
     "whatToSeeIntro": "Ao aproximar-se de Agadir vindo do aeroporto, descobrirá a atmosfera solarenga e moderna da principal estância balnear de Marrocos.",
@@ -1024,7 +1024,7 @@
       },
       {
         "q": "Existe algum custo adicional para chegadas noturnas ou madrugadas?",
-        "a": "Não, praticamos a mesma tarifa fixa 24 horas por dia e 7 dias por semana, sem qualquer encargo suplementar para serviços noturnos."
+        "a": "Não, praticamos a mesma tarifa estimada 24 horas por dia e 7 dias por semana, sem qualquer encargo suplementar para serviços noturnos."
       },
       {
         "q": "É possível reservar antecipadamente o transfer de regresso ao aeroporto?",
@@ -1034,7 +1034,7 @@
   },
   "marrakech-airport-to-essaouira": {
     "h1": "Transfer Privado do Aeroporto de Marraquexe (RAK) para Essaouira",
-    "heroSub": "Desembarque em Marraquexe-Menara (RAK) e viaje de imediato para Essaouira em 2h30 sem escalas nem perdas de tempo. Transporte porta a porta com preço fixo, ar condicionado e assistência de bagagens.",
+    "heroSub": "Desembarque em Marraquexe-Menara (RAK) e viaje de imediato para Essaouira em 2h30 sem escalas nem perdas de tempo. Transporte porta a porta com preço estimado, ar condicionado e assistência de bagagens.",
     "routeOverviewTitle": "A Sua Ligação Direta do Aeroporto de Marraquexe à Costa Atlântica de Essaouira",
     "routeOverview": [
       "Aterrar no Aeroporto Internacional de Marraquexe-Menara (RAK) e seguir diretamente para a encantadora cidade costeira de Essaouira é a escolha perfeita para os viajantes que desejam iniciar as suas férias de imediato com a brisa atlântica, os frutos do mar frescos e a serenidade das muralhas históricas de Mogador. Em vez de perder preciosas horas a apanhar um táxi urbano para o centro de Marraquexe, carregar malas pesadas até a uma estação rodoviária e aguardar um autocarro de carreira com múltiplas paragens, o nosso serviço de transfer particular direto transporta-o do aeroporto a Essaouira em apenas 2 horas e meia com absoluto conforto.",
@@ -1050,7 +1050,7 @@
       "Viagem direta de 180 km em 2h30 em vez das 4h30 habituais em transportes públicos articulados.",
       "Acompanhamento por satélite dos voos com 45 minutos de espera cortesia em caso de atraso.",
       "Paragens para fotografias e café totalmente ao seu gosto ao longo da rota dos arganeiros.",
-      "Tarifário fixo garantido por veículo sem cobrança suplementar de bagagens nem de combustível."
+      "Tarifário estimado por veículo sem cobrança suplementar de bagagens nem de combustível."
     ],
     "whatToSeeTitle": "O Que Marca a Rota entre o Aeroporto e o Oceano",
     "whatToSeeIntro": "Logo após a aterragem em Marraquexe, a rota em direção a oeste revela uma fascinante travessia do interior rural marroquino.",
@@ -1126,7 +1126,7 @@
       "Cobertura e serviço direto para todos os acampamentos de luxo, lodges ecológicos e tendas de Agafay.",
       "Modalidades flexíveis: só ida, transfer com espera durante o jantar noturno ou regresso no dia seguinte.",
       "Horários personalizados para assistir ao pôr do sol e admirar o céu estrelado sem pressas.",
-      "Tarifário fixo por veículo, sem taxas adicionais de pista, suplementos noturnos nem custos ocultos."
+      "Tarifário estimado por veículo, sem taxas adicionais de pista, suplementos noturnos nem custos ocultos."
     ],
     "whatToSeeTitle": "O Que Torna Mágico o Deserto Mineral de Agafay",
     "whatToSeeIntro": "O deserto de pedras de Agafay apresenta um contraste paisagístico marcante entre vastidão mineral e montanhas imponentes.",
@@ -1278,7 +1278,7 @@
       "Veículos modernos, confortáveis e espaçosos com excelente capacidade para mochilas de caminhada.",
       "Possibilidade de paragem no mercado berbere tradicional de Asni (aos sábados) e nas gargantas de Moulay Brahim.",
       "Apoio no contacto com pisteiros locais e mulas de carga para transporte de bagagens até aos refúgios.",
-      "Tarifário fixo por viatura sem taxas adicionais de equipamento desportivo nem de bagagens de trekking."
+      "Tarifário estimado por viatura sem taxas adicionais de equipamento desportivo nem de bagagens de trekking."
     ],
     "whatToSeeTitle": "O Que Marca a Rota em Direção ao Monte Toubkal",
     "whatToSeeIntro": "A ascensão rodoviária em direção a Imlil revela panoramas montanhosos de cortar a respiração e tradições berberes preservadas.",
@@ -1304,7 +1304,7 @@
     "faqs": [
       {
         "q": "Qual é o valor de um transfer privado de Marraquexe para Imlil?",
-        "a": "O preço fixo garantido é de {price_sedan} ({price_sedan_mad}) para um sedan executivo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). A tarifa inclui combustível, custos com motorista e assistência de bagagens."
+        "a": "O preço estimado é de {price_sedan} ({price_sedan_mad}) para um sedan executivo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). A tarifa inclui combustível, custos com motorista e assistência de bagagens."
       },
       {
         "q": "Quantas horas dura a deslocação de carro particular até Imlil?",

@@ -3,20 +3,20 @@ import Link from "next/link";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Driver in Morocco — Hire a Chauffeur, Fixed Prices" },
+  title: { absolute: "Private Driver in Morocco — Hire a Chauffeur, Estimated Prices" },
   description:
-    "Hire a private driver in Morocco for airport pickups, city-to-city trips and full multi-day tours. Your own car and English-speaking chauffeur, fixed price per vehicle, no shared rides.",
+    "Hire a private driver in Morocco for airport pickups, city-to-city trips and full multi-day tours. Your own car and English-speaking chauffeur, estimated price per vehicle, no shared rides.",
   alternates: buildMultilingualAlternates("/private-driver", "en"),
 };
 
 const FAQ = [
   {
     q: "How much does a private driver in Morocco cost?",
-    a: "Prices are fixed per vehicle, not per person. A Marrakech airport pickup starts at €40, Marrakech to Essaouira at €170, and a full day with a driver from around €150. Multi-day tours start at €555 for a 3-day private Sahara trip. Fuel, tolls and the driver are always included.",
+    a: "Prices are estimated per vehicle, not per person. A Marrakech airport pickup starts at €40 est., Marrakech to Essaouira at €170 est., and a full day with a driver from around €150 est. Multi-day tours start at €555 est. for a 3-day private Sahara trip. Fuel, tolls and the driver are always included.",
   },
   {
     q: "Can I hire a private driver for several days or a whole trip?",
-    a: "Yes. The same driver and vehicle stay with you for the whole journey. The driver's accommodation and meals are included on multi-day trips, so you only pay the fixed vehicle price agreed before you travel.",
+    a: "Yes. The same driver and vehicle stay with you for the whole journey. The driver's accommodation and meals are included on multi-day trips, covered in the estimated vehicle price confirmed before you travel.",
   },
   {
     q: "Do your drivers speak English?",
@@ -24,11 +24,11 @@ const FAQ = [
   },
   {
     q: "Is a private driver better than renting a car in Morocco?",
-    a: "For most visitors, yes. You skip Moroccan traffic, mountain roads and parking, and your driver knows the routes, viewpoints and stops. You pay a fixed price with no fuel, insurance or navigation to worry about.",
+    a: "For most visitors, yes. You skip Moroccan traffic, mountain roads and parking, and your driver knows the routes, viewpoints and stops. You get an upfront estimated price per vehicle with no fuel, insurance or navigation to worry about.",
   },
   {
     q: "How do I book a private driver?",
-    a: "Message us on WhatsApp with your route and dates. We reply within about 2 hours with a fixed price. No deposit is needed for trips under €300 — you pay your driver on arrival in EUR, MAD, USD or GBP.",
+    a: "Message us on WhatsApp with your route and dates. We reply within about 2 hours with an estimated price. No deposit is needed for trips under €300 — you pay your driver on arrival in EUR, MAD, USD or GBP.",
   },
 ];
 
@@ -54,7 +54,7 @@ const USE_CASES = [
   {
     href: "/multi-day-tours",
     title: "Multi-day private tours",
-    desc: "The same driver for 3 to 10 days across the Sahara, the imperial cities and the Atlas, at a fixed price per vehicle.",
+    desc: "The same driver for 3 to 10 days across the Sahara, the imperial cities and the Atlas, at an estimated price per vehicle.",
     img: "/img/routes/marrakech-merzouga.webp",
   },
 ];
@@ -74,7 +74,7 @@ const jsonLd = {
       name: "Private Driver in Morocco",
       serviceType: "Private chauffeur hire",
       description:
-        "Hire a private driver and vehicle in Morocco for airport transfers, city-to-city trips, day trips and multi-day tours. Fixed price per vehicle, licensed English-speaking chauffeurs.",
+        "Hire a private driver and vehicle in Morocco for airport transfers, city-to-city trips, day trips and multi-day tours. Estimated price per vehicle, licensed English-speaking chauffeurs.",
       url: `${SITE_URL}/private-driver`,
       provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
       areaServed: { "@type": "Country", name: "Morocco" },
@@ -114,11 +114,11 @@ export default function PrivateDriverPage() {
             {"Private Driver in Morocco"}
           </h1>
           <p className="hero-sub">
-            {"Your own car and professional chauffeur for a transfer, a day, or your whole trip. Fixed price per vehicle, licensed English-speaking drivers, no shared rides."}
+            {"Your own car and professional chauffeur for a transfer, a day, or your whole trip. Estimated price per vehicle, licensed English-speaking drivers, no shared rides."}
           </p>
           <div className="cta-buttons" style={{ marginTop: "24px" }}>
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me a fixed price?">
-              {"Get a Fixed Price on WhatsApp"}
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me an estimated price?">
+              {"Get an Estimated Price on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
               {"Price Calculator"}
@@ -155,7 +155,7 @@ export default function PrivateDriverPage() {
             {USE_CASES.map((u) => (
               <div className="listing-card" key={u.href}>
                 <div className="listing-img" style={{ backgroundImage: `url(${u.img})` }}>
-                  <span className="listing-fixed-badge">{"Fixed Price"}</span>
+                  <span className="listing-fixed-badge">{"Estimated Price"}</span>
                 </div>
                 <div className="listing-body">
                   <h3 className="listing-title">
@@ -196,10 +196,10 @@ export default function PrivateDriverPage() {
 
       <section className="cta-band">
         <div className="container">
-          <h2 className="heading-xl">{"Get your fixed price now"}</h2>
+          <h2 className="heading-xl">{"Get your estimated price now"}</h2>
           <p>{"No obligation, no payment needed. We reply within 2 hours."}</p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me a fixed price?">
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me an estimated price?">
               {"Message Us on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">

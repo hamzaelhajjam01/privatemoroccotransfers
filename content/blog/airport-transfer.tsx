@@ -55,7 +55,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Landing at Marrakech airport?",
-        sub: `Fixed price from €${sedan} per vehicle: name sign in arrivals, flight tracking and 45 minutes of free waiting.`,
+        sub: `Estimated price from €${sedan} est. per vehicle: name sign in arrivals, flight tracking and 45 minutes of free waiting.`,
         routeHref: "/transfers/marrakech-airport-to-marrakech",
         routeLabel: "View Airport Transfer",
         wa: "Hello! I read your Marrakech airport guide and would like to book an airport transfer.",
@@ -170,7 +170,7 @@ export default function Content() {
 
       <h2>{"How to book your airport transfer"}</h2>
       <p>
-        {"Send us a WhatsApp message, ideally at least 24 hours before you fly, with your flight number, arrival time, number of passengers and bags, and your hotel or riad address. We confirm a fixed price and send your driver's details before you land. No deposit is needed for trips under €300, and you can cancel free of charge up to 48 hours before pickup."}
+        {"Send us a WhatsApp message, ideally at least 24 hours before you fly, with your flight number, arrival time, number of passengers and bags, and your hotel or riad address. We confirm an estimated price and send your driver's details before you land. No deposit is needed for trips under €300, and you can cancel free of charge up to 48 hours before pickup."}
       </p>
     </GuidePost>
   );

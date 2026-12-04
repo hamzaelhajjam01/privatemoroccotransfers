@@ -250,7 +250,7 @@ export default async function TransferRoutePage({ params }: Props) {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label label-gold" style={{ marginBottom: "16px", display: "inline-block" }}>
-            Guaranteed Fixed Price · 100% Private Door-to-Door
+            Estimated Price · 100% Private Door-to-Door
           </span>
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             {route.h1 || `Private Transfer from ${route.from} to ${route.to}`}
@@ -307,10 +307,10 @@ export default async function TransferRoutePage({ params }: Props) {
           <div className="section-header">
             <div>
               <span className="section-label">Select Your Vehicle</span>
-              <h2 className="heading-lg">Fixed rates for {route.from} → {route.to}</h2>
+              <h2 className="heading-lg">Estimated rates for {route.from} → {route.to}</h2>
             </div>
             <div style={{ textAlign: "right" }}>
-              <span className="mono muted">Flat rate per vehicle (not per person)</span>
+              <span className="mono muted">Estimated rate per vehicle (not per person)</span>
               <br />
               <span className="mono" style={{ color: "var(--ink)" }}>10% discount on return trip</span>
             </div>
@@ -332,7 +332,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 style={{ backgroundImage: "url(/img/fleet-scenes/skoda-octavia.webp)", minHeight: "200px" }}
               >
                 <span className="vehicle-cat">Sedan</span>
-                <span className="vehicle-fixed">Fixed price</span>
+                <span className="vehicle-fixed">Estimated price</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
                 <p className="vehicle-kicker">1–4 Passengers</p>
@@ -347,7 +347,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </ul>
                 <div className="vehicle-foot" style={{ marginTop: "auto" }}>
                   <div>
-                    <span className="vehicle-from">Total fixed rate</span>
+                    <span className="vehicle-from">Estimated rate</span>
                     <VehiclePriceTag priceEur={route.price_sedan} />
                   </div>
                   <a
@@ -397,7 +397,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 style={{ backgroundImage: "url(/img/fleet-scenes/mercedes-vito.webp)", minHeight: "200px" }}
               >
                 <span className="vehicle-cat">Spacious Van</span>
-                <span className="vehicle-fixed">Fixed price</span>
+                <span className="vehicle-fixed">Estimated price</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
                 <p className="vehicle-kicker">5–7 Passengers</p>
@@ -412,7 +412,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </ul>
                 <div className="vehicle-foot" style={{ marginTop: "auto" }}>
                   <div>
-                    <span className="vehicle-from">Total fixed rate</span>
+                    <span className="vehicle-from">Estimated rate</span>
                     <VehiclePriceTag priceEur={route.price_van} />
                   </div>
                   <a
@@ -436,7 +436,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 style={{ backgroundImage: "url(/img/fleet-scenes/mercedes-sprinter.webp)", minHeight: "200px" }}
               >
                 <span className="vehicle-cat">Minibus</span>
-                <span className="vehicle-fixed">Fixed price</span>
+                <span className="vehicle-fixed">Estimated price</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
                 <p className="vehicle-kicker">8–14 Passengers</p>
@@ -451,7 +451,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </ul>
                 <div className="vehicle-foot" style={{ marginTop: "auto" }}>
                   <div>
-                    <span className="vehicle-from">Total fixed rate</span>
+                    <span className="vehicle-from">Estimated rate</span>
                     <VehiclePriceTag priceEur={route.price_minibus} />
                   </div>
                   <a
@@ -484,7 +484,7 @@ export default async function TransferRoutePage({ params }: Props) {
               <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
                 <Icon name="check" size={16} />
                 <h4 style={{ fontSize: "13px", textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 500, color: "var(--ink)", margin: 0 }}>
-                  All-Inclusive Flat Rate
+                  All-Inclusive Estimated Rate
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
@@ -617,7 +617,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 Instant Confirmation
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                We confirm your driver, vehicle model, and fixed all-inclusive rate within 15 minutes. Flight delays are tracked automatically.
+                We confirm your driver, vehicle model, and estimated all-inclusive rate within 15 minutes. Flight delays are tracked automatically.
               </p>
             </div>
 
@@ -685,7 +685,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Pricing Structure</td>
-                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Guaranteed fixed rate per vehicle</td>
+                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Estimated rate per vehicle</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Per person ticket + station taxis</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Cash haggling per seat</td>
                 </tr>
@@ -853,7 +853,7 @@ export default async function TransferRoutePage({ params }: Props) {
                     }}
                   >
                     <span className="listing-badge">Private Transfer</span>
-                    <span className="listing-fixed-badge">Fixed Price</span>
+                    <span className="listing-fixed-badge">Estimated Price</span>
                   </div>
                   <div className="listing-body">
                     <h3 className="listing-title">
@@ -873,9 +873,9 @@ export default async function TransferRoutePage({ params }: Props) {
                     </ul>
                     <div className="listing-footer">
                       <div>
-                        <div className="listing-price-from">From</div>
+                        <div className="listing-price-from">Est. from</div>
                         <div className="listing-price-amount">
-                          €{rel.price_sedan} ({Math.round(rel.price_sedan * EUR_RATE)} MAD)
+                          €{rel.price_sedan} est. ({Math.round(rel.price_sedan * EUR_RATE)} MAD)
                         </div>
                       </div>
                       <Link

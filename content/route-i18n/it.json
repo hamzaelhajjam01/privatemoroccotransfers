@@ -1,7 +1,7 @@
 {
   "marrakech-airport-to-marrakech": {
     "h1": "Transfer Privato Aeroporto di Marrakech alla Medina e Centro Città",
-    "heroSub": "Accoglienza personalizzata nella sala arrivi dell'Aeroporto di Marrakech-Ménara (RAK) e trasferimento diretto verso il vostro riad, hotel o residenza privata in berlina, van o minibus con tariffa fissa garantita.",
+    "heroSub": "Accoglienza personalizzata nella sala arrivi dell'Aeroporto di Marrakech-Ménara (RAK) e trasferimento diretto verso il vostro riad, hotel o residenza privata in berlina, van o minibus con tariffa stimata.",
     "routeOverviewTitle": "Il Vostro Arrivo a Marrakech con Autista Privato: Organizzazione e Logistica",
     "routeOverview": [
       "L'Aeroporto Internazionale di Marrakech-Ménara (RAK) dista appena 6 chilometri a sud-ovest dal centro storico e dai bastioni della celebre città ocra. Sebbene sulla carta la distanza appaia modesta, con una durata media di trasferimento compresa tra i 15 e i 25 minuti a seconda dell'ubicazione esatta della vostra struttura ricettiva, l'arrivo in aeroporto può rivelarsi caotico e disorientante senza una pianificazione accurata. Tra le trattative estenuanti e confuse all'uscita dal terminal, le lunghe file d'attesa per i taxi municipali spesso privi di aria condizionata e i prezzi arbitrari comunicati a discrezione dell'autista, prenotare un transfer con autista privato professionale garantisce un'esperienza di viaggio impeccabile, rilassante e priva di brutte sorprese fin dal primo momento in territorio marocchino.",
@@ -113,7 +113,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Marrakech a Essaouira?",
-        "a": "Il prezzo fisso per la tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un van familiare da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. I prezzi si intendono per l'intero veicolo e comprendono carburante, pedaggi e soste intermedie."
+        "a": "Il prezzo stimato per la tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un van familiare da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. I prezzi si intendono per l'intero veicolo e comprendono carburante, pedaggi e soste intermedie."
       },
       {
         "q": "Quanto dura il viaggio in auto privata tra Marrakech ed Essaouira?",
@@ -256,7 +256,7 @@
     "faqs": [
       {
         "q": "Qual è il prezzo per un transfer privato dal centro di Casablanca a Marrakech?",
-        "a": "La tariffa fissa per l'intera vettura è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van Mercedes-Benz Vito (fino a 7 passeggeri) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (fino a 14 passeggeri). Il prezzo include tutti i costi di carburante e i pedaggi dell'autostrada A3."
+        "a": "La tariffa stimata per l'intera vettura è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van Mercedes-Benz Vito (fino a 7 passeggeri) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (fino a 14 passeggeri). Il prezzo include tutti i costi di carburante e i pedaggi dell'autostrada A3."
       },
       {
         "q": "Quanto tempo occorre per raggiungere Marrakech da Casablanca centro?",
@@ -479,7 +479,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Marrakech ad Agadir?",
-        "a": "Il prezzo fisso per l'intero veicolo è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Tutti i pedaggi dell'autostrada A7 e il carburante sono inclusi al 100%."
+        "a": "Il prezzo stimato per l'intero veicolo è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Tutti i pedaggi dell'autostrada A7 e il carburante sono inclusi al 100%."
       },
       {
         "q": "Quanto dura il tragitto in auto privata tra Marrakech e Agadir?",
@@ -745,7 +745,7 @@
       "Libertà completa di richiedere soste fotografiche lungo la diga di Nakhla o le botteghe artigiane.",
       "Veicoli recenti con potente impianto di climatizzazione e generoso volume di carico bagagli.",
       "Autisti professionisti esperti delle strade del nord, bilingui e regolarmente autorizzati.",
-      "Tariffa fissa per veicolo senza tassametro, con pedaggi, carburante e franchigia attesa inclusi."
+      "Tariffa stimata per veicolo senza tassametro, con pedaggi, carburante e franchigia attesa inclusi."
     ],
     "whatToSeeTitle": "Scorci Panoramici Lungo la Strada tra Tangeri e Chefchaouen",
     "whatToSeeIntro": "Attraversando la penisola tingitana verso le alture del Rif, il percorso dischiude panorami naturali di straordinario fascino.",
@@ -897,7 +897,7 @@
       "Tragitto diretto e rapido di 45 minuti senza scali urbani né attese alla stazione dei taxi.",
       "Flotta di van Mercedes-Benz Vito moderni, puliti, con climatizzazione ad alta efficienza.",
       "Arrivo porta a porta presso qualsiasi hotel, resort, surf camp o residence di Taghazout e Tamraght.",
-      "Tariffa fissa forfettaria per veicolo senza supplementi notturni e senza trattative di prezzo."
+      "Tariffa stimata per veicolo senza supplementi notturni e senza trattative di prezzo."
     ],
     "whatToSeeTitle": "Cosa Ammirerete Durante il Tragitto dall'Aeroporto alla Costa",
     "whatToSeeIntro": "Dalla piana interna dell'Al Massira alle celebri scogliere dell'Atlantico, il tragitto introduce alla magia della costa dei surfisti.",
@@ -957,7 +957,7 @@
   },
   "agadir-airport-to-agadir": {
     "h1": "Transfer Privato Aeroporto di Agadir (AGA) ad Agadir Centro e Lungomare",
-    "heroSub": "La vostra navetta privata a tariffa fissa dall'Aeroporto Al Massira (AGA) verso il vostro hotel o resort ad Agadir (25 km, 30 min). Accoglienza con cartello, monitoraggio del volo e zero anticipo.",
+    "heroSub": "La vostra navetta privata a tariffa stimata dall'Aeroporto Al Massira (AGA) verso il vostro hotel o resort ad Agadir (25 km, 30 min). Accoglienza con cartello, monitoraggio del volo e zero anticipo.",
     "routeOverviewTitle": "Il Vostro Arrivo ad Agadir in Totale Serenità con Autista Privato",
     "routeOverview": [
       "L'Aeroporto Internazionale Al Massira (AGA) costituisce il principale scalo aeroportuale per i milioni di visitatori che ogni anno scelgono Agadir per trascorrere vacanze all'insegna del sole, del mare e del relax. Situato a circa 25 chilometri a sud-est dal centro cittadino e dai prestigiosi complessi alberghieri della baia oceanica, l'aeroporto richiede circa 30 minuti di percorrenza in automobile per raggiungere il proprio alloggio.",
@@ -972,7 +972,7 @@
       "Monitoraggio dei voli in tempo reale con 45 minuti di attesa gratuita dopo l'atterraggio effettivo.",
       "Tragitto diretto porta a porta di appena 30 minuti fino alla reception del vostro hotel.",
       "Flotta moderna di berline, comodi van Mercedes Vito e minibus puliti e climatizzati.",
-      "Tariffa fissa garantita per veicolo senza tassametro, senza sorprese e senza costi notturni.",
+      "Tariffa stimata per veicolo senza tassametro, senza sorprese e senza costi notturni.",
       "Nessun anticipo richiesto per prenotazioni sotto i 300 €: saldo all'arrivo in contanti."
     ],
     "whatToSeeTitle": "Cosa Vedere Durante il Tragitto dall'Aeroporto di Agadir",

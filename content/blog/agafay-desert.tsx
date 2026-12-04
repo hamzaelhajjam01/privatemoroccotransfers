@@ -47,7 +47,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Heading to the Agafay Desert?",
-        sub: `Fixed price from €${oneWay} one way per vehicle, or €140 for a return trip with the driver waiting.`,
+        sub: `Estimated price from €${oneWay} est. one way per vehicle, or €140 est. for a return trip with the driver waiting.`,
         routeHref: "/transfers/marrakech-to-agafay-desert",
         routeLabel: "View Agafay Transfer",
         wa: "Hello! I read your Agafay Desert guide and would like a private driver to Agafay.",

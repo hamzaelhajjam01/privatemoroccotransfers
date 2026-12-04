@@ -37,7 +37,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How do I book a private driver in Morocco?",
-    a: "Send us a WhatsApp message with your route, date, number of passengers and luggage. We confirm a fixed price per vehicle. No deposit is needed for trips under €300; you pay the driver in cash in euros or dirhams.",
+    a: "Send us a WhatsApp message with your route, date, number of passengers and luggage. We confirm an estimated price per vehicle. No deposit is needed for trips under €300; you pay the driver in cash in euros or dirhams.",
   },
 ];
 
@@ -97,14 +97,14 @@ export default function Content() {
 
       <h2>{"How a private driver works"}</h2>
       <p>
-        {"A private driver is booked in advance at a fixed price for your group only. Your driver collects you at your hotel, riad or the airport, helps with your luggage and takes you directly to your destination."}
+        {"A private driver is booked in advance with a transparent estimated price for your group only. Your driver collects you at your hotel, riad or the airport, helps with your luggage and takes you directly to your destination."}
       </p>
       <ul>
         <li>{"Door to door: from your accommodation or the arrivals hall, with a name sign for airport pickups."}</li>
         <li>{"Modern, air-conditioned vehicles: sedans for up to four passengers, vans for five to seven, minibuses for larger groups."}</li>
         <li>{"Space for luggage, strollers and child seats."}</li>
         <li>{"Stops whenever you like for photos, coffee or lunch."}</li>
-        <li>{"A fixed price agreed before you travel, with no meter and no bargaining."}</li>
+        <li>{"An estimated price confirmed before you travel, with no meter and no bargaining."}</li>
       </ul>
 
       <h2>{"Grand taxi vs private driver at a glance"}</h2>
@@ -164,7 +164,7 @@ export default function Content() {
 
       <h2>{"What it really costs: three example routes"}</h2>
       <p>
-        {"Grand taxi fares are set per seat and vary by route and season, so check locally. Remember to add the petit taxi to and from the stations. Private prices below are our fixed prices per sedan (1 to 4 passengers)."}
+        {"Grand taxi fares are set per seat and vary by route and season, so check locally. Remember to add the petit taxi to and from the stations. Private prices below are our estimated prices per sedan (1 to 4 passengers)."}
       </p>
       <h3>{"Marrakech to Essaouira (about 180 km)"}</h3>
       <p>

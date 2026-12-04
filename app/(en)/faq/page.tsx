@@ -5,7 +5,7 @@ import { SITE_URL, buildMultilingualAlternates } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "FAQ — Frequently Asked Questions | Private Morocco Transfers" },
   alternates: buildMultilingualAlternates("/faq", "en"),
-  description: "Answers about booking a private driver in Morocco: fixed prices, payment, cancellation, airport pickups, drivers and vehicles.",
+  description: "Answers about booking a private driver in Morocco: estimated prices, payment, cancellation, airport pickups, drivers and vehicles.",
 };
 
 
@@ -18,7 +18,7 @@ const faqLd = {
     "name": "How do I get a price?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 2 hours."
+      "text": "Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with an estimated all-inclusive price within 2 hours."
     }
   },
   {
@@ -55,10 +55,10 @@ const faqLd = {
   },
   {
     "@type": "Question",
-    "name": "Are prices fixed or metered?",
+    "name": "How do estimated prices work?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "All prices are completely fixed and agreed in advance. There is no meter running and no unexpected charges at the end of your journey."
+      "text": "All prices shown are transparent estimates per vehicle and are confirmed on WhatsApp in advance. There is no meter running and no unexpected charges at the end of your journey."
     }
   },
   {
@@ -180,7 +180,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 2 hours."}
+                    {"Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with an estimated all-inclusive price within 2 hours."}
                   </div>
                 </div>
                 <div className="faq-item">
@@ -234,13 +234,13 @@ export default function FaqPage() {
               <div className="faq-list mt-24">
                 <div className="faq-item">
                   <div className="faq-question">
-                    {"Are prices fixed or metered?"}
+                    {"How do estimated prices work?"}
                     <span className="faq-icon">
                       {"+"}
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"All prices are completely fixed and agreed in advance. There is no meter running and no unexpected charges at the end of your journey."}
+                    {"All prices shown are transparent estimates per vehicle and are confirmed on WhatsApp in advance. There is no meter running and no unexpected charges at the end of your journey."}
                   </div>
                 </div>
                 <div className="faq-item">

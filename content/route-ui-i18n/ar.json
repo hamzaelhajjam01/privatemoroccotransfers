@@ -2,34 +2,34 @@
   "breadcrumbHome": "الرئيسية",
   "breadcrumbTransfers": "التنقلات",
   "meta": {
-    "titleLong": "توصيل خاص من {from} إلى {to} | €{price}",
-    "titleMedium": "توصيل {from} – {to} | €{price}",
-    "titleShort": "{from} ← {to} | €{price}",
+    "titleLong": "توصيل خاص من {from} إلى {to} | €{price} تقديري",
+    "titleMedium": "توصيل {from} – {to} | €{price} تقديري",
+    "titleShort": "{from} ← {to} | €{price} تقديري",
     "descCandidates": [
-      "توصيل خاص وسائق خاص من {from} إلى {to} لمسافة {distance} في حوالي {duration} بسعر ثابت €{price} للسيارة. يشمل الوقود ورسوم الطريق السريع والخدمة من الباب للباب.",
-      "احجز توصيل خاص من {from} إلى {to} ({distance}، {duration}) بسعر ثابت €{price} للسيارة شاملة السائق والوقود والطريق السريع والاستقبال من الباب للباب.",
-      "سائق خاص {from} إلى {to}: مسافة {distance}، مدة {duration}، سعر €{price} للسيارة شاملاً الوقود والرسوم. بدون عربون تحت €300 عبر واتساب.",
-      "{from} ← {to}: {distance} خلال {duration} بسعر €{price} للسيارة الخاصة مع سائق مرخص والوقود ورسوم الطرق."
+      "توصيل خاص وسائق من {from} إلى {to} لمسافة {distance} في {duration} بسعر تقديري €{price} للسيارة. يشمل الوقود والرسوم ومن الباب للباب.",
+      "احجز توصيل خاص من {from} إلى {to} ({distance}، {duration}) بسعر تقديري €{price} للسيارة شاملة السائق والوقود والطريق السريع والاستقبال.",
+      "سائق خاص {from} إلى {to}: مسافة {distance}، {duration}، €{price} تقديري للسيارة شاملاً الوقود والرسوم. دون عربون تحت €300 عبر واتساب.",
+      "{from} ← {to}: {distance} خلال {duration} بسعر تقديري €{price} للسيارة الخاصة مع سائق مرخص والوقود ورسوم الطرق."
     ]
   },
   "hero": {
-    "tag": "توصيل خاص بسعر ثابت · خدمة من الباب إلى الباب",
+    "tag": "توصيل خاص بسعر تقديري · خدمة من الباب إلى الباب",
     "h1": "توصيل خاص وسائق من {from} إلى {to}",
     "sub": "توصيل خاص مباشر من {from} إلى {to} مع سائق مرخص ومحترف. يشمل الاستقبال من الباب للباب والوقود ورسوم الطريق السريع ومساعدة الأمتعة.",
     "durBadge": "الوقت المقدر",
     "distBadge": "المسافة",
-    "priceBadge": "سعر ثابت",
+    "priceBadge": "سعر تقديري",
     "routeBadge": "المسار",
     "insuredBadge": "سائق مرخص ومؤمّن"
   },
-  "directAnswer": "تغطي رحلة التوصيل الخاص من {from} إلى {to} مسافة تقارب {distance} عبر {highway} بمدة قيادة متوسطة تبلغ {duration}. السعر ثابت للمركبة بالكامل ابتداءً من €{price_sedan} لسيارة الصالون (€{price_van} للفان، و€{price_minibus} للميني باص)، ويشمل سائقاً خاصاً مرخصاً، والوقود، ورسوم الطرق السريعة، والاستقبال المباشر من الفندق أو الرياض أو المطار.",
+  "directAnswer": "تغطي رحلة التوصيل الخاص من {from} إلى {to} مسافة تقارب {distance} عبر {highway} بمدة قيادة متوسطة تبلغ {duration}. السعر التقديري للمركبة بالكامل ابتداءً من €{price_sedan} لسيارة الصالون (€{price_van} للفان، و€{price_minibus} للميني باص)، ويشمل سائقاً خاصاً مرخصاً، والوقود، ورسوم الطرق السريعة، والاستقبال المباشر من الفندق أو الرياض أو المطار.",
   "pricing": {
     "vehicleLabel": "اختر مركبتك",
-    "ratesTitle": "الأسعار الثابتة من {from} إلى {to}",
-    "flatRateNote": "سعر ثابت للسيارة بالكامل (وليس للفرد)",
+    "ratesTitle": "الأسعار التقديرية من {from} إلى {to}",
+    "flatRateNote": "سعر تقديري للسيارة بالكامل (وليس للفرد)",
     "returnDiscountNote": "خصم 10% على رحلة العودة",
-    "perVehicle": "السعر الإجمالي الثابت",
-    "priceBadge": "سعر ثابت",
+    "perVehicle": "السعر التقديري الإجمالي",
+    "priceBadge": "سعر تقديري",
     "popularBadge": "الأكثر طلباً / للعائلات",
     "fromLabel": "ابتداءً من",
     "sedanCat": "صالون",
@@ -65,7 +65,7 @@
     "waMsg": "السلام عليكم! أود حجز توصيل خاص من {from} إلى {to} ({veh} - €{price}). هل يمكنكم تأكيد التوافر؟",
     "guarantees": [
       {
-        "title": "سعر ثابت شامل بالكامل",
+        "title": "سعر تقديري شامل بالكامل",
         "desc": "يشمل السائق الخاص المرخص وجميع رسوم الطرق السريعة والوقود والمساعدة بالأمتعة دون مصاريف خفية."
       },
       {
@@ -120,7 +120,7 @@
       },
       {
         "title": "تأكيد فوري",
-        "desc": "نؤكد لكم بيانات السائق وفئة السيارة والسعر الإجمالي الثابت خلال 15 دقيقة، مع تتبع مباشر لتأخر الرحلات الجوية."
+        "desc": "نؤكد لكم بيانات السائق وفئة السيارة والسعر التقديري الإجمالي خلال 15 دقيقة، مع تتبع مباشر لتأخر الرحلات الجوية."
       },
       {
         "title": "من الباب للباب والدفع",
@@ -143,7 +143,7 @@
         "name": "توصيل خاص (Private Morocco Transfers)",
         "pickup": "من الباب إلى الباب 100% (الفندق، الرياض أو المطار)",
         "schedule": "مباشر ومرن حسب التوقيت الذي تختارونه",
-        "pricing": "سعر ثابت للمركبة (€{price_sedan} صالون / €{price_van} فان / €{price_minibus} ميني باص)",
+        "pricing": "سعر تقديري للمركبة (€{price_sedan} صالون / €{price_van} فان / €{price_minibus} ميني باص)",
         "comfort": "سيارة حديثة مكيفة، مساحة أمتعة واسعة وتوقفات مرنة على الطريق"
       },
       "coach": {
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "كم سعر التوصيل الخاص من {from} إلى {to}؟",
-        "a": "السعر الثابت للمركبة بالكامل هو €{price_sedan} لسيارة صالون مريحة (1–4 ركاب)، و€{price_van} لفان عائلي واسع (5–7 ركاب)، و€{price_minibus} لميني باص خاص (8–14 راكباً)."
+        "a": "السعر التقديري للمركبة بالكامل هو €{price_sedan} لسيارة صالون مريحة (1–4 ركاب)، و€{price_van} لفان عائلي واسع (5–7 ركاب)، و€{price_minibus} لميني باص خاص (8–14 راكباً)."
       },
       {
         "key": "rail",
@@ -212,7 +212,7 @@
       {
         "key": "per_vehicle",
         "q": "هل السعر المعروض للشخص الواحد أم للسيارة بالكامل؟",
-        "a": "جميع أسعارنا ثابتة للسيارة الخاصة بالكامل وليست للفرد. سواء سافرتم بمفردكم أو ضمن مجموعة حتى 4 ركاب في الصالون أو 7 في الفان، يبقى السعر الإجمالي نفسه."
+        "a": "جميع أسعارنا التقديرية مخصصة للسيارة الخاصة بالكامل وليست للفرد. سواء سافرتم بمفردكم أو ضمن مجموعة حتى 4 ركاب في الصالون أو 7 في الفان، يبقى السعر التقديري الإجمالي نفسه."
       },
       {
         "key": "included",
@@ -236,7 +236,7 @@
     "title": "تنقلات أخرى انطلاقاً من {from}",
     "viewAll": "عرض جميع المسارات (+150)",
     "badge": "توصيل خاص",
-    "fixedBadge": "سعر ثابت",
+    "fixedBadge": "سعر تقديري",
     "vanSedanTag": "صالون / فان",
     "bullets": [
       "سائق خاص مرخص ومحترف",
@@ -290,7 +290,7 @@
     "fixedRateAllTaxes": "يشمل رسوم المطار ومواقف السيارات ومساعدة نقل الأمتعة"
   },
   "highlightTexts": {
-    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "يشمل السعر الثابت جميع رسوم الطرق السريعة والوقود والمواقف ومساعدة الأمتعة",
+    "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "يشمل السعر التقديري جميع رسوم الطرق السريعة والوقود والمواقف ومساعدة الأمتعة",
     "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "مياه معدنية معبأة وتكييف مركزي مريح طوال الرحلة",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "صعود جبلي رائع عبر وادي أسني والقرى الأمازيغية بالأطلس الكبير",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "توقفات في استراحات حديثة ونظيفة لتناول الشاي المغربي أو القهوة",
@@ -310,7 +310,7 @@
     "Flexible private excursion with round-trip transportation and scenic photo stops": "رحلة خاصة مرنة ذهاباً وإياباً مع وقفات تصوير على الطريق",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "متابعة مجانية لتأخر الرحلات الجوية مع 45 دقيقة انتظار مجاني عند الوصول",
     "Free infant, toddler, or child booster seats available on request": "مقاعد أطفال ورضع متوفرة مجاناً عند الطلب المسبق",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "سعر واضح للصالون شامل الوقود واللوجستيات الجبلية والمساعدة بالأمتعة",
+    "Estimated rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "سعر واضح للصالون شامل الوقود واللوجستيات الجبلية والمساعدة بالأمتعة",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "استقبال مضمون داخل صالة الوصول بالمطار مع لافتة تحمل اسمكم",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "سيارة دفع رباعي متينة أو فان واسع مهيأ للراحة في الطرق الجبلية الطويلة",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "سيارة صالون حديثة مكيفة أو رباعية الدفع أو فان مرسيدس مع سائق محترف",

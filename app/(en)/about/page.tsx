@@ -4,7 +4,7 @@ import { buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "About Us | Private Morocco Transfers" },
-  description: "A Marrakech-based private driver service with fixed prices, licensed drivers and calm, comfortable journeys across Morocco.",
+  description: "A Marrakech-based private driver service with transparent estimated prices, licensed drivers and calm, comfortable journeys across Morocco.",
   alternates: buildMultilingualAlternates("/about", "en"),
 };
 
@@ -34,7 +34,7 @@ export default function AboutPage() {
             {"Private Driver"}
           </h1>
           <p className="hero-sub">
-            {"A Marrakech-based private driver service built for international travelers. Fixed prices, professional drivers, no surprises."}
+            {"A Marrakech-based private driver service built for international travelers. Transparent estimated prices, professional drivers, no surprises."}
           </p>
         </div>
       </div>
@@ -52,7 +52,7 @@ export default function AboutPage() {
                 {"We started Private Morocco Transfers because we were frustrated with how unclear and inconsistent transport prices were for international visitors. Taxi negotiations, unmarked rates, unexpected fees — none of it should exist in a professional service."}
               </p>
               <p className="mt-16" style={{ color: "var(--grey-700)" }}>
-                {"Our model is simple: you tell us your route, we give you a fixed all-inclusive price on WhatsApp, your driver arrives on time. No meters. No surprises. No negotiating."}
+                {"Our model is simple: you tell us your route, we share an estimated all-inclusive price on WhatsApp, and confirm everything clearly before your driver arrives."}
               </p>
               <p className="mt-16" style={{ color: "var(--grey-700)" }}>
                 {"We are based in Marrakech and operate across all of Morocco. Every driver on our platform is licensed, vetted and professional."}
@@ -124,7 +124,7 @@ export default function AboutPage() {
                 {"Transparency"}
               </h3>
               <p className="value-desc">
-                {"Fixed prices agreed before the journey. No hidden fees, no meter, no negotiation at the end of your trip."}
+                {"Transparent estimated prices confirmed before the journey. No hidden fees, no meter, no negotiation at the end of your trip."}
               </p>
             </div>
             <div className="value-item">
@@ -230,7 +230,7 @@ export default function AboutPage() {
             {"Ready to travel with us?"}
           </h2>
           <p>
-            {"Get your fixed price on WhatsApp — no obligation, no payment needed."}
+            {"Get your estimated price on WhatsApp — no obligation, no payment needed."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book a private driver in Morocco.">

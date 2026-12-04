@@ -59,8 +59,8 @@ export function generateAdminAlertHtml(lead: QuoteLeadData): string {
           <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">${route}</td>
         </tr>
         <tr>
-          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Fixed Price:</td>
-          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; color: #b45309; font-weight: 700; font-size: 18px;">€${priceEur}</td>
+          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Estimated Price:</td>
+          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; color: #b45309; font-weight: 700; font-size: 18px;">€${priceEur} est.</td>
         </tr>
         <tr>
           <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Vehicle:</td>

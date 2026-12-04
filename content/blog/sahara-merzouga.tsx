@@ -54,7 +54,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Ready for the Sahara?",
-        sub: `Fixed price from €${sedan} per vehicle from Marrakech, or ask us for a multi-day desert trip with the same driver.`,
+        sub: `Estimated price from €${sedan} est. per vehicle from Marrakech, or ask us for a multi-day desert trip with the same driver.`,
         routeHref: "/transfers/marrakech-to-merzouga",
         routeLabel: "View Route Details",
         wa: "Hello! I read your Marrakech to Merzouga guide and would like a price for a trip to the Sahara.",
@@ -180,7 +180,7 @@ export default function Content() {
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your travel dates, pickup city (Marrakech or Fes), the number of passengers, and whether you want a one-way transfer, a return or a multi-day trip. We reply with a fixed price for your group and help you plan the overnight stop."}
+        {"Send us a WhatsApp message with your travel dates, pickup city (Marrakech or Fes), the number of passengers, and whether you want a one-way transfer, a return or a multi-day trip. We reply with an estimated price for your group and help you plan the overnight stop."}
       </p>
     </GuidePost>
   );

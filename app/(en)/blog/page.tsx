@@ -199,7 +199,7 @@ export default function BlogPage() {
                 </Link>
               </h2>
               <p className="blog-excerpt">
-                {"Trains, coaches, taxis, car rental and private drivers compared, route by route, with travel times and fixed prices."}
+                {"Trains, coaches, taxis, car rental and private drivers compared, route by route, with travel times and estimated prices."}
               </p>
               <div className="blog-meta">
                 <span>
@@ -464,7 +464,7 @@ export default function BlogPage() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"Day rates for a licensed private driver in Morocco typically range from €150 to €220 (approx. 1,650 to 2,420 MAD) for city chauffeur service and short excursions, and €180 to €240 per day for multi-day touring circuits all-inclusive (driver fee, fuel, tolls, and insurance)."}
+                {"Day rates for a licensed private driver in Morocco typically range from €150 to €220 est. (approx. 1,650 to 2,420 MAD) for city chauffeur service and short excursions, and €180 to €240 est. per day for multi-day touring circuits all-inclusive (driver fee, fuel, tolls, and insurance)."}
               </div>
             </div>
             <div className="faq-item">

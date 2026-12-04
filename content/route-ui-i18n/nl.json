@@ -2,34 +2,34 @@
   "breadcrumbHome": "Home",
   "breadcrumbTransfers": "Transfers",
   "meta": {
-    "titleLong": "Privétransfer {from} naar {to} | €{price}",
-    "titleMedium": "Transfer {from} – {to} | €{price}",
-    "titleShort": "{from} → {to} | €{price}",
+    "titleLong": "Privétransfer {from} naar {to} | €{price} gesch.",
+    "titleMedium": "Transfer {from} – {to} | €{price} gesch.",
+    "titleShort": "{from} → {to} | €{price} gesch.",
     "descCandidates": [
-      "Privétransfer van {from} naar {to}: {distance}, reistijd ca. {duration} voor €{price} per voertuig. Chauffeur, brandstof en tolwegen inbegrepen.",
-      "Transfer {from} naar {to} ({distance}, {duration}) met privéchauffeur vanaf €{price} per auto. Tol en brandstof inbegrepen. Boek op WhatsApp.",
-      "Privéauto {from} naar {to}: {distance}, {duration}, €{price} per voertuig inclusief chauffeur, tol en brandstof. Geen aanbetaling onder €300.",
-      "{from} → {to}: {distance} in {duration} voor €{price} per privévoertuig inclusief chauffeur, brandstof en tolwegen."
+      "Privétransfer van {from} naar {to}: {distance}, ca. {duration} voor €{price} gesch. per voertuig. Chauffeur, brandstof en tol inbegrepen.",
+      "Transfer {from} naar {to} ({distance}, {duration}) met privéchauffeur vanaf €{price} gesch. per auto. Tol en brandstof. Boek via WhatsApp.",
+      "Privéauto {from} naar {to}: {distance}, {duration}, €{price} gesch. per auto incl. chauffeur, tol en brandstof. Geen aanbetaling < €300.",
+      "{from} → {to}: {distance} in {duration} voor €{price} gesch. per privévoertuig inclusief chauffeur, brandstof en tolwegen."
     ]
   },
   "hero": {
-    "tag": "Privétransfer tegen Vaste Prijs · 100% Deur-tot-Deur",
+    "tag": "Privétransfer tegen Geschatte Prijs · 100% Deur-tot-Deur",
     "h1": "Privétransfer van {from} naar {to}",
     "sub": "Rechtstreekse privétransfer van {from} naar {to} met een gecertificeerde chauffeur. Deur-tot-deur ophaalservice, brandstof, tolwegen en bagagehulp inbegrepen.",
     "durBadge": "Reistijd ca.",
     "distBadge": "Afstand",
-    "priceBadge": "Vaste prijs",
+    "priceBadge": "Geschatte prijs",
     "routeBadge": "Route",
     "insuredBadge": "Gecertificeerd & verzekerd"
   },
-  "directAnswer": "Een privétransfer van {from} naar {to} legt ongeveer {distance} af via {highway} met een gemiddelde rijtijd van {duration}. De vaste prijs per voertuig start vanaf €{price_sedan} voor een sedan (€{price_van} voor een van, €{price_minibus} voor een minibus) en omvat een erkende privéchauffeur, brandstof, alle tolwegen en rechtstreeks ophalen bij hotel, riad of luchthaven.",
+  "directAnswer": "Een privétransfer van {from} naar {to} legt ongeveer {distance} af via {highway} met een gemiddelde rijtijd van {duration}. De geschatte prijs per voertuig start vanaf €{price_sedan} voor een sedan (€{price_van} voor een van, €{price_minibus} voor een minibus) en omvat een erkende privéchauffeur, brandstof, alle tolwegen en rechtstreeks ophalen bij hotel, riad of luchthaven.",
   "pricing": {
     "vehicleLabel": "Kies uw voertuig",
-    "ratesTitle": "Vaste prijzen van {from} naar {to}",
-    "flatRateNote": "Vaste prijs per voertuig (niet per persoon)",
+    "ratesTitle": "Geschatte prijzen van {from} naar {to}",
+    "flatRateNote": "Geschatte prijs per voertuig (niet per persoon)",
     "returnDiscountNote": "10% korting op de terugreis",
-    "perVehicle": "Totale vaste prijs",
-    "priceBadge": "Vaste prijs",
+    "perVehicle": "Totale geschatte prijs",
+    "priceBadge": "Geschatte prijs",
     "popularBadge": "Meest gekozen / Gezinnen",
     "fromLabel": "Vanaf",
     "sedanCat": "Sedan",
@@ -65,7 +65,7 @@
     "waMsg": "Hallo! Ik wil graag een privétransfer boeken van {from} naar {to} ({veh} - €{price}). Kunt u de beschikbaarheid bevestigen?",
     "guarantees": [
       {
-        "title": "All-Inclusive Vaste Prijs",
+        "title": "All-Inclusive Geschatte Prijs",
         "desc": "Inclusief erkende privéchauffeur, alle snelwegtol, brandstof en bagagehulp zonder verborgen toeslagen."
       },
       {
@@ -120,7 +120,7 @@
       },
       {
         "title": "Directe Bevestiging",
-        "desc": "Wij bevestigen binnen 15 minuten uw chauffeur, voertuigmodel en vaste all-in prijs. Eventuele vluchtvertragingen volgen wij automatisch."
+        "desc": "Wij bevestigen binnen 15 minuten uw chauffeur, voertuigmodel en geschatte all-in prijs. Eventuele vluchtvertragingen volgen wij automatisch."
       },
       {
         "title": "Deur-tot-Deur & Betaling",
@@ -143,7 +143,7 @@
         "name": "Privétransfer (Private Morocco Transfers)",
         "pickup": "100% Deur-tot-deur (hotel, riad of luchthaven)",
         "schedule": "Rechtstreeks en flexibel op uw gekozen vertrektijd",
-        "pricing": "Vaste prijs per voertuig (€{price_sedan} sedan / €{price_van} van / €{price_minibus} minibus)",
+        "pricing": "Geschatte prijs per voertuig (€{price_sedan} sedan / €{price_van} van / €{price_minibus} minibus)",
         "comfort": "Eigen voertuig met airco, ruime kofferbak en flexibele stops"
       },
       "coach": {
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "Wat kost een privétransfer van {from} naar {to}?",
-        "a": "De vaste prijs per voertuig is €{price_sedan} voor een comfort sedan (1–4 personen), €{price_van} voor een ruime van (5–7 personen) en €{price_minibus} voor een privé minibus (8–14 personen)."
+        "a": "De geschatte prijs per voertuig is €{price_sedan} voor een comfort sedan (1–4 personen), €{price_van} voor een ruime van (5–7 personen) en €{price_minibus} voor een privé minibus (8–14 personen)."
       },
       {
         "key": "rail",
@@ -212,7 +212,7 @@
       {
         "key": "per_vehicle",
         "q": "Is de prijs per persoon of per voertuig?",
-        "a": "Al onze prijzen zijn vaste tarieven per compleet voertuig, nooit per persoon. Of u nu alleen reist of met vier passagiers in de sedan, de totaalprijs blijft gelijk."
+        "a": "Al onze prijzen zijn geschatte tarieven per compleet voertuig, nooit per persoon. Of u nu alleen reist of met vier passagiers in de sedan, de totaalprijs blijft gelijk."
       },
       {
         "key": "included",
@@ -236,7 +236,7 @@
     "title": "Andere transfers vanuit {from}",
     "viewAll": "Bekijk alle 150+ routes",
     "badge": "Privétransfer",
-    "fixedBadge": "Vaste Prijs",
+    "fixedBadge": "Geschatte Prijs",
     "vanSedanTag": "Sedan / Van",
     "bullets": [
       "Erkende privéchauffeur",
@@ -290,7 +290,7 @@
     "fixedRateAllTaxes": "Luchthavengelden, parkeren en bagagehulp inbegrepen"
   },
   "highlightTexts": {
-    "All highway tolls, fuel, parking, and luggage assistance included in flat rate": "Alle tolwegen, brandstof, parkeergelden en bagagehulp inbegrepen in de vaste prijs",
+    "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Alle tolwegen, brandstof, parkeergelden en bagagehulp inbegrepen in de geschatte prijs",
     "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Flesjes mineraalwater, aangename klimaatregeling en verzorgd comfort aan boord",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Adembenemende klim door de Asni-vallei langs authentieke Berberdorpjes",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Nette moderne tussenstops voor Marokkaanse muntthee, espresso en schone voorzieningen",
@@ -310,7 +310,7 @@
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexibele privé-excursie met retourvervoer en vrij te kiezen fotomomenten",
     "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Gratis vluchtmonitoring — automatische aanpassing en 45 minuten vrije wachttijd",
     "Free infant, toddler, or child booster seats available on request": "Gratis baby- en kinderzitjes op voorhand beschikbaar op aanvraag",
-    "Guaranteed fixed rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparant tarief per sedan inclusief brandstof, berglogistiek en bagagehulp",
+    "Estimated rate of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparant tarief per sedan inclusief brandstof, berglogistiek en bagagehulp",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Gegarandeerde ontvangst in de aankomsthal met persoonlijk naambordje",
     "Heavy-duty Prado 4x4 or comfort van engineered for high-altitude comfort": "Robuuste 4x4 of ruime comfortvan gebouwd voor langere en hooggelegen routes",
     "Modern air-conditioned comfort sedan, SUV/4x4, or Mercedes van with fluent English & French driver": "Moderne gekoelde sedan, SUV of Mercedes-van met meertalige erkende chauffeur",

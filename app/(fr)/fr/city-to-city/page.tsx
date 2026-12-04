@@ -3,8 +3,8 @@ import Link from "next/link";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Transferts Intervilles Maroc — Prix Fixes Garantis" },
-  description: "Transferts intervilles privés à prix fixes entre toutes les villes du Maroc. Marrakech à Essaouira, Casablanca à Marrakech, Fès à Chefchaouen. Péages, carburant et arrêts photos inclus.",
+  title: { absolute: "Transferts Intervilles Maroc — Tarifs Estimés" },
+  description: "Transferts intervilles privés à tarifs estimés entre toutes les villes du Maroc. Marrakech à Essaouira, Casablanca à Marrakech, Fès à Chefchaouen. Péages, carburant et arrêts photos inclus.",
   alternates: buildMultilingualAlternates("/city-to-city", "fr"),
 };
 
@@ -160,7 +160,7 @@ export default function FrenchCityToCityPage() {
             au Maroc
           </h1>
           <p className="hero-sub">
-            Voyagez entre toutes les villes du Maroc en toute quiétude. Véhicules confortables et climatisés, chauffeurs expérimentés, arrêts panoramiques flexibles et tarifs fermes par véhicule.
+            Voyagez entre toutes les villes du Maroc en toute quiétude. Véhicules confortables et climatisés, chauffeurs expérimentés, arrêts panoramiques flexibles et tarifs estimés par véhicule.
           </p>
         </div>
       </div>
@@ -194,7 +194,7 @@ export default function FrenchCityToCityPage() {
               <div key={item.slug} className="listing-card" data-category={item.category}>
                 <div className="listing-img" style={{ backgroundImage: `url(${item.bg})` }}>
                   <span className="listing-badge">Interville</span>
-                  <span className="listing-fixed-badge">Prix Fixe</span>
+                  <span className="listing-fixed-badge">Tarif Estimé</span>
                 </div>
                 <div className="listing-body">
                   <h3 className="listing-title">
@@ -217,7 +217,7 @@ export default function FrenchCityToCityPage() {
                     <div>
                       <div className="listing-price-from">Dès</div>
                       <div className="listing-price-amount">
-                        €{item.priceEur} ({item.priceMad} MAD)
+                        €{item.priceEur} est. ({item.priceMad} MAD)
                       </div>
                       <div className="listing-price-unit">par voiture</div>
                     </div>
@@ -236,11 +236,11 @@ export default function FrenchCityToCityPage() {
         <div className="container">
           <h2 className="heading-xl">Votre trajet n'est pas dans la liste ?</h2>
           <p>
-            Nous couvrons l'intégralité du réseau routier marocain. Envoyez-nous simplement vos villes de départ et d'arrivée sur WhatsApp pour un devis fixe immédiat.
+            Nous couvrons l'intégralité du réseau routier marocain. Envoyez-nous simplement vos villes de départ et d'arrivée sur WhatsApp pour un devis estimé immédiat.
           </p>
           <div className="cta-buttons">
             <a
-              href="https://wa.me/212760426269?text=Bonjour!%20Je%20cherche%20un%20transfert%20interville%20au%20Maroc.%20Pouvez-vous%20me%20proposer%20un%20tarif%20fixe%20?"
+              href="https://wa.me/212760426269?text=Bonjour!%20Je%20cherche%20un%20transfert%20interville%20au%20Maroc.%20Pouvez-vous%20me%20proposer%20un%20tarif%20estim%C3%A9%20?"
               target="_blank"
               rel="noopener"
               className="btn btn-gold btn-lg no-ring"

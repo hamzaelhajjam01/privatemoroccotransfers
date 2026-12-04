@@ -51,7 +51,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
           `Suivi GPS des vols en direct à ${p.fromLocal} avec 45 min d'attente offerte après l'atterrissage.`,
           `Accueil nominatif dès la sortie bagages sans aucun supplément en cas de retard aérien.`,
           `Dépose devant votre hôtel, villa ou point d'accès riad le plus proche à ${p.toLocal} avec porteur au besoin.`,
-          `Trajet direct de ${p.distance} en véhicule climatisé tout compris à €${p.priceSedan} par berline.`,
+          `Trajet direct de ${p.distance} en véhicule climatisé estimé à €${p.priceSedan} par berline.`,
         ],
         faqs: [
           {
@@ -75,7 +75,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
           `Prise en charge ponctuelle à votre hébergement ou porte de médina à ${p.fromLocal}.`,
           `Dépose directe devant les portes du hall Départs de ${p.toLocal} avec aide au déchargement.`,
           `Calcul de marge trafic intégré sur les ${p.distance} d'itinéraire pour garantir votre embarquement.`,
-          `Tarif fixe ferme de €${p.priceSedan} par véhicule, payable en espèces au terminal d'arrivée.`,
+          `Tarif estimé de €${p.priceSedan} par véhicule, payable en espèces au terminal d'arrivée.`,
         ],
         faqs: [
           {
@@ -94,7 +94,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         direction: dir,
         sectionLabel: "Correspondance Maritime",
         heading: `Liaison privée entre ${p.fromLocal} et ${p.toLocal}`,
-        introParagraph: `Évitez l'attente des taxis au terminal ferry ou dans la ville : ce transfert direct relie ${p.fromLocal} à ${p.toLocal} sur ${p.distance} (${p.duration} environ) à tarif fixe contractuel, avec suivi des horaires de traversée maritime.`,
+        introParagraph: `Évitez l'attente des taxis au terminal ferry ou dans la ville : ce transfert direct relie ${p.fromLocal} à ${p.toLocal} sur ${p.distance} (${p.duration} environ) à tarif estimé tout compris, avec suivi des horaires de traversée maritime.`,
         logisticsBullets: [
           `Suivi des horaires d'arrivée ou d'embarquement ferry entre ${p.fromLocal} et ${p.toLocal}.`,
           `Véhicule spacieux adapté aux bagages volumineux, équipements et voyages en famille.`,
@@ -143,8 +143,8 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         body: {
           airport_arrival: `Al aterrizar en ${p.fromLocal}, monitorizamos su vuelo en tiempo real. Su chófer le espera en la sala de llegadas con un cartel a su nombre, ayuda con el equipaje y le lleva puerta a puerta hasta ${p.toLocal} (${p.distance}, ~${p.duration} por ${road}).`,
-          airport_departure: `Para su vuelo en ${p.toLocal}, recogemos puntualmente en su hotel o riad en ${p.fromLocal} con margen suficiente para el check-in. Recorrido de ${p.distance} en ~${p.duration} con entrega directa frente a la terminal de salidas por €${p.priceSedan}.`,
-          port_transfer: `Traslado coordinado con su horario de ferry entre ${p.fromLocal} y ${p.toLocal} (${p.distance}, ~${p.duration}). Precio cerrado por vehículo sin colas de taxi.`,
+          airport_departure: `Para su vuelo en ${p.toLocal}, recogemos puntualmente en su hotel o riad en ${p.fromLocal} con margen suficiente para el check-in. Recorrido de ${p.distance} en ~${p.duration} con entrega directa frente a la terminal de salidas por €${p.priceSedan} est.`,
+          port_transfer: `Traslado coordinado con su horario de ferry entre ${p.fromLocal} y ${p.toLocal} (${p.distance}, ~${p.duration}). Tarifa estimada por vehículo sin colas de taxi.`,
           intercity: `Conexión privada sin transbordos desde ${p.fromLocal} hasta ${p.toLocal} (${p.distance}, ~${p.duration}) por ${road}. Horario flexible con paradas panorámicas gratuitas.`,
         },
       },
@@ -158,7 +158,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         body: {
           airport_arrival: `All'atterraggio a ${p.fromLocal}, monitoriamo il volo in tempo reale. L'autista vi accoglie con cartello agli arrivi e vi accompagna fino al vostro hotel o riad a ${p.toLocal} (${p.distance}, ~${p.duration} lungo ${road}).`,
-          airport_departure: `Per il vostro volo da ${p.toLocal}, ritiro puntuale presso il vostro alloggio a ${p.fromLocal} e arrivo diretto davanti alle Partenze (${p.distance}, ~${p.duration}) alla tariffa fissa di €${p.priceSedan}.`,
+          airport_departure: `Per il vostro volo da ${p.toLocal}, ritiro puntuale presso il vostro alloggio a ${p.fromLocal} e arrivo diretto davanti alle Partenze (${p.distance}, ~${p.duration}) alla tariffa stimata di €${p.priceSedan}.`,
           port_transfer: `Collegamento privato coordinato con gli orari dei traghetti tra ${p.fromLocal} e ${p.toLocal} (${p.distance}, ~${p.duration}).`,
           intercity: `Trasferimento porta a porta da ${p.fromLocal} a ${p.toLocal} su ${p.distance} (~${p.duration}) via ${road} con soste fotografiche libere.`,
         },
@@ -173,7 +173,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         body: {
           airport_arrival: `Bei Ihrer Landung am ${p.fromLocal} verfolgen wir Ihren Flug live. Ihr Chauffeur empfängt Sie mit Namensschild in der Ankunftshalle und bringt Sie direkt nach ${p.toLocal} (${p.distance}, ca. ${p.duration} über ${road}).`,
-          airport_departure: `Für Ihren Rückflug ab ${p.toLocal} holt Sie Ihr Fahrer pünktlich am Riad oder Hotel in ${p.fromLocal} ab und setzt Sie nach ca. ${p.duration} (${p.distance}) direkt am Abflugterminal ab (€${p.priceSedan}).`,
+          airport_departure: `Für Ihren Rückflug ab ${p.toLocal} holt Sie Ihr Fahrer pünktlich am Riad oder Hotel in ${p.fromLocal} ab und setzt Sie nach ca. ${p.duration} (${p.distance}) direkt am Abflugterminal ab (ca. €${p.priceSedan}).`,
           port_transfer: `Abgestimmt auf Ihre Fährankunft zwischen ${p.fromLocal} und ${p.toLocal} (${p.distance}, ca. ${p.duration}).`,
           intercity: `Entspannte Tür-zu-Tür Fahrt von ${p.fromLocal} nach ${p.toLocal} über ${p.distance} (ca. ${p.duration}, ${road}) mit freien Fotostopps.`,
         },
@@ -188,7 +188,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         body: {
           airport_arrival: `عند وصول رحلتكم إلى ${p.fromLocal}، نتابع موعد الهبوط لحظة بلحظة. يستقبلكم السائق بلافتة تحمل اسمكم بصالة الوصول ويساعدكم في حمل الحقائب وصولاً إلى فندقكم أو رياضكم في ${p.toLocal} (${p.distance}، حوالي ${p.duration}).`,
-          airport_departure: `لرحلة مغادرتكم من ${p.toLocal}، يلتقي بكم السائق أمام فندقكم في ${p.fromLocal} قبل موعد الرحلة بوقت كافٍ لتفادي أي تأخير (${p.distance}، قرابة ${p.duration}) بسعر ثابت €${p.priceSedan}.`,
+          airport_departure: `لرحلة مغادرتكم من ${p.toLocal}، يلتقي بكم السائق أمام فندقكم في ${p.fromLocal} قبل موعد الرحلة بوقت كافٍ لتفادي أي تأخير (${p.distance}، قرابة ${p.duration}) بسعر تقديري €${p.priceSedan}.`,
           port_transfer: `خدمة تنقل دقيقة متزامنة مع مواعيد العبارات البحرية بين ${p.fromLocal} و${p.toLocal} لمسافة ${p.distance}.`,
           intercity: `سفر مباشر ومريح من الباب إلى الباب بين ${p.fromLocal} و${p.toLocal} (${p.distance}، قرابة ${p.duration}) مع مرونة تامة في وقت الانطلاق ووقفات الاستراحة.`,
         },
@@ -203,7 +203,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         body: {
           airport_arrival: `Ao aterrar em ${p.fromLocal}, acompanhamos o seu voo em tempo real. O motorista espera na zona de chegadas com placa nominativa e leva-o diretamente até ${p.toLocal} (${p.distance}, ~${p.duration} pela ${road}).`,
-          airport_departure: `Para o seu voo a partir de ${p.toLocal}, recolhemos à hora marcada no seu alojamento em ${p.fromLocal} com chegada direta às Partidas (${p.distance}, ~${p.duration}) por €${p.priceSedan}.`,
+          airport_departure: `Para o seu voo a partir de ${p.toLocal}, recolhemos à hora marcada no seu alojamento em ${p.fromLocal} com chegada direta às Partidas (${p.distance}, ~${p.duration}) por €${p.priceSedan} est.`,
           port_transfer: `Transfer coordenado com horários de ferry entre ${p.fromLocal} e ${p.toLocal} (${p.distance}, ~${p.duration}).`,
           intercity: `Ligação direta porta a porta de ${p.fromLocal} até ${p.toLocal} (${p.distance}, ~${p.duration}) com paragens panorâmicas gratuitas.`,
         },
@@ -218,7 +218,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         body: {
           airport_arrival: `Na uw landing op ${p.fromLocal} volgen wij uw vlucht live. Uw chauffeur wacht u op in de aankomsthal met een naambordje en rijdt u rechtstreeks naar ${p.toLocal} (${p.distance}, ca. ${p.duration} via ${road}).`,
-          airport_departure: `Voor uw vlucht vanaf ${p.toLocal} haalt uw chauffeur u stipt op bij uw accommodatie in ${p.fromLocal} en zet u direct af bij Vertrek (${p.distance}, ca. ${p.duration}) voor vast €${p.priceSedan}.`,
+          airport_departure: `Voor uw vlucht vanaf ${p.toLocal} haalt uw chauffeur u stipt op bij uw accommodatie in ${p.fromLocal} en zet u direct af bij Vertrek (${p.distance}, ca. ${p.duration}) voor ca. €${p.priceSedan}.`,
           port_transfer: `Gecoördineerd met uw veerboot aankomst of vertrek tussen ${p.fromLocal} en ${p.toLocal} (${p.distance}, ca. ${p.duration}).`,
           intercity: `Directe deur-tot-deur rit van ${p.fromLocal} naar ${p.toLocal} (${p.distance}, ca. ${p.duration} via ${road}) met vrije fotostops onderweg.`,
         },
@@ -246,7 +246,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         `Real-time flight tracking at ${p.fromLocal} plus 45 minutes complimentary terminal waiting after landing.`,
         `Named meet-and-greet inside arrivals — no extra surge fees if passport control or baggage takes longer.`,
         `Direct door-to-door drop-off in ${p.toLocal}, with riad porter coordination if staying inside pedestrian alleys.`,
-        `Guaranteed fixed rate of €${p.priceSedan} per sedan covering highway tolls, fuel, and luggage assistance.`,
+        `Estimated rate of €${p.priceSedan} per sedan covering highway tolls, fuel, and luggage assistance.`,
       ],
       faqs: [
         {
@@ -271,7 +271,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         `Punctual doorstep pickup anywhere in ${p.fromLocal}, including coordinated Medina gate pickups.`,
         `Buffer timing planned across ${p.distance} (~${p.duration}) so you clear baggage drop and security calmly at ${p.toLocal}.`,
         `Direct curb drop-off right outside your airline's Departures entrance with full luggage unloading.`,
-        `Flat €${p.priceSedan} per vehicle rate — pay cash in EUR or MAD on arrival at ${p.toLocal}.`,
+        `Estimated €${p.priceSedan} per vehicle rate — pay cash in EUR or MAD on arrival at ${p.toLocal}.`,
       ],
       faqs: [
         {
@@ -294,7 +294,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
       introParagraph: `Skip disorganized port taxi queues between ${p.fromLocal} and ${p.toLocal}. Covering ${p.distance} in approximately ${p.duration} via ${road}, our private transfer tracks ferry docking times and carries all passenger luggage comfortably in an A/C sedan, van, or minibus.`,
       logisticsBullets: [
         `Coordinated pickup timing with Mediterranean ferry schedules between ${p.fromLocal} and ${p.toLocal}.`,
-        `Fixed all-inclusive €${p.priceSedan} per car price — zero port surcharges or luggage fees.`,
+        `Estimated all-inclusive €${p.priceSedan} per car price — zero port surcharges or luggage fees.`,
       ],
       faqs: [
         {

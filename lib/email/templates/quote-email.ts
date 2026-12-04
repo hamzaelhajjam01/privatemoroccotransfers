@@ -90,7 +90,7 @@ I would like to confirm availability and finalize my booking.`;
                 Hello <strong style="color: #ffffff;">${name}</strong>,
               </p>
               <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #a5a5a5;">
-                Here is your requested fixed-price transfer quote for your journey in Morocco. Our rates are strictly guaranteed, with all fuel, highway tolls, and professional driver fees included.
+                Here is your requested estimated-price transfer quote for your journey in Morocco. Our estimates cover fuel, highway tolls, and professional driver fees.
               </p>
             </td>
           </tr>
@@ -143,10 +143,10 @@ I would like to confirm availability and finalize my booking.`;
                 <tr>
                   <td style="padding: 24px; text-align: center; background: radial-gradient(circle at center, #262016 0%, #1a1a1a 100%);">
                     <span style="font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: #d6b67e; display: block; margin-bottom: 6px; font-weight: 600;">
-                      Guaranteed Fixed Price
+                      Estimated Price
                     </span>
                     <div style="font-size: 42px; font-weight: 700; color: #d6b67e; letter-spacing: -0.02em; line-height: 1;">
-                      €${priceEur}
+                      €${priceEur} est.
                     </div>
                     <span style="font-size: 13px; color: #c4b091; display: block; margin-top: 6px;">
                       ≈ ${priceMad.toLocaleString()} MAD per private vehicle (not per person)
@@ -176,7 +176,7 @@ I would like to confirm availability and finalize my booking.`;
                       </tr>
                       <tr>
                         <td width="50%" style="padding: 8px 10px; vertical-align: top;">
-                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ All-Inclusive Flat Rate</strong>
+                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ All-Inclusive Estimate</strong>
                           <span style="font-size: 12px; color: #9c9c9c; line-height: 1.4; display: block; margin-top: 2px;">Fuel, highway tolls & luggage included. No hidden surcharges.</span>
                         </td>
                         <td width="50%" style="padding: 8px 10px; vertical-align: top;">

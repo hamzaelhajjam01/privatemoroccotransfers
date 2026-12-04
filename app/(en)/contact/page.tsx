@@ -4,7 +4,7 @@ import { buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact & Booking | Private Morocco Transfers" },
-  description: "Book a private driver in Morocco. Send your route and dates and get a fixed price on WhatsApp within 2 hours. No payment needed to book.",
+  description: "Book a private driver in Morocco. Send your route and dates and get an estimated price on WhatsApp within 2 hours. No payment needed to book.",
   alternates: buildMultilingualAlternates("/contact", "en"),
 };
 
@@ -34,7 +34,7 @@ export default function ContactPage() {
             {"Private Driver"}
           </h1>
           <p className="hero-sub">
-            {"Fill in the form below and we'll confirm your fixed price on WhatsApp within 2 hours. No payment needed to make a booking."}
+            {"Fill in the form below and we'll confirm your estimated price on WhatsApp within 2 hours. No payment needed to make a booking."}
           </p>
         </div>
       </div>
@@ -229,7 +229,7 @@ export default function ContactPage() {
                     </div>
                   </div>
                   <p style={{ fontSize: "0.85rem", color: "var(--grey-500)", marginBottom: "20px" }}>
-                    {"By confirming, we'll open WhatsApp with your booking details pre-filled. No payment needed — we'll confirm your fixed price on WhatsApp."}
+                    {"By confirming, we'll open WhatsApp with your booking details pre-filled. No payment needed — we'll confirm your estimated price on WhatsApp."}
                   </p>
                   <div style={{ display: "flex", gap: "12px" }}>
                     <button type="button" className="btn btn-outline" data-step-cur="3" data-step-back="2">
@@ -245,7 +245,7 @@ export default function ContactPage() {
                     {"Booking request sent!"}
                   </h3>
                   <p style={{ color: "var(--grey-700)", marginTop: "12px" }}>
-                    {"We'll confirm your fixed price on WhatsApp within 2 hours."}
+                    {"We'll confirm your estimated price on WhatsApp within 2 hours."}
                   </p>
                   <Link href="/" className="btn btn-gold mt-40" style={{ display: "inline-flex" }}>
                     {"Back to Home"}

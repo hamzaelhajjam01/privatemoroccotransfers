@@ -10,8 +10,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "Autista Privato e Trasferimenti in Marocco — Prezzi Fissi" },
-  description: "Servizio di autista privato e transfer in Marocco a prezzi fissi garantiti. Accoglienza in aeroporto, tratte tra città ed escursioni con autisti esperti. Prenotazione WhatsApp 24/7.",
+  title: { absolute: "Autista Privato e Trasferimenti in Marocco — Prezzi Stimati" },
+  description: "Servizio di autista privato e transfer in Marocco a prezzi stimati trasparenti. Accoglienza in aeroporto, tratte tra città ed escursioni con autisti esperti. Prenotazione WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/it`,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Autista Privato e Trasferimenti in Marocco — Tariffe Fisse Garantite",
+    title: "Autista Privato e Trasferimenti in Marocco — Tariffe Stimate",
     description: "Servizio di noleggio con conducente privato in Marocco. Pick-up aeroporti, collegamenti interurbani e tour nel deserto.",
     url: `${SITE_URL}/it`,
     siteName: SITE_NAME,
@@ -42,10 +42,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "I prezzi sono davvero fissi e all-inclusive?",
+      name: "Come funzionano i prezzi stimati all-inclusive?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sì. Il prezzo concordato su WhatsApp prima del viaggio è definitivo e comprende autista dedicato, carburante, tutti i pedaggi autostradali e aria condizionata. Nessun costo nascosto all'arrivo.",
+        text: "Le tariffe mostrate sono stime trasparenti per veicolo, confermate su WhatsApp prima del viaggio e comprensive di autista dedicato, carburante, pedaggi autostradali e aria condizionata.",
       },
     },
     {
@@ -71,7 +71,7 @@ const ITALIAN_SERVICES = [
   {
     title: "Transfer Aeroporto",
     text: "Accoglienza con cartello personalizzato nella hall arrivi di tutti gli aeroporti marocchini. Monitoraggio voli in tempo reale e 45 minuti di attesa inclusi.",
-    meta: ["Da 40 €", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Da 40 € stima", "RAK · CMN · AGA · FEZ · TNG · RBA"],
     image: "/img/blog/airport-transfer.webp",
     href: "/it/airport-transfers",
     cta: "Scopri i transfer aeroporto",
@@ -79,7 +79,7 @@ const ITALIAN_SERVICES = [
   {
     title: "Collegamenti Tra Città",
     text: "Da Marrakech a Essaouira, da Casablanca a Fes, da Agadir a Marrakech. Servizio porta a porta su veicoli moderni con soste panoramiche incluse.",
-    meta: ["Prezzo fisso per auto", "In tutto il Marocco"],
+    meta: ["Prezzo stimato per auto", "In tutto il Marocco"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/it/city-to-city",
     cta: "Visualizza i tragitti",
@@ -112,10 +112,10 @@ export default function ItalianHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Autista Privato e Trasferimenti in Marocco — Tariffe Fisse Garantite"}</h1>
+            <h1 className="visually-hidden">{"Autista Privato e Trasferimenti in Marocco — Tariffe Stimate"}</h1>
             <HeroLines />
             <p>
-              {"Private Morocco Transfers è il servizio di autista privato ideale per vivere il Marocco in totale relax — prezzi fissi garantiti, autisti professionisti con licenza e viaggi sereni porta a porta dall'aeroporto al Sahara."}
+              {"Private Morocco Transfers è il servizio di autista privato ideale per vivere il Marocco in totale relax — prezzi stimati trasparenti, autisti professionisti con licenza e viaggi sereni porta a porta dall'aeroporto al Sahara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/it/transfers" className="btn btn-gold">
@@ -181,7 +181,7 @@ export default function ItalianHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Richiedi prezzo fisso su WhatsApp"}
+                {"Richiedi prezzo stimato su WhatsApp"}
               </button>
               <p className="field-note">
                 {"Apre WhatsApp con i dettagli del viaggio. Nessun anticipo per confermare la tariffa."}
@@ -229,7 +229,7 @@ export default function ItalianHomePage() {
           <div className="head">
             <h2 className="huge">{"Tratte popolari"}</h2>
             <p className="statement">
-              {"Tariffe fisse per veicolo, carburante e pedaggi inclusi. Scegliete solo andata o andata e ritorno e prenotate con un clic."}
+              {"Tariffe stimate per veicolo, carburante e pedaggi inclusi. Scegliete solo andata o andata e ritorno e prenotate con un clic."}
             </p>
           </div>
           <RoutePriceTable lang="it" />

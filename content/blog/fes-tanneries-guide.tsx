@@ -53,7 +53,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Travelling to or from Fes?",
-        sub: `Fes airport pickups from €${fesAirport}, day trips and transfers across Morocco at fixed prices.`,
+        sub: `Fes airport pickups from €${fesAirport} est., day trips and transfers across Morocco with transparent estimated prices.`,
         routeHref: "/transfers/fes-to-chefchaouen",
         routeLabel: "Fes to Chefchaouen Transfer",
         wa: "Hello! I read your Fes tanneries guide and would like a price for a transfer from Fes.",

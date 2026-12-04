@@ -100,6 +100,7 @@ type Copy = {
   from: string;
   fixed: string;
   est: string;
+  estShort: string;
   estNote: string;
   perVehicle: string;
   vehicles: [string, string, string, string];
@@ -107,21 +108,21 @@ type Copy = {
 
 export const LOC_COPY: Record<string, Copy> = {
   en: { groups: { airports: "Airports & port", cities: "Cities", mountains: "Mountains & valleys", desert: "Desert", coast: "Coast" },
-    use: (t) => `Use “${t}”`, noMatch: "Not in the list? Type your hotel or address.", from: "from", fixed: "Fixed price", est: "Estimated price", estNote: "we confirm the exact price on WhatsApp", perVehicle: "per vehicle", vehicles: ["sedan", "SUV", "van", "minibus"] },
+    use: (t) => `Use “${t}”`, noMatch: "Not in the list? Type your hotel or address.", from: "from", fixed: "Estimated price", est: "Estimated price", estShort: "est.", estNote: "we confirm the exact price on WhatsApp", perVehicle: "per vehicle", vehicles: ["sedan", "SUV", "van", "minibus"] },
   fr: { groups: { airports: "Aéroports et port", cities: "Villes", mountains: "Montagnes et vallées", desert: "Désert", coast: "Côte" },
-    use: (t) => `Utiliser « ${t} »`, noMatch: "Pas dans la liste ? Tapez votre hôtel ou adresse.", from: "dès", fixed: "Prix fixe", est: "Prix estimé", estNote: "nous confirmons le prix exact sur WhatsApp", perVehicle: "par véhicule", vehicles: ["berline", "SUV", "van", "minibus"] },
+    use: (t) => `Utiliser « ${t} »`, noMatch: "Pas dans la liste ? Tapez votre hôtel ou adresse.", from: "dès", fixed: "Tarif estimé", est: "Prix estimé", estShort: "est.", estNote: "nous confirmons le prix exact sur WhatsApp", perVehicle: "par véhicule", vehicles: ["berline", "SUV", "van", "minibus"] },
   es: { groups: { airports: "Aeropuertos y puerto", cities: "Ciudades", mountains: "Montañas y valles", desert: "Desierto", coast: "Costa" },
-    use: (t) => `Usar «${t}»`, noMatch: "¿No está en la lista? Escriba su hotel o dirección.", from: "desde", fixed: "Precio fijo", est: "Precio estimado", estNote: "confirmamos el precio exacto por WhatsApp", perVehicle: "por vehículo", vehicles: ["sedán", "SUV", "van", "minibús"] },
+    use: (t) => `Usar «${t}»`, noMatch: "¿No está en la lista? Escriba su hotel o dirección.", from: "desde", fixed: "Precio estimado", est: "Precio estimado", estShort: "est.", estNote: "confirmamos el precio exacto por WhatsApp", perVehicle: "por vehículo", vehicles: ["sedán", "SUV", "van", "minibús"] },
   it: { groups: { airports: "Aeroporti e porto", cities: "Città", mountains: "Montagne e valli", desert: "Deserto", coast: "Costa" },
-    use: (t) => `Usa «${t}»`, noMatch: "Non in elenco? Scrivete hotel o indirizzo.", from: "da", fixed: "Prezzo fisso", est: "Prezzo stimato", estNote: "confermiamo il prezzo esatto su WhatsApp", perVehicle: "per veicolo", vehicles: ["berlina", "SUV", "van", "minibus"] },
+    use: (t) => `Usa «${t}»`, noMatch: "Non in elenco? Scrivete hotel o indirizzo.", from: "da", fixed: "Prezzo stimato", est: "Prezzo stimato", estShort: "stima", estNote: "confermiamo il prezzo esatto su WhatsApp", perVehicle: "per veicolo", vehicles: ["berlina", "SUV", "van", "minibus"] },
   de: { groups: { airports: "Flughäfen & Hafen", cities: "Städte", mountains: "Berge & Täler", desert: "Wüste", coast: "Küste" },
-    use: (t) => `„${t}“ verwenden`, noMatch: "Nicht in der Liste? Hotel oder Adresse eingeben.", from: "ab", fixed: "Festpreis", est: "Geschätzter Preis", estNote: "wir bestätigen den genauen Preis auf WhatsApp", perVehicle: "pro Fahrzeug", vehicles: ["Limousine", "SUV", "Van", "Minibus"] },
+    use: (t) => `„${t}“ verwenden`, noMatch: "Nicht in der Liste? Hotel oder Adresse eingeben.", from: "ab", fixed: "Richtpreis", est: "Geschätzter Preis", estShort: "ca.", estNote: "wir bestätigen den genauen Preis auf WhatsApp", perVehicle: "pro Fahrzeug", vehicles: ["Limousine", "SUV", "Van", "Minibus"] },
   ar: { groups: { airports: "المطارات والميناء", cities: "المدن", mountains: "الجبال والوديان", desert: "الصحراء", coast: "الساحل" },
-    use: (t) => `استخدم «${t}»`, noMatch: "غير موجود في القائمة؟ اكتب اسم الفندق أو العنوان.", from: "من", fixed: "سعر ثابت", est: "السعر التقديري", estNote: "نؤكد السعر النهائي عبر واتساب", perVehicle: "للسيارة", vehicles: ["سيدان", "SUV", "فان", "ميني باص"] },
+    use: (t) => `استخدم «${t}»`, noMatch: "غير موجود في القائمة؟ اكتب اسم الفندق أو العنوان.", from: "من", fixed: "سعر تقديري", est: "السعر التقديري", estShort: "تقديري", estNote: "نؤكد السعر النهائي عبر واتساب", perVehicle: "للسيارة", vehicles: ["سيدان", "SUV", "فان", "ميني باص"] },
   pt: { groups: { airports: "Aeroportos e porto", cities: "Cidades", mountains: "Montanhas e vales", desert: "Deserto", coast: "Costa" },
-    use: (t) => `Usar «${t}»`, noMatch: "Não está na lista? Escreva o hotel ou morada.", from: "desde", fixed: "Preço fixo", est: "Preço estimado", estNote: "confirmamos o preço exato no WhatsApp", perVehicle: "por viatura", vehicles: ["sedan", "SUV", "carrinha", "minibus"] },
+    use: (t) => `Usar «${t}»`, noMatch: "Não está na lista? Escreva o hotel ou morada.", from: "desde", fixed: "Preço estimado", est: "Preço estimado", estShort: "est.", estNote: "confirmamos o preço exato no WhatsApp", perVehicle: "por viatura", vehicles: ["sedan", "SUV", "carrinha", "minibus"] },
   nl: { groups: { airports: "Luchthavens & haven", cities: "Steden", mountains: "Bergen & dalen", desert: "Woestijn", coast: "Kust" },
-    use: (t) => `„${t}” gebruiken`, noMatch: "Niet in de lijst? Typ uw hotel of adres.", from: "vanaf", fixed: "Vaste prijs", est: "Geschatte prijs", estNote: "we bevestigen de exacte prijs via WhatsApp", perVehicle: "per voertuig", vehicles: ["sedan", "SUV", "van", "minibus"] },
+    use: (t) => `„${t}” gebruiken`, noMatch: "Niet in de lijst? Typ uw hotel of adres.", from: "vanaf", fixed: "Geschatte prijs", est: "Geschatte prijs", estShort: "gesch.", estNote: "we bevestigen de exacte prijs via WhatsApp", perVehicle: "per voertuig", vehicles: ["sedan", "SUV", "van", "minibus"] },
 };
 
 /** Groups offered in the From list for each widget tab (the To list always shows everything). */

@@ -4,12 +4,12 @@ import Calculator from "@/components/Calculator";
 import { SITE_NAME, SITE_URL, buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Morocco Transfer Price Calculator – Instant Fixed Prices" },
-  description: "Get the exact fixed price for a private transfer in Morocco in seconds: airport pickups and city-to-city routes from Marrakech, Casablanca, Agadir and Fes.",
+  title: { absolute: "Morocco Transfer Price Calculator – Instant Estimated Prices" },
+  description: "Get an instant estimated price for a private transfer in Morocco in seconds: airport pickups and city-to-city routes from Marrakech, Casablanca, Agadir and Fes.",
   alternates: buildMultilingualAlternates("/calculator", "en"),
   openGraph: {
-    title: "Morocco Private Transfer Price Calculator | Instant Fixed Rates",
-    description: "Calculate guaranteed fixed prices for private airport pickups, city-to-city transfers, and desert tours in Morocco.",
+    title: "Morocco Private Transfer Price Calculator | Instant Estimated Rates",
+    description: "Calculate estimated prices for private airport pickups, city-to-city transfers, and desert tours in Morocco.",
     url: `${SITE_URL}/calculator`,
     siteName: SITE_NAME,
     type: "website",
@@ -23,7 +23,7 @@ const calcJsonLd = {
   applicationCategory: "TravelApplication",
   operatingSystem: "All",
   url: `${SITE_URL}/calculator`,
-  description: "Instant fixed-price calculation tool for private transfers and chauffeurs in Morocco.",
+  description: "Instant estimated-price calculation tool for private transfers and chauffeurs in Morocco.",
   offers: {
     "@type": "Offer",
     price: "0",
@@ -59,7 +59,7 @@ export default function CalculatorPage() {
             {"Price Calculator"}
           </h1>
           <p className="hero-sub">
-            {"Calculate your exact fixed price for any route in Morocco. All prices include driver, fuel, tolls and A/C."}
+            {"Calculate your estimated price for any route in Morocco. All prices include driver, fuel, tolls and A/C."}
           </p>
         </div>
       </div>
@@ -91,7 +91,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€170 (1,870 MAD) "}
+                  {"€170 est. (1,870 MAD) "}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -110,7 +110,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€170 (1,870 MAD) "}
+                  {"€170 est. (1,870 MAD) "}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -129,7 +129,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€175 (1,920 MAD) "}
+                  {"€175 est. (1,920 MAD) "}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -148,7 +148,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€300 (3,300 MAD) "}
+                  {"€300 est. (3,300 MAD) "}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -167,7 +167,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€405 (4,460 MAD) "}
+                  {"€405 est. (4,460 MAD) "}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -186,7 +186,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€85 (940 MAD) "}
+                  {"€85 est. (940 MAD) "}
                   <span>
                     {"sedan / vehicle"}
                   </span>

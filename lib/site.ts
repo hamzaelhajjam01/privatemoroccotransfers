@@ -60,6 +60,21 @@ function compactPlace(name: string): string {
   return name.replace(/\s*\([^)]*\)/g, "").trim();
 }
 
+const TITLE_PRICE_TAG: Record<string, (p: number) => string> = {
+  en: (p) => `€${p} est.`,
+  fr: (p) => `€${p} est.`,
+  es: (p) => `€${p} est.`,
+  it: (p) => `€${p} stima`,
+  de: (p) => `ca. €${p}`,
+  pt: (p) => `€${p} est.`,
+  nl: (p) => `€${p} gesch.`,
+  ar: (p) => `€${p} تقديري`,
+};
+
+export function formatTitlePriceTag(priceEur: number, lang: string = "en"): string {
+  return (TITLE_PRICE_TAG[lang] || TITLE_PRICE_TAG.en)(priceEur);
+}
+
 /**
  * Route meta title. English and French put "taxi" next to "transfer" because
  * Search Console shows people search both words for the same route
@@ -70,24 +85,25 @@ function compactPlace(name: string): string {
 export function buildRouteMetaTitle(from: string, to: string, priceEur: number, lang: string = "en"): string {
   const f = compactPlace(from);
   const t = compactPlace(to);
+  const pTag = formatTitlePriceTag(priceEur, lang);
   let candidates: string[];
   if (lang === "en") {
     candidates = [
-      `${from} to ${to} Taxi & Private Transfer €${priceEur}`,
-      `${f} to ${t} Taxi & Private Transfer €${priceEur}`,
-      `${f} to ${t} Taxi & Transfer €${priceEur}`,
-      `${f} to ${t} Transfer €${priceEur}`,
+      `${from} to ${to} Taxi & Private Transfer ${pTag}`,
+      `${f} to ${t} Taxi & Private Transfer ${pTag}`,
+      `${f} to ${t} Taxi & Transfer ${pTag}`,
+      `${f} to ${t} Transfer ${pTag}`,
     ];
   } else if (lang === "fr") {
     candidates = [
-      `Taxi & transfert ${from} vers ${to} €${priceEur}`,
-      `Taxi & transfert ${f} vers ${t} €${priceEur}`,
-      `Transfert ${f} vers ${t} €${priceEur}`,
+      `Taxi & transfert ${from} vers ${to} ${pTag}`,
+      `Taxi & transfert ${f} vers ${t} ${pTag}`,
+      `Transfert ${f} vers ${t} ${pTag}`,
     ];
   } else {
     const prefix = TITLE_PREFIX[lang] || "Transfer";
     const conn = TITLE_CONNECTOR[lang] || "to";
-    candidates = [`${prefix} ${from} ${conn} ${to} €${priceEur}`, `${prefix} ${f} ${conn} ${t} €${priceEur}`];
+    candidates = [`${prefix} ${from} ${conn} ${to} ${pTag}`, `${prefix} ${f} ${conn} ${t} ${pTag}`];
   }
   return candidates.find((c) => c.length <= 60) || candidates[candidates.length - 1];
 }
@@ -95,14 +111,14 @@ export function buildRouteMetaTitle(from: string, to: string, priceEur: number, 
 // Per-language route meta description: a lead clause always, plus a tail clause
 // only when the whole thing still fits under Google's ~160-char display cap.
 const META_LEAD: Record<string, (f: string, t: string, p: number) => string> = {
-  en: (f, t, p) => `Private transfer or taxi from ${f} to ${t}: fixed €${p} per vehicle`,
-  fr: (f, t, p) => `Taxi et transfert privé ${f} vers ${t} : prix fixe €${p} par véhicule`,
-  es: (f, t, p) => `Traslado privado ${f} a ${t}: precio fijo €${p} por vehículo`,
-  it: (f, t, p) => `Transfer privato ${f} a ${t}: prezzo fisso €${p} a veicolo`,
-  de: (f, t, p) => `Privater Transfer ${f} nach ${t}: Festpreis €${p} pro Fahrzeug`,
-  ar: (f, t, p) => `توصيل خاص ${f} ← ${t}: سعر ثابت €${p} للسيارة`,
-  pt: (f, t, p) => `Transfer privado ${f} para ${t}: preço fixo €${p} por veículo`,
-  nl: (f, t, p) => `Privétransfer ${f} naar ${t}: vaste prijs €${p} per voertuig`,
+  en: (f, t, p) => `Private transfer or taxi from ${f} to ${t}: est. €${p} per vehicle`,
+  fr: (f, t, p) => `Taxi et transfert privé ${f} vers ${t} : est. €${p} par véhicule`,
+  es: (f, t, p) => `Traslado privado ${f} a ${t}: est. €${p} por vehículo`,
+  it: (f, t, p) => `Transfer privato ${f} a ${t}: €${p} stima a veicolo`,
+  de: (f, t, p) => `Privater Transfer ${f} nach ${t}: ca. €${p} pro Fahrzeug`,
+  ar: (f, t, p) => `توصيل خاص ${f} ← ${t}: €${p} تقديري للسيارة`,
+  pt: (f, t, p) => `Transfer privado ${f} para ${t}: est. €${p} por veículo`,
+  nl: (f, t, p) => `Privétransfer ${f} naar ${t}: €${p} gesch. per voertuig`,
 };
 
 const META_TAIL: Record<string, string> = {

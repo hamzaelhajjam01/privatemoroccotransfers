@@ -67,7 +67,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Want an exact price for your route?",
-        sub: "Fixed prices per vehicle for 150+ routes, with fuel, tolls and the driver included.",
+        sub: "Estimated prices per vehicle for 150+ routes, with fuel, tolls and the driver included.",
         routeHref: "/calculator",
         routeLabel: "Open Price Calculator",
         wa: "Hello! I read your private driver cost guide and would like a price for my trip.",
@@ -92,7 +92,7 @@ export default function Content() {
       </p>
       <p>{"There are three common ways to book:"}</p>
       <ul>
-        <li>{"One-way transfer: from A to B at a fixed price, for example the airport to your riad, or Marrakech to Essaouira."}</li>
+        <li>{"One-way transfer: from A to B at an estimated price per vehicle, for example the airport to your riad, or Marrakech to Essaouira."}</li>
         <li>{"Day trip: the driver takes you out and back in one day and waits while you visit, for example the Ourika Valley or Aït Benhaddou."}</li>
         <li>{"Driver per day or multi-day trip: the same driver and car for several days, for example a desert circuit or a tour of the imperial cities."}</li>
       </ul>
@@ -204,7 +204,7 @@ export default function Content() {
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your route or itinerary, dates, number of passengers and luggage. We reply with a fixed price per vehicle, and for longer trips we can "}
+        {"Send us a WhatsApp message with your route or itinerary, dates, number of passengers and luggage. We reply with an estimated price per vehicle, and for longer trips we can "}
         <Link href="/private-driver">{"assign one private driver"}</Link>
         {" for your whole stay."}
       </p>

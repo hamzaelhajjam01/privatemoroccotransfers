@@ -2,7 +2,7 @@ import Fleet from "@/components/Fleet";
 import Link from "next/link";
 
 export const title = "Private Driver in Fes, Morocco | Private Morocco Transfers";
-export const description = "Professional private driver in Fes, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Ancient Medina.";
+export const description = "Professional private driver in Fes, Morocco. Estimated prices for airport transfers, city-to-city and day trips. The Ancient Medina.";
 
 export default function Content() {
   return (
@@ -34,7 +34,7 @@ export default function Content() {
           </p>
           <div className="booking-widget" style={{ marginTop: "48px" }}>
             <h2 className="widget-question">
-              {"Get your fixed price"}
+              {"Get your estimated price"}
             </h2>
             <form id="bookingWidget">
               <label className="field-label" htmlFor="bw-from">
@@ -70,7 +70,7 @@ export default function Content() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Get My Fixed Price on WhatsApp"}
+                {"Get My Estimated Price on WhatsApp"}
               </button>
               <p className="field-note">
                 {"Opens WhatsApp with your trip details."}
@@ -141,7 +141,7 @@ export default function Content() {
                 {"Fes el-Bali is the world's oldest living medieval city — a UNESCO World Heritage medina of tangled alleys, ancient madrasas and the famous leather tanneries. Our Fes-based drivers know the city intimately."}
               </p>
               <p className="mt-16" style={{ color: "var(--grey-700)" }}>
-                {"Our local drivers know Fes and the surrounding region intimately. Whether you need an airport pickup, a city tour, or a long-distance transfer, we provide a professional fixed-price service."}
+                {"Our local drivers know Fes and the surrounding region intimately. Whether you need an airport pickup, a city tour, or a long-distance transfer, we provide a transparent estimated-price service."}
               </p>
               <div style={{ marginTop: "32px", display: "flex", gap: "16px", flexWrap: "wrap" }}>
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Fes.">
@@ -203,7 +203,7 @@ export default function Content() {
             {"Book a driver in Fes"}
           </h2>
           <p>
-            {"Fixed price confirmed on WhatsApp within 2 hours."}
+            {"Estimated price confirmed on WhatsApp within 2 hours."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I need a private driver in Fes.">

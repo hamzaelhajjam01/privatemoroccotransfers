@@ -10,8 +10,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "Chauffeur Privé & Transferts au Maroc — Prix Fixes Garantis" },
-  description: "Service de chauffeur privé et transferts au Maroc à prix fixes garantis. Accueil aéroport personnalisé, liaisons intervilles et excursions. Chauffeurs professionnels bilingues, réservation WhatsApp 24/7.",
+  title: { absolute: "Chauffeur Privé & Transferts au Maroc — Tarifs Estimés" },
+  description: "Service de chauffeur privé et transferts au Maroc à tarifs estimés. Accueil aéroport personnalisé, liaisons intervilles et excursions. Chauffeurs professionnels bilingues, réservation WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/fr`,
     languages: {
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Chauffeur Privé & Transferts au Maroc — Tarifs Fixes Garantis",
-    description: "Service de chauffeur privé et transferts au Maroc à prix fixes garantis. Accueil aéroport, liaisons intervilles et excursions avec chauffeurs agréés.",
+    title: "Chauffeur Privé & Transferts au Maroc — Tarifs Estimés",
+    description: "Service de chauffeur privé et transferts au Maroc à tarifs estimés tout compris. Accueil aéroport, liaisons intervilles et excursions avec chauffeurs agréés.",
     url: `${SITE_URL}/fr`,
     siteName: SITE_NAME,
     locale: "fr_FR",
@@ -50,10 +50,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Les tarifs sont-ils réellement fixes et garantis ?",
+      name: "Comment fonctionnent les tarifs estimés ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Oui. Le tarif est validé sur WhatsApp avant votre trajet et inclut le chauffeur privé, le carburant, tous les péages autoroutiers et la climatisation. Aucun supplément ne vous sera demandé à l'arrivée.",
+        text: "Les prix affichés sont des estimations transparentes par véhicule, confirmées sur WhatsApp avant votre trajet. Ils incluent le chauffeur privé, le carburant, les péages autoroutiers et la climatisation.",
       },
     },
     {
@@ -87,7 +87,7 @@ const FRENCH_SERVICES = [
   {
     title: "Transferts Aéroport",
     text: "Accueil personnalisé avec pancarte à votre nom dans le hall des arrivées de tous les aéroports marocains. Suivi de vol en temps réel et 45 min d'attente offerte.",
-    meta: ["Dès 40 €", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Dès 40 € est.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
     image: "/img/blog/airport-transfer.webp",
     href: "/fr/airport-transfers",
     cta: "Découvrir les aéroports",
@@ -95,7 +95,7 @@ const FRENCH_SERVICES = [
   {
     title: "Liaisons Intervilles",
     text: "Marrakech vers Essaouira, Casablanca vers Fès, Agadir vers Marrakech. Service porte-à-porte direct et sécurisé entre toutes les villes avec arrêts panoramiques au choix.",
-    meta: ["Prix fixe par véhicule", "Tout le Maroc"],
+    meta: ["Tarif estimé par véhicule", "Tout le Maroc"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/fr/city-to-city",
     cta: "Voir les trajets intervilles",
@@ -128,10 +128,10 @@ export default function FrenchHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Chauffeur Privé et Transferts au Maroc — Prix Fixes Garantis"}</h1>
+            <h1 className="visually-hidden">{"Chauffeur Privé et Transferts au Maroc — Tarifs Estimés"}</h1>
             <HeroLines />
             <p>
-              {"Private Morocco Transfers est votre service de chauffeur privé de référence au Maroc — prix fixes garantis, chauffeurs agréés et voyages sereins de l'aéroport jusqu'au désert du Sahara."}
+              {"Private Morocco Transfers est votre service de chauffeur privé de référence au Maroc — tarifs estimés transparents, chauffeurs agréés et voyages sereins de l'aéroport jusqu'au désert du Sahara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/fr/transfers" className="btn btn-gold">
@@ -197,7 +197,7 @@ export default function FrenchHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Obtenir mon tarif fixe sur WhatsApp"}
+                {"Obtenir mon tarif estimé sur WhatsApp"}
               </button>
               <p className="field-note">
                 {"Ouvre WhatsApp avec les détails de votre trajet. Aucun paiement d'avance pour le devis."}
@@ -233,7 +233,7 @@ export default function FrenchHomePage() {
           </div>
           <div className="split">
             <p className="statement">
-              {"Un transfert réussi est celui où tout se déroule sans la moindre friction : le chauffeur vous attend déjà avec le sourire, le véhicule est frais et confortable, et le tarif réglé correspond au centime près à celui convenu."}
+              {"Un transfert réussi est celui où tout se déroule sans la moindre friction : le chauffeur vous attend déjà avec le sourire, le véhicule est frais et confortable, et le tarif estimé est confirmé en toute transparence avant le départ."}
             </p>
             <p className="statement muted">
               {"Tous nos chauffeurs sont agréés par le Ministère du Transport Touristique, assurés et parfaitement bilingues. Ils connaissent les routes les plus rapides comme les détours les plus spectaculaires."}
@@ -249,7 +249,7 @@ export default function FrenchHomePage() {
               {"Liaisons populaires"}
             </h2>
             <p className="statement">
-              {"Tarifs fixes par véhicule, carburant et péages inclus. Choisissez l'aller simple ou l'aller-retour et réservez en un clic."}
+              {"Tarifs estimés par véhicule, carburant et péages inclus. Choisissez l'aller simple ou l'aller-retour et réservez en un clic."}
             </p>
           </div>
           <div className="route-cards">
@@ -335,11 +335,11 @@ export default function FrenchHomePage() {
           <div className="faq-list">
             <div className="faq-item">
               <button className="faq-question">
-                <span>{"Les tarifs sont-ils réellement fermes et sans supplément ?"}</span>
+                <span>{"Comment fonctionnent les tarifs estimés ?"}</span>
                 <span className="faq-icon">+</span>
               </button>
               <div className="faq-answer">
-                <p>{"Absolument. Le tarif annoncé sur WhatsApp avant votre trajet est définitif. Il comprend la rémunération du chauffeur privé agréé, le carburant, tous les péages d'autoroute et la climatisation. Aucun pourboire forcé ni frais caché."}</p>
+                <p>{"Les tarifs affichés sont des estimations transparentes par véhicule, confirmées sur WhatsApp avant votre trajet. Ils comprennent le chauffeur privé agréé, le carburant, les péages d'autoroute et la climatisation."}</p>
               </div>
             </div>
             <div className="faq-item">

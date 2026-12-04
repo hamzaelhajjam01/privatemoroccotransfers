@@ -26,7 +26,7 @@ const TRIPS: { trip: string; train: string; best: string; slug: string; fallback
 ];
 
 export const title = "Transportation in Morocco: How to Get Around in 2026 | Private Morocco Transfers";
-export const description = "How to get around Morocco in 2026: trains, CTM buses, grand and petit taxis, car rental and private drivers compared, with travel times and fixed prices.";
+export const description = "How to get around Morocco in 2026: trains, CTM buses, grand and petit taxis, car rental and private drivers compared, with travel times and estimated prices.";
 
 export const faqs: GuideFaq[] = [
   {
@@ -73,7 +73,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Planning how to get around Morocco?",
-        sub: "Fixed prices per vehicle on 150+ routes, airport pickups and drivers by the day.",
+        sub: "Estimated prices per vehicle on 150+ routes, airport pickups and drivers by the day.",
         routeHref: "/transfers",
         routeLabel: "See All Routes & Prices",
         wa: "Hello! I read your guide to getting around Morocco and would like help planning my transport.",
@@ -265,7 +265,7 @@ export default function Content() {
 
       <h2>{"How to book a private driver"}</h2>
       <p>
-        {"Send us a WhatsApp message with your route or itinerary, dates, number of passengers and luggage. We reply with a fixed price per vehicle. No deposit is needed for trips under €300, and multi-day trips need a 30% deposit."}
+        {"Send us a WhatsApp message with your route or itinerary, dates, number of passengers and luggage. We reply with an estimated price per vehicle. No deposit is needed for trips under €300, and multi-day trips need a 30% deposit."}
       </p>
     </GuidePost>
   );

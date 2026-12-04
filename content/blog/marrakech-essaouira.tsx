@@ -11,7 +11,7 @@ const minibus = r?.price_minibus ?? 270;
 const DAY_TRIP = 215;
 
 export const title = "Marrakech to Essaouira: Bus, Day Trip or Private Driver? | Private Morocco Transfers";
-export const description = `Marrakech to Essaouira: 180 km, about 2.5 hours. Bus vs private driver compared, argan stops on the way, day trip or overnight, and fixed prices from €${sedan}.`;
+export const description = `Marrakech to Essaouira: 180 km, about 2.5 hours. Bus vs private driver compared, argan stops on the way, day trip or overnight, and estimated prices from €${sedan} est.`;
 
 export const faqs: GuideFaq[] = [
   {
@@ -52,7 +52,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Ready to travel from Marrakech to Essaouira?",
-        sub: `Fixed price from €${sedan} per vehicle one way, or €${DAY_TRIP} for a full-day return trip.`,
+        sub: `Estimated price from €${sedan} est. per vehicle one way, or €${DAY_TRIP} est. for a full-day return trip.`,
         routeHref: "/transfers/marrakech-to-essaouira",
         routeLabel: "View Route Details",
         wa: "Hello! I read your Marrakech to Essaouira guide and would like to book a private transfer to Essaouira.",
@@ -163,7 +163,7 @@ export default function Content() {
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your pickup address in Marrakech (or your flight number), your preferred departure time, the number of passengers and whether you want one way, a return trip or a day trip. We confirm a fixed price on WhatsApp. No deposit is needed for trips under €300."}
+        {"Send us a WhatsApp message with your pickup address in Marrakech (or your flight number), your preferred departure time, the number of passengers and whether you want one way, a return trip or a day trip. We confirm an estimated price on WhatsApp. No deposit is needed for trips under €300."}
       </p>
     </GuidePost>
   );

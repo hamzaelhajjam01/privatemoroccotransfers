@@ -92,13 +92,13 @@ export default function FleetPage() {
       </div>
       <section className="section fleet-section">
         <div className="wrap">
-          <Fleet heading="The fleet" intro="Nine vehicles, from executive sedans to 16-seat minibuses. Pick a city to see what is available there — every price is fixed per vehicle." />
+          <Fleet heading="The fleet" intro="Nine vehicles, from executive sedans to 16-seat minibuses. Pick a city to see what is available there — every estimated price is per vehicle." />
         </div>
       </section>
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">
-            {"Get a fixed price now"}
+            {"Get an estimated price now"}
           </h2>
           <p>
             {"No obligation, no payment needed. We reply within 2 hours."}

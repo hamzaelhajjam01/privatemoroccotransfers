@@ -10,8 +10,8 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 
 export const metadata: Metadata = {
-  title: { absolute: "Motorista Privado e Transfers em Marrocos — Preços Fixos" },
-  description: "Serviço de motorista privado e transfers em Marrocos com preços fixos garantidos. Recolha em aeroportos, viagens entre cidades e passeios no deserto. Confirmação rápida por WhatsApp 24/7.",
+  title: { absolute: "Motorista Privado e Transfers em Marrocos — Preços Estimados" },
+  description: "Serviço de motorista privado e transfers em Marrocos com preços estimados transparentes. Recolha em aeroportos, viagens entre cidades e passeios no deserto. Confirmação rápida por WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/pt`,
     languages: {
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Motorista Privado e Transfers em Marrocos — Preços Fixos",
+    title: "Motorista Privado e Transfers em Marrocos — Preços Estimados",
     description: "Serviço porta a porta com condutor profissional em Marrocos. Aeroportos, viagens entre cidades e passeios privados.",
     url: `${SITE_URL}/pt`,
     siteName: SITE_NAME,
@@ -42,10 +42,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Os preços são verdadeiramente fixos e finais?",
+      name: "Como funcionam os preços estimados?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sim. O preço confirmado pelo WhatsApp antes da viagem é definitivo e inclui motorista, combustível, todas as portagens de autoestrada e ar condicionado. Sem custos ocultos.",
+        text: "Os valores apresentados são estimativas transparentes por veículo, confirmadas pelo WhatsApp antes da viagem, e incluem motorista, combustível, portagens de autoestrada e ar condicionado.",
       },
     },
     {
@@ -71,7 +71,7 @@ const PORTUGUESE_SERVICES = [
   {
     title: "Transfers de Aeroporto",
     text: "Receção com placa com o seu nome na área de chegadas de todos os aeroportos marroquinos. Rastreio de voos em direto e 45 minutos de espera grátis.",
-    meta: ["A partir de 40 €", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["A partir de 40 € est.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
     image: "/img/blog/airport-transfer.webp",
     href: "/pt/airport-transfers",
     cta: "Ver transfers de aeroporto",
@@ -79,7 +79,7 @@ const PORTUGUESE_SERVICES = [
   {
     title: "Viagens Entre Cidades",
     text: "De Marraquexe a Essaouira, de Casablanca a Fez, de Tânger a Chefchaouen. Serviço porta a porta em veículos confortáveis com paragens panorâmicas à escolha.",
-    meta: ["Preço fixo por veículo", "Todo o Marrocos"],
+    meta: ["Preço estimado por veículo", "Todo o Marrocos"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/pt/city-to-city",
     cta: "Ver rotas interurbanas",
@@ -112,10 +112,10 @@ export default function PortugueseHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Motorista Privado e Transfers em Marrocos — Preços Fixos Garantidos"}</h1>
+            <h1 className="visually-hidden">{"Motorista Privado e Transfers em Marrocos — Preços Estimados"}</h1>
             <HeroLines />
             <p>
-              {"Private Morocco Transfers é o serviço de motorista privado de referência para viajar por Marrocos com total tranquilidade — preços fixos garantidos, condutores experientes e viagens confortáveis porta a porta do aeroporto ao Saara."}
+              {"Private Morocco Transfers é o serviço de motorista privado de referência para viajar por Marrocos com total tranquilidade — preços estimados transparentes, condutores experientes e viagens confortáveis porta a porta do aeroporto ao Saara."}
             </p>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
               <Link href="/pt/transfers" className="btn btn-gold">
@@ -181,7 +181,7 @@ export default function PortugueseHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Pedir preço fixo no WhatsApp"}
+                {"Pedir preço estimado no WhatsApp"}
               </button>
               <p className="field-note">
                 {"Abre o WhatsApp com os dados da sua viagem. Sem pagamento antecipado para cotação."}
@@ -229,7 +229,7 @@ export default function PortugueseHomePage() {
           <div className="head">
             <h2 className="huge">{"Rotas populares"}</h2>
             <p className="statement">
-              {"Preços fixos por veículo, combustível e portagens incluídos. Escolha só ida ou ida e volta e reserve num clique."}
+              {"Preços estimados por veículo, combustível e portagens incluídos. Escolha só ida ou ida e volta e reserve num clique."}
             </p>
           </div>
           <RoutePriceTable lang="pt" />
