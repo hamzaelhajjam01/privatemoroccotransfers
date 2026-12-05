@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { rentalAlternates } from "@/lib/rental-i18n";
 import {
   RENTAL_CARS,
   RENTAL_MIN_DAYS,
@@ -21,7 +22,7 @@ const deliveryText = `${fmtMad(RENTAL_DELIVERY_OUTSIDE_MAD)} MAD (about €${del
 export const metadata: Metadata = {
   title: { absolute: "Car Rental Marrakech & Morocco – Full Insurance, Unlimited km" },
   description: `Rent a car in Marrakech and across Morocco from €${fromPrice}/day: full insurance, unlimited km, free delivery at Marrakech airport. Foreign licences OK.`,
-  alternates: { canonical: `${SITE_URL}/car-rental` },
+  alternates: rentalAlternates(SITE_URL, "en"),
   openGraph: {
     title: "Car Rental Marrakech & Morocco – Full Insurance, Unlimited km",
     description: `Rent a car in Marrakech and across Morocco from €${fromPrice}/day with full insurance, unlimited km and free delivery in Marrakech.`,

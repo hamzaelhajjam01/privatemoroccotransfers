@@ -3,6 +3,7 @@ import routesData from "@/content/routes.json";
 import { LISTINGS } from "@/lib/listings";
 import { SITE_URL } from "@/lib/site";
 import { PRIORITY_ROUTE_SLUGS, isPriorityRoute } from "@/lib/priority-routes";
+import { RENTAL_LANGS, rentalPath } from "@/lib/rental-i18n";
 
 const ALL_ROUTES = routesData as Array<{ slug: string }>;
 
@@ -143,5 +144,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ]);
 
-  return [...hubs, ...localizedHubEntries, ...routes, ...frRoutes, ...localizedRoutes, ...frListings, ...cities, ...blogPosts];
+  const rentalPages: MetadataRoute.Sitemap = RENTAL_LANGS.map((lang) => ({
+    url: `${SITE_URL}${rentalPath(lang)}`,
+    lastModified: new Date("2026-12-05"),
+    changeFrequency: "weekly" as const,
+    priority: 0.85,
+  }));
+
+  return [...hubs, ...localizedHubEntries, ...rentalPages, ...routes, ...frRoutes, ...localizedRoutes, ...frListings, ...cities, ...blogPosts];
 }

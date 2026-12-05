@@ -12,6 +12,7 @@ import {
   LanguageCode,
 } from "@/lib/i18n";
 import { RENTAL_CARS } from "@/content/rental-cars";
+import { RENT_BAR, isRentalPath, rentalPath } from "@/lib/rental-i18n";
 
 const RENTAL_FROM_EUR = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 
@@ -133,18 +134,18 @@ export default function Header() {
   return (
     <>
       <header className={cls}>
-        {currentLang === "en" && !rentBarClosed && !pathname.startsWith("/car-rental") && (
+        {!rentBarClosed && !isRentalPath(pathname) && (
           <div className="rent-bar">
-            <Link prefetch={false} href="/car-rental" className="rent-bar-link">
-              <span>{"Want to drive yourself? "}</span>
-              <strong>{`Rent a car from €${RENTAL_FROM_EUR}/day`}</strong>
-              <span className="rent-bar-extra">{" · full insurance · unlimited km"}</span>
-              <span aria-hidden="true">{" →"}</span>
+            <Link prefetch={false} href={rentalPath(currentLang)} className="rent-bar-link">
+              <span>{RENT_BAR[currentLang].lead}</span>
+              <strong>{RENT_BAR[currentLang].offer(RENTAL_FROM_EUR)}</strong>
+              <span className="rent-bar-extra">{RENT_BAR[currentLang].extra}</span>
+              <span aria-hidden="true">{currentLang === "ar" ? " ←" : " →"}</span>
             </Link>
             <button
               type="button"
               className="rent-bar-close"
-              aria-label="Close"
+              aria-label={RENT_BAR[currentLang].close}
               onClick={() => {
                 setRentBarClosed(true);
                 try {

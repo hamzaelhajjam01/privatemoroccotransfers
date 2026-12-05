@@ -26,6 +26,8 @@ import {
   whatsappUrl,
 } from "@/lib/site";
 import { BOOKING_T } from "./booking-i18n";
+import { RENTAL_UI } from "@/lib/rental-i18n";
+import type { LanguageCode } from "@/lib/i18n";
 import Icon from "./Icon";
 
 const isEmail = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
@@ -284,6 +286,7 @@ export default function BookingModal() {
   }, [req, view, close]);
 
   const s = BOOKING_T[lang] || BOOKING_T.en;
+  const ru = RENTAL_UI[lang as LanguageCode] || RENTAL_UI.en;
 
   /** The WhatsApp/QR/email message: the CTA's text plus any trip details the visitor added. */
   const rentalCalc = useMemo(() => {
@@ -515,8 +518,8 @@ export default function BookingModal() {
                   {(route || price) && (
                     <p className="bk-trip">
                       {route && <span className="bk-trip-route">{route}</span>}
-                      {price ? <span className="bk-trip-price">€{price}{req.rental ? " total" : ""}</span> : null}
-                      {req.rental && !price ? <span className="bk-trip-price">€{req.rental.priceEur}/day</span> : null}
+                      {price ? <span className="bk-trip-price">€{price}{req.rental ? ` ${ru.total}` : ""}</span> : null}
+                      {req.rental && !price ? <span className="bk-trip-price">€{req.rental.priceEur}{ru.perDay}</span> : null}
                     </p>
                   )}
                   {knownChips.length > 0 && (
@@ -536,7 +539,7 @@ export default function BookingModal() {
                 <div className="bk-details open">
                   <div className="bk-details-body" id="bk-rental-body">
                     <label className="bk-mini">
-                      <span>{"Pickup date"}</span>
+                      <span>{ru.pickupDate}</span>
                       <input
                         type="date"
                         min={today}
@@ -551,7 +554,7 @@ export default function BookingModal() {
                       />
                     </label>
                     <label className="bk-mini">
-                      <span>{"Return date"}</span>
+                      <span>{ru.returnDate}</span>
                       <input
                         type="date"
                         min={addDays(rentalForm.start || today, req.rental.minDays)}
@@ -564,23 +567,23 @@ export default function BookingModal() {
                       />
                     </label>
                     <label className="bk-mini">
-                      <span>{"Pickup time"}</span>
+                      <span>{ru.pickupTime}</span>
                       <input type="time" step={900} value={rentalForm.time} onChange={(e) => setRentalForm({ ...rentalForm, time: e.target.value })} />
                     </label>
                     <label className="bk-mini">
-                      <span>{"Pickup place"}</span>
+                      <span>{ru.pickupPlace}</span>
                       <select value={rentalForm.place} onChange={(e) => setRentalForm({ ...rentalForm, place: e.target.value as RentalPlace })}>
                         {(Object.keys(RENTAL_PLACE_LABEL) as RentalPlace[]).map((k) => (
-                          <option key={k} value={k}>{RENTAL_PLACE_LABEL[k]}</option>
+                          <option key={k} value={k}>{ru.places[k]}</option>
                         ))}
                       </select>
                     </label>
                     {rentalForm.place === "other" && (
                       <label className="bk-mini bk-mini-wide">
-                        <span>{"City"}</span>
+                        <span>{ru.city}</span>
                         <input
                           type="text"
-                          placeholder="e.g. Agadir, Casablanca, Fes"
+                          placeholder={ru.cityPlaceholder}
                           maxLength={60}
                           value={rentalForm.city}
                           onChange={(e) => setRentalForm({ ...rentalForm, city: e.target.value })}
@@ -590,12 +593,12 @@ export default function BookingModal() {
                     <p className="bk-mini bk-mini-wide" style={{ margin: 0, fontSize: "14px", lineHeight: 1.5 }}>
                       {rentalCalc.billedDays > 0 ? (
                         <>
-                          <strong>{`${rentalCalc.billedDays} days × €${req.rental.priceEur} = €${rentalCalc.total}`}</strong>
-                          {rentalCalc.deliveryMad ? ` + ${rentalCalc.deliveryMad} MAD delivery` : " · free delivery in Marrakech"}
-                          {rentalCalc.tooShort ? ` (minimum ${req.rental.minDays} days)` : ""}
+                          <strong>{`${rentalCalc.billedDays} ${ru.days} × €${req.rental.priceEur} = €${rentalCalc.total}`}</strong>
+                          {rentalCalc.deliveryMad ? ` + ${rentalCalc.deliveryMad} ${ru.delivery}` : ` · ${ru.freeDelivery}`}
+                          {rentalCalc.tooShort ? ` (${ru.minimum(req.rental.minDays)})` : ""}
                         </>
                       ) : (
-                        `€${req.rental.priceEur}/day · minimum ${req.rental.minDays} days · full insurance & unlimited km included`
+                        ru.summary(req.rental.priceEur, req.rental.minDays)
                       )}
                     </p>
                   </div>
@@ -727,9 +730,9 @@ export default function BookingModal() {
 
               {req.rental ? (
                 <ul className="bk-trust">
-                  <li><Check /> {"Full insurance included"}</li>
-                  <li><Check /> {"Unlimited km"}</li>
-                  <li><Check /> {"Foreign licences accepted"}</li>
+                  <li><Check /> {ru.trust[0]}</li>
+                  <li><Check /> {ru.trust[1]}</li>
+                  <li><Check /> {ru.trust[2]}</li>
                 </ul>
               ) : (
                 <ul className="bk-trust">

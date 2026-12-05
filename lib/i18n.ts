@@ -1,3 +1,5 @@
+import { RENTAL_SLUGS, rentalPath } from "@/lib/rental-i18n";
+
 export type LanguageCode = "en" | "fr" | "es" | "it" | "de" | "ar" | "pt" | "nl";
 
 export type LanguageInfo = {
@@ -122,6 +124,12 @@ export function getLangFromPathname(pathname: string): LanguageCode {
   return "en";
 }
 
+/** First path segments that exist in every language (everything else is English-only). */
+const SHARED_SECTIONS = new Set([
+  "transfers", "airport-transfers", "city-to-city", "day-trips", "multi-day-tours",
+  "trip-finder", "calculator", "fleet", "faq", "about", "contact",
+]);
+
 /** Converts a path to another language target */
 export function getLocalizedPath(pathname: string, targetLang: LanguageCode): string {
   const currentLang = getLangFromPathname(pathname);
@@ -131,9 +139,25 @@ export function getLocalizedPath(pathname: string, targetLang: LanguageCode): st
     cleanPath = pathname.replace(new RegExp(`^/${currentLang}`), "") || "/";
   }
 
+  const home = targetLang === "en" ? "/" : `/${targetLang}`;
+  const section = cleanPath.split("/")[1] || "";
+
+  // The car rental page has its own address in each language.
+  if (section && section === RENTAL_SLUGS[currentLang] && cleanPath === `/${section}`) {
+    return rentalPath(targetLang);
+  }
+  // French-only vehicle pages: other languages go to the fleet page.
+  if (section === "details" && targetLang !== "fr") {
+    return targetLang === "en" ? "/fleet" : `/${targetLang}/fleet`;
+  }
+
   if (targetLang === "en") {
+    // Every translated page also exists in English.
     return cleanPath;
   }
 
-  return cleanPath === "/" ? `/${targetLang}` : `/${targetLang}${cleanPath}`;
+  if (cleanPath === "/") return home;
+  // English-only pages (blog, private driver, legal…) would 404: send to that language's homepage.
+  if (!SHARED_SECTIONS.has(section) && !(section === "details" && targetLang === "fr")) return home;
+  return `/${targetLang}${cleanPath}`;
 }

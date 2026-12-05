@@ -2,6 +2,7 @@ import Link from "next/link";
 import Icon from "./Icon";
 import type { LanguageCode } from "@/lib/i18n";
 import { WHATSAPP_NUMBER, GBP_REVIEW_URL, FACEBOOK_URL } from "@/lib/site";
+import { RENTAL_LINK_LABEL, rentalPath } from "@/lib/rental-i18n";
 
 const FOOTER_I18N: Record<
   LanguageCode,
@@ -255,11 +256,9 @@ export default function Footer({ lang }: { lang: LanguageCode }) {
                 <Link href="/private-driver">{"Private Driver"}</Link>
               </li>
             )}
-            {currentLang === "en" && (
-              <li>
-                <Link href="/car-rental">{"Car Rental"}</Link>
-              </li>
-            )}
+            <li>
+              <Link href={rentalPath(currentLang)}>{RENTAL_LINK_LABEL[currentLang]}</Link>
+            </li>
             <li>
               <Link href={getUrl("/airport-transfers")}>{t.airportTransfers}</Link>
             </li>
