@@ -266,8 +266,8 @@ export default function CarRentalPage() {
                 <Link href="/airport-transfers">{"airport transfers"}</Link>
                 {" and "}
                 <Link href="/day-trips">{"day trips"}</Link>
-                {" at fixed prices. Compare the options in our "}
-                <Link href="/blog/getting-around-morocco">{"guide to getting around Morocco"}</Link>
+                {" at fixed prices. Compare both in our guide "}
+                <Link href="/blog/rent-a-car-in-morocco">{"Rent a car in Morocco or hire a driver?"}</Link>
                 {"."}
               </p>
             </div>

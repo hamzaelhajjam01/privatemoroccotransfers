@@ -62,6 +62,7 @@ const BLOG_SLUGS = [
   "casablanca-to-marrakech",
   "marrakech-to-fes",
   "how-to-get-to-chefchaouen",
+  "rent-a-car-in-morocco",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

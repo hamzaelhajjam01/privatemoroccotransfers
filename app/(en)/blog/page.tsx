@@ -75,6 +75,28 @@ export default function BlogPage() {
         <div className="container">
           <div className="blog-grid">
             <div className="blog-card" data-category="tips">
+              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/rent-a-car-in-morocco-card.webp)" }}></div>
+              <span className="blog-tag">
+                {"Morocco Tips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/rent-a-car-in-morocco">
+                  {"Rent a Car in Morocco or Hire a Driver?"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"Driving rules, safety, parking near the medina and real costs, and when a rental car or a private driver makes more sense."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-05"}
+                </span>
+                <span>
+                  {"9 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="tips">
               <div className="blog-img" style={{ backgroundImage: "url(/img/blog/how-to-get-to-chefchaouen-card.webp)" }}></div>
               <span className="blog-tag">
                 {"Route Guides"}
