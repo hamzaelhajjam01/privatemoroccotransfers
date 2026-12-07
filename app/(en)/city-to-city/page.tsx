@@ -95,7 +95,7 @@ export default function CityToCityPage() {
             </div>
             <div style={{ display: "flex", gap: "12px", flexWrap: "wrap" }}>
               <Link href="/transfers" className="btn btn-gold">
-                {"All 150+ Routes & Rates"}
+                {"All 119 Routes & Rates"}
               </Link>
               <Link href="/calculator" className="btn btn-outline">
                 {"Price Calculator"}

@@ -87,7 +87,7 @@ const FRENCH_SERVICES = [
   {
     title: "Transferts Aéroport",
     text: "Accueil personnalisé avec pancarte à votre nom dans le hall des arrivées de tous les aéroports marocains. Suivi de vol en temps réel et 45 min d'attente offerte.",
-    meta: ["Dès 40 € est.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Dès 32 € est.", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/fr/airport-transfers",
     cta: "Découvrir les aéroports",
@@ -276,7 +276,7 @@ export default function FrenchHomePage() {
           <RoutePriceTable lang="fr" />
           <div style={{ marginTop: "32px", textAlign: "center" }}>
             <Link href="/fr/transfers" className="btn btn-black btn-lg">
-              {"Consulter le catalogue des 150+ transferts"}
+              {"Consulter le catalogue des 119 transferts"}
             </Link>
           </div>
         </div>

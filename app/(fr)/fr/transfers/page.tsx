@@ -16,13 +16,13 @@ const ALL_ROUTES = routesData as RouteItem[];
 
 export const metadata: Metadata = {
   title: {
-    absolute: `Catalogue Transferts Privés Maroc — 150+ Tarifs Estimés 2026`,
+    absolute: `Catalogue Transferts Privés Maroc — 119 Tarifs Estimés 2026`,
   },
   description:
-    "Découvrez plus de 150 transferts privés à travers le Maroc. Tarifs estimés par véhicule entre Marrakech, Casablanca, Tanger, Fès, Agadir, Chefchaouen et tous les aéroports. Réservation WhatsApp 24/7.",
+    "Découvrez 119 transferts privés à travers le Maroc. Tarifs estimés par véhicule entre Marrakech, Casablanca, Essaouira, Agadir, Fès, Ouarzazate, Merzouga et tous les aéroports. Réservation WhatsApp 24/7.",
   alternates: buildMultilingualAlternates("/transfers", "fr"),
   openGraph: {
-    title: "Catalogue des Transferts Privés au Maroc — 150+ Liaisons & Tarifs Estimés",
+    title: "Catalogue des Transferts Privés au Maroc — 119 Liaisons & Tarifs Estimés",
     description:
       "Chauffeurs privés porte-à-porte dans tout le Maroc. Tarifs estimés par voiture, chauffeurs professionnels agréés, 0% d'acompte sous 300 €.",
     url: `${SITE_URL}/fr/transfers`,
@@ -120,7 +120,7 @@ export default function FrenchTransfersDirectoryPage() {
             className="section-label label-gold"
             style={{ marginBottom: "16px", display: "inline-block" }}
           >
-            Catalogue Complet · 150+ Liaisons à Tarifs Estimés
+            Catalogue Complet · 119 Liaisons à Tarifs Estimés
           </span>
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             Transferts Privés au Maroc

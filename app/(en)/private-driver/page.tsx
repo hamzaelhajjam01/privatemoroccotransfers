@@ -42,7 +42,7 @@ const USE_CASES = [
   {
     href: "/city-to-city",
     title: "City-to-city journeys",
-    desc: "Direct private transfers between Marrakech, Casablanca, Fes, Chefchaouen, Essaouira and every city, with photo stops on the way.",
+    desc: "Direct private transfers between Marrakech, Casablanca, Fes, Agadir, Essaouira and Ouarzazate, with photo stops on the way.",
     img: "/img/routes/marrakech-essaouira.webp",
   },
   {
@@ -148,7 +148,7 @@ export default function PrivateDriverPage() {
               <h2 className="heading-lg">{"What your driver can do"}</h2>
             </div>
             <Link href="/transfers" className="btn btn-outline">
-              {"All 150+ Routes & Rates"}
+              {"All 119 Routes & Rates"}
             </Link>
           </div>
           <div className="listing-grid">

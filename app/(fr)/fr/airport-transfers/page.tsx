@@ -164,7 +164,7 @@ export default function FrenchAirportTransfersPage() {
               <h2 className="heading-lg" style={{ margin: 0 }}>Navettes et Transferts Disponibles</h2>
             </div>
             <Link href="/fr/transfers" className="btn btn-outline">
-              Catalogue Complet 150+ Trajets ↗
+              Catalogue Complet 119 Trajets ↗
             </Link>
           </div>
 

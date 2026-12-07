@@ -71,14 +71,14 @@ const SPANISH_SERVICES = [
   {
     title: "Traslados de Aeropuerto",
     text: "Recibimiento con cartel con su nombre en la sala de llegadas de todos los aeropuertos marroquíes. Rastreio de vuelo en directo y 45 minutos de espera gratuita.",
-    meta: ["Desde 40 € est.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Desde 32 € est.", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/es/airport-transfers",
     cta: "Ver traslados de aeropuerto",
   },
   {
     title: "Rutas Entre Ciudades",
-    text: "De Marrakech a Essaouira, de Casablanca a Fez, de Tánger a Chefchaouen. Servicio puerta a puerta en vehículos modernos con paradas panorámicas incluidas.",
+    text: "De Marrakech a Essaouira, de Casablanca a Marrakech, de Agadir a Taghazout. Servicio puerta a puerta en vehículos modernos con paradas panorámicas incluidas.",
     meta: ["Precio estimado por coche", "Todo Marruecos"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/es/city-to-city",

@@ -2,6 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Calculator from "@/components/Calculator";
 import { SITE_NAME, SITE_URL, buildMultilingualAlternates } from "@/lib/site";
+import { getRoutePriceEur } from "@/lib/pricing";
+
+const pEss = getRoutePriceEur("marrakech-to-essaouira", 127);
+const pAga = getRoutePriceEur("marrakech-to-agadir", 168);
+const pCas = getRoutePriceEur("marrakech-to-casablanca", 177);
+const pFes = getRoutePriceEur("marrakech-to-fes", 359);
+const pMer = getRoutePriceEur("marrakech-to-merzouga", 405);
+const pCasEss = getRoutePriceEur("casablanca-to-essaouira", 291);
 
 export const metadata: Metadata = {
   title: { absolute: "Morocco Transfer Price Calculator – Instant Estimated Prices" },
@@ -91,7 +99,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€170 est. (1,870 MAD) "}
+                  {`€${pEss.eur} est. (${pEss.mad.toLocaleString("en-US")} MAD) `}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -110,7 +118,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€170 est. (1,870 MAD) "}
+                  {`€${pAga.eur} est. (${pAga.mad.toLocaleString("en-US")} MAD) `}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -129,7 +137,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€175 est. (1,920 MAD) "}
+                  {`€${pCas.eur} est. (${pCas.mad.toLocaleString("en-US")} MAD) `}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -148,7 +156,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€300 est. (3,300 MAD) "}
+                  {`€${pFes.eur} est. (${pFes.mad.toLocaleString("en-US")} MAD) `}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -167,7 +175,7 @@ export default function CalculatorPage() {
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€405 est. (4,460 MAD) "}
+                  {`€${pMer.eur} est. (${pMer.mad.toLocaleString("en-US")} MAD) `}
                   <span>
                     {"sedan / vehicle"}
                   </span>
@@ -178,15 +186,15 @@ export default function CalculatorPage() {
                   {"Transfer"}
                 </p>
                 <h3 className="route-name">
-                  {"Casablanca → Rabat"}
+                  {"Casablanca → Essaouira"}
                 </h3>
                 <div className="route-meta">
                   <span>
-                    {"90 km · ~1h"}
+                    {"380 km · ~4h15"}
                   </span>
                 </div>
                 <div className="route-price">
-                  {"€85 est. (940 MAD) "}
+                  {`€${pCasEss.eur} est. (${pCasEss.mad.toLocaleString("en-US")} MAD) `}
                   <span>
                     {"sedan / vehicle"}
                   </span>

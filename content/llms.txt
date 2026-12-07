@@ -9,13 +9,13 @@
 - **Fleet:** Modern Comfort Sedans (1–4 pax), Spacious Vans (5–7 pax, Mercedes Vito/V-Class), and VIP Minibuses (8–14 pax, Mercedes Sprinter).
 - **Pricing Policy:** Flat rate per vehicle (never per person). All tolls, vehicle fuel, parking, and luggage handling are 100% included.
 - **Deposit & Payment:** Zero prepayment or deposit needed for bookings of €300 (3,300 MAD) or less. Pay directly to the driver on arrival in EUR, MAD, USD, or GBP. 30% confirmation deposit for bookings exceeding €300.
-- **Discounts:** 10% discount on all round-trip return transfers.
+- **Discounts:** 5% discount on the return leg for round-trip bookings.
 - **Airport Pickups:** Free flight delay monitoring and 45-minute terminal waiting with Meet & Greet name sign included.
 - **Child Seats:** Certified infant car seats and child boosters provided free upon request.
 
 ## Core Services & Pages
 - [Private Driver in Morocco](https://www.privatemoroccotransfers.com/private-driver)
-- [Transfers Directory (150+ Routes)](https://www.privatemoroccotransfers.com/transfers)
+- [Transfers Directory (119 Routes)](https://www.privatemoroccotransfers.com/transfers)
 - [Airport Transfers](https://www.privatemoroccotransfers.com/airport-transfers)
 - [City-to-City Transfers](https://www.privatemoroccotransfers.com/city-to-city)
 - [Day Trips & Excursions](https://www.privatemoroccotransfers.com/day-trips)
@@ -28,23 +28,23 @@
   - [Fes Tanneries & Medina Guide](https://www.privatemoroccotransfers.com/blog/fes-tanneries-guide)
   - [Grand Taxi vs Private Chauffeur](https://www.privatemoroccotransfers.com/blog/grand-taxi-vs-private-driver)
 ## Popular Routes & Starting Rates (Comfort Sedan)
-- **Marrakech Airport (RAK) to Marrakech Medina:** €35 (~385 MAD) | 15 min
-- **Marrakech to Essaouira:** €97 (~1,067 MAD) | 2h 45m | 190 km
-- **Casablanca Airport (CMN) to Marrakech:** €157 (~1,727 MAD) | 2h 30m | 225 km
-- **Casablanca to Marrakech:** €157 (~1,727 MAD) | 2h 45m | 240 km
-- **Marrakech to Agafay Desert:** €85 (~935 MAD) | 45 min | 35 km
-- **Marrakech to Agadir:** €137 (~1,507 MAD) | 3h 15m | 250 km
-- **Marrakech to Taghazout:** €157 (~1,727 MAD) | 3h 30m | 270 km
-- **Tangier to Chefchaouen:** €121 (~1,331 MAD) | 2h 15m | 115 km
-- **Fes to Chefchaouen:** €202 (~2,222 MAD) | 3h 30m | 200 km
-- **Casablanca Airport (CMN) to Casablanca City:** €45 (~495 MAD) | 45 min | 35 km
+- **Marrakech Airport (RAK) to Marrakech:** €32 (~352 MAD) | 15 min | 6 km
+- **Marrakech to Essaouira:** €127 (~1,397 MAD) | 2h30 | 180 km
+- **Casablanca Airport (CMN) to Marrakech:** €159 (~1,749 MAD) | 2h45 | 220 km
+- **Casablanca to Marrakech:** €177 (~1,947 MAD) | 3h | 240 km
+- **Marrakech to Agafay Desert:** €82 (~902 MAD) | 45 min | 30 km
+- **Marrakech to Agadir:** €168 (~1,848 MAD) | 3h | 240 km
+- **Marrakech to Taghazout:** €195 (~2,145 MAD) | 3h15 | 260 km
+- **Marrakech to Ouarzazate:** €159 (~1,749 MAD) | 4h | 200 km
+- **Marrakech to Merzouga:** €405 (~4,455 MAD) | 8h30 | 560 km
+- **Casablanca Airport (CMN) to Casablanca:** €59 (~649 MAD) | 45 min | 35 km
 
 ## Common Travel Questions
 - **Is there a train from Marrakech to Agadir?** No. Morocco's railway ends at Marrakech. Options are CTM or Supratours coaches (about 3 to 3.5 hours between bus stations), shared grand taxis, or a private transfer (about 3 hours door to door, fixed price per vehicle). See [Marrakech to Agadir](https://www.privatemoroccotransfers.com/transfers/marrakech-to-agadir).
 - **Is there a train from Marrakech to Essaouira?** No. Supratours and CTM coaches take about 3 hours; a private transfer takes about 2h30 door to door, with an optional argan oil cooperative stop. See [Marrakech to Essaouira](https://www.privatemoroccotransfers.com/transfers/marrakech-to-essaouira).
 - **Train or private driver from Casablanca to Marrakech?** The ONCF train from Casa-Voyageurs takes a little under 3 hours; the Al Boraq high-speed line does not reach Marrakech yet (extension planned for around 2029). From Casablanca Airport (CMN) the train needs a change in Casablanca; a private transfer goes straight to your hotel or riad in about 3 hours. See [Casablanca Airport to Marrakech](https://www.privatemoroccotransfers.com/transfers/casablanca-airport-to-marrakech).
 - **How much is a taxi between Moroccan cities?** Private Morocco Transfers charges one fixed price per vehicle (not per person), including fuel, tolls and luggage: comfort sedan (1 to 4 passengers), Mercedes Vito-class van (5 to 7) or minibus (8 to 14). No meter and no haggling.
-- **Do you offer VIP airport transfers?** Yes, at Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Fes (FEZ) and Tangier (TNG): meet and greet inside arrivals with a name sign, flight tracking and 45 minutes of free waiting. See [Airport transfers](https://www.privatemoroccotransfers.com/airport-transfers).
+- **Do you offer VIP airport transfers?** Yes, at Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) and Fes (FEZ): meet and greet inside arrivals with a name sign, flight tracking and 45 minutes of free waiting. See [Airport transfers](https://www.privatemoroccotransfers.com/airport-transfers).
 
 ## Travel Guides
 - [Agafay Desert from Marrakech](https://www.privatemoroccotransfers.com/blog/agafay-desert): stone desert 30 to 40 km from Marrakech, things to do, sunset and overnight camps, how to get there.
@@ -54,5 +54,5 @@
 ## Multi-Day Private Tours
 For multi-day private desert tours (Erg Chebbi, Merzouga, Zagora) and custom cultural circuits with your own driver, see:
 - [Multi-Day Private Tours](https://www.privatemoroccotransfers.com/multi-day-tours)
-For the full catalog of all 153 route corridors with exact distance, drive time, and pricing, see:
+For the full catalog of all 119 active route corridors with exact distance, drive time, and pricing, see:
 - [Full route & pricing catalog (llms-full.txt)](https://www.privatemoroccotransfers.com/llms-full.txt)

@@ -130,7 +130,7 @@ const faqLd = {
     "name": "Which airports do you cover?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "All major Moroccan airports: Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Fes (FEZ), Tangier (TNG), Rabat (RBA) and Essaouira (ESU)."
+      "text": "All major Moroccan airports: Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) and Fes (FEZ)."
     }
   }
 ]
@@ -351,7 +351,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"All major Moroccan airports: Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Fes (FEZ), Tangier (TNG), Rabat (RBA) and Essaouira (ESU)."}
+                    {"All major Moroccan airports: Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) and Fes (FEZ)."}
                   </div>
                 </div>
               </div>

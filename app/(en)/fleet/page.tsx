@@ -30,8 +30,8 @@ const fleetJsonLd = {
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
-        lowPrice: "35",
-        highPrice: "270",
+        lowPrice: "27",
+        highPrice: "405",
       },
     },
     {
@@ -42,8 +42,8 @@ const fleetJsonLd = {
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
-        lowPrice: "45",
-        highPrice: "330",
+        lowPrice: "32",
+        highPrice: "414",
       },
     },
     {
@@ -54,8 +54,8 @@ const fleetJsonLd = {
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
-        lowPrice: "70",
-        highPrice: "450",
+        lowPrice: "59",
+        highPrice: "445",
       },
     },
   ],

@@ -11,13 +11,13 @@ import type { RouteItem } from "@/app/(en)/transfers/[slug]/page";
 const CITIES = [
   "All",
   "Marrakech",
-  "Casablanca",
-  "Tangier",
-  "Fes",
-  "Agadir",
-  "Rabat",
   "Essaouira",
-  "Chefchaouen",
+  "Casablanca",
+  "Agadir",
+  "Taghazout",
+  "Fes",
+  "Ouarzazate",
+  "Merzouga",
 ] as const;
 
 type DirCopy = {
@@ -47,7 +47,7 @@ const DIR_UI: Record<LanguageCode, DirCopy> = {
   en: {
     allLabel: "All",
     searchLabel: "Search routes by departure or destination",
-    searchPlaceholder: "Type city or airport (e.g. Marrakech, Essaouira, Casablanca Airport, Chefchaouen)...",
+    searchPlaceholder: "Type city or airport (e.g. Marrakech, Essaouira, Casablanca Airport, Agadir)...",
     showing: "Showing",
     routesLabel: "private transfer routes",
     forCity: "for",
@@ -69,7 +69,7 @@ const DIR_UI: Record<LanguageCode, DirCopy> = {
   fr: {
     allLabel: "Toutes",
     searchLabel: "Rechercher un itinéraire par ville ou aéroport",
-    searchPlaceholder: "Ville ou aéroport (ex. Marrakech, Essaouira, Casablanca CMN, Chefchaouen)...",
+    searchPlaceholder: "Ville ou aéroport (ex. Marrakech, Essaouira, Casablanca CMN, Agadir)...",
     showing: "Affichage de",
     routesLabel: "trajets de transfert privé",
     forCity: "pour",

@@ -71,7 +71,7 @@ const DUTCH_SERVICES = [
   {
     title: "Luchthaven Transfers",
     text: "Persoonlijk welkom met naambord in de aankomsthal op alle Marokkaanse luchthavens. Live vluchtmonitoring en 45 minuten gratis wachttijd.",
-    meta: ["Vanaf €40 gesch.", "RAK · CMN · AGA · FEZ · TNG · RBA"],
+    meta: ["Vanaf €32 gesch.", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/nl/airport-transfers",
     cta: "Luchthaventransfers bekijken",

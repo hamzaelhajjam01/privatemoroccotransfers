@@ -69,24 +69,24 @@ const BLOG_SLUGS = [
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-11-21");
-  const INTL_ROUTE_UPDATE_DATE = new Date("2026-11-29");
+  const TODAY = new Date("2026-12-07");
+  const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
     url: `${SITE_URL}${h.path}`,
-    lastModified: h.path.includes("transfers") ? TODAY : BASE_DATE,
+    lastModified: /transfers|day-trips|city-to-city|calculator|private-driver|faq/.test(h.path) || h.path === "" ? TODAY : BASE_DATE,
     changeFrequency: h.changeFrequency,
     priority: h.priority,
   }));
 
   const routes: MetadataRoute.Sitemap = ALL_ROUTES.map((r) => ({
     url: `${SITE_URL}/transfers/${r.slug}`,
-    lastModified: isPriorityRoute(r.slug) ? TODAY : BASE_DATE,
+    lastModified: TODAY,
     changeFrequency: "weekly",
     priority: 0.8,
   }));
 
-  // Part 3: Focus non-English route pages on the 20 priority corridors with enriched translations
+  // Focus non-English route pages on the 17 priority corridors with enriched translations
   const frRoutes: MetadataRoute.Sitemap = PRIORITY_ROUTE_SLUGS.map((slug) => ({
     url: `${SITE_URL}/fr/transfers/${slug}`,
     lastModified: TODAY,
@@ -121,7 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const localizedHubEntries: MetadataRoute.Sitemap = ALL_LANGS.flatMap((lang) =>
     LOCALIZED_HUBS.map((hub) => ({
       url: `${SITE_URL}/${lang}/${hub}`,
-      lastModified: BASE_DATE,
+      lastModified: /transfers|day-trips|city-to-city|calculator|faq/.test(hub) ? TODAY : BASE_DATE,
       changeFrequency: "weekly" as const,
       priority: 0.85,
     }))

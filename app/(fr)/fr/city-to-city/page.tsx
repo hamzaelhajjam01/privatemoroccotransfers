@@ -185,7 +185,7 @@ export default function FrenchCityToCityPage() {
               <h2 className="heading-lg" style={{ margin: 0 }}>Trajets Intervilles les Plus Demandés</h2>
             </div>
             <Link href="/fr/transfers" className="btn btn-outline">
-              Annuaire Complet 150+ Liaisons ↗
+              Annuaire Complet 119 Liaisons ↗
             </Link>
           </div>
 

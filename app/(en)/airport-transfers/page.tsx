@@ -115,7 +115,7 @@ export default function AirportTransfersPage() {
               <h2 className="heading-lg" style={{ margin: 0 }}>{"Available Airport Pickups"}</h2>
             </div>
             <Link href="/transfers" className="btn btn-outline">
-              {"View All 150+ Transfers Directory ↗"}
+              {"View All 119 Transfers Directory ↗"}
             </Link>
           </div>
           <div className="listing-grid">

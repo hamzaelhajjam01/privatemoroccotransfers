@@ -317,7 +317,7 @@ export default function Home() {
           <RoutePriceTable lang="en" />
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", marginTop: "36px" }}>
             <Link href="/transfers" className="btn btn-gold">
-              {"Browse All 150+ Route Prices"}
+              {"Browse All 119 Route Prices"}
             </Link>
             <Link href="/calculator" className="btn btn-outline">
               {"Open Price Calculator"}

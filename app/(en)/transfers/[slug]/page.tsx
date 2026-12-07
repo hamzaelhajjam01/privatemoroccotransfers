@@ -836,7 +836,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 <h2 className="heading-lg">Other transfers from {route.from}</h2>
               </div>
               <Link href="/transfers" className="btn btn-outline">
-                View All 150+ Transfers
+                View All 119 Transfers
               </Link>
             </div>
             <div className="listing-grid">

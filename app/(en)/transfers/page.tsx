@@ -16,13 +16,13 @@ const ALL_ROUTES = routesData as RouteItem[];
 
 export const metadata: Metadata = {
   title: {
-    absolute: `Private Transfers in Morocco — 150+ Routes & Estimated Prices`,
+    absolute: `Private Transfers in Morocco — 119 Routes & Estimated Prices`,
   },
   description:
-    "Explore 150+ private transfer routes across Morocco. Transparent estimated rates per vehicle between Marrakech, Casablanca, Tangier, Fes, Agadir, Chefchaouen, and all international airports. 24/7 WhatsApp booking.",
+    "Explore 119 private transfer routes across Morocco. Transparent estimated rates per vehicle between Marrakech, Casablanca, Essaouira, Agadir, Fes, Ouarzazate, Merzouga, and all international airports. 24/7 WhatsApp booking.",
   alternates: buildMultilingualAlternates("/transfers", "en"),
   openGraph: {
-    title: "Private Transfers & Private Drivers in Morocco — 150+ Estimated Routes",
+    title: "Private Transfers & Private Drivers in Morocco — 119 Estimated Routes",
     description:
       "Door-to-door private chauffeur transfers across Morocco. Estimated rates per car, licensed drivers, zero upfront deposit under €300.",
     url: `${SITE_URL}/transfers`,
@@ -110,7 +110,7 @@ export default function TransfersDirectoryPage() {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label label-gold" style={{ marginBottom: "16px", display: "inline-block" }}>
-            150+ Intercity &amp; Airport Routes · Door-to-Door Across Morocco
+            119 Intercity &amp; Airport Routes · Door-to-Door Across Morocco
           </span>
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             Private Transfers in Morocco: Estimated Prices Directory
