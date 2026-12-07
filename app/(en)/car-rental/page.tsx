@@ -174,7 +174,7 @@ export default function CarRentalPage() {
                   <div className="listing-card" key={car.id}>
                     <div
                       className="listing-img"
-                      style={{ backgroundColor: "#141414", overflow: "hidden" }}
+                      style={{ aspectRatio: "3 / 2", backgroundColor: "#141414", overflow: "hidden" }}
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img

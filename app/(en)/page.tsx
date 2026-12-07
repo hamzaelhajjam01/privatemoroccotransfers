@@ -7,10 +7,17 @@ import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
+import HomeCarRental, { FEATURED_RENTAL_CARS } from "@/components/HomeCarRental";
+import { RENTAL_CARS, RENTAL_DEPOSIT_MAD, RENTAL_MIN_DAYS } from "@/content/rental-cars";
+
+const RENTAL_PRICES = RENTAL_CARS.map((c) => c.priceEur);
+const RENTAL_FROM_EUR = Math.min(...RENTAL_PRICES);
+const RENTAL_MAX_EUR = Math.max(...RENTAL_PRICES);
+const RENTAL_DEPOSIT_EUR = Math.round(RENTAL_DEPOSIT_MAD / 11 / 5) * 5;
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Morocco Transfers | Private Driver & Airport Transfers" },
-  description: "Private Morocco Transfers: private drivers and airport transfers across Morocco with estimated prices. Intercity routes, day trips and English-speaking drivers.",
+  title: { absolute: "Private Morocco Transfers | Private Driver, Airport Transfers & Car Rental" },
+  description: `Private Morocco Transfers: private drivers, airport transfers, and Marrakech car rental from €${RENTAL_FROM_EUR}/day (full insurance, unlimited km) across Morocco.`,
   alternates: {
     canonical: SITE_URL,
     languages: {
@@ -86,6 +93,72 @@ const homeFaqLd = {
         text: "Yes — English and French, and many also speak Spanish.",
       },
     },
+    {
+      "@type": "Question",
+      name: "How much does it cost to rent a car in Morocco?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `Self-drive car rental in Marrakech starts from €${RENTAL_FROM_EUR} per day for economy cars (Dacia Logan, Dacia Sandero Stepway, Renault Clio 5) up to €${RENTAL_MAX_EUR} per day for a Kia Sportage SUV, with a ${RENTAL_MIN_DAYS}-day minimum. Full insurance, unlimited kilometres, and free Marrakech or RAK airport delivery are included.`,
+      },
+    },
+    {
+      "@type": "Question",
+      name: "What do I need to rent a car at Marrakech Airport?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `Bring a valid foreign driving licence (an International Driving Permit is recommended if not in Latin script), your passport, and a refundable ${RENTAL_DEPOSIT_MAD.toLocaleString("en-US")} MAD (about €${RENTAL_DEPOSIT_EUR}) deposit by credit card hold or cash. An agent delivers the car directly at Marrakech Airport (RAK), your hotel, or riad.`,
+      },
+    },
+  ],
+};
+
+const homeCarRentalLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AutoRental",
+      name: `${SITE_NAME} — Car Rental in Marrakech & Morocco`,
+      url: `${SITE_URL}/car-rental`,
+      telephone: "+212760426269",
+      image: `${SITE_URL}/img/rental/06-kia-sportage-silver.webp`,
+      priceRange: `€${RENTAL_FROM_EUR} - €${RENTAL_MAX_EUR} / day`,
+      areaServed: [
+        { "@type": "City", name: "Marrakech" },
+        { "@type": "Airport", name: "Marrakech Menara Airport (RAK)" },
+        { "@type": "City", name: "Casablanca" },
+        { "@type": "City", name: "Agadir" },
+        { "@type": "City", name: "Essaouira" },
+        { "@type": "City", name: "Rabat" },
+        { "@type": "Country", name: "Morocco" },
+      ],
+      offers: {
+        "@type": "AggregateOffer",
+        priceCurrency: "EUR",
+        lowPrice: String(RENTAL_FROM_EUR),
+        highPrice: String(RENTAL_MAX_EUR),
+        offerCount: String(RENTAL_CARS.length),
+        availability: "https://schema.org/InStock",
+        url: `${SITE_URL}/car-rental`,
+      },
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Self-Drive Rental Cars in Marrakech & Morocco",
+        itemListElement: FEATURED_RENTAL_CARS.map((car) => ({
+          "@type": "Offer",
+          price: String(car.priceEur),
+          priceCurrency: "EUR",
+          availability: "https://schema.org/InStock",
+          url: `${SITE_URL}/car-rental`,
+          itemOffered: {
+            "@type": "Car",
+            name: `${car.model} (${car.colour})`,
+            vehicleSeatingCapacity: car.seats,
+            image: `${SITE_URL}${car.img}`,
+            description: `${car.model} self-drive rental in Marrakech with full insurance, unlimited kilometres, and free airport or hotel delivery.`,
+          },
+        })),
+      },
+    },
   ],
 };
 
@@ -95,6 +168,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeCarRentalLd) }}
       />
       <HeroCarousel>
         <div className="hero-bottom">
@@ -266,6 +343,7 @@ export default function Home() {
           <Fleet />
         </div>
       </section>
+      <HomeCarRental />
       <section className="marquee" aria-hidden="true">
         <div className="marquee-track">
           <span>Marrakech<i>—</i></span><span>Essaouira<i>—</i></span><span>Agadir<i>—</i></span><span>Casablanca<i>—</i></span><span>Rabat<i>—</i></span><span>Fes<i>—</i></span><span>Tangier<i>—</i></span><span>Merzouga<i>—</i></span><span>Marrakech<i>—</i></span><span>Essaouira<i>—</i></span><span>Agadir<i>—</i></span><span>Casablanca<i>—</i></span><span>Rabat<i>—</i></span><span>Fes<i>—</i></span><span>Tangier<i>—</i></span><span>Merzouga<i>—</i></span>
@@ -434,6 +512,28 @@ export default function Home() {
               </div>
               <div className="faq-answer">
                 {"Yes — English and French, and many also speak Spanish."}
+              </div>
+            </div>
+            <div className="faq-item">
+              <div className="faq-question">
+                {"How much does it cost to rent a car in Morocco?"}
+                <span className="faq-icon">
+                  {"+"}
+                </span>
+              </div>
+              <div className="faq-answer">
+                {`Self-drive car rental in Marrakech starts from €${RENTAL_FROM_EUR} per day for economy cars (Dacia Logan, Dacia Sandero Stepway, Renault Clio 5) up to €${RENTAL_MAX_EUR} per day for a Kia Sportage SUV, with a ${RENTAL_MIN_DAYS}-day minimum. Full insurance, unlimited kilometres, and free Marrakech or RAK airport delivery are included.`}
+              </div>
+            </div>
+            <div className="faq-item">
+              <div className="faq-question">
+                {"What do I need to rent a car at Marrakech Airport?"}
+                <span className="faq-icon">
+                  {"+"}
+                </span>
+              </div>
+              <div className="faq-answer">
+                {`Bring a valid foreign driving licence (an International Driving Permit is recommended if not in Latin script), your passport, and a refundable ${RENTAL_DEPOSIT_MAD.toLocaleString("en-US")} MAD (about €${RENTAL_DEPOSIT_EUR}) deposit by credit card hold or cash. An agent delivers the car directly at Marrakech Airport (RAK), your hotel, or riad.`}
               </div>
             </div>
             <Link href="/faq" className="link-arrow mt-24">
