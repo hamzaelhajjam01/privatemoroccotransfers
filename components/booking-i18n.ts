@@ -4,6 +4,8 @@ export type BookingStrings = {
   detailsToggle: string;
   detailsToggleMore: string;
   detailsHint: string;
+  detailsDone: string;
+  waSendBtn: string;
   date: string;
   time: string;
   pax: string;
@@ -63,6 +65,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "Add date & pickup",
     detailsToggleMore: "Add time & pickup",
     detailsHint: "Optional — your driver confirms faster",
+    detailsDone: "Save details",
+    waSendBtn: "Book on WhatsApp",
     date: "Date",
     time: "Time",
     pax: "Passengers",
@@ -120,6 +124,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "Ajouter date et prise en charge",
     detailsToggleMore: "Ajouter heure et prise en charge",
     detailsHint: "Facultatif — confirmation plus rapide",
+    detailsDone: "Enregistrer",
+    waSendBtn: "Réserver sur WhatsApp",
     date: "Date",
     time: "Heure",
     pax: "Passagers",
@@ -177,6 +183,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "Añadir fecha y recogida",
     detailsToggleMore: "Añadir hora y recogida",
     detailsHint: "Opcional — confirmamos más rápido",
+    detailsDone: "Guardar datos",
+    waSendBtn: "Reservar por WhatsApp",
     date: "Fecha",
     time: "Hora",
     pax: "Pasajeros",
@@ -234,6 +242,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "Aggiungi data e partenza",
     detailsToggleMore: "Aggiungi ora e partenza",
     detailsHint: "Facoltativo — conferma più rapida",
+    detailsDone: "Salva dettagli",
+    waSendBtn: "Prenota su WhatsApp",
     date: "Data",
     time: "Ora",
     pax: "Passeggeri",
@@ -291,6 +301,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "Datum & Abholung hinzufügen",
     detailsToggleMore: "Uhrzeit & Abholung hinzufügen",
     detailsHint: "Optional — schnellere Bestätigung",
+    detailsDone: "Speichern",
+    waSendBtn: "Über WhatsApp buchen",
     date: "Datum",
     time: "Uhrzeit",
     pax: "Personen",
@@ -348,6 +360,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "أضف التاريخ ومكان الانطلاق",
     detailsToggleMore: "أضف الساعة ومكان الانطلاق",
     detailsHint: "اختياري — تأكيد أسرع من السائق",
+    detailsDone: "حفظ التفاصيل",
+    waSendBtn: "احجز عبر واتساب",
     date: "التاريخ",
     time: "الساعة",
     pax: "عدد الركاب",
@@ -405,6 +419,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "Adicionar data e recolha",
     detailsToggleMore: "Adicionar hora e recolha",
     detailsHint: "Opcional — confirmação mais rápida",
+    detailsDone: "Guardar dados",
+    waSendBtn: "Reservar no WhatsApp",
     date: "Data",
     time: "Hora",
     pax: "Passageiros",
@@ -462,6 +478,8 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     detailsToggle: "Datum & ophaaladres toevoegen",
     detailsToggleMore: "Tijd & ophaaladres toevoegen",
     detailsHint: "Optioneel — snellere bevestiging",
+    detailsDone: "Opslaan",
+    waSendBtn: "Boeken via WhatsApp",
     date: "Datum",
     time: "Tijd",
     pax: "Passagiers",

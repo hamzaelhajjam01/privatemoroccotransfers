@@ -1,5 +1,5 @@
 /**
- * 20 top-priority, most-searched transfer corridors across Morocco.
+ * Top-priority, most-searched transfer corridors across Morocco.
  * Shared by both the sitemap generator and the route i18n content engine.
  */
 export const PRIORITY_ROUTE_SLUGS = [
@@ -12,9 +12,6 @@ export const PRIORITY_ROUTE_SLUGS = [
   "marrakech-to-agadir",
   "marrakech-to-merzouga",
   "fes-to-merzouga",
-  "marrakech-to-chefchaouen",
-  "tangier-to-chefchaouen",
-  "fes-to-chefchaouen",
   "agadir-airport-to-taghazout",
   "agadir-airport-to-agadir",
   "marrakech-airport-to-essaouira",

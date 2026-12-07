@@ -388,7 +388,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
             <div style={{ textAlign: "right" }}>
               <span className="mono muted">Tarif estimé par véhicule (pas par personne)</span>
               <br />
-              <span className="mono" style={{ color: "var(--ink)" }}>-10% sur le trajet retour</span>
+              <span className="mono" style={{ color: "var(--ink)" }}>-5% sur le trajet retour</span>
             </div>
           </div>
 

@@ -133,7 +133,7 @@
       },
       {
         "q": "Bénéficie-t-on d'une réduction pour la réservation de l'aller-retour ?",
-        "a": "Oui, nous appliquons une remise immédiate de 10 % sur le trajet retour lorsque vous réservez simultanément votre transfert aller et retour entre Marrakech et Essaouira."
+        "a": "Oui, nous appliquons une remise immédiate de 5 % sur le trajet retour lorsque vous réservez simultanément votre transfert aller et retour entre Marrakech et Essaouira."
       },
       {
         "q": "Faut-il verser un acompte à la commande ?",
@@ -276,7 +276,7 @@
       },
       {
         "q": "Existe-t-il une remise pour un voyage aller-retour ?",
-        "a": "Oui, nous offrons une réduction de 10 % sur le trajet retour lorsque vous réservez l'aller et le retour ensemble."
+        "a": "Oui, nous offrons une réduction de 5 % sur le trajet retour lorsque vous réservez l'aller et le retour ensemble."
       },
       {
         "q": "Quels sont les modes de paiement acceptés pour cette course ?",
@@ -507,7 +507,7 @@
       },
       {
         "q": "Proposez-vous une réduction pour le trajet aller-retour ?",
-        "a": "Oui, nous accordons une remise de 10 % sur le voyage retour lorsque vous effectuez votre réservation aller-retour en même temps."
+        "a": "Oui, nous accordons une remise de 5 % sur le voyage retour lorsque vous effectuez votre réservation aller-retour en même temps."
       }
     ]
   },
@@ -875,7 +875,7 @@
       },
       {
         "q": "Peut-on réserver le trajet retour de Chefchaouen à Fès en même temps ?",
-        "a": "Oui, et vous bénéficiez immédiatement d'une remise de 10 % sur le voyage retour lorsque vous effectuez votre réservation aller-retour simultanément."
+        "a": "Oui, et vous bénéficiez immédiatement d'une remise de 5 % sur le voyage retour lorsque vous effectuez votre réservation aller-retour simultanément."
       }
     ]
   },
@@ -951,7 +951,7 @@
       },
       {
         "q": "Pouvons-nous réserver le retour vers l'aéroport d'Agadir dès maintenant ?",
-        "a": "Oui, vous pouvez planifier votre transfert retour dès la réservation initiale et bénéficier d'une réduction immédiate de 10 % sur le trajet retour."
+        "a": "Oui, vous pouvez planifier votre transfert retour dès la réservation initiale et bénéficier d'une réduction immédiate de 5 % sur le trajet retour."
       }
     ]
   },
@@ -1027,7 +1027,7 @@
       },
       {
         "q": "Bénéficie-t-on d'un tarif préférentiel pour l'aller-retour ?",
-        "a": "Oui, une remise de 10 % est appliquée sur le trajet retour vers l'aéroport lorsque vous réservez l'aller et le retour simultanément."
+        "a": "Oui, une remise de 5 % est appliquée sur le trajet retour vers l'aéroport lorsque vous réservez l'aller et le retour simultanément."
       }
     ]
   },
@@ -1103,7 +1103,7 @@
       },
       {
         "q": "Existe-t-il une réduction sur le trajet retour Essaouira - Aéroport Marrakech ?",
-        "a": "Oui, nous accordons une remise immédiate de 10 % sur le transfert retour lorsque vous réservez l'aller et le retour ensemble."
+        "a": "Oui, nous accordons une remise immédiate de 5 % sur le transfert retour lorsque vous réservez l'aller et le retour ensemble."
       }
     ]
   },

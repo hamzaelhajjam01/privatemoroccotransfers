@@ -601,6 +601,19 @@ export default function BookingModal() {
                         ru.summary(req.rental.priceEur, req.rental.minDays)
                       )}
                     </p>
+                    <div className="bk-details-actions bk-mini-wide">
+                      <a
+                        className="bk-details-go"
+                        href={waHref}
+                        target="_blank"
+                        rel="noopener"
+                        onClick={() => onWhatsApp("Booking popup: WhatsApp (rental details)")}
+                      >
+                        <Icon name="whatsapp" size={18} />
+                        <span>{s.waSendBtn}</span>
+                        <span className="bk-go-arr" aria-hidden="true">→</span>
+                      </a>
+                    </div>
                   </div>
                 </div>
               )}
@@ -663,6 +676,29 @@ export default function BookingModal() {
                       </label>
                     )}
                     {missing.flight && leg === "departure" && flightField}
+                    <div className="bk-details-actions bk-mini-wide">
+                      <button
+                        type="button"
+                        className="bk-details-save"
+                        onClick={() => {
+                          setDetailsOpen(false);
+                          window.setTimeout(() => dialogRef.current?.querySelector<HTMLElement>("[data-wa-direct]")?.focus(), 20);
+                        }}
+                      >
+                        <Check size={14} /> {s.detailsDone}
+                      </button>
+                      <a
+                        className="bk-details-go"
+                        href={waHref}
+                        target="_blank"
+                        rel="noopener"
+                        onClick={() => onWhatsApp("Booking popup: WhatsApp (after details)")}
+                      >
+                        <Icon name="whatsapp" size={18} />
+                        <span>{s.waSendBtn}</span>
+                        <span className="bk-go-arr" aria-hidden="true">→</span>
+                      </a>
+                    </div>
                   </div>
                 )}
               </div>
@@ -683,7 +719,7 @@ export default function BookingModal() {
                     <span className="bk-opt-title">{s.waTitle} <span className="bk-badge">{s.waBadge}</span></span>
                     <span className="bk-opt-sub">{s.waSub}</span>
                   </span>
-                  <span className="bk-chev" aria-hidden="true">›</span>
+                  <span className="bk-chev bk-chev-wa" aria-hidden="true">→</span>
                 </a>
                 {!touch && (
                   <a

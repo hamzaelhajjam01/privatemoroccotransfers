@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
+import { getRoutePriceEur } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: { absolute: "Transferts Intervilles Maroc — Tarifs Estimés" },
-  description: "Transferts intervilles privés à tarifs estimés entre toutes les villes du Maroc. Marrakech à Essaouira, Casablanca à Marrakech, Fès à Chefchaouen. Péages, carburant et arrêts photos inclus.",
+  description: "Transferts intervilles privés à tarifs estimés entre toutes les villes du Maroc. Marrakech à Essaouira, Casablanca à Marrakech, Agadir, Ouarzazate et Sahara. Péages, carburant et arrêts photos inclus.",
   alternates: buildMultilingualAlternates("/city-to-city", "fr"),
 };
 
@@ -31,8 +32,8 @@ const jsonLd = {
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
-        lowPrice: "75",
-        highPrice: "380",
+        lowPrice: "50",
+        highPrice: "405",
         offerCount: "35",
         availability: "https://schema.org/InStock",
         url: `${SITE_URL}/fr/city-to-city`,
@@ -83,15 +84,15 @@ const CITY_LISTINGS = [
     bg: "/img/routes/marrakech-casablanca.webp",
   },
   {
-    category: "fes",
-    title: "Fès → Chefchaouen (La Ville Bleue)",
-    slug: "fes-to-chefchaouen",
-    distance: "200 km",
-    duration: "3h30",
-    priceEur: 140,
-    priceMad: 1540,
-    desc: "Route panoramique à travers les montagnes du Rif. Chauffeur expérimenté et climatisé.",
-    bg: "/img/routes/marrakech-chefchaouen.webp",
+    category: "marrakech",
+    title: "Marrakech → Désert de Merzouga (Sahara)",
+    slug: "marrakech-to-merzouga",
+    distance: "560 km",
+    duration: "8h30",
+    priceEur: 475,
+    priceMad: 5225,
+    desc: "Traversée du Haut Atlas et vallée du Dadès jusqu'aux dunes d'Erg Chebbi à Merzouga.",
+    bg: "/img/hero-tours.webp",
   },
   {
     category: "marrakech",
@@ -99,9 +100,9 @@ const CITY_LISTINGS = [
     slug: "marrakech-to-fes",
     distance: "530 km",
     duration: "6h00",
-    priceEur: 240,
-    priceMad: 2640,
-    desc: "Grande liaison autoroutière via Casablanca/Rabat ou via Beni Mellal avec arrêts déjeuner.",
+    priceEur: 415,
+    priceMad: 4565,
+    desc: "Grande liaison autoroutière via Casablanca ou via Beni Mellal avec arrêts déjeuner.",
     bg: "/img/routes/marrakech-fes.webp",
   },
   {
@@ -110,32 +111,32 @@ const CITY_LISTINGS = [
     slug: "marrakech-to-ouarzazate",
     distance: "200 km",
     duration: "4h00",
-    priceEur: 120,
-    priceMad: 1320,
+    priceEur: 175,
+    priceMad: 1925,
     desc: "Franchissement mythique du col du Tizi n'Tichka (2 260 m). Arrêts panoramiques garantis.",
     bg: "/img/routes/marrakech-merzouga.webp",
   },
   {
-    category: "tangier",
-    title: "Tanger → Chefchaouen",
-    slug: "tangier-to-chefchaouen",
-    distance: "115 km",
-    duration: "2h00",
-    priceEur: 90,
-    priceMad: 980,
-    desc: "Liaison directe depuis le port de Tanger ville ou l'aéroport TNG jusqu'à votre hôtel bleu.",
-    bg: "/img/routes/marrakech-tangier.webp",
+    category: "fes",
+    title: "Fès → Désert de Merzouga",
+    slug: "fes-to-merzouga",
+    distance: "460 km",
+    duration: "7h00",
+    priceEur: 390,
+    priceMad: 4290,
+    desc: "Descente à travers le Moyen Atlas, Ifrane et la vallée du Ziz jusqu'aux dunes du Sahara.",
+    bg: "/img/blog/sahara-merzouga.webp",
   },
   {
     category: "casablanca",
-    title: "Casablanca → Rabat",
-    slug: "casablanca-to-rabat",
-    distance: "85 km",
-    duration: "1h00",
-    priceEur: 65,
-    priceMad: 710,
-    desc: "Transfert d'affaires ou de tourisme entre la capitale économique et la capitale administrative.",
-    bg: "/img/routes/marrakech-rabat.webp",
+    title: "Casablanca → Essaouira",
+    slug: "casablanca-to-essaouira",
+    distance: "380 km",
+    duration: "4h15",
+    priceEur: 330,
+    priceMad: 3630,
+    desc: "Liaison directe le long de la côte atlantique via El Jadida et Safi jusqu'à la médina d'Essaouira.",
+    bg: "/img/routes/marrakech-essaouira.webp",
   },
 ];
 
@@ -172,7 +173,6 @@ export default function FrenchCityToCityPage() {
             <button className="filter-btn" data-filter="marrakech">Depuis Marrakech</button>
             <button className="filter-btn" data-filter="casablanca">Depuis Casablanca</button>
             <button className="filter-btn" data-filter="fes">Depuis Fès</button>
-            <button className="filter-btn" data-filter="tangier">Depuis Tanger</button>
           </div>
         </div>
       </div>
@@ -190,7 +190,9 @@ export default function FrenchCityToCityPage() {
           </div>
 
           <div className="listing-grid">
-            {CITY_LISTINGS.map((item) => (
+            {CITY_LISTINGS.map((item) => {
+              const live = getRoutePriceEur(item.slug, item.priceEur);
+              return (
               <div key={item.slug} className="listing-card" data-category={item.category}>
                 <div className="listing-img" style={{ backgroundImage: `url(${item.bg})` }}>
                   <span className="listing-badge">Interville</span>
@@ -217,7 +219,7 @@ export default function FrenchCityToCityPage() {
                     <div>
                       <div className="listing-price-from">Dès</div>
                       <div className="listing-price-amount">
-                        €{item.priceEur} est. ({item.priceMad} MAD)
+                        €{live.eur} est. ({live.mad} MAD)
                       </div>
                       <div className="listing-price-unit">par voiture</div>
                     </div>
@@ -227,7 +229,8 @@ export default function FrenchCityToCityPage() {
                   </div>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

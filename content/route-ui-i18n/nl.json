@@ -27,7 +27,7 @@
     "vehicleLabel": "Kies uw voertuig",
     "ratesTitle": "Geschatte prijzen van {from} naar {to}",
     "flatRateNote": "Geschatte prijs per voertuig (niet per persoon)",
-    "returnDiscountNote": "10% korting op de terugreis",
+    "returnDiscountNote": "5% korting op de terugreis",
     "perVehicle": "Totale geschatte prijs",
     "priceBadge": "Geschatte prijs",
     "popularBadge": "Meest gekozen / Gezinnen",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Hoe werkt het boeken en betalen?",
-        "a": "U boekt eenvoudig via WhatsApp met datum, tijd, aantal passagiers en adres. Ritten onder €300 betaalt u direct aan de chauffeur zonder aanbetaling; boven dit bedrag geldt 30% aanbetaling met de rest in Marokko. Bij heen- en terugreis krijgt u 10% korting op de terugweg."
+        "a": "U boekt eenvoudig via WhatsApp met datum, tijd, aantal passagiers en adres. Ritten onder €300 betaalt u direct aan de chauffeur zonder aanbetaling; boven dit bedrag geldt 30% aanbetaling met de rest in Marokko. Bij heen- en terugreis krijgt u 5% korting op de terugweg."
       }
     ]
   },

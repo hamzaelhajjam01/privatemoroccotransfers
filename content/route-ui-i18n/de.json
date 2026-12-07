@@ -27,7 +27,7 @@
     "vehicleLabel": "Fahrzeug wählen",
     "ratesTitle": "Richtpreise von {from} nach {to}",
     "flatRateNote": "Richtpreis pro Fahrzeug (nicht pro Person)",
-    "returnDiscountNote": "10% Rabatt auf die Rückfahrt",
+    "returnDiscountNote": "5% Rabatt auf die Rückfahrt",
     "perVehicle": "Geschätzter Gesamtpreis",
     "priceBadge": "Richtpreis",
     "popularBadge": "Beliebt / Familien",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Wie funktioniert die Buchung und Bezahlung?",
-        "a": "Die Buchung erfolgt unkompliziert über WhatsApp mit Datum, Uhrzeit, Personenzahl und Abholort. Fahrten unter €300 werden ohne Anzahlung direkt beim Fahrer bezahlt; bei höheren Beträgen fällt eine Anzahlung von 30% an, der Rest wird in Marokko gezahlt. Bei Hin- und Rückfahrt erhalten Sie 10% Rabatt auf die Rückfahrt."
+        "a": "Die Buchung erfolgt unkompliziert über WhatsApp mit Datum, Uhrzeit, Personenzahl und Abholort. Fahrten unter €300 werden ohne Anzahlung direkt beim Fahrer bezahlt; bei höheren Beträgen fällt eine Anzahlung von 30% an, der Rest wird in Marokko gezahlt. Bei Hin- und Rückfahrt erhalten Sie 5% Rabatt auf die Rückfahrt."
       }
     ]
   },

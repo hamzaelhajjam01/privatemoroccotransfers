@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { LanguageCode } from "@/lib/i18n";
+import { getRoutePriceEur } from "@/lib/pricing";
 
 const SUPPORTED_LANGS: LanguageCode[] = ["es", "it", "de", "ar", "pt", "nl"];
 
@@ -109,41 +110,9 @@ const AIRPORT_LISTINGS = [
     },
     slug: "fes-airport-to-fes",
     tag: "FEZ Airport",
-    priceEur: 30,
-    priceMad: 330,
+    priceEur: 60,
+    priceMad: 660,
     bg: "/img/fleet-scenes/skoda-octavia.webp",
-  },
-  {
-    category: "tangier",
-    title: {
-      es: "Aeropuerto de Tánger (TNG) → Centro Ciudad / Puerto",
-      it: "Aeroporto di Tangeri (TNG) → Centro / Porto",
-      de: "Flughafen Tanger (TNG) → Stadt / Hafen",
-      ar: "مطار طنجة ابن بطوطة (TNG) ← وسط المدينة / الميناء",
-      pt: "Aeroporto de Tânger (TNG) → Centro / Porto",
-      nl: "Luchthaven Tanger (TNG) → Stad / Haven",
-    },
-    slug: "tangier-airport-to-tangier",
-    tag: "TNG Airport",
-    priceEur: 30,
-    priceMad: 330,
-    bg: "/img/fleet-scenes/mercedes-vito.webp",
-  },
-  {
-    category: "rabat",
-    title: {
-      es: "Aeropuerto de Rabat (RBA) → Rabat Centro / Agdal",
-      it: "Aeroporto di Rabat (RBA) → Rabat Centro / Agdal",
-      de: "Flughafen Rabat (RBA) → Rabat Zentrum",
-      ar: "مطار الرباط سلا (RBA) ← وسط الرباط / أكدال",
-      pt: "Aeroporto de Rabat (RBA) → Centro de Rabat",
-      nl: "Luchthaven Rabat (RBA) → Rabat Centrum",
-    },
-    slug: "rabat-airport-to-rabat",
-    tag: "RBA Airport",
-    priceEur: 30,
-    priceMad: 330,
-    bg: "/img/fleet-scenes/mercedes-sprinter.webp",
   },
 ];
 
@@ -447,6 +416,7 @@ export default async function LocalizedAirportTransfersPage({ params }: Props) {
               const localizedTitle =
                 item.title[lang as keyof typeof item.title] || item.title.es;
               const routeUrl = `/${lang}/transfers/${item.slug}`;
+              const live = getRoutePriceEur(item.slug, item.priceEur);
 
               return (
                 <div key={item.slug} className="listing-card">
@@ -476,7 +446,7 @@ export default async function LocalizedAirportTransfersPage({ params }: Props) {
                       <div>
                         <div className="listing-price-from">{c.from}</div>
                         <div className="listing-price-amount">
-                          €{item.priceEur} {c.estShort} ({item.priceMad} MAD)
+                          €{live.eur} {c.estShort} ({live.mad} MAD)
                         </div>
                         <div className="listing-price-unit">{c.perVehicle}</div>
                       </div>

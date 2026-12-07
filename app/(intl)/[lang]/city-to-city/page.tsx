@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { LanguageCode } from "@/lib/i18n";
+import { getRoutePriceEur } from "@/lib/pricing";
 
 const SUPPORTED_LANGS: LanguageCode[] = ["es", "it", "de", "ar", "pt", "nl"];
 
@@ -67,19 +68,19 @@ const CITY_ROUTES = [
   },
   {
     title: {
-      es: "Fez → Chefchaouen (La Ciudad Azul)",
-      it: "Fes → Chefchaouen (La Città Blu)",
-      de: "Fès → Chefchaouen (Die Blaue Stadt)",
-      ar: "فاس ← شفشاون (المدينة الزرقاء)",
-      pt: "Fez → Chefchaouen (A Cidade Azul)",
-      nl: "Fes → Chefchaouen (De Blauwe Stad)",
+      es: "Marrakech → Ouarzazate / Aït Ben Haddou",
+      it: "Marrakech → Ouarzazate / Aït Ben Haddou",
+      de: "Marrakesch → Ouarzazate / Aït Ben Haddou",
+      ar: "مراكش ← ورزازات / آيت بن حدو",
+      pt: "Marraquexe → Ouarzazate / Aït Ben Haddou",
+      nl: "Marrakech → Ouarzazate / Aït Ben Haddou",
     },
-    slug: "fes-to-chefchaouen",
+    slug: "marrakech-to-ouarzazate",
     distance: "200 km",
-    duration: "~3.5h",
-    priceEur: 120,
-    priceMad: 1320,
-    bg: "/img/blog/chefchaouen.webp",
+    duration: "~4h",
+    priceEur: 175,
+    priceMad: 1925,
+    bg: "/img/routes/marrakech-essaouira.webp",
   },
   {
     title: {
@@ -92,26 +93,26 @@ const CITY_ROUTES = [
     },
     slug: "marrakech-to-merzouga",
     distance: "560 km",
-    duration: "~9h",
-    priceEur: 360,
-    priceMad: 3960,
+    duration: "~8.5h",
+    priceEur: 475,
+    priceMad: 5225,
     bg: "/img/routes/marrakech-merzouga.webp",
   },
   {
     title: {
-      es: "Tánger → Chefchaouen",
-      it: "Tangeri → Chefchaouen",
-      de: "Tanger → Chefchaouen",
-      ar: "طنجة ← شفشاون",
-      pt: "Tânger → Chefchaouen",
-      nl: "Tanger → Chefchaouen",
+      es: "Fez → Desierto de Merzouga (Sahara)",
+      it: "Fes → Deserto di Merzouga (Sahara)",
+      de: "Fès → Merzouga-Wüste (Sahara)",
+      ar: "فاس ← صحراء مرزوكة",
+      pt: "Fez → Deserto de Merzouga (Saara)",
+      nl: "Fes → Merzouga Woestijn (Sahara)",
     },
-    slug: "tangier-to-chefchaouen",
-    distance: "115 km",
-    duration: "~2h",
-    priceEur: 80,
-    priceMad: 880,
-    bg: "/img/blog/tangier-medina.webp",
+    slug: "fes-to-merzouga",
+    distance: "460 km",
+    duration: "~7h",
+    priceEur: 390,
+    priceMad: 4290,
+    bg: "/img/blog/sahara-merzouga.webp",
   },
 ];
 
@@ -401,6 +402,7 @@ export default async function LocalizedCityToCityPage({ params }: Props) {
               const localizedTitle =
                 item.title[lang as keyof typeof item.title] || item.title.es;
               const routeUrl = `/${lang}/transfers/${item.slug}`;
+              const live = getRoutePriceEur(item.slug, item.priceEur);
 
               return (
                 <div key={item.slug} className="listing-card">
@@ -429,7 +431,7 @@ export default async function LocalizedCityToCityPage({ params }: Props) {
                       <div>
                         <div className="listing-price-from">{c.from}</div>
                         <div className="listing-price-amount">
-                          €{item.priceEur} {c.estShort} ({item.priceMad} MAD)
+                          €{live.eur} {c.estShort} ({live.mad} MAD)
                         </div>
                         <div className="listing-price-unit">{c.perVehicle}</div>
                       </div>

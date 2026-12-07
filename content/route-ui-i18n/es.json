@@ -27,7 +27,7 @@
     "vehicleLabel": "Elija su vehículo",
     "ratesTitle": "Tarifas estimadas de {from} a {to}",
     "flatRateNote": "Precio estimado por vehículo (no por persona)",
-    "returnDiscountNote": "10% de descuento en el trayecto de vuelta",
+    "returnDiscountNote": "5% de descuento en el trayecto de vuelta",
     "perVehicle": "Tarifa estimada total",
     "priceBadge": "Precio estimado",
     "popularBadge": "Más popular / Familias",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "¿Cómo se reserva y cuándo se realiza el pago?",
-        "a": "Se reserva fácilmente por WhatsApp indicando fecha, hora, pasajeros y punto de recogida. Los viajes bajo €300 se pagan directo al chófer sin anticipo; por encima de ese importe se solicita un 30% de señal y el resto en Marruecos. Ofrecemos 10% de descuento en el regreso."
+        "a": "Se reserva fácilmente por WhatsApp indicando fecha, hora, pasajeros y punto de recogida. Los viajes bajo €300 se pagan directo al chófer sin anticipo; por encima de ese importe se solicita un 30% de señal y el resto en Marruecos. Ofrecemos 5% de descuento en el regreso."
       }
     ]
   },

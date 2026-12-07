@@ -163,7 +163,7 @@ export default function FrenchTransfersDirectoryPage() {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="refresh" size={16} />
               <span style={{ fontSize: "14px", color: "var(--white)" }}>
-                -10% de réduction sur votre trajet retour
+                -5% de réduction sur votre trajet retour
               </span>
             </div>
           </div>

@@ -145,7 +145,7 @@ export default function TransfersDirectoryPage() {
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <Icon name="refresh" size={16} />
-              <span style={{ fontSize: "15px", color: "var(--white)" }}>10% Round-Trip Discount</span>
+              <span style={{ fontSize: "15px", color: "var(--white)" }}>5% Return-Trip Discount</span>
             </div>
           </div>
         </div>

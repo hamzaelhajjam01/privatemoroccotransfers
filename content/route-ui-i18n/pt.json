@@ -27,7 +27,7 @@
     "vehicleLabel": "Escolha a viatura",
     "ratesTitle": "Preços estimados de {from} para {to}",
     "flatRateNote": "Preço estimado por viatura (não por pessoa)",
-    "returnDiscountNote": "10% de desconto na viagem de regresso",
+    "returnDiscountNote": "5% de desconto na viagem de regresso",
     "perVehicle": "Tarifa estimada total",
     "priceBadge": "Preço estimado",
     "popularBadge": "Mais popular / Famílias",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Como reservar e como funciona o pagamento?",
-        "a": "Reserve pelo WhatsApp indicando data, hora, número de passageiros e morada de recolha. Viagens abaixo de €300 pagam-se diretamente ao motorista sem adiantamento; acima desse montante é exigido sinal de 30% com o restante pago em Marrocos. Reservas de ida e volta têm 10% de desconto no regresso."
+        "a": "Reserve pelo WhatsApp indicando data, hora, número de passageiros e morada de recolha. Viagens abaixo de €300 pagam-se diretamente ao motorista sem adiantamento; acima desse montante é exigido sinal de 30% com o restante pago em Marrocos. Reservas de ida e volta têm 5% de desconto no regresso."
       }
     ]
   },

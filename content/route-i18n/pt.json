@@ -133,7 +133,7 @@
       },
       {
         "q": "Oferecem desconto no caso de reserva de ida e volta?",
-        "a": "Sim, aplicamos um desconto imediato de 10% sobre o trajeto de regresso quando reserva simultaneamente a ida e a volta entre Marraquexe e Essaouira com a nossa equipa."
+        "a": "Sim, aplicamos um desconto imediato de 5% sobre o trajeto de regresso quando reserva simultaneamente a ida e a volta entre Marraquexe e Essaouira com a nossa equipa."
       },
       {
         "q": "É necessário pagar adiantamento ou fornecer cartão de crédito para reservar?",
@@ -508,7 +508,7 @@
       },
       {
         "q": "Concedem desconto para a marcação de viagens de ida e volta?",
-        "a": "Sim, oferecemos um desconto direto de 10% sobre o trajeto de regresso quando reserva simultaneamente a sua viagem de ida e de volta connosco."
+        "a": "Sim, oferecemos um desconto direto de 5% sobre o trajeto de regresso quando reserva simultaneamente a sua viagem de ida e de volta connosco."
       }
     ]
   },
@@ -800,7 +800,7 @@
       },
       {
         "q": "Podemos marcar o regresso a Tânger com antecedência?",
-        "a": "Sim, recomendamos vivamente planear a viagem de regresso em simultâneo para beneficiar de um desconto direto de 10% sobre a rota de volta para Tânger ou para o aeroporto."
+        "a": "Sim, recomendamos vivamente planear a viagem de regresso em simultâneo para beneficiar de um desconto direto de 5% sobre a rota de volta para Tânger ou para o aeroporto."
       }
     ]
   },
@@ -876,7 +876,7 @@
       },
       {
         "q": "Existe desconto para quem marcar o regresso para Fez?",
-        "a": "Sim, oferecemos um desconto direto de 10% sobre o percurso de regresso para Fez quando reservar conjuntamente os trajetos de ida e de volta com a nossa equipa."
+        "a": "Sim, oferecemos um desconto direto de 5% sobre o percurso de regresso para Fez quando reservar conjuntamente os trajetos de ida e de volta com a nossa equipa."
       }
     ]
   },
@@ -952,7 +952,7 @@
       },
       {
         "q": "Podemos agendar de imediato o transfer de regresso para o aeroporto?",
-        "a": "Sim, pode agendar o regresso simultaneamente e beneficiar de imediato de um desconto direto de 10% sobre a tarifa do transfer de regresso ao Aeroporto de Agadir."
+        "a": "Sim, pode agendar o regresso simultaneamente e beneficiar de imediato de um desconto direto de 5% sobre a tarifa do transfer de regresso ao Aeroporto de Agadir."
       }
     ]
   },
@@ -1028,7 +1028,7 @@
       },
       {
         "q": "É possível reservar antecipadamente o transfer de regresso ao aeroporto?",
-        "a": "Sim, pode agendar o transfer de regresso em conjunto e beneficiar de imediato de um desconto de 10% sobre o trajeto de volta para o Aeroporto Al Massira."
+        "a": "Sim, pode agendar o transfer de regresso em conjunto e beneficiar de imediato de um desconto de 5% sobre o trajeto de volta para o Aeroporto Al Massira."
       }
     ]
   },
@@ -1104,7 +1104,7 @@
       },
       {
         "q": "Existe algum desconto na reserva simultânea do trajeto de regresso para o aeroporto?",
-        "a": "Sim, oferecemos um desconto direto de 10% sobre a rota de volta quando reservar os trajetos de ida e de volta com a nossa equipa."
+        "a": "Sim, oferecemos um desconto direto de 5% sobre a rota de volta quando reservar os trajetos de ida e de volta com a nossa equipa."
       }
     ]
   },

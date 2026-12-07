@@ -17,6 +17,12 @@ export interface RouteRecord {
 
 export const ROUTES: RouteRecord[] = routesData as RouteRecord[];
 
+/** Returns live route pricing by slug, or a safe default fallback if missing. */
+export function getRoutePriceEur(slug: string, fallbackEur: number): { eur: number; mad: number } {
+  const eur = ROUTES.find((r) => r.slug === slug)?.price_sedan ?? fallbackEur;
+  return { eur, mad: Math.round(eur * EUR_RATE) };
+}
+
 export const CITIES = [
   "Marrakech",
   "Marrakech Airport (RAK)",
@@ -227,8 +233,8 @@ export function quote(
     }
   }
 
-  // Round trip gives 10% discount on return leg (1.9x base)
-  const finalEur = roundTrip ? Math.round(baseEur * 1.9) : baseEur;
+  // Round trip gives 5% discount on return leg (1.95x base)
+  const finalEur = roundTrip ? Math.round(baseEur * 1.95) : baseEur;
   const finalMad = Math.round(finalEur * EUR_RATE);
 
   const vehicleObj = VEHICLES[vehicle] || VEHICLES.sedan;

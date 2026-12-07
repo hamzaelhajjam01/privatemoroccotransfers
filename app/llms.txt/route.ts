@@ -15,8 +15,8 @@ const POPULAR = [
   "marrakech-to-agafay-desert",
   "marrakech-to-agadir",
   "marrakech-to-taghazout",
-  "tangier-to-chefchaouen",
-  "fes-to-chefchaouen",
+  "marrakech-to-ouarzazate",
+  "marrakech-to-merzouga",
   "casablanca-airport-to-casablanca",
 ];
 

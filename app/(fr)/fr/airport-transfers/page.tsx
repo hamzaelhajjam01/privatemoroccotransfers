@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
+import { getRoutePriceEur } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: { absolute: "Transferts Aéroport Maroc — Tarifs Estimés & Suivi de Vol" },
-  description: "Transferts aéroport fiables à tarifs estimés au Maroc. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Fès (FEZ), Tanger (TNG), Rabat (RBA). Suivi de vol en direct et 45 min d'attente offerte.",
+  description: "Transferts aéroport fiables à tarifs estimés au Maroc. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) et Fès (FEZ). Suivi de vol en direct et 45 min d'attente offerte.",
   alternates: buildMultilingualAlternates("/airport-transfers", "fr"),
 };
 
@@ -31,8 +32,8 @@ const jsonLd = {
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
-        lowPrice: "35",
-        highPrice: "290",
+        lowPrice: "27",
+        highPrice: "314",
         offerCount: "18",
         availability: "https://schema.org/InStock",
         url: `${SITE_URL}/fr/airport-transfers`,
@@ -111,31 +112,9 @@ const AIRPORT_LISTINGS = [
     tag: "Aéroport FEZ",
     pax: "1–3 passagers",
     type: "Berline Confort",
-    priceEur: 30,
-    priceMad: 330,
+    priceEur: 60,
+    priceMad: 660,
     bg: "/img/fleet-scenes/skoda-octavia.webp",
-  },
-  {
-    category: "tangier",
-    title: "Aéroport Tanger (TNG) → Centre / Port",
-    slug: "tangier-airport-to-tangier",
-    tag: "Aéroport TNG",
-    pax: "1–3 passagers",
-    type: "Berline Confort",
-    priceEur: 30,
-    priceMad: 330,
-    bg: "/img/fleet-scenes/mercedes-vito.webp",
-  },
-  {
-    category: "rabat",
-    title: "Aéroport Rabat-Salé (RBA) → Centre-Ville",
-    slug: "rabat-airport-to-rabat",
-    tag: "Aéroport RBA",
-    pax: "1–3 passagers",
-    type: "Berline Confort",
-    priceEur: 30,
-    priceMad: 330,
-    bg: "/img/fleet-scenes/mercedes-sprinter.webp",
   },
 ];
 
@@ -173,8 +152,6 @@ export default function FrenchAirportTransfersPage() {
             <button className="filter-btn" data-filter="casablanca">Casablanca (CMN)</button>
             <button className="filter-btn" data-filter="agadir">Agadir (AGA)</button>
             <button className="filter-btn" data-filter="fes">Fès (FEZ)</button>
-            <button className="filter-btn" data-filter="tangier">Tanger (TNG)</button>
-            <button className="filter-btn" data-filter="rabat">Rabat (RBA)</button>
           </div>
         </div>
       </div>
@@ -192,7 +169,9 @@ export default function FrenchAirportTransfersPage() {
           </div>
 
           <div className="listing-grid">
-            {AIRPORT_LISTINGS.map((item) => (
+            {AIRPORT_LISTINGS.map((item) => {
+              const live = getRoutePriceEur(item.slug, item.priceEur);
+              return (
               <div key={item.slug} className="listing-card" data-category={item.category}>
                 <div className="listing-img" style={{ backgroundImage: `url(${item.bg})` }}>
                   <span className="listing-badge">Transfert Aéroport</span>
@@ -217,7 +196,7 @@ export default function FrenchAirportTransfersPage() {
                     <div>
                       <div className="listing-price-from">Est. dès</div>
                       <div className="listing-price-amount">
-                        €{item.priceEur} est. ({item.priceMad} MAD)
+                        €{live.eur} est. ({live.mad} MAD)
                       </div>
                       <div className="listing-price-unit">par véhicule</div>
                     </div>
@@ -227,7 +206,8 @@ export default function FrenchAirportTransfersPage() {
                   </div>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

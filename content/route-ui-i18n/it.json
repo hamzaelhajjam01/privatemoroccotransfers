@@ -27,7 +27,7 @@
     "vehicleLabel": "Scegli il veicolo",
     "ratesTitle": "Tariffe stimate da {from} a {to}",
     "flatRateNote": "Prezzo stimato per veicolo (non a persona)",
-    "returnDiscountNote": "10% di sconto sul viaggio di ritorno",
+    "returnDiscountNote": "5% di sconto sul viaggio di ritorno",
     "perVehicle": "Tariffa stimata totale",
     "priceBadge": "Prezzo stimato",
     "popularBadge": "Più richiesto / Famiglie",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Come si prenota e come funziona il pagamento?",
-        "a": "Potete prenotare su WhatsApp comunicando data, orario, passeggeri e punto di prelievo. Le tratte sotto €300 si pagano direttamente all'autista senza anticipo; oltre questa soglia serve un acconto del 30% con saldo in Marocco. Prenotando andata e ritorno avete il 10% di sconto sul rientro."
+        "a": "Potete prenotare su WhatsApp comunicando data, orario, passeggeri e punto di prelievo. Le tratte sotto €300 si pagano direttamente all'autista senza anticipo; oltre questa soglia serve un acconto del 30% con saldo in Marocco. Prenotando andata e ritorno avete il 5% di sconto sul rientro."
       }
     ]
   },

@@ -312,7 +312,7 @@ export default async function TransferRoutePage({ params }: Props) {
             <div style={{ textAlign: "right" }}>
               <span className="mono muted">Estimated rate per vehicle (not per person)</span>
               <br />
-              <span className="mono" style={{ color: "var(--ink)" }}>10% discount on return trip</span>
+              <span className="mono" style={{ color: "var(--ink)" }}>5% discount on return trip</span>
             </div>
           </div>
 

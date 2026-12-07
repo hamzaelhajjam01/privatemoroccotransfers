@@ -1,5 +1,19 @@
 import type { NextConfig } from "next";
 
+const REMOVED_TRANSFER_SLUGS = [
+  "casablanca-airport-to-tangier", "tangier-to-casablanca-airport", "tangier-to-chefchaouen",
+  "chefchaouen-to-tangier", "chefchaouen-to-fes", "fes-to-chefchaouen",
+  "chefchaouen-to-casablanca", "casablanca-to-chefchaouen", "casablanca-to-rabat",
+  "rabat-to-casablanca", "casablanca-airport-to-rabat", "rabat-to-casablanca-airport",
+  "essaouira-to-rabat", "rabat-to-essaouira", "marrakech-to-rabat", "rabat-to-marrakech",
+  "marrakech-airport-to-rabat", "rabat-to-marrakech-airport", "tangier-airport-to-tangier",
+  "tangier-to-tangier-airport", "rabat-airport-to-rabat", "rabat-to-rabat-airport",
+  "tangier-med-port-to-tangier", "tangier-to-tangier-med-port", "casablanca-to-tangier",
+  "tangier-to-casablanca", "marrakech-to-chefchaouen", "chefchaouen-to-marrakech",
+  "rabat-to-tangier", "tangier-to-rabat", "agadir-to-paradise-valley",
+  "paradise-valley-to-agadir", "fes-to-meknes-volubilis", "meknes-volubilis-to-fes",
+].join("|");
+
 const nextConfig: NextConfig = {
   // Don't advertise the framework in an "x-powered-by: Next.js" header.
   poweredByHeader: false,
@@ -42,6 +56,9 @@ const nextConfig: NextConfig = {
       { source: "/city-:slug.html", destination: "/cities/:slug", permanent: true },
       { source: "/blog-:slug.html", destination: "/blog/:slug", permanent: true },
       { source: "/:page.html", destination: "/:page", permanent: true },
+      { source: `/transfers/:slug(${REMOVED_TRANSFER_SLUGS})`, destination: "/transfers", permanent: true },
+      { source: `/fr/transfers/:slug(${REMOVED_TRANSFER_SLUGS})`, destination: "/fr/transfers", permanent: true },
+      { source: `/:lang(es|it|de|pt|nl|ar)/transfers/:slug(${REMOVED_TRANSFER_SLUGS})`, destination: "/:lang/transfers", permanent: true },
     ];
   },
 };

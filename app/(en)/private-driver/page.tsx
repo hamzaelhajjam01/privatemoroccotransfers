@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const FAQ = [
   {
     q: "How much does a private driver in Morocco cost?",
-    a: "Prices are estimated per vehicle, not per person. A Marrakech airport pickup starts at €40 est., Marrakech to Essaouira at €170 est., and a full day with a driver from around €150 est. Multi-day tours start at €555 est. for a 3-day private Sahara trip. Fuel, tolls and the driver are always included.",
+    a: "Prices are estimated per vehicle, not per person. A Marrakech airport pickup starts at €32 est., Marrakech to Essaouira at €127 est., and a full day with a driver from around €150 est. Multi-day tours start at €555 est. for a 3-day private Sahara trip. Fuel, tolls and the driver are always included.",
   },
   {
     q: "Can I hire a private driver for several days or a whole trip?",

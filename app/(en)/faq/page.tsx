@@ -42,7 +42,7 @@ const faqLd = {
     "name": "Can I book a round trip?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Round-trip bookings are available with a 10% discount on the total price. The return trip can be same-day or on a different date."
+      "text": "Yes. Round-trip bookings are available with a 5% discount on the return leg. The return trip can be same-day or on a different date."
     }
   },
   {
@@ -213,7 +213,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Yes. Round-trip bookings are available with a 10% discount on the total price. The return trip can be same-day or on a different date."}
+                    {"Yes. Round-trip bookings are available with a 5% discount on the return leg. The return trip can be same-day or on a different date."}
                   </div>
                 </div>
                 <div className="faq-item">
