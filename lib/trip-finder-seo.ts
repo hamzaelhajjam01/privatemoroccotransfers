@@ -14,11 +14,10 @@ export const CITIES_SERVED = [
   "Casablanca",
   "Agadir",
   "Fes",
-  "Tangier",
-  "Rabat",
   "Essaouira",
+  "Taghazout",
+  "Imlil",
   "Merzouga",
-  "Chefchaouen",
   "Ouarzazate",
 ];
 
@@ -52,7 +51,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "en_US",
     metaTitle: `Morocco Private Driver & Instant Trip Quote | ${SITE_NAME}`,
     metaDesc:
-      "Get an instant estimated price quote for a private driver in Morocco. Book airport transfers (RAK, CMN, AGA, FEZ, TNG), Marrakech to Essaouira or Fes city-to-city rides, Atlas day trips & Sahara tours — fuel and tolls included.",
+      "Get an instant estimated price quote for a private driver in Morocco. Book airport transfers (RAK, CMN, AGA, ESU, FEZ), Marrakech to Essaouira or Fes city-to-city rides, Atlas day trips & Sahara tours — fuel and tolls included.",
     keywords: [
       "private driver Morocco",
       "Morocco private transfers",
@@ -82,7 +81,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "Which destinations in Morocco are covered?",
-        a: "We cover all major destinations including Marrakech, Casablanca (CMN Airport), Agadir, Fes, Tangier, Rabat, Essaouira, the High Atlas (Ourika, Imlil), and Merzouga Sahara Desert.",
+        a: "We cover all major destinations including Marrakech, Casablanca (CMN Airport), Agadir, Essaouira (ESU Airport), Fes, the High Atlas (Ourika, Imlil), and Merzouga Sahara Desert.",
       },
     ],
   },
@@ -118,7 +117,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "Quelles destinations et aéroports du Maroc sont desservis ?",
-        a: "Nous assurons la prise en charge à Marrakech, Casablanca (Aéroport CMN), Agadir, Fès, Tanger, Rabat, Essaouira, l'Atlas (Ourika, Imlil) et le désert de Merzouga.",
+        a: "Nous assurons la prise en charge à Marrakech, Casablanca (Aéroport CMN), Agadir, Essaouira (Aéroport ESU), Fès, l'Atlas (Ourika, Imlil) et le désert de Merzouga.",
       },
     ],
   },
@@ -153,7 +152,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "¿Qué ciudades y aeropuertos cubre el servicio?",
-        a: "Cubrimos las principales ciudades y aeropuertos: Marrakech, Casablanca (CMN), Agadir, Fez, Tánger, Rabat, Essaouira, el Alto Atlas y el desierto de Merzouga.",
+        a: "Cubrimos las principales ciudades y aeropuertos: Marrakech, Casablanca (CMN), Agadir, Essaouira (ESU), Fez, el Alto Atlas y el desierto de Merzouga.",
       },
     ],
   },
@@ -188,7 +187,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "Quali città e aeroporti sono coperti?",
-        a: "Copriamo tutto il Marocco: Marrakech, Casablanca (aeroporto CMN), Agadir, Fes, Tangeri, Rabat, Essaouira, Monti dell'Atlante e deserto di Merzouga.",
+        a: "Copriamo Marrakech, Casablanca (aeroporto CMN), Agadir, Essaouira (ESU), Fes, Monti dell'Atlante e deserto di Merzouga.",
       },
     ],
   },
@@ -223,7 +222,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "Welche Regionen und Flughäfen in Marokko werden bedient?",
-        a: "Wir bedienen Marrakesch, Casablanca (Flughafen CMN), Agadir, Fès, Tanger, Rabat, Essaouira, das Atlasgebirge und die Sahara bei Merzouga.",
+        a: "Wir bedienen Marrakesch, Casablanca (Flughafen CMN), Agadir, Essaouira (ESU), Fès, das Atlasgebirge und die Sahara bei Merzouga.",
       },
     ],
   },
@@ -258,7 +257,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "ما هي المدن والمطارات المغطاة في المغرب؟",
-        a: "نغطي كافة أرجاء المغرب بما فيها مراكش، الدار البيضاء (مطار محمد الخامس)، أكادير، فاس، طنجة، الرباط، الصويرة، جبال الأطلس وصحراء مرزوكة.",
+        a: "نغطي مراكش، الدار البيضاء (مطار محمد الخامس)، أكادير، الصويرة، فاس، جبال الأطلس وصحراء مرزوكة.",
       },
     ],
   },
@@ -293,7 +292,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "Quais são as cidades e aeroportos abrangidos?",
-        a: "Operamos em todo o país: Marraquexe, Casablanca (aeroporto CMN), Agadir, Fez, Tânger, Rabat, Essaouira, Montanhas do Atlas e Deserto de Merzouga.",
+        a: "Operamos em Marraquexe, Casablanca (aeroporto CMN), Agadir, Essaouira (ESU), Fez, Montanhas do Atlas e Deserto de Merzouga.",
       },
     ],
   },
@@ -328,7 +327,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       },
       {
         q: "Welke steden en vliegvelden in Marokko worden gedekt?",
-        a: "Wij dekken Marrakech, Casablanca (CMN Airport), Agadir, Fes, Tanger, Rabat, Essaouira, het Atlasgebergte en de Merzouga Sahara.",
+        a: "Wij dekken Marrakech, Casablanca (CMN Airport), Agadir, Essaouira (ESU), Fes, het Atlasgebergte en de Merzouga Sahara.",
       },
     ],
   },
@@ -390,9 +389,9 @@ export function getTripFinderJsonLd(lang: LanguageCode) {
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "EUR",
-          lowPrice: "30",
+          lowPrice: "27",
           highPrice: "950",
-          offerCount: "150",
+          offerCount: "119",
         },
       },
       {

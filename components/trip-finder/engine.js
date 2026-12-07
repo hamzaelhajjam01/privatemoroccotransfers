@@ -52,7 +52,7 @@ const HTS={"RAK":0.1156,"CMN":0.0329,"AGA":0.0967,"FES":0.1655,"TNG":0.0391,"RBA
 const AIRPORTS=T.airports;
 const D={"CMN-RAK":240,"AGA-RAK":240,"FES-RAK":540,"RAK-TNG":580,"RAK-RBA":330,"ESS-RAK":180,"MRZ-RAK":560,"AGA-CMN":460,"CMN-FES":300,"CMN-TNG":340,"CMN-RBA":90,"CMN-ESS":350,"CMN-MRZ":640,"AGA-FES":760,"AGA-TNG":800,"AGA-RBA":550,"AGA-ESS":175,"AGA-MRZ":720,"FES-TNG":300,"FES-RBA":210,"ESS-FES":720,"FES-MRZ":460,"RBA-TNG":250,"ESS-TNG":690,"MRZ-TNG":760,"ESS-RBA":440,"MRZ-RBA":670,"ESS-MRZ":740};
 /* English route names for looking up prices in route-prices.json (CITIES above are translated). */
-const EN_CITY={RAK:"marrakech",CMN:"casablanca",AGA:"agadir",FES:"fes",TNG:"tangier",RBA:"rabat",ESS:"essaouira",MRZ:"merzouga"};
+const EN_CITY={RAK:"marrakech",CMN:"casablanca",AGA:"agadir",FES:"fes",ESS:"essaouira",MRZ:"merzouga"};
 const routeName=s=>s.replace(/\s*\(.*?\)/g,"").trim().toLowerCase();
 const findRoute=(from,to)=>ROUTE_PRICES.find(r=>routeName(r.from)===from&&routeName(r.to)===to);
 /* Full-day return prices per sedan, kept in line with the /day-trips page; km is one way. */
@@ -63,7 +63,7 @@ const DAY={
   benhaddou:{n:T.day.benhaddou.n,p:285,km:200},
   essaouira:{n:T.day.essaouira.n,p:215,km:180}
 };
-const TOURS={3:["RAK","MRZ","RAK"],5:["RAK","MRZ","FES","RAK"],7:["RAK","MRZ","FES","TNG","RBA","RAK"]};
+const TOURS={3:["RAK","MRZ","RAK"],5:["RAK","MRZ","FES","RAK"],7:["RAK","MRZ","FES","CMN","ESS","RAK"]};
 const CLASSES=[
   {max:4,key:"sedan",name:T.classes.sedan,cars:["Škoda Octavia","Mercedes E-Class","BMW 5 Series"],hero:"Mercedes E-Class",m:1},
   {max:5,key:"suv",name:T.classes.suv,cars:["Hyundai Tucson","Toyota Prado","Toyota Prado"],hero:"Toyota Prado",m:1.25},
@@ -218,7 +218,7 @@ const W = (() => {
   const at=(k,dx,dy,dz)=>{const p=POS[k];return {x:p.x+dx,y:dy,z:p.z+dz,tx:p.x,ty:p.y,tz:p.z};};
   const SHOTS={
     map:()=>wide?({x:C.x+(isRTL?-9:9),y:136,z:C.z+52,tx:C.x+(isRTL?-9:9),ty:0,tz:C.z-2}):fitMap(),
-    airport:()=>({...at("RBA",0,62,42),tz:POS.RBA.z+4}),
+    airport:()=>({...at("CMN",0,62,42),tz:POS.CMN.z+4}),
     city:()=>({...at("RAK",4,72,46),tz:POS.RAK.z-4}),
     day:()=>at("RAK",3,20,22),
     tour:()=>({...at("RAK",8,58,44),tx:POS.RAK.x+6}),
@@ -522,7 +522,7 @@ const steps=[
       if(S.type==="day") return `${H(T.steps.s2.dayTitle)}
         ${rowsHTML(Object.entries(DAY).map(([k,d])=>({k,n:d.n,d:`${d.km} ${T.eachWayBack}`,e:T.labels.fromPrice(d.p)})),S.day,"day")}`;
       return `${H(T.steps.s2.tourTitle)}
-        <div class="field a"><span class="cap">${T.tours.startCity}</span>${chips("start",{RAK:CITIES.RAK,CMN:CITIES.CMN,FES:CITIES.FES,TNG:CITIES.TNG,AGA:CITIES.AGA},S.start)}</div>
+        <div class="field a"><span class="cap">${T.tours.startCity}</span>${chips("start",{RAK:CITIES.RAK,CMN:CITIES.CMN,FES:CITIES.FES,AGA:CITIES.AGA,ESS:CITIES.ESS},S.start)}</div>
         <div class="field a"><span class="cap">${T.tours.length}</span>${chips("days",{3:T.tours.d3,5:T.tours.d5,7:T.tours.d7},S.days)}</div>`;
     },
     bind(el){
