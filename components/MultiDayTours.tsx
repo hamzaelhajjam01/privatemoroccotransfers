@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site";
 import { getLocalizedPlace, type LanguageCode } from "@/lib/i18n";
-import { MULTI_DAY_COPY, MULTI_DAY_LANGS, MULTI_DAY_TOURS, multiDayPath } from "@/lib/multi-day-tours";
+import { FOUR_DAY_LUXURY_FEATURE, MULTI_DAY_COPY, MULTI_DAY_LANGS, MULTI_DAY_TOURS, multiDayPath } from "@/lib/multi-day-tours";
 
 export function multiDayMetadata(lang: LanguageCode): Metadata {
   const c = MULTI_DAY_COPY[lang];
@@ -24,6 +24,7 @@ const NUM: Record<LanguageCode, string> = {
 
 export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
   const c = MULTI_DAY_COPY[lang];
+  const lux = FOUR_DAY_LUXURY_FEATURE[lang];
   const prefix = lang === "en" ? "" : `/${lang}`;
   const homeUrl = prefix || "/";
   const calcUrl = `${prefix}/calculator`;
@@ -57,10 +58,47 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
     },
   };
 
+  const luxuryTripLd = {
+    "@context": "https://schema.org",
+    "@type": "TouristTrip",
+    name: lux.heading,
+    description: lux.lead,
+    url: `${pageUrl}#signature-4-day-luxury`,
+    inLanguage: lang,
+    touristType: "Private Luxury Tour",
+    itinerary: {
+      "@type": "ItemList",
+      numberOfItems: lux.days.length,
+      itemListElement: lux.days.map((d, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        name: `${d.label}: ${d.title}`,
+        description: `${d.desc} (${d.stay})`,
+      })),
+    },
+    offers: [
+      {
+        "@type": "Offer",
+        name: lux.driverLabel,
+        price: "740",
+        priceCurrency: "EUR",
+        availability: "https://schema.org/InStock",
+      },
+      {
+        "@type": "Offer",
+        name: lux.luxuryLabel,
+        price: "1910",
+        priceCurrency: "EUR",
+        availability: "https://schema.org/InStock",
+      },
+    ],
+  };
+
   return (
     <div dir={lang === "ar" ? "rtl" : undefined}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(luxuryTripLd) }} />
       <div className="page-hero">
         <div className="container">
           <div className="breadcrumb">
@@ -130,6 +168,50 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
                 {c.calcLink}
               </Link>
             </p>
+          </div>
+        </div>
+      </section>
+      <section id="signature-4-day-luxury" className="section" style={{ background: "var(--sand)", borderTop: "1px solid var(--rule)" }}>
+        <div className="container">
+          <div style={{ maxWidth: "780px", marginBottom: "32px" }}>
+            <span className="section-label label-gold">{lux.kicker}</span>
+            <h2 className="heading-lg" style={{ marginTop: "8px", marginBottom: "12px" }}>{lux.heading}</h2>
+            <p style={{ color: "var(--grey-600)", lineHeight: 1.6, margin: 0 }}>{lux.lead}</p>
+          </div>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(250px, 1fr))", gap: "18px", marginBottom: "28px" }}>
+            {lux.days.map((d) => (
+              <div key={d.label} style={{ background: "#fff", border: "1px solid var(--rule)", padding: "20px" }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "8px", marginBottom: "10px" }}>
+                  <span className="mono" style={{ background: "var(--ink)", color: "#fff", padding: "3px 8px", fontSize: "11px" }}>{d.label}</span>
+                  <span className="mono" style={{ color: "var(--gold-deep)", fontSize: "12px" }}>{d.drive}</span>
+                </div>
+                <h3 style={{ fontSize: "16px", fontWeight: 600, margin: "0 0 8px", lineHeight: 1.35 }}>{d.title}</h3>
+                <p style={{ fontSize: "14px", color: "var(--grey-600)", lineHeight: 1.55, margin: "0 0 12px" }}>{d.desc}</p>
+                <div style={{ fontSize: "12.5px", fontWeight: 500, color: "var(--gold-deep)", borderTop: "1px solid var(--rule)", paddingTop: "10px" }}>{d.stay}</div>
+              </div>
+            ))}
+          </div>
+          <div style={{ background: "#fff", border: "1px solid var(--gold)", padding: "24px" }}>
+            <span className="section-label" style={{ display: "block", marginBottom: "14px" }}>{lux.tiersTitle}</span>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "16px", marginBottom: "16px" }}>
+              <div style={{ border: "1px solid var(--rule)", padding: "18px", background: "#fff" }}>
+                <div style={{ fontSize: "13px", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.04em", color: "var(--grey-600)" }}>{lux.driverLabel}</div>
+                <div style={{ fontSize: "22px", fontWeight: 600, margin: "6px 0 8px", color: "var(--ink)" }}>{lux.driverPrice}</div>
+                <p style={{ fontSize: "13.5px", color: "var(--grey-600)", lineHeight: 1.5, margin: 0 }}>{lux.driverNote}</p>
+              </div>
+              <div style={{ border: "1px solid var(--gold)", padding: "18px", background: "var(--sand)" }}>
+                <div style={{ fontSize: "13px", fontWeight: 600, textTransform: "uppercase", letterSpacing: "0.04em", color: "var(--gold-deep)" }}>{lux.luxuryLabel}</div>
+                <div style={{ fontSize: "22px", fontWeight: 600, margin: "6px 0 8px", color: "var(--ink)" }}>{lux.luxuryPrice}</div>
+                <p style={{ fontSize: "13.5px", color: "var(--grey-700)", lineHeight: 1.5, margin: "0 0 8px" }}>{lux.luxuryNote}</p>
+                <p style={{ fontSize: "13px", fontWeight: 500, color: "var(--gold-deep)", lineHeight: 1.45, margin: 0 }}>{lux.royalNote}</p>
+              </div>
+            </div>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "14px" }}>
+              <p style={{ fontSize: "12.5px", color: "var(--grey-500)", margin: 0, maxWidth: "640px" }}>{lux.excludesNote}</p>
+              <button className="btn btn-gold" data-wa={lux.waMsg}>
+                {lux.waBtn}
+              </button>
+            </div>
           </div>
         </div>
       </section>

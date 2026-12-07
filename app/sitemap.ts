@@ -74,7 +74,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
     url: `${SITE_URL}${h.path}`,
-    lastModified: /transfers|day-trips|city-to-city|calculator|private-driver|faq/.test(h.path) || h.path === "" ? TODAY : BASE_DATE,
+    lastModified: /transfers|day-trips|city-to-city|multi-day-tours|calculator|private-driver|faq/.test(h.path) || h.path === "" ? TODAY : BASE_DATE,
     changeFrequency: h.changeFrequency,
     priority: h.priority,
   }));
@@ -121,7 +121,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const localizedHubEntries: MetadataRoute.Sitemap = ALL_LANGS.flatMap((lang) =>
     LOCALIZED_HUBS.map((hub) => ({
       url: `${SITE_URL}/${lang}/${hub}`,
-      lastModified: /transfers|day-trips|city-to-city|calculator|faq/.test(hub) ? TODAY : BASE_DATE,
+      lastModified: /transfers|day-trips|city-to-city|multi-day-tours|calculator|faq/.test(hub) ? TODAY : BASE_DATE,
       changeFrequency: "weekly" as const,
       priority: 0.85,
     }))
