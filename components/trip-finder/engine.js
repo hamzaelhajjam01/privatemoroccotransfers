@@ -354,8 +354,8 @@ function tablePrice(from,to,cls){
   return r.price_minibus;
 }
 /* Routes not in the list: same per-km estimate as lib/pricing.ts ([minimum €, € per km]). */
-/* Multi-day tours: sedan price per day, the low end of the €150–220 day rate. */
-const TOUR_PER_DAY=150;
+/* Multi-day tours: sedan price per day (€185/day -> 3 days = €555, matching /multi-day-tours). */
+const TOUR_PER_DAY=185;
 const PER_KM={sedan:[35,.72],suv:[45,.8],van:[40,.85],minibus:[60,1.25]};
 const estimate=(km,cls)=>Math.max(PER_KM[cls][0],Math.round(km*PER_KM[cls][1]));
 function quote(){

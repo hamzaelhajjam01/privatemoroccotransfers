@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 import { getRoutePriceEur } from "@/lib/pricing";
 
 const rakEssPrice = getRoutePriceEur("marrakech-to-essaouira", 127);
-const rakAgaPrice = getRoutePriceEur("marrakech-to-agadir", 168);
+const rakAgaPrice = getRoutePriceEur("marrakech-to-agadir", 177);
 const rakFesPrice = getRoutePriceEur("marrakech-to-fes", 359);
 const rakCasPrice = getRoutePriceEur("marrakech-to-casablanca", 177);
 const rakMerPrice = getRoutePriceEur("marrakech-to-merzouga", 405);
