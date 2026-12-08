@@ -10,6 +10,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
+import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "Autista Privato e Trasferimenti in Marocco — Prezzi Stimati" },
@@ -239,6 +240,7 @@ export default function ItalianHomePage() {
             </p>
           </div>
           <RoutePriceTable lang="it" />
+          <TransferIncludes lang="it" />
         </div>
       </section>
 

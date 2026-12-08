@@ -51,7 +51,7 @@ const SLUGS = [
   "fes-airport-to-fes",
   "fes-to-merzouga",
 ];
-const VISIBLE = 8;
+const VISIBLE = 5;
 
 type Copy = {
   oneWay: string; roundTrip: string; returnOff: string;

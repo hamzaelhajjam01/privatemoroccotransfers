@@ -9,6 +9,7 @@ import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
+import TransferIncludes from "@/components/TransferIncludes";
 import HomeCarRental, { FEATURED_RENTAL_CARS } from "@/components/HomeCarRental";
 import { RENTAL_CARS, RENTAL_DEPOSIT_MAD, RENTAL_MIN_DAYS } from "@/content/rental-cars";
 
@@ -303,6 +304,7 @@ export default function Home() {
             {" · "}
             <Link href="/blog/sahara-merzouga">{"Marrakech to the Sahara (Merzouga)"}</Link>
           </p>
+          <TransferIncludes lang="en" />
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", marginTop: "36px" }}>
             <Link href="/transfers" className="btn btn-gold">
               {"Browse All 119 Route Prices"}

@@ -432,6 +432,22 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: var(--track); line-height: 1;
   .booked-card { padding: 16px; }
 }
 
+/* ── Included in every transfer + "somewhere else" (under the price table) ── */
+.incl-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; margin-top: 32px; }
+.incl-card { background: #fff; border: 1px solid var(--rule); padding: clamp(22px, 2.4vw, 32px); display: flex; flex-direction: column; }
+.incl-title { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 500; letter-spacing: -0.02em; line-height: 1.25; margin-bottom: 20px; }
+.incl-ico { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; background: var(--sand); border: 1px solid rgba(184, 149, 90, 0.45); color: var(--gold-deep); }
+.incl-ico .ic { display: block; margin: 0; vertical-align: 0; }
+.incl-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+.incl-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.4; color: var(--ink); }
+.incl-list li .ic { flex-shrink: 0; margin-top: 2px; color: var(--gold-deep); }
+.incl-price { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 15px; line-height: 1.5; color: var(--muted); }
+.incl-price strong { color: var(--ink); font-weight: 500; }
+.incl-text { font-size: 15.5px; line-height: 1.6; color: var(--muted); }
+.incl-btn { margin-top: 22px; align-self: stretch; justify-content: center; }
+@media (max-width: 900px) { .incl-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .incl-list { grid-template-columns: 1fr; } }
+
 /* ── Section head: huge title left, statement right ── */
 .head { display: grid; grid-template-columns: 1fr 1fr; gap: var(--g); align-items: end; padding-bottom: clamp(48px, 6vw, 96px); }
 .head .statement { max-width: 560px; }
