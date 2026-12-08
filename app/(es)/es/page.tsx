@@ -5,7 +5,7 @@ import { RENTAL_CARS } from "@/content/rental-cars";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
-import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
+import { HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
 import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { getReviews } from "@/content/reviews";
@@ -126,32 +126,16 @@ export default function SpanishHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Chófer Privado y Traslados en Marruecos — Precios Estimados"}</h1>
             <HeroLines />
             <HeroRatingBadge lang="es" />
-            <p>
-              {"Private Morocco Transfers es el servicio de chófer privado de referencia para viajar por Marruecos con total tranquilidad — precios estimados transparentes, conductores profesionales y traslados cómodos puerta a puerta desde el aeropuerto hasta el Sahara."}
+            <h1 className="hero-title">
+              {"Su chófer privado en Marruecos "}
+              <span>{"le espera en llegadas con su nombre."}</span>
+            </h1>
+            <p className="hero-lead">
+              {"Un precio fijo por coche, confirmado por WhatsApp antes del viaje. Pague al conductor en efectivo, en euros o dírhams."}
             </p>
             <HeroTrustChecks lang="es" />
-            <div className="hero-cta-row">
-              <Link href="/es/transfers" className="btn btn-gold">
-                {"Ver todos los trayectos"}
-              </Link>
-              <div className="cta-tooltip-wrapper">
-                <Link
-                  href="/es/trip-finder"
-                  className="btn btn-white"
-                  title="Buscador de Viaje — Calcule su ruta, vehículo y precio estimado en 30 segundos"
-                >
-                  {"Buscador de Viaje"}
-                </Link>
-                <div className="cta-tooltip" role="tooltip">
-                  <span className="cta-tooltip-badge">{"Precio Directo"}</span>
-                  <span>{"Encuentre su ruta, vehículo y precio estimado"}</span>
-                </div>
-              </div>
-            </div>
-            <HeroBookedRoutes lang="es" />
           </div>
           <div className="booking-widget">
             <div className="booking-widget-tabs">
@@ -198,10 +182,10 @@ export default function SpanishHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Consultar precio estimado en WhatsApp"}
+                {"Ver mi precio en WhatsApp"}
               </button>
               <p className="field-note">
-                {"Abre WhatsApp con los datos de su viaje. Sin pagos previos para recibir presupuesto."}
+                {"Presupuesto gratis, sin pago. Le respondemos por WhatsApp con su precio fijo."}
               </p>
             </form>
           </div>

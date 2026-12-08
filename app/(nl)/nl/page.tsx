@@ -5,7 +5,7 @@ import { RENTAL_CARS } from "@/content/rental-cars";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
-import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
+import { HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
 import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { getReviews } from "@/content/reviews";
@@ -126,32 +126,16 @@ export default function DutchHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Privé Chauffeur & Transfers in Marokko — Geschatte Prijzen"}</h1>
             <HeroLines />
             <HeroRatingBadge lang="nl" />
-            <p>
-              {"Private Morocco Transfers is dé toonaangevende privéchauffeur service voor reizigers in Marokko — transparante geschatte prijzen, ervaren chauffeurs en comfortabele deur-tot-deur ritten van het vliegveld tot de Sahara."}
+            <h1 className="hero-title">
+              {"Uw privéchauffeur in Marokko "}
+              <span>{"wacht bij aankomst met een naambord op u."}</span>
+            </h1>
+            <p className="hero-lead">
+              {"Eén vaste prijs per auto, vooraf bevestigd via WhatsApp. U betaalt de chauffeur contant, in euro of dirham."}
             </p>
             <HeroTrustChecks lang="nl" />
-            <div className="hero-cta-row">
-              <Link href="/nl/transfers" className="btn btn-gold">
-                {"Alle routes bekijken"}
-              </Link>
-              <div className="cta-tooltip-wrapper">
-                <Link
-                  href="/nl/trip-finder"
-                  className="btn btn-white"
-                  title="Reisplanner — Bereken uw route, voertuig en geschatte prijs in 30 seconden"
-                >
-                  {"Reisplanner"}
-                </Link>
-                <div className="cta-tooltip" role="tooltip">
-                  <span className="cta-tooltip-badge">{"Directe Prijs"}</span>
-                  <span>{"Vind uw route, voertuig & geschatte prijs"}</span>
-                </div>
-              </div>
-            </div>
-            <HeroBookedRoutes lang="nl" />
           </div>
           <div className="booking-widget">
             <div className="booking-widget-tabs">
@@ -198,10 +182,10 @@ export default function DutchHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Geschatte prijs aanvragen via WhatsApp"}
+                {"Mijn prijs via WhatsApp"}
               </button>
               <p className="field-note">
-                {"Opent WhatsApp met uw reisgegevens. Geen aanbetaling nodig voor een offerte."}
+                {"Gratis offerte, geen betaling nodig. We antwoorden via WhatsApp met uw vaste prijs."}
               </p>
             </form>
           </div>

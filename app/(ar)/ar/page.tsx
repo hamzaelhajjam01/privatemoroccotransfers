@@ -5,7 +5,7 @@ import { RENTAL_CARS } from "@/content/rental-cars";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
-import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
+import { HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
 import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { getReviews } from "@/content/reviews";
@@ -91,32 +91,16 @@ export default function ArabicHomePage() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"خدمة سائق خاص وتوصيل في المغرب — أسعار تقديرية شفافة"}</h1>
             <HeroLines />
             <HeroRatingBadge lang="ar" />
-            <p>
-              {"برايفت مورو ترانسفيرز هي وجهتكم الأولى لخدمات السائق الخاص والتوصيل الراقي في المغرب — أسعار تقديرية واضحة، سائقون محترفون ومرخصون، ورحلات مريحة وآمنة من المطارات إلى أعماق الصحراء."}
+            <h1 className="hero-title">
+              {"سائقك الخاص في المغرب "}
+              <span>{"ينتظرك في صالة الوصول بلافتة تحمل اسمك."}</span>
+            </h1>
+            <p className="hero-lead">
+              {"سعر ثابت لكل سيارة، نؤكده لك عبر واتساب قبل السفر. ادفع للسائق نقداً باليورو أو الدرهم."}
             </p>
             <HeroTrustChecks lang="ar" />
-            <div className="hero-cta-row">
-              <Link href="/ar/transfers" className="btn btn-gold">
-                {"جميع خطوط السير"}
-              </Link>
-              <div className="cta-tooltip-wrapper">
-                <Link
-                  href="/ar/trip-finder"
-                  className="btn btn-white"
-                  title="محدد الرحلات — احسب مسارك ونوع السيارة والسعر التقديري خلال 30 ثانية"
-                >
-                  {"محدد الرحلات"}
-                </Link>
-                <div className="cta-tooltip" role="tooltip">
-                  <span className="cta-tooltip-badge">{"سعر فوري"}</span>
-                  <span>{"اختر مسارك، سيارتك واحصل على السعر التقديري"}</span>
-                </div>
-              </div>
-            </div>
-            <HeroBookedRoutes lang="ar" />
           </div>
           <div className="booking-widget">
             <div className="booking-widget-tabs">
@@ -163,10 +147,10 @@ export default function ArabicHomePage() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"الحصول على سعر تقديري عبر واتساب"}
+                {"احصل على سعري عبر واتساب"}
               </button>
               <p className="field-note">
-                {"يفتح واتساب مباشرة مع تفاصيل رحلتك. لا يلزم دفع أي عربون للحصول على السعر."}
+                {"عرض سعر مجاني دون أي دفع. نرد عليك عبر واتساب بسعرك الثابت."}
               </p>
             </form>
           </div>
