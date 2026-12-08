@@ -5,7 +5,6 @@ import { rentalAlternates } from "@/lib/rental-i18n";
 import {
   RENTAL_CARS,
   RENTAL_MIN_DAYS,
-  RENTAL_DEPOSIT_MAD,
   RENTAL_DELIVERY_OUTSIDE_MAD,
   type RentalCategory,
 } from "@/content/rental-cars";
@@ -14,7 +13,6 @@ const MAD_PER_EUR = 11;
 const prices = RENTAL_CARS.map((c) => c.priceEur);
 const fromPrice = Math.min(...prices);
 const maxPrice = Math.max(...prices);
-const depositEur = Math.round(RENTAL_DEPOSIT_MAD / MAD_PER_EUR / 5) * 5;
 const fmtMad = (n: number) => n.toLocaleString("en-US");
 const deliveryEur = Math.round(RENTAL_DELIVERY_OUTSIDE_MAD / MAD_PER_EUR / 5) * 5;
 const deliveryText = `${fmtMad(RENTAL_DELIVERY_OUTSIDE_MAD)} MAD (about €${deliveryEur})`;
@@ -44,7 +42,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: "Is there a deposit?",
-    a: `Yes, a refundable deposit of ${fmtMad(RENTAL_DEPOSIT_MAD)} MAD (about €${depositEur}). It can be held on your credit card (blocked, not charged) or paid in cash, and it is released when you return the car.`,
+    a: "Yes, a refundable security deposit. It can be held on your credit card (blocked, not charged) or paid in cash, and it is released when you return the car. The amount depends on the car: we confirm it on WhatsApp when you book.",
   },
   {
     q: "Can I rent a car in Morocco with a foreign driving licence?",
@@ -244,7 +242,7 @@ export default function CarRentalPage() {
             </div>
             <div>
               <h3 style={{ fontSize: "1.05em", marginBottom: "8px" }}>{"2. Meet the agent"}</h3>
-              <p style={{ color: "var(--muted)" }}>{`An agent from our partner rental agency meets you with the car, checks it with you, signs the rental contract and takes the ${fmtMad(RENTAL_DEPOSIT_MAD)} MAD deposit (card hold or cash).`}</p>
+              <p style={{ color: "var(--muted)" }}>{`An agent from our partner rental agency meets you with the car, checks it with you, signs the rental contract and takes the refundable deposit (card hold or cash).`}</p>
             </div>
             <div>
               <h3 style={{ fontSize: "1.05em", marginBottom: "8px" }}>{"3. Drive and return"}</h3>

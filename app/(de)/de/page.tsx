@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Fleet from "@/components/Fleet";
 import Reviews from "@/components/Reviews";
+import { RENTAL_CARS } from "@/content/rental-cars";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
@@ -70,6 +71,8 @@ const homeFaqLd = {
   ],
 };
 
+const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
+
 const GERMAN_SERVICES = [
   {
     title: "Flughafentransfer",
@@ -102,6 +105,14 @@ const GERMAN_SERVICES = [
     image: "/img/fleet-scenes/toyota-prado.webp",
     href: "/de/transfers",
     cta: "Rundreisen erkunden",
+  },
+  {
+    title: "Mietwagen",
+    text: "Mieten Sie ein Auto und fahren Sie selbst: Vollkasko, unbegrenzte Kilometer und kostenlose Zustellung am Flughafen Marrakesch, im Hotel oder Riad.",
+    meta: [`Ab €${RENTAL_FROM_EUR_SVC}/Tag`, "Kleinwagen · Kompakt · SUV"],
+    image: "/img/rental/03-dacia-duster-black.webp",
+    href: "/de/mietwagen",
+    cta: "Autos ansehen",
   },
 ];
 
@@ -256,7 +267,7 @@ export default function GermanHomePage() {
         </div>
       </section>
 
-      <Fleet lang="de" />
+      <Fleet lang="de" scroll />
 
       <Reviews items={getReviews("de")} />
 

@@ -432,6 +432,54 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: var(--track); line-height: 1;
   .booked-card { padding: 16px; }
 }
 
+/* ── Homepage rental cars: category tabs + horizontal scroll row ── */
+.rent-scroll-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
+.rent-tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.rent-tabs::-webkit-scrollbar { display: none; }
+.rent-tabs button {
+  display: inline-flex; align-items: center; gap: 8px; flex-shrink: 0; padding: 9px 14px;
+  border: 1px solid var(--rule); background: #fff; color: var(--ink); font: inherit; font-size: 14.5px; cursor: pointer;
+  transition: border-color .2s, background .2s, color .2s;
+}
+.rent-tabs button:hover { border-color: var(--gold); }
+.rent-tabs button.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.rent-tab-n { font-size: 12px; opacity: .6; font-variant-numeric: tabular-nums; }
+.rent-arrows { display: flex; gap: 8px; }
+.rent-arrows button {
+  width: 44px; height: 44px; border: 1px solid var(--rule); background: #fff; color: var(--ink);
+  font-size: 18px; cursor: pointer; transition: border-color .2s, background .2s, opacity .2s;
+}
+.rent-arrows button:hover:not(:disabled) { border-color: var(--gold); background: var(--sand); }
+.rent-arrows button:disabled { opacity: .35; cursor: default; }
+.rent-row {
+  display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  padding-bottom: 14px; scrollbar-width: thin; scrollbar-color: var(--rule) transparent;
+}
+.rent-row > .listing-card { flex: 0 0 calc((100% - 32px) / 3); min-width: 0; scroll-snap-align: start; }
+.rent-row > .listing-card[hidden] { display: none; }
+/* Cards off to the side never cross the scroll trigger, so show them without the reveal effect. */
+html.motion .rent-row .rv, html.motion .rent-row .rv-img { opacity: 1; transform: none; clip-path: none; }
+@media (max-width: 1024px) { .rent-row > .listing-card { flex-basis: calc((100% - 16px) / 2); } }
+@media (max-width: 640px) {
+  .rent-row > .listing-card { flex-basis: 84%; }
+  .rent-arrows { display: none; }
+}
+
+/* ── Homepage fleet: city tabs + sideways scroll row (same pattern as rental cars) ── */
+.fleet-scroll-bar { flex-wrap: nowrap; }
+.fleet-scroll-bar .city-tabs { margin-bottom: 0; flex: 1; min-width: 0; overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; }
+.fleet-scroll-bar .city-tabs::-webkit-scrollbar { display: none; }
+.fleet-scroll-bar .city-tab { flex-shrink: 0; }
+.fleet-row {
+  display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding-bottom: 14px; scrollbar-width: thin; scrollbar-color: var(--rule) transparent;
+}
+.fleet-row > .vehicle-card { flex: 0 0 calc((100% - 32px) / 3); min-width: 0; scroll-snap-align: start; }
+.fleet-row > .vehicle-card:hover { transform: none; }
+html.motion .fleet-row .rv, html.motion .fleet-row .rv-img { opacity: 1; transform: none; clip-path: none; }
+@media (max-width: 1024px) { .fleet-row > .vehicle-card { flex-basis: calc((100% - 16px) / 2); } }
+@media (max-width: 640px) { .fleet-row > .vehicle-card { flex-basis: 84%; } }
+
 /* ── Included in every transfer + "somewhere else" (under the price table) ── */
 .incl-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 16px; margin-top: 32px; }
 .incl-card { background: #fff; border: 1px solid var(--rule); padding: clamp(22px, 2.4vw, 32px); display: flex; flex-direction: column; }

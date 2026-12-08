@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Fleet from "@/components/Fleet";
 import Reviews from "@/components/Reviews";
+import { RENTAL_CARS } from "@/content/rental-cars";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
@@ -70,6 +71,8 @@ const homeFaqLd = {
   ],
 };
 
+const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
+
 const DUTCH_SERVICES = [
   {
     title: "Luchthaven Transfers",
@@ -102,6 +105,14 @@ const DUTCH_SERVICES = [
     image: "/img/fleet-scenes/toyota-prado.webp",
     href: "/nl/transfers",
     cta: "Rondreizen ontdekken",
+  },
+  {
+    title: "Auto huren",
+    text: "Huur een auto en rijd zelf: volledige verzekering, onbeperkt kilometers en gratis levering op de luchthaven van Marrakech, bij uw hotel of riad.",
+    meta: [`Vanaf €${RENTAL_FROM_EUR_SVC}/dag`, "Economy · Compact · SUV"],
+    image: "/img/rental/03-dacia-duster-black.webp",
+    href: "/nl/auto-huren",
+    cta: "Bekijk de auto's",
   },
 ];
 
@@ -256,7 +267,7 @@ export default function DutchHomePage() {
         </div>
       </section>
 
-      <Fleet lang="nl" />
+      <Fleet lang="nl" scroll />
 
       <Reviews items={getReviews("nl")} />
 

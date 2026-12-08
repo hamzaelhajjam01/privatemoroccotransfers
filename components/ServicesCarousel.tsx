@@ -3,6 +3,9 @@
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import Icon from "./Icon";
+import { RENTAL_CARS } from "@/content/rental-cars";
+
+const RENTAL_FROM_EUR = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 
 export const SERVICES = [
   {
@@ -36,6 +39,14 @@ export const SERVICES = [
     image: "/img/fleet-scenes/toyota-prado.webp",
     href: "/multi-day-tours",
     cta: "Explore tours",
+  },
+  {
+    title: "Car Rental",
+    text: "Prefer to drive yourself? Rent a car with full insurance and unlimited kilometres, delivered free to Marrakech Airport (RAK), your hotel or riad.",
+    meta: [`From €${RENTAL_FROM_EUR}/day`, "Economy · Compact · SUV"],
+    image: "/img/rental/03-dacia-duster-black.webp",
+    href: "/car-rental",
+    cta: "See the cars",
   },
 ];
 
@@ -73,7 +84,7 @@ export default function ServicesCarousel({ items = SERVICES }: Props) {
 
   const go = (i: number) => {
     const t = track.current;
-    const c = cards()[Math.max(0, Math.min(SERVICES.length - 1, i))];
+    const c = cards()[Math.max(0, Math.min(items.length - 1, i))];
     if (t && c) t.scrollTo({ left: c.offsetLeft - t.offsetLeft, behavior: "smooth" });
   };
 

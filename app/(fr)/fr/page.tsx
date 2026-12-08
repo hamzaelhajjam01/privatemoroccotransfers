@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Fleet from "@/components/Fleet";
 import Reviews from "@/components/Reviews";
+import { RENTAL_CARS } from "@/content/rental-cars";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
@@ -86,6 +87,8 @@ const homeFaqLd = {
   ],
 };
 
+const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
+
 const FRENCH_SERVICES = [
   {
     title: "Transferts Aéroport",
@@ -118,6 +121,14 @@ const FRENCH_SERVICES = [
     image: "/img/fleet-scenes/toyota-prado.webp",
     href: "/fr/transfers",
     cta: "Explorer les circuits",
+  },
+  {
+    title: "Location de voiture",
+    text: "Louez une voiture et conduisez vous-même : assurance tous risques, kilométrage illimité et livraison gratuite à l'aéroport de Marrakech, à votre hôtel ou à votre riad.",
+    meta: [`À partir de €${RENTAL_FROM_EUR_SVC}/jour`, "Économique · Citadine · SUV"],
+    image: "/img/rental/03-dacia-duster-black.webp",
+    href: "/fr/location-voiture",
+    cta: "Voir les voitures",
   },
 ];
 
@@ -285,7 +296,7 @@ export default function FrenchHomePage() {
         </div>
       </section>
 
-      <Fleet lang="fr" />
+      <Fleet lang="fr" scroll />
 
       <Reviews items={getReviews("fr")} />
 

@@ -1,8 +1,8 @@
 import Link from "next/link";
+import HomeRentalScroller from "./HomeRentalScroller";
 import {
   RENTAL_CARS,
   RENTAL_DELIVERY_OUTSIDE_MAD,
-  RENTAL_DEPOSIT_MAD,
   RENTAL_MIN_DAYS,
   type RentalCar,
 } from "@/content/rental-cars";
@@ -25,7 +25,6 @@ export const FEATURED_RENTAL_CARS: RentalCar[] = FEATURED_IDS.map((id) =>
 const fmtMad = (n: number) => n.toLocaleString("en-US");
 const prices = RENTAL_CARS.map((c) => c.priceEur);
 const fromPrice = Math.min(...prices);
-const depositEur = Math.round(RENTAL_DEPOSIT_MAD / MAD_PER_EUR / 5) * 5;
 const deliveryEur = Math.round(RENTAL_DELIVERY_OUTSIDE_MAD / MAD_PER_EUR / 5) * 5;
 
 /** Featured self-drive car rental showcase for the English homepage with SEO/GEO facts. */
@@ -50,81 +49,12 @@ export default function HomeCarRental() {
           </p>
         </div>
 
-        <div className="listing-grid">
-          {FEATURED_RENTAL_CARS.map((car) => (
-            <article className="listing-card" key={car.id}>
-              <div
-                className="listing-img"
-                style={{
-                  aspectRatio: "3 / 2",
-                  backgroundColor: "#141414",
-                  overflow: "hidden",
-                }}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={car.img}
-                  alt={`${car.model} (${car.colour}) self-drive rental car in Marrakech, Morocco`}
-                  width={900}
-                  height={600}
-                  loading="lazy"
-                  decoding="async"
-                  style={{
-                    position: "absolute",
-                    inset: 0,
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                  }}
-                />
-                <span className="listing-badge" style={{ zIndex: 1 }}>
-                  {car.category}
-                </span>
-                <span className="listing-fixed-badge" style={{ zIndex: 1 }}>
-                  {"Full insurance"}
-                </span>
-              </div>
-              <div className="listing-body">
-                <h3 className="listing-title">{`${car.model} · ${car.colour}`}</h3>
-                <div className="listing-features">
-                  <span className="feature-tag">{`${car.seats} seats`}</span>
-                  <span className="feature-tag">{"Unlimited km"}</span>
-                  <span className="feature-tag">{`Min. ${RENTAL_MIN_DAYS} days`}</span>
-                </div>
-                <ul className="listing-includes">
-                  <li>{"Full insurance included"}</li>
-                  <li>{"Free Marrakech & RAK Airport delivery"}</li>
-                  <li>{"Foreign driving licences accepted"}</li>
-                </ul>
-                <div className="listing-footer">
-                  <div>
-                    <div className="listing-price-from">{"From"}</div>
-                    <div className="listing-price-amount">
-                      {`€${car.priceEur} (${fmtMad(car.priceEur * MAD_PER_EUR)} MAD)`}
-                    </div>
-                    <div className="listing-price-unit">
-                      {`per day · ${RENTAL_MIN_DAYS} days: €${car.priceEur * RENTAL_MIN_DAYS}`}
-                    </div>
-                  </div>
-                  <button
-                    type="button"
-                    className="btn btn-black"
-                    data-wa={`Hello! I'd like to rent the ${car.model} (${car.colour}, €${car.priceEur}/day). My dates are: ... Pickup place: ...`}
-                    data-rental={JSON.stringify({
-                      model: car.model,
-                      colour: car.colour,
-                      priceEur: car.priceEur,
-                      minDays: RENTAL_MIN_DAYS,
-                      deliveryOutsideMad: RENTAL_DELIVERY_OUTSIDE_MAD,
-                    })}
-                  >
-                    {"Book"}
-                  </button>
-                </div>
-              </div>
-            </article>
-          ))}
-        </div>
+        <HomeRentalScroller
+          cars={[...RENTAL_CARS].sort((a, c) => a.priceEur - c.priceEur)}
+          minDays={RENTAL_MIN_DAYS}
+          deliveryOutsideMad={RENTAL_DELIVERY_OUTSIDE_MAD}
+          madPerEur={MAD_PER_EUR}
+        />
 
         <div
           style={{
@@ -145,7 +75,7 @@ export default function HomeCarRental() {
           <div>
             <h3 className="h3">{"Flexible deposit & licences"}</h3>
             <p style={{ color: "var(--muted)", marginTop: "8px", lineHeight: 1.55 }}>
-              {`Refundable ${fmtMad(RENTAL_DEPOSIT_MAD)} MAD (about €${depositEur}) security deposit via credit card hold or cash. Foreign driving licences are welcome.`}
+              {"Refundable security deposit by credit card hold or cash, confirmed with you on WhatsApp when you book. Foreign driving licences are welcome."}
             </p>
           </div>
           <div>

@@ -8,7 +8,6 @@ import { RENTAL_PAGE, type RentalPageText } from "@/content/rental-page-i18n";
 import {
   RENTAL_CARS,
   RENTAL_MIN_DAYS,
-  RENTAL_DEPOSIT_MAD,
   RENTAL_DELIVERY_OUTSIDE_MAD,
   type RentalCategory,
 } from "@/content/rental-cars";
@@ -29,7 +28,6 @@ const VALS = {
   from: Math.min(...prices),
   max: Math.max(...prices),
   minDays: RENTAL_MIN_DAYS,
-  depositEur: Math.round(RENTAL_DEPOSIT_MAD / MAD_PER_EUR / 5) * 5,
   deliveryEur: Math.round(RENTAL_DELIVERY_OUTSIDE_MAD / MAD_PER_EUR / 5) * 5,
 };
 const CATEGORY_ORDER: RentalCategory[] = ["Economy", "Compact", "SUV", "Large SUV"];
@@ -40,7 +38,7 @@ function resolve(lang: string, rental: string): { lang: Lang; t: RentalPageText 
   if (RENTAL_SLUGS[l] !== rental) return null;
   const locale = l === "ar" ? "en-US" : l;
   const fmt = (n: number) => n.toLocaleString(locale);
-  return { lang: l, t: RENTAL_PAGE[l]({ ...VALS, deposit: fmt(RENTAL_DEPOSIT_MAD), delivery: fmt(RENTAL_DELIVERY_OUTSIDE_MAD) }) };
+  return { lang: l, t: RENTAL_PAGE[l]({ ...VALS, delivery: fmt(RENTAL_DELIVERY_OUTSIDE_MAD) }) };
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

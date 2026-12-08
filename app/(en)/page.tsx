@@ -11,12 +11,11 @@ import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
 import HomeCarRental, { FEATURED_RENTAL_CARS } from "@/components/HomeCarRental";
-import { RENTAL_CARS, RENTAL_DEPOSIT_MAD, RENTAL_MIN_DAYS } from "@/content/rental-cars";
+import { RENTAL_CARS, RENTAL_MIN_DAYS } from "@/content/rental-cars";
 
 const RENTAL_PRICES = RENTAL_CARS.map((c) => c.priceEur);
 const RENTAL_FROM_EUR = Math.min(...RENTAL_PRICES);
 const RENTAL_MAX_EUR = Math.max(...RENTAL_PRICES);
-const RENTAL_DEPOSIT_EUR = Math.round(RENTAL_DEPOSIT_MAD / 11 / 5) * 5;
 
 export const metadata: Metadata = {
   title: { absolute: "Private Morocco Transfers | Private Driver, Airport Transfers & Car Rental" },
@@ -109,7 +108,7 @@ const homeFaqLd = {
       name: "What do I need to rent a car at Marrakech Airport?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: `Bring a valid foreign driving licence (an International Driving Permit is recommended if not in Latin script), your passport, and a refundable ${RENTAL_DEPOSIT_MAD.toLocaleString("en-US")} MAD (about €${RENTAL_DEPOSIT_EUR}) deposit by credit card hold or cash. An agent delivers the car directly at Marrakech Airport (RAK), your hotel, or riad.`,
+        text: `Bring a valid foreign driving licence (an International Driving Permit is recommended if not in Latin script), your passport, and a refundable security deposit by credit card hold or cash (we confirm the amount when you book). An agent delivers the car directly at Marrakech Airport (RAK), your hotel, or riad.`,
       },
     },
   ],
@@ -330,7 +329,7 @@ export default function Home() {
       </section>
       <section className="section fleet-section">
         <div className="wrap">
-          <Fleet />
+          <Fleet scroll />
         </div>
       </section>
       <HomeCarRental />
@@ -523,7 +522,7 @@ export default function Home() {
                 </span>
               </div>
               <div className="faq-answer">
-                {`Bring a valid foreign driving licence (an International Driving Permit is recommended if not in Latin script), your passport, and a refundable ${RENTAL_DEPOSIT_MAD.toLocaleString("en-US")} MAD (about €${RENTAL_DEPOSIT_EUR}) deposit by credit card hold or cash. An agent delivers the car directly at Marrakech Airport (RAK), your hotel, or riad.`}
+                {`Bring a valid foreign driving licence (an International Driving Permit is recommended if not in Latin script), your passport, and a refundable security deposit by credit card hold or cash (we confirm the amount when you book). An agent delivers the car directly at Marrakech Airport (RAK), your hotel, or riad.`}
               </div>
             </div>
             <Link href="/faq" className="link-arrow mt-24">

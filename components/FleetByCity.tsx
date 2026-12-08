@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Icon from "./Icon";
@@ -18,6 +18,8 @@ type Props = {
   photos?: string[];
   /** Explicit language code override */
   lang?: LanguageCode;
+  /** Homepage: one sideways-scrolling row with arrows instead of the full grid. */
+  scroll?: boolean;
 };
 
 const CATEGORY_NAMES: Record<LanguageCode, Record<string, string>> = {
@@ -266,6 +268,7 @@ export default function FleetByCity({
   intro,
   photos = [],
   lang: propLang,
+  scroll = false,
 }: Props) {
   const pathname = usePathname();
   const lang = propLang || getLangFromPathname(pathname);
@@ -273,6 +276,36 @@ export default function FleetByCity({
 
   const [active, setActive] = useState<FleetCity | "all">(city ?? "all");
   const list = vehiclesIn(active);
+
+  const rowRef = useRef<HTMLDivElement>(null);
+  const [canPrev, setCanPrev] = useState(false);
+  const [canNext, setCanNext] = useState(true);
+  const updateArrows = useCallback(() => {
+    const el = rowRef.current;
+    if (!el) return;
+    const x = Math.abs(el.scrollLeft);
+    setCanPrev(x > 4);
+    setCanNext(x < el.scrollWidth - el.clientWidth - 4);
+  }, []);
+  useEffect(() => {
+    const el = rowRef.current;
+    if (!scroll || !el) return;
+    el.scrollTo({ left: 0 });
+    updateArrows();
+    el.addEventListener("scroll", updateArrows, { passive: true });
+    window.addEventListener("resize", updateArrows);
+    return () => {
+      el.removeEventListener("scroll", updateArrows);
+      window.removeEventListener("resize", updateArrows);
+    };
+  }, [scroll, active, updateArrows]);
+  const step = (dir: 1 | -1) => {
+    const el = rowRef.current;
+    if (!el) return;
+    const card = el.querySelector<HTMLElement>(".vehicle-card");
+    const w = card ? card.offsetWidth + 16 : el.clientWidth * 0.8;
+    el.scrollBy({ left: (lang === "ar" ? -dir : dir) * w, behavior: "smooth" });
+  };
 
   const displayHeading = heading || t.defaultHeading;
   const displayIntro = intro || t.defaultIntro;
@@ -284,6 +317,7 @@ export default function FleetByCity({
         <p className="statement">{displayIntro}</p>
       </div>
       {!city && (
+        <div className={scroll ? "rent-scroll-bar fleet-scroll-bar" : undefined}>
         <div className="city-tabs" role="tablist">
           {(["all", ...FLEET_CITIES] as const).map((c) => (
             <button
@@ -298,8 +332,19 @@ export default function FleetByCity({
             </button>
           ))}
         </div>
+        {scroll && (
+          <div className="rent-arrows">
+            <button type="button" aria-label="Previous" disabled={!canPrev} onClick={() => step(-1)}>
+              {lang === "ar" ? "→" : "←"}
+            </button>
+            <button type="button" aria-label="Next" disabled={!canNext} onClick={() => step(1)}>
+              {lang === "ar" ? "←" : "→"}
+            </button>
+          </div>
+        )}
+        </div>
       )}
-      <div className="vehicle-grid">
+      <div className={scroll ? "fleet-row" : "vehicle-grid"} ref={rowRef}>
         {list.map((v) => (
           <VehicleCard
             key={v.slug}

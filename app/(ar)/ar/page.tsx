@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Fleet from "@/components/Fleet";
 import Reviews from "@/components/Reviews";
+import { RENTAL_CARS } from "@/content/rental-cars";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
@@ -39,6 +40,8 @@ export const metadata: Metadata = {
   },
 };
 
+const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
+
 const ARABIC_SERVICES = [
   {
     title: "استقبال وتوصيل المطارات",
@@ -71,6 +74,14 @@ const ARABIC_SERVICES = [
     image: "/img/fleet-scenes/toyota-prado.webp",
     href: "/ar/transfers",
     cta: "عرض البرامج الخاصة",
+  },
+  {
+    title: "كراء السيارات",
+    text: "استأجر سيارة وقُدها بنفسك: تأمين شامل، كيلومترات غير محدودة وتوصيل مجاني إلى مطار مراكش أو فندقك أو رياضك.",
+    meta: [`ابتداءً من ${RENTAL_FROM_EUR_SVC}€ لليوم`, "اقتصادية · مدمجة · SUV"],
+    image: "/img/rental/03-dacia-duster-black.webp",
+    href: "/ar/car-rental",
+    cta: "عرض السيارات",
   },
 ];
 
@@ -219,7 +230,7 @@ export default function ArabicHomePage() {
         </div>
       </section>
 
-      <Fleet lang="ar" />
+      <Fleet lang="ar" scroll />
 
       <Reviews items={getReviews("ar")} />
 
