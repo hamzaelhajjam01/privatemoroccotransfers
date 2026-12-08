@@ -13,6 +13,7 @@ import {
 } from "@/lib/i18n";
 import { RENTAL_CARS } from "@/content/rental-cars";
 import { RENT_BAR, isRentalPath, rentalPath } from "@/lib/rental-i18n";
+import { offersFor, type OfferKey } from "@/lib/offer-bar";
 
 const RENTAL_FROM_EUR = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 
@@ -25,6 +26,8 @@ export default function Header() {
   const [rentBarClosed, setRentBarClosed] = useState(true);
   const [hidden, setHidden] = useState(false);
   const [currency, setCurrency] = useState<string>("EUR");
+  const [offerIdx, setOfferIdx] = useState(0);
+  const [offerPaused, setOfferPaused] = useState(false);
 
   const currentLang = getLangFromPathname(pathname);
   const t = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
@@ -115,6 +118,24 @@ export default function Header() {
     router.push(targetUrl);
   };
 
+  const onRentalPage = isRentalPath(pathname);
+  const offers = offersFor(currentLang, RENTAL_FROM_EUR, !onRentalPage);
+  const offer = offers[offerIdx % offers.length];
+  const lp = (p: string) => (currentLang === "en" ? `/${p}` : `/${currentLang}/${p}`);
+  const offerHref: Record<OfferKey, string> = {
+    return: lp("calculator"),
+    rental: rentalPath(currentLang),
+    airport: lp("airport-transfers"),
+    deposit: lp("transfers"),
+  };
+
+  useEffect(() => {
+    if (rentBarClosed || offerPaused) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const id = window.setInterval(() => setOfferIdx((i) => i + 1), 5000);
+    return () => window.clearInterval(id);
+  }, [rentBarClosed, offerPaused]);
+
   const homeUrl = currentLang === "en" ? "/" : `/${currentLang}`;
   const contactUrl = currentLang === "en" ? "/contact" : `/${currentLang}/contact`;
 
@@ -134,12 +155,20 @@ export default function Header() {
   return (
     <>
       <header className={cls}>
-        {!rentBarClosed && !isRentalPath(pathname) && (
-          <div className="rent-bar">
-            <Link prefetch={false} href={rentalPath(currentLang)} className="rent-bar-link">
-              <span>{RENT_BAR[currentLang].lead}</span>
-              <strong>{RENT_BAR[currentLang].offer(RENTAL_FROM_EUR)}</strong>
-              <span className="rent-bar-extra">{RENT_BAR[currentLang].extra}</span>
+        {!rentBarClosed && (
+          <div
+            className="rent-bar"
+            role="region"
+            aria-label="Offers"
+            onMouseEnter={() => setOfferPaused(true)}
+            onMouseLeave={() => setOfferPaused(false)}
+            onFocus={() => setOfferPaused(true)}
+            onBlur={() => setOfferPaused(false)}
+          >
+            <Link prefetch={false} href={offerHref[offer.key]} className="rent-bar-link" key={offer.key} aria-live="polite">
+              <span>{offer.lead}</span>
+              <strong>{offer.strong}</strong>
+              <span className="rent-bar-extra">{offer.extra}</span>
               <span aria-hidden="true">{currentLang === "ar" ? " ←" : " →"}</span>
             </Link>
             <button
