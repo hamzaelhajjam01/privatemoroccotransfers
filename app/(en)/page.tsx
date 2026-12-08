@@ -4,7 +4,7 @@ import Reviews from "@/components/Reviews";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
-import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
+import { HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
 import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import LocationFields from "@/components/LocationFields";
@@ -178,32 +178,16 @@ export default function Home() {
       <HeroCarousel>
         <div className="hero-bottom">
           <div className="hero-statement">
-            <h1 className="visually-hidden">{"Private Driver in Morocco &amp; Estimated-Price Airport Transfers"}</h1>
             <HeroLines />
             <HeroRatingBadge lang="en" />
-            <p>
-              {"Private Morocco Transfers is a premier private chauffeur service for travelers who want Morocco to feel effortless — transparent estimated prices, licensed drivers and calm, comfortable door-to-door journeys from the airport to the Sahara."}
+            <h1 className="hero-title">
+              {"Your private driver in Morocco, "}
+              <span>{"waiting at arrivals with your name."}</span>
+            </h1>
+            <p className="hero-lead">
+              {"One fixed price per car, confirmed on WhatsApp before you travel. Pay your driver in cash, euros or dirhams."}
             </p>
             <HeroTrustChecks lang="en" />
-            <div className="hero-cta-row">
-              <Link href="/car-rental" className="btn btn-gold">
-                {"Rent a Car"}
-              </Link>
-              <div className="cta-tooltip-wrapper">
-                <Link
-                  href="/trip-finder"
-                  className="btn btn-white"
-                  title="Interactive Trip Finder — Find your route, vehicle & get an instant estimated price quote in 30 seconds"
-                >
-                  {"Trip Finder"}
-                </Link>
-                <div className="cta-tooltip" role="tooltip">
-                  <span className="cta-tooltip-badge">{"Instant Quote"}</span>
-                  <span>{"Find your route, vehicle & estimated price"}</span>
-                </div>
-              </div>
-            </div>
-            <HeroBookedRoutes lang="en" />
           </div>
           <div className="booking-widget">
             <div className="booking-widget-tabs">
@@ -256,10 +240,10 @@ export default function Home() {
                 </div>
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Get my estimated price on WhatsApp"}
+                {"Get my price on WhatsApp"}
               </button>
               <p className="field-note">
-                {"Opens WhatsApp with your trip details. No payment needed to get an estimate."}
+                {"Free quote, no payment needed. We reply with your fixed price on WhatsApp."}
               </p>
             </form>
           </div>
