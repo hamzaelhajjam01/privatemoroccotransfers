@@ -4,6 +4,7 @@ import Reviews from "@/components/Reviews";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
+import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
@@ -178,10 +179,12 @@ export default function Home() {
           <div className="hero-statement">
             <h1 className="visually-hidden">{"Private Driver in Morocco &amp; Estimated-Price Airport Transfers"}</h1>
             <HeroLines />
+            <HeroRatingBadge lang="en" />
             <p>
               {"Private Morocco Transfers is a premier private chauffeur service for travelers who want Morocco to feel effortless — transparent estimated prices, licensed drivers and calm, comfortable door-to-door journeys from the airport to the Sahara."}
             </p>
-            <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
+            <HeroTrustChecks lang="en" />
+            <div className="hero-cta-row">
               <Link href="/car-rental" className="btn btn-gold">
                 {"Rent a Car"}
               </Link>
@@ -199,6 +202,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
+            <HeroBookedRoutes lang="en" />
           </div>
           <div className="booking-widget">
             <div className="booking-widget-tabs">

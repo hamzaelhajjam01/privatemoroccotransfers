@@ -4,6 +4,7 @@ import Reviews from "@/components/Reviews";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
+import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
@@ -114,10 +115,12 @@ export default function ItalianHomePage() {
           <div className="hero-statement">
             <h1 className="visually-hidden">{"Autista Privato e Trasferimenti in Marocco — Tariffe Stimate"}</h1>
             <HeroLines />
+            <HeroRatingBadge lang="it" />
             <p>
               {"Private Morocco Transfers è il servizio di autista privato ideale per vivere il Marocco in totale relax — prezzi stimati trasparenti, autisti professionisti con licenza e viaggi sereni porta a porta dall'aeroporto al Sahara."}
             </p>
-            <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
+            <HeroTrustChecks lang="it" />
+            <div className="hero-cta-row">
               <Link href="/it/transfers" className="btn btn-gold">
                 {"Tutti i tragitti"}
               </Link>
@@ -135,6 +138,7 @@ export default function ItalianHomePage() {
                 </div>
               </div>
             </div>
+            <HeroBookedRoutes lang="it" />
           </div>
           <div className="booking-widget">
             <div className="booking-widget-tabs">

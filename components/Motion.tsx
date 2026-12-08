@@ -138,7 +138,7 @@ export default function Motion() {
           io.unobserve(el);
         });
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+      { rootMargin: "0px 0px 80px 0px", threshold: 0.01 }
     );
 
     // Tag elements in small idle-time slices instead of one long burst at load,

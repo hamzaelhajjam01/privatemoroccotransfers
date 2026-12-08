@@ -68,7 +68,7 @@ html.bk-lock, html.bk-lock body { overflow: hidden; }
 .bk-details-body { display: grid; grid-template-columns: 1.3fr 1fr .9fr; gap: 10px 12px; padding: 4px 16px 16px; animation: bk-fade .18s ease-out; }
 .bk-details-actions { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin-top: 4px; }
 .bk-details-save {
-  flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   min-height: 44px; padding: 0 16px; border: 1px solid var(--bk-ink); border-radius: 0;
   background: #fff; color: var(--bk-ink); font: inherit; font-size: 14px; font-weight: 500; cursor: pointer;
   transition: background .15s, color .15s;
@@ -89,13 +89,12 @@ html.bk-lock, html.bk-lock body { overflow: hidden; }
 .bk-mini-wide { grid-column: 1 / -1; }
 .bk-mini input, .bk-mini select {
   width: 100%; height: 44px; padding: 0 12px; border: 1px solid var(--bk-rule-strong); border-radius: 0; background: #fff;
-  color: var(--bk-ink); font: inherit; font-size: 15px; min-width: 0; appearance: none;
+  color: var(--bk-ink); font: inherit; font-size: 16px; min-width: 0;
 }
+.bk-mini input { -webkit-appearance: none; appearance: none; }
 .bk-mini select {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23000' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: right 12px center; padding-inline-end: 32px; cursor: pointer;
+  appearance: auto; padding: 0 10px; cursor: pointer;
 }
-[dir="rtl"] .bk-mini select { background-position: left 12px center; }
 
 /* Options */
 .bk-opt-wrap { display: flex; flex-direction: column; gap: 4px; }
@@ -154,7 +153,7 @@ html.bk-lock, html.bk-lock body { overflow: hidden; }
 .bk-quick-row { display: flex; }
 .bk-quick-row input {
   flex: 1 1 auto; min-width: 0; height: 46px; padding: 0 14px; border: 1px solid var(--bk-rule-strong); border-inline-end: 0;
-  border-radius: 0; background: #fff; color: var(--bk-ink); font: inherit; font-size: 15px;
+  border-radius: 0; background: #fff; color: var(--bk-ink); font: inherit; font-size: 16px;
 }
 .bk-quick-row button {
   flex: none; height: 46px; padding: 0 20px; border: 1px solid var(--bk-ink); border-radius: 0;

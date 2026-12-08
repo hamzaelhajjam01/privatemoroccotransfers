@@ -153,7 +153,7 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
                       </div>
                       <div className="listing-price-unit">{c.perVehicle}</div>
                     </div>
-                    <button className="btn btn-black" data-wa={t.wa[lang]}>
+                    <button className="btn btn-black" data-wa={t.wa[lang]} data-route={t.title[lang]}>
                       {c.book}
                     </button>
                   </div>
@@ -171,7 +171,7 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
           </div>
         </div>
       </section>
-      <section id="signature-4-day-luxury" className="section" style={{ background: "var(--sand)", borderTop: "1px solid var(--rule)" }}>
+      <section id="signature-4-day-luxury" className="section" style={{ background: "var(--sand)", borderTop: "1px solid var(--rule)", scrollMarginTop: "112px" }}>
         <div className="container">
           <div style={{ maxWidth: "780px", marginBottom: "32px" }}>
             <span className="section-label label-gold">{lux.kicker}</span>
@@ -208,7 +208,7 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
             </div>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "14px" }}>
               <p style={{ fontSize: "12.5px", color: "var(--grey-500)", margin: 0, maxWidth: "640px" }}>{lux.excludesNote}</p>
-              <button className="btn btn-gold" data-wa={lux.waMsg}>
+              <button className="btn btn-gold" data-wa={lux.waMsg} data-route={lux.heading}>
                 {lux.waBtn}
               </button>
             </div>

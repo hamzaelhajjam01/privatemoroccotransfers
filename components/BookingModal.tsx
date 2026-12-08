@@ -38,7 +38,7 @@ const HISTORY_FLAG = "pmtBooking";
 function summarize(req: BookingRequest): { route: string; price?: number } {
   const msg = req.message || "";
   let route = "";
-  if (req.details?.route && /→|->/.test(req.details.route)) route = req.details.route;
+  if (req.details?.route && !req.details.route.startsWith("/")) route = req.details.route;
   if (!route) {
     const arrow = msg.match(/([A-Za-zÀ-ÿ؀-ۿ'().& -]{2,40}?)\s*(?:→|->)\s*([A-Za-zÀ-ÿ؀-ۿ'().& -]{2,40})/);
     if (arrow) route = `${arrow[1].trim()} → ${arrow[2].trim()}`;
@@ -687,17 +687,6 @@ export default function BookingModal() {
                       >
                         <Check size={14} /> {s.detailsDone}
                       </button>
-                      <a
-                        className="bk-details-go"
-                        href={waHref}
-                        target="_blank"
-                        rel="noopener"
-                        onClick={() => onWhatsApp("Booking popup: WhatsApp (after details)")}
-                      >
-                        <Icon name="whatsapp" size={18} />
-                        <span>{s.waSendBtn}</span>
-                        <span className="bk-go-arr" aria-hidden="true">→</span>
-                      </a>
                     </div>
                   </div>
                 )}

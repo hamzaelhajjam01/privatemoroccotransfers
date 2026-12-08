@@ -584,19 +584,27 @@ const ringPct={v:0};
 function progress(n){const pct=Math.round(n/5*100);
   const upd=()=>{ringV.style.strokeDashoffset=107*(1-ringPct.v/100);count.textContent=Math.round(ringPct.v)+" %";};
   if(G) G.to(ringPct,{v:pct,duration:1,ease:"expo.out",onUpdate:upd}); else {ringPct.v=pct;upd();}}
-function enter(el){ if(!G) return;
-  G.fromTo(el.querySelectorAll(".wi"),{yPercent:110},{yPercent:0,duration:1.1,ease:"expo.out",stagger:.06});
-  G.fromTo(el.querySelectorAll(".a"),{y:24,opacity:0},{y:0,opacity:1,duration:.9,ease:"expo.out",stagger:.08,delay:.25});
-  G.fromTo(el.querySelectorAll(".row"),{x:-20,opacity:0},{x:0,opacity:1,duration:.8,ease:"expo.out",stagger:.06,delay:.35});}
-function leave(dir){stage.querySelectorAll(".step").forEach(o=>{o.style.pointerEvents="none";
-  if(!G){o.remove();return;} G.to(o,{opacity:0,x:dir>0?-40:40,duration:.45,ease:"power3.in",onComplete:()=>o.remove()});});}
+function enter(el, wait=0){ if(!G) return;
+  if(wait){ G.set(el,{opacity:0}); G.to(el,{opacity:1,duration:.01,delay:wait}); }
+  G.fromTo(el.querySelectorAll(".wi"),{yPercent:110},{yPercent:0,duration:1.1,ease:"expo.out",stagger:.06,delay:wait});
+  G.fromTo(el.querySelectorAll(".a"),{y:24,opacity:0},{y:0,opacity:1,duration:.9,ease:"expo.out",stagger:.08,delay:wait+.2});
+  G.fromTo(el.querySelectorAll(".row"),{x:-20,opacity:0},{x:0,opacity:1,duration:.8,ease:"expo.out",stagger:.06,delay:wait+.28});}
+function leave(dir){ let had=false;
+  stage.querySelectorAll(".step").forEach(o=>{
+    if(G){G.killTweensOf(o);G.killTweensOf(o.querySelectorAll("*"));}
+    if(o.dataset.leaving==="1"||!G){o.remove();return;}
+    had=true; o.dataset.leaving="1"; o.style.pointerEvents="none"; o.setAttribute("aria-hidden","true");
+    G.to(o,{opacity:0,x:dir>0?-32:32,duration:.16,ease:"power2.out",onComplete:()=>o.remove()});
+  });
+  return had;
+}
 function render(dir=1){
-  clearTimeout(autoT); leave(dir);
+  clearTimeout(autoT); const had=leave(dir);
   const el=document.createElement("section"); el.className="step"; el.innerHTML=steps[idx].html();
-  stage.appendChild(el); steps[idx].bind(el); enter(el); steps[idx].cam();
+  stage.appendChild(el); steps[idx].bind(el); enter(el, had&&!reduce ? .16 : 0); steps[idx].cam();
   back.disabled=idx===0; progress(idx); track("quiz_step_view",{step:idx+1});
 }
-function refresh(){const el=stage.querySelector(".step:last-child"); el.innerHTML=steps[idx].html(); steps[idx].bind(el);}
+function refresh(){const el=stage.querySelector(".step:not([data-leaving]):last-child")||stage.querySelector(".step:last-child"); if(!el) return; el.innerHTML=steps[idx].html(); steps[idx].bind(el);}
 function go(d){ if(d>0&&!steps[idx].ok())return; if(d>0)track("quiz_answer",{step:idx+1}); idx=Math.max(0,Math.min(4,idx+d)); render(d); }
 back.onclick=()=>{ if(stage.querySelector(".res")){idx=4;back.textContent=T.back;render(-1);return;} go(-1); };
 

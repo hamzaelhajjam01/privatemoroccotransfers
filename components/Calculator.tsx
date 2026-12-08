@@ -30,6 +30,8 @@ const CALC_I18N: Record<
     currencyMad: string;
     allInclusive: string;
     includes: string[];
+    waitTag: string;
+    doorTag: string;
     btnBook: string;
     waMsg: (from: string, to: string, roundTrip: boolean, vehicle: string, eur: number, mad: number) => string;
   }
@@ -53,7 +55,9 @@ const CALC_I18N: Record<
     currencyEur: "Euro (est.)",
     currencyMad: "Moroccan Dirham (est.)",
     allInclusive: "Estimated rate per vehicle (driver, fuel, highway tolls & luggage included). 1 EUR ≈ 11 MAD.",
-    includes: ["Driver", "Fuel", "Tolls", "A/C", "45-min free wait"],
+    includes: ["Driver", "Fuel", "Tolls", "A/C"],
+    waitTag: "45-min airport wait",
+    doorTag: "Door-to-door",
     btnBook: "Confirm this route on WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
       `Hello! I used your website price calculator:\n\n• Route: ${f} → ${t}${r ? " (Round Trip)" : ""}\n• Vehicle: ${v}\n• Estimated Price: €${eur} (${mad.toLocaleString("en-US")} MAD)\n\nCan you confirm availability and arrange this booking?`,
@@ -77,7 +81,9 @@ const CALC_I18N: Record<
     currencyEur: "Euro (est.)",
     currencyMad: "Dirham Marocain (est.)",
     allInclusive: "Tarif estimé tout compris par véhicule (chauffeur, carburant, péages d'autoroute & bagages). 1 EUR ≈ 11 MAD.",
-    includes: ["Chauffeur", "Carburant", "Péages", "Clim", "45 min attente"],
+    includes: ["Chauffeur", "Carburant", "Péages", "Clim"],
+    waitTag: "45 min attente aéroport",
+    doorTag: "Porte-à-porte",
     btnBook: "Confirmer ce trajet sur WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
       `Bonjour! J'ai utilisé votre calculateur de tarif en ligne:\n\n• Trajet: ${f} → ${t}${r ? " (Aller-Retour)" : ""}\n• Véhicule: ${v}\n• Tarif Estimé: €${eur} (${mad.toLocaleString("fr-FR")} MAD)\n\nPouvez-vous me confirmer la disponibilité et planifier cette réservation?`,
@@ -101,7 +107,9 @@ const CALC_I18N: Record<
     currencyEur: "Euro (est.)",
     currencyMad: "Dirham Marroquí (est.)",
     allInclusive: "Tarifa estimada por vehículo completo (chófer, combustible, peajes de autopista y maletas). 1 EUR ≈ 11 MAD.",
-    includes: ["Chófer", "Combustible", "Peajes", "A/A", "45 min espera"],
+    includes: ["Chófer", "Combustible", "Peajes", "A/A"],
+    waitTag: "45 min espera aeropuerto",
+    doorTag: "Puerta a puerta",
     btnBook: "Confirmar este trayecto por WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
       `¡Hola! He calculado una ruta en su web:\n\n• Ruta: ${f} → ${t}${r ? " (Ida y Vuelta)" : ""}\n• Vehículo: ${v}\n• Precio Estimado: €${eur} (${mad.toLocaleString("es-ES")} MAD)\n\n¿Podrían confirmarme disponibilidad para esta reserva?`,
@@ -125,7 +133,9 @@ const CALC_I18N: Record<
     currencyEur: "Euro (stima)",
     currencyMad: "Dirham Marocchino (stima)",
     allInclusive: "Tariffa stimata per auto (autista, carburante, pedaggi e bagagli inclusi). 1 EUR ≈ 11 MAD.",
-    includes: ["Autista", "Carburante", "Pedaggi", "Clima", "45 min attesa"],
+    includes: ["Autista", "Carburante", "Pedaggi", "Clima"],
+    waitTag: "45 min attesa aeroporto",
+    doorTag: "Porta a porta",
     btnBook: "Conferma questa tratta su WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
       `Buongiorno! Ho calcolato un tragitto sul vostro sito:\n\n• Tragitto: ${f} → ${t}${r ? " (Andata e Ritorno)" : ""}\n• Veicolo: ${v}\n• Tariffa Stimata: €${eur} (${mad.toLocaleString("it-IT")} MAD)\n\nPotete confermarmi la disponibilità per questa prenotazione?`,
@@ -149,7 +159,9 @@ const CALC_I18N: Record<
     currencyEur: "Euro (ca.)",
     currencyMad: "Marokkanischer Dirham (ca.)",
     allInclusive: "Geschätzter Preis pro Fahrzeug (inkl. Chauffeur, Treibstoff, Mautgebühren und Gepäck). 1 EUR ≈ 11 MAD.",
-    includes: ["Fahrer", "Treibstoff", "Maut", "Klima", "45 Min. Wartezeit"],
+    includes: ["Fahrer", "Treibstoff", "Maut", "Klima"],
+    waitTag: "45 Min. Wartezeit",
+    doorTag: "Tür-zu-Tür",
     btnBook: "Diese Fahrt auf WhatsApp bestätigen",
     waMsg: (f, t, r, v, eur, mad) =>
       `Guten Tag! Ich habe den Tarifrechner auf Ihrer Website genutzt:\n\n• Strecke: ${f} → ${t}${r ? " (Hin- & Rückfahrt)" : ""}\n• Fahrzeug: ${v}\n• Geschätzter Preis: €${eur} (${mad.toLocaleString("de-DE")} MAD)\n\nKönnen Sie die Verfügbarkeit bestätigen und die Buchung aufnehmen?`,
@@ -173,7 +185,9 @@ const CALC_I18N: Record<
     currencyEur: "يورو (تقديري)",
     currencyMad: "درهم مغربي (تقديري)",
     allInclusive: "سعر تقديري شامل لكل سيارة (السائق، الوقود، رسوم الطرق السريعة والحقائب). 1 يورو ≈ 11 درهم.",
-    includes: ["سائق خاص", "وقود", "رسوم الطرق", "تكييف", "45 دقيقة انتظار"],
+    includes: ["سائق خاص", "وقود", "رسوم الطرق", "تكييف"],
+    waitTag: "45 دقيقة انتظار بالمطار",
+    doorTag: "من الباب إلى الباب",
     btnBook: "تأكيد هذه الرحلة عبر واتساب",
     waMsg: (f, t, r, v, eur, mad) =>
       `السلام عليكم! قمت بحساب تكلفة الرحلة عبر موقعكم:\n\n• المسار: ${f} ← ${t}${r ? " (ذهاب وعودة)" : ""}\n• السيارة: ${v}\n• السعر التقديري: €${eur} (${mad.toLocaleString("ar-MA")} درهم)\n\nهل يمكنكم تأكيد التوافر وترتيب الحجز؟`,
@@ -197,7 +211,9 @@ const CALC_I18N: Record<
     currencyEur: "Euro (est.)",
     currencyMad: "Dirham Marroquino (est.)",
     allInclusive: "Tarifa estimada por viatura (motorista, combustível, portagens e bagagem). 1 EUR ≈ 11 MAD.",
-    includes: ["Motorista", "Combustível", "Portagens", "A/C", "45 min espera"],
+    includes: ["Motorista", "Combustível", "Portagens", "A/C"],
+    waitTag: "45 min espera aeroporto",
+    doorTag: "Porta a porta",
     btnBook: "Confirmar esta rota no WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
       `Olá! Calculei uma rota no vosso website:\n\n• Rota: ${f} → ${t}${r ? " (Ida e Volta)" : ""}\n• Viatura: ${v}\n• Preço Estimado: €${eur} (${mad.toLocaleString("pt-PT")} MAD)\n\nPoderiam confirmar a disponibilidade para esta reserva?`,
@@ -221,7 +237,9 @@ const CALC_I18N: Record<
     currencyEur: "Euro (gesch.)",
     currencyMad: "Marokkaanse Dirham (gesch.)",
     allInclusive: "Geschat tarief per voertuig (all-in: chauffeur, brandstof, tolwegen en bagage). 1 EUR ≈ 11 MAD.",
-    includes: ["Chauffeur", "Brandstof", "Tolwegen", "Airco", "45 min wachttijd"],
+    includes: ["Chauffeur", "Brandstof", "Tolwegen", "Airco"],
+    waitTag: "45 min wachttijd luchthaven",
+    doorTag: "Deur-tot-deur",
     btnBook: "Bevestig deze route via WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
       `Hallo! Ik heb een rit berekend via uw website:\n\n• Route: ${f} → ${t}${r ? " (Retour)" : ""}\n• Voertuig: ${v}\n• Geschatte Prijs: €${eur} (${mad.toLocaleString("nl-NL")} MAD)\n\nKunt u de beschikbaarheid bevestigen en deze reservering inplannen?`,
@@ -361,7 +379,12 @@ export default function Calculator({ isFr = false }: { isFr?: boolean }) {
               </div>
               <p style={{ fontSize: "0.8rem", color: "var(--muted)", marginBottom: 16 }}>{t.allInclusive}</p>
               <div className="calc-includes">
-                {t.includes.map((tag) => (
+                {[
+                  ...t.includes,
+                  /airport|port|\([A-Z]{3}\)/i.test(result.from) || /airport|port|\([A-Z]{3}\)/i.test(result.to)
+                    ? t.waitTag
+                    : t.doorTag,
+                ].map((tag) => (
                   <span key={tag} className="calc-include-tag">
                     {tag}
                   </span>

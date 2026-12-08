@@ -4,6 +4,7 @@ import Reviews from "@/components/Reviews";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
+import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
@@ -114,10 +115,12 @@ export default function DutchHomePage() {
           <div className="hero-statement">
             <h1 className="visually-hidden">{"Privé Chauffeur & Transfers in Marokko — Geschatte Prijzen"}</h1>
             <HeroLines />
+            <HeroRatingBadge lang="nl" />
             <p>
               {"Private Morocco Transfers is dé toonaangevende privéchauffeur service voor reizigers in Marokko — transparante geschatte prijzen, ervaren chauffeurs en comfortabele deur-tot-deur ritten van het vliegveld tot de Sahara."}
             </p>
-            <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "16px" }}>
+            <HeroTrustChecks lang="nl" />
+            <div className="hero-cta-row">
               <Link href="/nl/transfers" className="btn btn-gold">
                 {"Alle routes bekijken"}
               </Link>
@@ -135,6 +138,7 @@ export default function DutchHomePage() {
                 </div>
               </div>
             </div>
+            <HeroBookedRoutes lang="nl" />
           </div>
           <div className="booking-widget">
             <div className="booking-widget-tabs">

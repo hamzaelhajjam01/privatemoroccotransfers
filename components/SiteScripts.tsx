@@ -137,7 +137,7 @@ export default function SiteScripts() {
         }
         openWhatsApp(
           wa.dataset.wa || "Hello, I would like a quote for a private driver in Morocco.",
-          { label: wa.textContent?.trim() || "Button WhatsApp Click", route: window.location.pathname },
+          { label: wa.textContent?.trim() || "Button WhatsApp Click", route: wa.dataset.route || window.location.pathname },
           { rental }
         );
         return;

@@ -37,7 +37,7 @@ function Who({ r }: { r: Review }) {
 export default function Reviews({ items = REVIEWS }: { items?: Review[] }) {
   const [main, ...rest] = items;
   return (
-    <section className="section dark reviews">
+    <section id="reviews" className="section dark reviews" style={{ scrollMarginTop: "112px" }}>
       <div className="wrap">
         <div className="rev-feature">
           <div className="rev-feature-text">
