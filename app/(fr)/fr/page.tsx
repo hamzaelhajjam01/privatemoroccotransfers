@@ -258,28 +258,11 @@ export default function FrenchHomePage() {
               {"Tarifs estimés par véhicule, carburant et péages inclus. Choisissez l'aller simple ou l'aller-retour et réservez en un clic."}
             </p>
           </div>
-          <div className="route-cards">
-            <Link className="card" href="/fr/transfers/marrakech-to-essaouira">
-              <div className="ph light" style={{ backgroundImage: "url(/img/routes/marrakech-essaouira.webp)" }}></div>
-              <div className="card-bar">
-                <span>{"Marrakech → Essaouira"}</span>
-                <span className="btn btn-black no-ring" style={{ minWidth: "0", padding: "8px 12px", fontSize: "15px" }}>
-                  {"Voir le trajet"}
-                </span>
-              </div>
-            </Link>
-            <Link className="card" href="/fr/transfers/marrakech-to-merzouga">
-              <div className="ph light" style={{ backgroundImage: "url(/img/hero-tours.webp)" }}></div>
-              <div className="card-bar">
-                <span>{"Marrakech → Merzouga"}</span>
-                <span className="btn btn-black no-ring" style={{ minWidth: "0", padding: "8px 12px", fontSize: "15px" }}>
-                  {"Voir le trajet"}
-                </span>
-              </div>
-            </Link>
-          </div>
-
           <RoutePriceTable lang="fr" />
+          <p style={{ marginTop: "20px", fontSize: "15px", color: "var(--muted)" }}>
+            {"Aussi demandé : "}
+            <Link href="/fr/transfers/marrakech-to-merzouga">{"Marrakech → Merzouga (Sahara)"}</Link>
+          </p>
           <div style={{ marginTop: "32px", textAlign: "center" }}>
             <Link href="/fr/transfers" className="btn btn-black btn-lg">
               {"Consulter le catalogue des 119 transferts"}

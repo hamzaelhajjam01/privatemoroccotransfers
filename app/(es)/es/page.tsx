@@ -240,28 +240,11 @@ export default function SpanishHomePage() {
               {"Tarifas estimadas por vehículo, combustible y peajes incluidos. Elija solo ida o ida y vuelta y reserve con un clic."}
             </p>
           </div>
-          <div className="route-cards">
-            <Link className="card" href="/es/transfers/marrakech-to-essaouira">
-              <div className="ph light" style={{ backgroundImage: "url(/img/routes/marrakech-essaouira.webp)" }}></div>
-              <div className="card-bar">
-                <span>{"Marrakech → Essaouira"}</span>
-                <span className="btn btn-black no-ring" style={{ minWidth: "0", padding: "8px 12px", fontSize: "15px" }}>
-                  {"Ver ruta"}
-                </span>
-              </div>
-            </Link>
-            <Link className="card" href="/es/transfers/marrakech-to-merzouga">
-              <div className="ph light" style={{ backgroundImage: "url(/img/hero-tours.webp)" }}></div>
-              <div className="card-bar">
-                <span>{"Marrakech → Merzouga"}</span>
-                <span className="btn btn-black no-ring" style={{ minWidth: "0", padding: "8px 12px", fontSize: "15px" }}>
-                  {"Ver ruta"}
-                </span>
-              </div>
-            </Link>
-          </div>
-
           <RoutePriceTable lang="es" />
+          <p style={{ marginTop: "20px", fontSize: "15px", color: "var(--muted)" }}>
+            {"También solicitado: "}
+            <Link href="/es/transfers/marrakech-to-merzouga">{"Marrakech → Merzouga (Sáhara)"}</Link>
+          </p>
         </div>
       </section>
 
