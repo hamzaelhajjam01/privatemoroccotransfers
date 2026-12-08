@@ -5,6 +5,7 @@ import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
 import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
+import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
@@ -264,10 +265,11 @@ export default function Home() {
           </div>
         </div>
       </HeroCarousel>
+      <MostBookedSection lang="en" />
       <section className="section dark intro">
         <div className="wrap split">
           <span className="label">
-            {"(01) The service"}
+            {"(02) The service"}
           </span>
           <div>
             <p className="statement">

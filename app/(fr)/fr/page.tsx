@@ -5,6 +5,7 @@ import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
 import { HeroBookedRoutes, HeroRatingBadge, HeroTrustChecks } from "@/components/HeroTrustBlock";
+import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
@@ -210,6 +211,7 @@ export default function FrenchHomePage() {
           </div>
         </div>
       </HeroCarousel>
+      <MostBookedSection lang="fr" />
 
       <section className="marquee" aria-hidden="true">
         <div className="marquee-track">

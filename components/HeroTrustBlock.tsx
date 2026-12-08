@@ -32,7 +32,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "Airport → Medina" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "Marrakech → Essaouira" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "Marrakech → Casablanca" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "Marrakech → Agadir" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "Marrakech → Agadir" },
     ],
   },
   fr: {
@@ -50,7 +50,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "Aéroport → Médina" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "Marrakech → Essaouira" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "Marrakech → Casablanca" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "Marrakech → Agadir" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "Marrakech → Agadir" },
     ],
   },
   es: {
@@ -68,7 +68,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "Aeropuerto → Medina" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "Marrakech → Esauira" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "Marrakech → Casablanca" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "Marrakech → Agadir" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "Marrakech → Agadir" },
     ],
   },
   it: {
@@ -86,7 +86,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "Aeroporto → Medina" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "Marrakech → Essaouira" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "Marrakech → Casablanca" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "Marrakech → Agadir" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "Marrakech → Agadir" },
     ],
   },
   de: {
@@ -104,7 +104,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "Flughafen → Medina" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "Marrakesch → Essaouira" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "Marrakesch → Casablanca" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "Marrakesch → Agadir" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "Marrakesch → Agadir" },
     ],
   },
   ar: {
@@ -122,7 +122,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "المطار ← المدينة" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "مراكش ← الصويرة" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "مراكش ← الدار البيضاء" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "مراكش ← أكادير" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "مراكش ← أكادير" },
     ],
   },
   pt: {
@@ -140,7 +140,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "Aeroporto → Medina" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "Marraquexe → Essaouira" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "Marraquexe → Casablanca" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "Marraquexe → Agadir" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "Marraquexe → Agadir" },
     ],
   },
   nl: {
@@ -158,7 +158,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
       { slug: "marrakech-airport-to-marrakech", fallback: 32, label: "Luchthaven → Medina" },
       { slug: "marrakech-to-essaouira", fallback: 127, label: "Marrakech → Essaouira" },
       { slug: "marrakech-to-casablanca", fallback: 177, label: "Marrakech → Casablanca" },
-      { slug: "marrakech-to-agadir", fallback: 177, label: "Marrakech → Agadir" },
+      { slug: "marrakech-to-agadir", fallback: 168, label: "Marrakech → Agadir" },
     ],
   },
 };

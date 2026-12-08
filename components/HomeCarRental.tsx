@@ -40,7 +40,7 @@ export default function HomeCarRental() {
       <div className="wrap">
         <div className="head">
           <div>
-            <span className="label">{"(02) Self-drive car rental"}</span>
+            <span className="label">{"(03) Self-drive car rental"}</span>
             <h2 id="home-car-rental-heading" className="huge mt-16">
               {"Rent a car in Morocco"}
             </h2>
