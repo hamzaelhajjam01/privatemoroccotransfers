@@ -360,7 +360,7 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: var(--track); line-height: 1;
 }
 @media (max-width: 720px) {
   .hero-rating-bar { font-size: 12.5px; padding: 6px 10px; }
-  .hero-rating-sub, .hero-rating-sep { display: none; }
+
   .hero-trust-list { grid-template-columns: 1fr; gap: 6px; margin-top: 12px; }
   .hero-trust-list li { font-size: 13px; }
   .hero-route-chip { font-size: 12.5px; padding: 6px 10px; }

@@ -18,8 +18,8 @@ type TrustCopy = {
 
 const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   en: {
-    ratingText: "5.0 · 7 Google reviews",
-    verifiedLabel: "Licensed Morocco Chauffeurs",
+    ratingText: "5.0 rated on Google",
+    verifiedLabel: "900+ transfers completed",
     checks: [
       "Driver's name & WhatsApp before pickup",
       "Stops are yours — never a sales stop",
@@ -36,8 +36,8 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
     ],
   },
   fr: {
-    ratingText: "5.0 · 7 avis Google",
-    verifiedLabel: "Chauffeurs Agréés au Maroc",
+    ratingText: "Noté 5.0 sur Google",
+    verifiedLabel: "Plus de 900 transferts réalisés",
     checks: [
       "Nom & WhatsApp du chauffeur avant le départ",
       "Vos arrêts au choix — aucun arrêt commercial",
@@ -54,8 +54,8 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
     ],
   },
   es: {
-    ratingText: "5.0 · 7 reseñas en Google",
-    verifiedLabel: "Chóferes con Licencia en Marruecos",
+    ratingText: "Valorados con 5.0 en Google",
+    verifiedLabel: "Más de 900 traslados realizados",
     checks: [
       "Nombre y WhatsApp del chófer antes del viaje",
       "Sus paradas a medida — nunca paradas comerciales",
@@ -72,8 +72,8 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
     ],
   },
   it: {
-    ratingText: "5.0 · 7 recensioni Google",
-    verifiedLabel: "Autisti con Licenza in Marocco",
+    ratingText: "Valutati 5.0 su Google",
+    verifiedLabel: "Oltre 900 transfer effettuati",
     checks: [
       "Nome e WhatsApp dell'autista prima del viaggio",
       "Soste a vostra scelta — mai soste commerciali",
@@ -90,8 +90,8 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
     ],
   },
   de: {
-    ratingText: "5.0 · 7 Google-Bewertungen",
-    verifiedLabel: "Lizenzierte Chauffeure in Marokko",
+    ratingText: "5,0 bei Google bewertet",
+    verifiedLabel: "Über 900 durchgeführte Transfers",
     checks: [
       "Fahrername & WhatsApp vor der Abholung",
       "Ihre Wunschstopps — keine Verkaufsstopps",
@@ -108,8 +108,8 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
     ],
   },
   ar: {
-    ratingText: "5.0 · 7 تقييمات على Google",
-    verifiedLabel: "سائقون مرخصون في المغرب",
+    ratingText: "تقييم 5.0 على Google",
+    verifiedLabel: "أكثر من 900 رحلة توصيل منجزة",
     checks: [
       "اسم السائق ورقم واتساب قبل الرحلة",
       "الوقفات باختيارك — بدون أي توقف تسويقي",
@@ -126,8 +126,8 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
     ],
   },
   pt: {
-    ratingText: "5.0 · 7 avaliações Google",
-    verifiedLabel: "Motoristas Licenciados em Marrocos",
+    ratingText: "Avaliados com 5.0 no Google",
+    verifiedLabel: "Mais de 900 transfers realizados",
     checks: [
       "Nome e WhatsApp do motorista antes da viagem",
       "Paragens à sua escolha — nunca paragens comerciais",
@@ -144,8 +144,8 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
     ],
   },
   nl: {
-    ratingText: "5.0 · 7 Google-reviews",
-    verifiedLabel: "Erkende Chauffeurs in Marokko",
+    ratingText: "Beoordeeld met 5.0 op Google",
+    verifiedLabel: "Meer dan 900 transfers uitgevoerd",
     checks: [
       "Naam & WhatsApp van chauffeur voor vertrek",
       "Uw eigen stops — nooit een verkoopstop",
