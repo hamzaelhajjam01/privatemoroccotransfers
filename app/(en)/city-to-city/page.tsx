@@ -104,7 +104,7 @@ export default function CityToCityPage() {
           </div>
           <div className="listing-grid">
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-essaouira.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/essaouira.jpg)" }}>
                 <span className="listing-badge">
                   {"City-to-City Transfers"}
                 </span>
@@ -150,7 +150,7 @@ export default function CityToCityPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-agadir.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/agadir.jpg)" }}>
                 <span className="listing-badge">
                   {"City-to-City Transfers"}
                 </span>
@@ -196,7 +196,7 @@ export default function CityToCityPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-merzouga.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/fes.jpg)" }}>
                 <span className="listing-badge">
                   {"City-to-City Transfers"}
                 </span>
@@ -242,7 +242,7 @@ export default function CityToCityPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-casablanca.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/casablanca.jpg)" }}>
                 <span className="listing-badge">
                   {"City-to-City Transfers"}
                 </span>
@@ -288,7 +288,7 @@ export default function CityToCityPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/hero-tours.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/merzouga.jpg)" }}>
                 <span className="listing-badge">
                   {"City-to-City Transfers"}
                 </span>
@@ -334,7 +334,7 @@ export default function CityToCityPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-essaouira.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/ouarzazate.jpg)" }}>
                 <span className="listing-badge">
                   {"City-to-City Transfers"}
                 </span>

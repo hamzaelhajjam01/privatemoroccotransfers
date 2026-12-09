@@ -1,9 +1,8 @@
 "use client";
 
 import { useState, useMemo } from "react";
-import Link from "next/link";
 import Icon from "./Icon";
-import { EUR_RATE } from "@/lib/currency";
+import RoutePricingTable from "./RoutePricingTable";
 import { whatsappUrl } from "@/lib/site";
 import { getLocalizedPlace, type LanguageCode } from "@/lib/i18n";
 import type { RouteItem } from "@/app/(en)/transfers/[slug]/page";
@@ -406,7 +405,7 @@ export default function TransferDirectory({
         </span>
       </div>
 
-      {/* Grid of Route Cards */}
+      {/* Image-Free Multi-Vehicle Pricing Table */}
       {filteredRoutes.length === 0 ? (
         <div
           style={{
@@ -432,70 +431,14 @@ export default function TransferDirectory({
           </a>
         </div>
       ) : (
-        <div className="listing-grid">
-          {filteredRoutes.map((route) => {
-            const mad = Math.round(route.price_sedan * EUR_RATE);
-            const fromName = getLocalizedPlace(route.from, safeLang);
-            const toName = getLocalizedPlace(route.to, safeLang);
-
-            return (
-              <div key={route.slug} className="listing-card">
-                <div
-                  className="listing-img"
-                  style={{
-                    backgroundImage: route.slug.includes("essaouira")
-                      ? "url(/img/routes/marrakech-essaouira.webp)"
-                      : route.slug.includes("agadir")
-                      ? "url(/img/routes/marrakech-agadir.webp)"
-                      : route.slug.includes("merzouga")
-                      ? "url(/img/routes/marrakech-merzouga.webp)"
-                      : "url(/img/hero-city-to-city.webp)",
-                  }}
-                >
-                  <span className="listing-badge">{ui.badgePrivate}</span>
-                  <span className="listing-fixed-badge">{ui.badgeFixed}</span>
-                </div>
-                <div className="listing-body">
-                  <h3 className="listing-title">
-                    <Link href={`${linkPrefix}${route.slug}`}>
-                      {fromName} {isRtl ? "←" : "→"} {toName}
-                    </Link>
-                  </h3>
-                  <div className="listing-features">
-                    <span className="feature-tag">{route.distance}</span>
-                    <span className="feature-tag">~{route.duration}</span>
-                    <span className="feature-tag">{ui.paxLabel}</span>
-                  </div>
-                  <ul className="listing-includes">
-                    <li>{ui.bDriver}</li>
-                    <li>{ui.bDoor}</li>
-                    <li>{ui.bDeposit}</li>
-                  </ul>
-                  <div className="listing-footer">
-                    <div>
-                      <div className="listing-price-from">{ui.fromSedan}</div>
-                      <div className="listing-price-amount">
-                        €{route.price_sedan}{" "}
-                        <span style={{ fontSize: "13px", color: "var(--muted)" }}>
-                          {isRtl ? "تقديري" : safeLang === "de" ? "ca." : safeLang === "it" ? "stima" : safeLang === "nl" ? "gesch." : "est."} ({mad.toLocaleString()} MAD)
-                        </span>
-                      </div>
-                    </div>
-                    <div style={{ display: "flex", gap: "8px" }}>
-                      <Link
-                        href={`${linkPrefix}${route.slug}`}
-                        className="btn btn-black"
-                        style={{ padding: "10px 18px", fontSize: "14px", minWidth: "0" }}
-                      >
-                        {ui.ctaLabel}
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            );
-          })}
-        </div>
+        <RoutePricingTable
+          rows={filteredRoutes}
+          lang={safeLang}
+          linkPrefix={linkPrefix}
+          getPlaceName={(raw) => getLocalizedPlace(raw, safeLang)}
+          infoLabel={ui.ctaLabel}
+          analyticsSource="Transfers directory"
+        />
       )}
     </div>
   );

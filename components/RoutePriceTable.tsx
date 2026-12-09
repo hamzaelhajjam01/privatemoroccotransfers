@@ -8,18 +8,13 @@
  * - "Book" (or tapping a price) opens the booking popup with route, vehicle, trip type and price.
  * - Shows the first rows; "Show all routes" expands the rest.
  */
-import { useEffect, useMemo, useState } from "react";
-import Link from "next/link";
+import { useMemo } from "react";
 import routeData from "@/content/route-prices.json";
-import { convertPrice, type Currency } from "@/lib/currency";
-import { openWhatsApp } from "@/lib/site";
+import type { RouteTableRow } from "@/lib/route-table-copy";
+import RoutePricingTable from "./RoutePricingTable";
 import { LOCATIONS } from "./widget-locations";
 
-type Route = {
-  slug: string; from: string; to: string; distance: string; duration: string;
-  price_sedan: number; price_van: number; price_minibus: number;
-};
-const BY_SLUG = new Map((routeData as Route[]).map((r) => [r.slug, r]));
+const BY_SLUG = new Map((routeData as RouteTableRow[]).map((r) => [r.slug, r]));
 
 /** Order shown on the homepage; the first VISIBLE rows are open, the rest behind "Show all". */
 const SLUGS = [
@@ -53,47 +48,6 @@ const SLUGS = [
 ];
 const VISIBLE = 5;
 
-type Copy = {
-  oneWay: string; roundTrip: string; returnOff: string;
-  route: string; duration: string; pax: [string, string, string]; veh: [string, string, string];
-  from: string; est: string; book: string; tip: string; more: (n: number) => string; less: string; roundNote: string;
-  msg: (p: { from: string; to: string; veh: string; trip: string; price: string }) => string;
-};
-const T: Record<string, Copy> = {
-  en: { oneWay: "One way", roundTrip: "Round trip", returnOff: "−5% return", route: "Route", duration: "Duration",
-    pax: ["1–4 passengers", "5–7 passengers", "8–14 passengers"], veh: ["sedan", "van", "minibus"],
-    from: "from", est: "est.", book: "Book", tip: "Estimated rates per vehicle · Tap a price to confirm on WhatsApp", more: (n) => `Show all ${n} routes`, less: "Show fewer routes", roundNote: "Return journey included, 5% off the way back.",
-    msg: (p) => `Hello! I'd like to book a private transfer from ${p.from} to ${p.to} (${p.veh}, ${p.trip}) – ${p.price} est.` },
-  fr: { oneWay: "Aller simple", roundTrip: "Aller-retour", returnOff: "−5 % au retour", route: "Trajet", duration: "Durée",
-    pax: ["1–4 passagers", "5–7 passagers", "8–14 passagers"], veh: ["berline", "van", "minibus"],
-    from: "depuis", est: "est.", book: "Réserver", tip: "Tarifs estimés par véhicule · Touchez un prix pour confirmer", more: (n) => `Voir les ${n} trajets`, less: "Voir moins de trajets", roundNote: "Retour inclus, −5 % sur le trajet retour.",
-    msg: (p) => `Bonjour ! Je souhaite réserver un transfert privé de ${p.from} à ${p.to} (${p.veh}, ${p.trip}) – ${p.price} est.` },
-  es: { oneWay: "Solo ida", roundTrip: "Ida y vuelta", returnOff: "−5 % vuelta", route: "Ruta", duration: "Duración",
-    pax: ["1–4 pasajeros", "5–7 pasajeros", "8–14 pasajeros"], veh: ["sedán", "van", "minibús"],
-    from: "desde", est: "est.", book: "Reservar", tip: "Tarifas estimadas por vehículo · Toque un precio para confirmar", more: (n) => `Ver las ${n} rutas`, less: "Ver menos rutas", roundNote: "Vuelta incluida, 5 % de descuento en el regreso.",
-    msg: (p) => `¡Hola! Quiero reservar un traslado privado desde ${p.from} a ${p.to} (${p.veh}, ${p.trip}) – ${p.price} est.` },
-  it: { oneWay: "Solo andata", roundTrip: "Andata e ritorno", returnOff: "−5% ritorno", route: "Tratta", duration: "Durata",
-    pax: ["1–4 passeggeri", "5–7 passeggeri", "8–14 passeggeri"], veh: ["berlina", "van", "minibus"],
-    from: "da", est: "stima", book: "Prenota", tip: "Tariffe stimate per veicolo · Toccate un prezzo per confermare", more: (n) => `Mostra tutte le ${n} tratte`, less: "Mostra meno tratte", roundNote: "Ritorno incluso, 5% di sconto sul ritorno.",
-    msg: (p) => `Buongiorno! Vorrei prenotare un transfer privato da ${p.from} a ${p.to} (${p.veh}, ${p.trip}) – ${p.price} stima.` },
-  de: { oneWay: "Einfach", roundTrip: "Hin & zurück", returnOff: "−5 % Rückfahrt", route: "Strecke", duration: "Dauer",
-    pax: ["1–4 Personen", "5–7 Personen", "8–14 Personen"], veh: ["Limousine", "Van", "Minibus"],
-    from: "ab", est: "ca.", book: "Buchen", tip: "Geschätzte Preise pro Fahrzeug · Tippen zum Bestätigen", more: (n) => `Alle ${n} Strecken anzeigen`, less: "Weniger Strecken anzeigen", roundNote: "Rückfahrt inklusive, 5 % Rabatt auf die Rückfahrt.",
-    msg: (p) => `Guten Tag! Ich möchte einen privaten Transfer von ${p.from} nach ${p.to} buchen (${p.veh}, ${p.trip}) – ca. ${p.price}.` },
-  ar: { oneWay: "ذهاب فقط", roundTrip: "ذهاب وعودة", returnOff: "خصم 5% على العودة", route: "المسار", duration: "المدة",
-    pax: ["1–4 ركاب", "5–7 ركاب", "8–14 راكباً"], veh: ["سيدان", "فان", "ميني باص"],
-    from: "من", est: "تقديري", book: "احجز", tip: "أسعار تقديرية لكل سيارة · اضغط على السعر للتأكيد", more: (n) => `عرض جميع المسارات (${n})`, less: "عرض مسارات أقل", roundNote: "العودة مشمولة، مع خصم 5% على طريق العودة.",
-    msg: (p) => `السلام عليكم! أود حجز توصيل خاص من ${p.from} إلى ${p.to} (${p.veh}، ${p.trip}) – ${p.price} تقديري.` },
-  pt: { oneWay: "Só ida", roundTrip: "Ida e volta", returnOff: "−5% regresso", route: "Rota", duration: "Duração",
-    pax: ["1–4 passageiros", "5–7 passageiros", "8–14 passageiros"], veh: ["sedan", "carrinha", "minibus"],
-    from: "desde", est: "est.", book: "Reservar", tip: "Tarifas estimadas por viatura · Toque num preço para confirmar", more: (n) => `Ver as ${n} rotas`, less: "Ver menos rotas", roundNote: "Regresso incluído, 5% de desconto na volta.",
-    msg: (p) => `Olá! Gostaria de reservar um transfer privado de ${p.from} para ${p.to} (${p.veh}, ${p.trip}) – ${p.price} est.` },
-  nl: { oneWay: "Enkele reis", roundTrip: "Retour", returnOff: "−5% terugreis", route: "Route", duration: "Reistijd",
-    pax: ["1–4 passagiers", "5–7 passagiers", "8–14 passagiers"], veh: ["sedan", "van", "minibus"],
-    from: "vanaf", est: "gesch.", book: "Boeken", tip: "Geschatte tarieven per voertuig · Tik op een prijs om te bevestigen", more: (n) => `Toon alle ${n} routes`, less: "Toon minder routes", roundNote: "Terugreis inbegrepen, 5% korting op de terugweg.",
-    msg: (p) => `Hallo! Ik wil graag een privétransfer boeken van ${p.from} naar ${p.to} (${p.veh}, ${p.trip}) – ${p.price} gesch.` },
-};
-
 /** Route name in the page language (falls back to the English name from routes.json). */
 const NAME = new Map<string, Record<string, string>>();
 for (const l of LOCATIONS) for (const r of l.routes) NAME.set(r, l.names as Record<string, string>);
@@ -103,97 +57,17 @@ const placeName = (raw: string, lang: string) => {
 };
 
 export default function RoutePriceTable({ lang = "en" }: { lang?: string }) {
-  const c = T[lang] || T.en;
-  const [round, setRound] = useState(false);
-  const [all, setAll] = useState(false);
-  const [currency, setCurrency] = useState<Currency>("EUR");
-
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem("pmt_currency") as Currency | null;
-      if (saved) setCurrency(saved);
-    } catch {}
-    const onChange = (e: Event) => setCurrency(((e as CustomEvent<string>).detail as Currency) || "EUR");
-    window.addEventListener("pmt_currency_changed", onChange);
-    return () => window.removeEventListener("pmt_currency_changed", onChange);
-  }, []);
-
-  const rows = useMemo(() => SLUGS.map((s) => BY_SLUG.get(s)).filter((r): r is Route => !!r), []);
-  const shown = all ? rows : rows.slice(0, VISIBLE);
+  const rows = useMemo(() => SLUGS.map((s) => BY_SLUG.get(s)).filter((r): r is RouteTableRow => !!r), []);
   const prefix = lang === "en" ? "" : `/${lang}`;
-  const eur = (v: number) => (round ? Math.round(v * 1.95) : v);
-  const fmt = (v: number) => convertPrice(eur(v), currency).formatted;
-
-  function book(r: Route, tier: 0 | 1 | 2) {
-    const price = [r.price_sedan, r.price_van, r.price_minibus][tier];
-    const from = placeName(r.from, lang);
-    const to = placeName(r.to, lang);
-    openWhatsApp(
-      c.msg({ from, to, veh: c.veh[tier], trip: round ? c.roundTrip.toLowerCase() : c.oneWay.toLowerCase(), price: `€${eur(price)}` }),
-      { route: `${from} → ${to}`, value: eur(price), label: `Homepage price table (${round ? "round" : "one way"}, ${c.veh[tier]})` }
-    );
-  }
 
   return (
-    <div className="rpt">
-      <div className="rpt-switch" role="tablist" aria-label={`${c.oneWay} / ${c.roundTrip}`}>
-        <button type="button" role="tab" aria-selected={!round} className={!round ? "on" : ""} onClick={() => setRound(false)}>
-          {c.oneWay}
-        </button>
-        <button type="button" role="tab" aria-selected={round} className={round ? "on" : ""} onClick={() => setRound(true)}>
-          {c.roundTrip} <span className="rpt-off">{c.returnOff}</span>
-        </button>
-      </div>
-      {round && <p className="rpt-note">{c.roundNote}</p>}
-      <p className="rpt-tip">{c.tip}</p>
-
-      <div className="rpt-table" role="table">
-        <div className="rpt-row rpt-head" role="row">
-          <span role="columnheader">{c.route}</span>
-          <span role="columnheader">{c.duration}</span>
-          {c.pax.map((p, i) => (
-            <span role="columnheader" key={p} className="rpt-num">
-              {p}
-              <small>({c.veh[i]})</small>
-            </span>
-          ))}
-          <span role="columnheader" aria-hidden="true" />
-        </div>
-
-        {shown.map((r) => {
-          const from = placeName(r.from, lang);
-          const to = placeName(r.to, lang);
-          return (
-            <div className="rpt-row" role="row" key={r.slug}>
-              <span role="cell" className="rpt-route">
-                <Link href={`${prefix}/transfers/${r.slug}`} className="rpt-to">{to}</Link>
-                <span className="rpt-from">{c.from} {from} · {r.distance}</span>
-              </span>
-              <span role="cell" className="rpt-dur">{r.duration}</span>
-              {([0, 1, 2] as const).map((tier) => (
-                <span role="cell" key={tier} className={`rpt-num rpt-p${tier}`}>
-                  <button type="button" className="rpt-price" onClick={() => book(r, tier)} aria-label={`${c.book}: ${from} → ${to}, ${c.veh[tier]}, ${fmt([r.price_sedan, r.price_van, r.price_minibus][tier])} ${c.est}`}>
-                    <span className="rpt-veh">{c.veh[tier]}</span>
-                    {fmt([r.price_sedan, r.price_van, r.price_minibus][tier])} <small style={{ fontSize: "0.7em", fontWeight: 400 }}>{c.est}</small>
-                  </button>
-                </span>
-              ))}
-              <span role="cell" className="rpt-act">
-                <button type="button" className="btn btn-black rpt-book" onClick={() => book(r, 0)}>
-                  {c.book}
-                </button>
-              </span>
-            </div>
-          );
-        })}
-      </div>
-
-      {rows.length > VISIBLE && (
-        <button type="button" className="rpt-more" aria-expanded={all} onClick={() => setAll((a) => !a)}>
-          {all ? c.less : c.more(rows.length)}
-          <span className={`rpt-more-caret${all ? " up" : ""}`} aria-hidden="true" />
-        </button>
-      )}
-    </div>
+    <RoutePricingTable
+      rows={rows}
+      lang={lang}
+      linkPrefix={`${prefix}/transfers/`}
+      getPlaceName={(raw) => placeName(raw, lang)}
+      initialVisible={VISIBLE}
+      analyticsSource="Homepage price table"
+    />
   );
 }

@@ -240,9 +240,51 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: var(--track); line-height: 1;
 }
 .logo { font-size: 28px; letter-spacing: -0.05em; line-height: 1; white-space: nowrap; }
 .logo span { color: inherit; }
-.nav-links { display: flex; gap: 22px; }
-.nav-links a { font-size: 15px; opacity: .85; }
-.nav-links a:hover, .nav-links a.active { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+.nav-links { display: flex; align-items: center; gap: 22px; }
+.nav-links a, .nav-dd-btn { font-size: 15px; opacity: .85; }
+.nav-links a:hover, .nav-links a.active,
+.nav-dd-btn:hover, .nav-dd-btn.active { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Architectural image-free Transfers dropdown */
+.nav-dd { position: relative; display: inline-flex; align-items: center; }
+.nav-dd-btn {
+  display: inline-flex; align-items: center; gap: 7px; padding: 8px 0;
+  color: inherit; background: transparent; border: 0; font: inherit; cursor: pointer;
+}
+.nav-dd-caret {
+  width: 6px; height: 6px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg); transition: transform .18s;
+}
+.nav-dd.open .nav-dd-caret { transform: translateY(1px) rotate(-135deg); }
+.nav-dd-menu {
+  display: none; position: absolute; top: 100%; left: 0; min-width: 340px; max-width: min(380px, 92vw);
+  background: #fff; color: #000; border: 1px solid var(--rule); box-shadow: 0 20px 44px rgba(0, 0, 0, .24);
+  z-index: 1200; text-align: start;
+}
+[dir="rtl"] .nav-dd-menu { left: auto; right: 0; }
+.nav-dd.open .nav-dd-menu { display: block; }
+.nav-dd-group { padding: 14px 16px 10px; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 2px; }
+.nav-dd-kicker {
+  display: block; font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 6px;
+}
+.nav-dd-item {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
+  padding: 7px 8px; margin: 0 -8px; font-size: 14px; color: #000; text-decoration: none;
+  opacity: 1 !important; transition: background-color .14s;
+}
+.nav-dd-item:hover { background: var(--sand); text-decoration: none !important; color: #000; }
+.nav-dd-price {
+  font-weight: 500; font-size: 14px; color: var(--gold-deep); white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.nav-dd-price small { font-weight: 400; font-size: 11px; color: var(--muted); }
+.nav-dd-footer {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 13px 16px; background: var(--sand); color: var(--gold-deep); font-size: 13.5px; font-weight: 500;
+  text-decoration: none; opacity: 1 !important; transition: background-color .14s;
+}
+.nav-dd-footer:hover { background: #E9DEC9; color: #000; text-decoration: none !important; }
 .nav-right { display: flex; justify-content: flex-end; align-items: center; gap: 16px; }
 .lang-toggle { font-size: 14px; opacity: .7; }
 .lang-toggle span { opacity: 1; }
@@ -731,6 +773,15 @@ body:has(.mobile-nav.open) .wa-float,
 .listing-img { aspect-ratio: 4/3; background: #E4E4E4 center/cover; position: relative; display: flex; align-items: flex-end; padding: 12px; font-size: 14px; color: #6B6B6B; }
 .listing-badge, .listing-fixed-badge { position: absolute; top: 12px; background: #fff; color: #000; font-family: var(--mono); font-size: 11px; text-transform: uppercase; padding: 4px 8px; }
 .listing-badge { left: 12px; } .listing-fixed-badge { right: 12px; background: #000; color: #fff; }
+.listing-card-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  padding: 12px 14px; background: var(--sand); border: 1px solid var(--rule);
+}
+.listing-card-head .listing-badge,
+.listing-card-head .listing-fixed-badge {
+  position: static; top: auto; left: auto; right: auto;
+}
+.listing-card-head .listing-badge { border: 1px solid var(--rule); }
 .listing-body { padding-top: 16px; }
 .listing-title { font-size: var(--fs-h3); margin-bottom: 14px; letter-spacing: -0.04em; }
 .listing-features { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }

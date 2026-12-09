@@ -59,7 +59,7 @@ const CITY_LISTINGS = [
     priceEur: 90,
     priceMad: 980,
     desc: "Autoroute et route côtière. Arrêt photo possible auprès des chèvres sur les arganiers.",
-    bg: "/img/routes/marrakech-essaouira.webp",
+    bg: "/img/cities/essaouira.jpg",
   },
   {
     category: "marrakech",
@@ -70,7 +70,7 @@ const CITY_LISTINGS = [
     priceEur: 135,
     priceMad: 1480,
     desc: "Autoroute moderne A3 traversant le Haut Atlas. Dépose directe à votre surf camp ou resort.",
-    bg: "/img/routes/marrakech-agadir.webp",
+    bg: "/img/cities/agadir.jpg",
   },
   {
     category: "casablanca",
@@ -81,7 +81,7 @@ const CITY_LISTINGS = [
     priceEur: 150,
     priceMad: 1650,
     desc: "Liaison autoroutière A7 de centre-ville à centre-ville ou vers votre riad dans la médina.",
-    bg: "/img/routes/marrakech-casablanca.webp",
+    bg: "/img/cities/marrakech.jpg",
   },
   {
     category: "marrakech",
@@ -92,7 +92,7 @@ const CITY_LISTINGS = [
     priceEur: 475,
     priceMad: 5225,
     desc: "Traversée du Haut Atlas et vallée du Dadès jusqu'aux dunes d'Erg Chebbi à Merzouga.",
-    bg: "/img/hero-tours.webp",
+    bg: "/img/cities/merzouga.jpg",
   },
   {
     category: "marrakech",
@@ -103,7 +103,7 @@ const CITY_LISTINGS = [
     priceEur: 415,
     priceMad: 4565,
     desc: "Grande liaison autoroutière via Casablanca ou via Beni Mellal avec arrêts déjeuner.",
-    bg: "/img/routes/marrakech-fes.webp",
+    bg: "/img/cities/fes.jpg",
   },
   {
     category: "marrakech",
@@ -114,7 +114,7 @@ const CITY_LISTINGS = [
     priceEur: 175,
     priceMad: 1925,
     desc: "Franchissement mythique du col du Tizi n'Tichka (2 260 m). Arrêts panoramiques garantis.",
-    bg: "/img/routes/marrakech-merzouga.webp",
+    bg: "/img/cities/ouarzazate.jpg",
   },
   {
     category: "fes",
@@ -125,7 +125,7 @@ const CITY_LISTINGS = [
     priceEur: 390,
     priceMad: 4290,
     desc: "Descente à travers le Moyen Atlas, Ifrane et la vallée du Ziz jusqu'aux dunes du Sahara.",
-    bg: "/img/blog/sahara-merzouga.webp",
+    bg: "/img/cities/merzouga.jpg",
   },
   {
     category: "casablanca",
@@ -136,7 +136,7 @@ const CITY_LISTINGS = [
     priceEur: 330,
     priceMad: 3630,
     desc: "Liaison directe le long de la côte atlantique via El Jadida et Safi jusqu'à la médina d'Essaouira.",
-    bg: "/img/routes/marrakech-essaouira.webp",
+    bg: "/img/cities/essaouira.jpg",
   },
 ];
 

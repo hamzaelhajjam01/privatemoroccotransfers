@@ -120,7 +120,7 @@ export default function AirportTransfersPage() {
           </div>
           <div className="listing-grid">
             <div className="listing-card" data-category="marrakech">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/blog/airport-transfer-card.webp)" }}>
+              <div className="listing-card-head">
                 <span className="listing-badge">
                   {"Airport Transfer"}
                 </span>
@@ -174,7 +174,7 @@ export default function AirportTransfersPage() {
               </div>
             </div>
             <div className="listing-card" data-category="marrakech">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/hero-day-trips.webp)" }}>
+              <div className="listing-card-head">
                 <span className="listing-badge">
                   {"Airport Transfer"}
                 </span>
@@ -230,7 +230,7 @@ export default function AirportTransfersPage() {
               </div>
             </div>
             <div className="listing-card" data-category="casablanca">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/fleet-scenes/mercedes-e-class.webp)" }}>
+              <div className="listing-card-head">
                 <span className="listing-badge">
                   {"Airport Transfer"}
                 </span>
@@ -284,7 +284,7 @@ export default function AirportTransfersPage() {
               </div>
             </div>
             <div className="listing-card" data-category="agadir">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-agadir.webp)" }}>
+              <div className="listing-card-head">
                 <span className="listing-badge">
                   {"Airport Transfer"}
                 </span>
@@ -338,7 +338,7 @@ export default function AirportTransfersPage() {
               </div>
             </div>
             <div className="listing-card" data-category="fes">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/fleet-scenes/skoda-octavia.webp)" }}>
+              <div className="listing-card-head">
                 <span className="listing-badge">
                   {"Airport Transfer"}
                 </span>

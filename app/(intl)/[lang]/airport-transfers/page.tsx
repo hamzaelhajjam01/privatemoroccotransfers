@@ -420,10 +420,7 @@ export default async function LocalizedAirportTransfersPage({ params }: Props) {
 
               return (
                 <div key={item.slug} className="listing-card">
-                  <div
-                    className="listing-img"
-                    style={{ backgroundImage: `url(${item.bg})` }}
-                  >
+                  <div className="listing-card-head">
                     <span className="listing-badge">{c.badgeAirport}</span>
                     <span className="listing-fixed-badge">{c.badgeFixed}</span>
                   </div>

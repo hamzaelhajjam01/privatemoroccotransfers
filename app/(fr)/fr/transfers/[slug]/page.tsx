@@ -990,16 +990,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 const relToFr = getFrPlace(rel.to);
                 return (
                   <div key={rel.slug} className="listing-card">
-                    <div
-                      className="listing-img"
-                      style={{
-                        backgroundImage: rel.slug.includes("essaouira")
-                          ? "url(/img/routes/marrakech-essaouira.webp)"
-                          : rel.slug.includes("agadir")
-                          ? "url(/img/routes/marrakech-agadir.webp)"
-                          : "url(/img/hero-city-to-city.webp)",
-                      }}
-                    >
+                    <div className="listing-card-head">
                       <span className="listing-badge">Transfert Privé</span>
                       <span className="listing-fixed-badge">Tarif Estimé</span>
                     </div>

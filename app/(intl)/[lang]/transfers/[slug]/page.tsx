@@ -1018,16 +1018,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
                 const relTo = getLocalizedPlace(rel.to, intlLang as LanguageCode);
                 return (
                   <div key={rel.slug} className="listing-card">
-                    <div
-                      className="listing-img"
-                      style={{
-                        backgroundImage: rel.slug.includes("essaouira")
-                          ? "url(/img/routes/marrakech-essaouira.webp)"
-                          : rel.slug.includes("agadir")
-                          ? "url(/img/routes/marrakech-agadir.webp)"
-                          : "url(/img/hero-city-to-city.webp)",
-                      }}
-                    >
+                    <div className="listing-card-head">
                       <span className="listing-badge">{u.related.badge}</span>
                       <span className="listing-fixed-badge">{u.related.fixedBadge}</span>
                     </div>

@@ -220,7 +220,7 @@ export default function PortugueseHomePage() {
         </div>
       </section>
 
-      <section className="section">
+      <section id="prices" style={{ scrollMarginTop: "112px" }} className="section">
         <div className="wrap">
           <div className="head">
             <h2 className="huge">{"Rotas populares"}</h2>

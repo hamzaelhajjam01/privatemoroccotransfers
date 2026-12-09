@@ -32,7 +32,7 @@ const CITY_ROUTES = [
     duration: "~2.5h",
     priceEur: 90,
     priceMad: 990,
-    bg: "/img/routes/marrakech-essaouira.webp",
+    bg: "/img/cities/essaouira.jpg",
   },
   {
     title: {
@@ -48,7 +48,7 @@ const CITY_ROUTES = [
     duration: "~3h",
     priceEur: 135,
     priceMad: 1485,
-    bg: "/img/routes/marrakech-agadir.webp",
+    bg: "/img/cities/agadir.jpg",
   },
   {
     title: {
@@ -64,7 +64,7 @@ const CITY_ROUTES = [
     duration: "~2.5h",
     priceEur: 150,
     priceMad: 1650,
-    bg: "/img/hero-city-to-city.webp",
+    bg: "/img/cities/marrakech.jpg",
   },
   {
     title: {
@@ -80,7 +80,7 @@ const CITY_ROUTES = [
     duration: "~4h",
     priceEur: 175,
     priceMad: 1925,
-    bg: "/img/routes/marrakech-essaouira.webp",
+    bg: "/img/cities/ouarzazate.jpg",
   },
   {
     title: {
@@ -96,7 +96,7 @@ const CITY_ROUTES = [
     duration: "~8.5h",
     priceEur: 475,
     priceMad: 5225,
-    bg: "/img/routes/marrakech-merzouga.webp",
+    bg: "/img/cities/merzouga.jpg",
   },
   {
     title: {
@@ -112,7 +112,7 @@ const CITY_ROUTES = [
     duration: "~7h",
     priceEur: 390,
     priceMad: 4290,
-    bg: "/img/blog/sahara-merzouga.webp",
+    bg: "/img/cities/merzouga.jpg",
   },
 ];
 

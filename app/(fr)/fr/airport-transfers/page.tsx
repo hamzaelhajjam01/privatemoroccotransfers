@@ -173,7 +173,7 @@ export default function FrenchAirportTransfersPage() {
               const live = getRoutePriceEur(item.slug, item.priceEur);
               return (
               <div key={item.slug} className="listing-card" data-category={item.category}>
-                <div className="listing-img" style={{ backgroundImage: `url(${item.bg})` }}>
+                <div className="listing-card-head">
                   <span className="listing-badge">Transfert Aéroport</span>
                   <span className="listing-fixed-badge">Tarif Estimé</span>
                 </div>

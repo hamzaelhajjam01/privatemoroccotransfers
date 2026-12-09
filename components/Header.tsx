@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import routeData from "@/content/route-prices.json";
+import { convertPrice, type Currency } from "@/lib/currency";
 import {
   getLangFromPathname,
   getLocalizedPath,
@@ -17,6 +19,132 @@ import { offersFor, type OfferKey } from "@/lib/offer-bar";
 
 const RENTAL_FROM_EUR = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 
+const ROUTE_SEDAN_EUR = new Map<string, number>(
+  (routeData as Array<{ slug: string; price_sedan: number }>).map((r) => [r.slug, r.price_sedan])
+);
+
+const DROPDOWN_COPY: Record<
+  LanguageCode,
+  {
+    popularHeading: string;
+    airportHeading: string;
+    allFooter: string;
+    est: string;
+    routes: {
+      essaouira: string;
+      casablanca: string;
+      agadir: string;
+      airportMedina: string;
+      airportPalmeraie: string;
+    };
+  }
+> = {
+  en: {
+    popularHeading: "Popular routes",
+    airportHeading: "Airport transfers",
+    allFooter: "All 119 routes · custom quote",
+    est: "est.",
+    routes: {
+      essaouira: "Marrakech → Essaouira",
+      casablanca: "Marrakech → Casablanca",
+      agadir: "Marrakech → Agadir",
+      airportMedina: "Marrakech Airport → Medina",
+      airportPalmeraie: "Marrakech Airport → Palmeraie",
+    },
+  },
+  fr: {
+    popularHeading: "Trajets populaires",
+    airportHeading: "Transferts aéroport",
+    allFooter: "Les 119 trajets · devis sur mesure",
+    est: "est.",
+    routes: {
+      essaouira: "Marrakech → Essaouira",
+      casablanca: "Marrakech → Casablanca",
+      agadir: "Marrakech → Agadir",
+      airportMedina: "Aéroport Marrakech → Médina",
+      airportPalmeraie: "Aéroport Marrakech → Palmeraie",
+    },
+  },
+  es: {
+    popularHeading: "Rutas populares",
+    airportHeading: "Traslados aeropuerto",
+    allFooter: "Las 119 rutas · presupuesto a medida",
+    est: "est.",
+    routes: {
+      essaouira: "Marrakech → Essaouira",
+      casablanca: "Marrakech → Casablanca",
+      agadir: "Marrakech → Agadir",
+      airportMedina: "Aeropuerto Marrakech → Medina",
+      airportPalmeraie: "Aeropuerto Marrakech → Palmeraie",
+    },
+  },
+  it: {
+    popularHeading: "Tratte popolari",
+    airportHeading: "Transfer aeroporto",
+    allFooter: "Tutte le 119 tratte · preventivo",
+    est: "stima",
+    routes: {
+      essaouira: "Marrakech → Essaouira",
+      casablanca: "Marrakech → Casablanca",
+      agadir: "Marrakech → Agadir",
+      airportMedina: "Aeroporto Marrakech → Medina",
+      airportPalmeraie: "Aeroporto Marrakech → Palmeraie",
+    },
+  },
+  de: {
+    popularHeading: "Beliebte Strecken",
+    airportHeading: "Flughafentransfers",
+    allFooter: "Alle 119 Strecken · Wunschquote",
+    est: "ca.",
+    routes: {
+      essaouira: "Marrakesch → Essaouira",
+      casablanca: "Marrakesch → Casablanca",
+      agadir: "Marrakesch → Agadir",
+      airportMedina: "Flughafen Marrakesch → Medina",
+      airportPalmeraie: "Flughafen Marrakesch → Palmeraie",
+    },
+  },
+  ar: {
+    popularHeading: "المسارات الأكثر طلباً",
+    airportHeading: "توصيلات المطار",
+    allFooter: "جميع الـ 119 مساراً · عرض مخصص",
+    est: "تقديري",
+    routes: {
+      essaouira: "مراكش ← الصويرة",
+      casablanca: "مراكش ← الدار البيضاء",
+      agadir: "مراكش ← أكادير",
+      airportMedina: "مطار مراكش ← المدينة العتيقة",
+      airportPalmeraie: "مطار مراكش ← النخيل",
+    },
+  },
+  pt: {
+    popularHeading: "Rotas populares",
+    airportHeading: "Transferes aeroporto",
+    allFooter: "Todas as 119 rotas · orçamento",
+    est: "est.",
+    routes: {
+      essaouira: "Marraquexe → Essaouira",
+      casablanca: "Marraquexe → Casablanca",
+      agadir: "Marraquexe → Agadir",
+      airportMedina: "Aeroporto Marraquexe → Medina",
+      airportPalmeraie: "Aeroporto Marraquexe → Palmeraie",
+    },
+  },
+  nl: {
+    popularHeading: "Populaire routes",
+    airportHeading: "Luchthaventransfers",
+    allFooter: "Alle 119 routes · offerte op maat",
+    est: "gesch.",
+    routes: {
+      essaouira: "Marrakech → Essaouira",
+      casablanca: "Marrakech → Casablanca",
+      agadir: "Marrakech → Agadir",
+      airportMedina: "Luchthaven Marrakech → Medina",
+      airportPalmeraie: "Luchthaven Marrakech → Palmeraie",
+    },
+  },
+};
+
 export default function Header() {
   const pathname = usePathname();
   const router = useRouter();
@@ -28,22 +156,17 @@ export default function Header() {
   const [currency, setCurrency] = useState<string>("EUR");
   const [offerIdx, setOfferIdx] = useState(0);
   const [offerPaused, setOfferPaused] = useState(false);
+  const [transfersOpen, setTransfersOpen] = useState(false);
+  const ddRef = useRef<HTMLDivElement>(null);
 
   const currentLang = getLangFromPathname(pathname);
   const t = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
+  const ddCopy = DROPDOWN_COPY[currentLang] || DROPDOWN_COPY.en;
 
   const navLinks = [
     {
       href: currentLang === "en" ? "/transfers" : `/${currentLang}/transfers`,
       label: t.nav.transfers,
-    },
-    {
-      href: currentLang === "en" ? "/airport-transfers" : `/${currentLang}/airport-transfers`,
-      label: t.nav.airports,
-    },
-    {
-      href: currentLang === "en" ? "/city-to-city" : `/${currentLang}/city-to-city`,
-      label: t.nav.city_to_city,
     },
     {
       href: currentLang === "en" ? "/day-trips" : `/${currentLang}/day-trips`,
@@ -84,7 +207,26 @@ export default function Header() {
 
   useEffect(() => {
     setOpen(false);
+    setTransfersOpen(false);
   }, [pathname]);
+
+  useEffect(() => {
+    if (!transfersOpen) return;
+    const onPointerDown = (e: MouseEvent) => {
+      if (ddRef.current && !ddRef.current.contains(e.target as Node)) {
+        setTransfersOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setTransfersOpen(false);
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [transfersOpen]);
 
   useEffect(() => {
     try {
@@ -194,15 +336,99 @@ export default function Header() {
             <img src="/brand/logo-white.svg" alt="Private Morocco Transfers" width={209} height={40} />
           </Link>
           <div className="nav-links">
-            {navLinks.map((n) => (
-              <Link prefetch={false}
-                key={n.href}
-                href={n.href}
-                className={pathname.startsWith(n.href) ? "active" : undefined}
-              >
-                {n.label}
-              </Link>
-            ))}
+            {navLinks.map((n, idx) => {
+              if (idx === 0) {
+                const cur = (currency as Currency) || "EUR";
+                const fmt = (slug: string) => convertPrice(ROUTE_SEDAN_EUR.get(slug) ?? 0, cur).formatted;
+                const popularItems = [
+                  { slug: "marrakech-to-essaouira", label: ddCopy.routes.essaouira },
+                  { slug: "marrakech-to-casablanca", label: ddCopy.routes.casablanca },
+                  { slug: "marrakech-to-agadir", label: ddCopy.routes.agadir },
+                ];
+                const airportItems = [
+                  { slug: "marrakech-airport-to-marrakech", label: ddCopy.routes.airportMedina },
+                  { slug: "marrakech-airport-to-palmeraie-marrakech", label: ddCopy.routes.airportPalmeraie },
+                ];
+                return (
+                  <div
+                    key={n.href}
+                    ref={ddRef}
+                    className={`nav-dd${transfersOpen ? " open" : ""}`}
+                    onMouseEnter={() => setTransfersOpen(true)}
+                    onMouseLeave={() => setTransfersOpen(false)}
+                  >
+                    <button
+                      type="button"
+                      className={`nav-dd-btn${pathname.startsWith(n.href) ? " active" : ""}`}
+                      aria-expanded={transfersOpen}
+                      aria-haspopup="true"
+                      onClick={() => setTransfersOpen((v) => !v)}
+                    >
+                      <span>{n.label}</span>
+                      <span className="nav-dd-caret" aria-hidden="true" />
+                    </button>
+                    <div className="nav-dd-menu" role="menu">
+                      <div className="nav-dd-group">
+                        <span className="nav-dd-kicker">{ddCopy.popularHeading}</span>
+                        {popularItems.map((item) => (
+                          <Link
+                            key={item.slug}
+                            prefetch={false}
+                            role="menuitem"
+                            href={lp(`transfers/${item.slug}`)}
+                            className="nav-dd-item"
+                            onClick={() => setTransfersOpen(false)}
+                          >
+                            <span>{item.label}</span>
+                            <strong className="nav-dd-price">
+                              {fmt(item.slug)} <small>{ddCopy.est}</small>
+                            </strong>
+                          </Link>
+                        ))}
+                      </div>
+                      <div className="nav-dd-group">
+                        <span className="nav-dd-kicker">{ddCopy.airportHeading}</span>
+                        {airportItems.map((item) => (
+                          <Link
+                            key={item.slug}
+                            prefetch={false}
+                            role="menuitem"
+                            href={lp(`transfers/${item.slug}`)}
+                            className="nav-dd-item"
+                            onClick={() => setTransfersOpen(false)}
+                          >
+                            <span>{item.label}</span>
+                            <strong className="nav-dd-price">
+                              {fmt(item.slug)} <small>{ddCopy.est}</small>
+                            </strong>
+                          </Link>
+                        ))}
+                      </div>
+                      <Link
+                        prefetch={false}
+                        role="menuitem"
+                        href={n.href}
+                        className="nav-dd-footer"
+                        onClick={() => setTransfersOpen(false)}
+                      >
+                        <span>{ddCopy.allFooter}</span>
+                        <span aria-hidden="true">{currentLang === "ar" ? "←" : "→"}</span>
+                      </Link>
+                    </div>
+                  </div>
+                );
+              }
+              return (
+                <Link
+                  prefetch={false}
+                  key={n.href}
+                  href={n.href}
+                  className={pathname.startsWith(n.href) ? "active" : undefined}
+                >
+                  {n.label}
+                </Link>
+              );
+            })}
           </div>
           <div className="nav-right">
             <div className="currency-toggle">
