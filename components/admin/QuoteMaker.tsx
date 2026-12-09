@@ -104,35 +104,60 @@ function whatsappText(q: Quote, tier: Tier, tt: ReturnType<typeof totals>): stri
 
 /* ── Booking details for the agency: no prices, only what the driver needs ── */
 const NUM_EMOJI = ["1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣", "6️⃣", "7️⃣", "8️⃣", "9️⃣", "🔟"];
-const VEHICLE_AGENCY = ["Sedan", "SUV / 4x4", "Van", "Minibus"];
-function agencyDate(iso: string): string {
+type AgencyLang = "en" | "fr";
+const AG = {
+  en: {
+    title: "Booking request", client: "Client", contact: "Contact", pax: "pax",
+    vehicles: ["Sedan", "SUV / 4x4", "Van", "Minibus"],
+    transfer: "Transfer", days: "Driver at disposal", wait: "Extra waiting",
+    from: "From", to: "To", flight: "Flight", round: "Round trip",
+    nDays: (n: number) => `${n} day${n > 1 ? "s" : ""}`, since: "from",
+    nHours: (n: number) => `${n} hour${n > 1 ? "s" : ""}`,
+    outro: "Please confirm availability and the driver's name and phone. Thank you 🙏",
+    locale: "en-GB",
+  },
+  fr: {
+    title: "Demande de réservation", client: "Client", contact: "Contact", pax: "pers.",
+    vehicles: ["Berline", "SUV / 4x4", "Van", "Minibus"],
+    transfer: "Transfert", days: "Chauffeur à disposition", wait: "Attente supplémentaire",
+    from: "Départ", to: "Arrivée", flight: "Vol", round: "Aller-retour",
+    nDays: (n: number) => `${n} jour${n > 1 ? "s" : ""}`, since: "à partir du",
+    nHours: (n: number) => `${n} heure${n > 1 ? "s" : ""}`,
+    outro: "Merci de confirmer la disponibilité ainsi que le nom et le téléphone du chauffeur. Merci 🙏",
+    locale: "fr-FR",
+  },
+};
+function agencyDate(iso: string, locale: string): string {
   if (!iso) return "";
   const d = new Date(`${iso}T12:00:00`);
-  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString(locale, { weekday: "short", day: "numeric", month: "short", year: "numeric" });
 }
-function agencyText(q: Quote, tier: Tier): string {
-  const L: string[] = [`🚗 *Booking request* · ${q.no}`, ""];
-  if (q.client.trim()) L.push(`👤 Client: ${q.client.trim()}`);
-  if (q.contact.trim()) L.push(`📞 Contact: ${q.contact.trim()}`);
-  L.push(`👥 ${q.pax} pax · 🚘 ${VEHICLE_AGENCY[tier]}`);
+function agencyText(q: Quote, tier: Tier, lang: AgencyLang = "en"): string {
+  const a = AG[lang];
+  const c = lang === "fr" ? " :" : ":"; // French puts a space before the colon
+  const L: string[] = [`🚗 *${a.title}* · ${q.no}`, ""];
+  if (q.client.trim()) L.push(`👤 ${a.client}${c} ${q.client.trim()}`);
+  if (q.contact.trim()) L.push(`📞 ${a.contact}${c} ${q.contact.trim()}`);
+  L.push(`👥 ${q.pax} ${a.pax} · 🚘 ${a.vehicles[tier]}`);
   q.items.forEach((it, n) => {
-    L.push("", `${NUM_EMOJI[n] || `${n + 1}.`} ${it.kind === "transfer" ? "*Transfer*" : it.kind === "days" ? "*Driver at disposal*" : "*Extra waiting*"}`);
+    L.push("", `${NUM_EMOJI[n] || `${n + 1}.`} *${it.kind === "transfer" ? a.transfer : it.kind === "days" ? a.days : a.wait}*`);
     if (it.kind === "transfer") {
-      const when = [agencyDate(it.date), it.time].filter(Boolean).join(" · ");
+      const when = [agencyDate(it.date, a.locale), it.time].filter(Boolean).join(" · ");
       if (when) L.push(`📅 ${when}`);
-      L.push(`📍 From: ${placeName(it.from, "en")}${it.fromNote ? ` (${it.fromNote})` : ""}`);
-      L.push(`🏁 To: ${placeName(it.to, "en")}${it.toNote ? ` (${it.toNote})` : ""}`);
-      if (it.flight) L.push(`✈️ Flight: ${it.flight}`);
-      if (it.round) L.push("🔁 Round trip");
+      L.push(`📍 ${a.from}${c} ${placeName(it.from, lang)}${it.fromNote ? ` (${it.fromNote})` : ""}`);
+      L.push(`🏁 ${a.to}${c} ${placeName(it.to, lang)}${it.toNote ? ` (${it.toNote})` : ""}`);
+      if (it.flight) L.push(`✈️ ${a.flight}${c} ${it.flight}`);
+      if (it.round) L.push(`🔁 ${a.round}`);
     } else if (it.kind === "days") {
-      L.push(`🗓️ ${Math.floor(it.days)} day${it.days > 1 ? "s" : ""}${it.date ? ` from ${agencyDate(it.date)}` : ""}`);
+      const d = Math.floor(it.days);
+      L.push(`🗓️ ${a.nDays(d)}${it.date ? ` ${a.since} ${agencyDate(it.date, a.locale)}` : ""}`);
       if (it.place) L.push(`📍 ${it.place}`);
     } else {
-      L.push(`⏳ ${it.hours} hour${it.hours > 1 ? "s" : ""}`);
+      L.push(`⏳ ${a.nHours(it.hours)}`);
     }
   });
   if (q.notes.trim()) L.push("", `📝 ${q.notes.trim()}`);
-  L.push("", "Please confirm availability and the driver's name and phone. Thank you 🙏");
+  L.push("", a.outro);
   return L.join("\n");
 }
 
@@ -307,12 +332,12 @@ export default function QuoteMaker() {
     window.location.replace("/admin/login");
   }
 
-  async function copyAgency() {
+  async function copyAgency(lang: AgencyLang = "en") {
     if (problem || tier == null) return;
     save();
     try {
-      await navigator.clipboard.writeText(agencyText(q, tier));
-      setToast("Agency message copied");
+      await navigator.clipboard.writeText(agencyText(q, tier, lang));
+      setToast(lang === "fr" ? "Message agence copié (FR)" : "Agency message copied");
     } catch {
       setToast("Copy failed: select the text by hand");
     }
@@ -464,7 +489,8 @@ export default function QuoteMaker() {
             <button type="button" className="qm-primary" disabled={!!problem} onClick={downloadPdf}>Download PDF</button>
             <button type="button" disabled={!!problem} onClick={copyWhatsapp}>Copy client message</button>
             <button type="button" disabled={!!problem} onClick={openWhatsapp} title="Open WhatsApp with the client message">Send on WhatsApp</button>
-            <button type="button" className="qm-agency" disabled={!!problem} onClick={copyAgency}>Copy for agency</button>
+            <button type="button" className="qm-agency" disabled={!!problem} onClick={() => copyAgency("en")}>Copy for agency</button>
+            <button type="button" className="qm-agency" disabled={!!problem} onClick={() => copyAgency("fr")}>Copy for agency (French)</button>
           </div>
         </div>
 
