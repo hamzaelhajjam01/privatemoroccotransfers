@@ -52,10 +52,10 @@
     ],
     "minibusCat": "Minibus",
     "minibus": "Minibus Privado",
-    "minibusPax": "8–14 Passageiros",
-    "minibusDesc": "Mercedes Sprinter VIP ou Ford Transit. Ideal para grupos maiores, casamentos, golfistas e retiros privados.",
+    "minibusPax": "8–12 Passageiros",
+    "minibusDesc": "Mercedes Sprinter, Ford Transit ou semelhante. Ideal para grupos maiores, casamentos, golfistas e retiros privados.",
     "minibusSpecs": [
-      "8–14 passageiros",
+      "8–12 passageiros",
       "14 malas",
       "Climatização e bancos reclináveis"
     ],
@@ -119,8 +119,8 @@
         "desc": "Indique a data da viagem, local de recolha em {from} e número de passageiros pelo WhatsApp, sem formulários extensos."
       },
       {
-        "title": "Confirmação Imediata",
-        "desc": "Confirmamos o motorista, modelo de viatura e preço estimado tudo incluído em até 15 minutos. Atrasos de voo são acompanhados ao vivo."
+        "title": "Confirmação por escrito",
+        "desc": "Respondemos no WhatsApp em menos de 2 horas com o preço exato e a hora de recolha. Na véspera recebe o nome e o WhatsApp do motorista. Acompanhamos o seu voo em tempo real."
       },
       {
         "title": "Porta a Porta e Pagamento",
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "Quanto custa um transfer privado de {from} para {to}?",
-        "a": "O preço estimado é de €{price_sedan} para um sedan conforto (1–4 passageiros), €{price_van} para uma carrinha van espaçosa (5–7 passageiros) e €{price_minibus} para um minibus privado (8–14 passageiros)."
+        "a": "O preço estimado é de €{price_sedan} para um sedan conforto (1–4 passageiros), €{price_van} para uma carrinha van espaçosa (5–7 passageiros) e €{price_minibus} para um minibus privado (8–12 passageiros)."
       },
       {
         "key": "rail",
@@ -291,7 +291,7 @@
   },
   "highlightTexts": {
     "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Todas as portagens, combustível, estacionamento e apoio com bagagem incluídos",
-    "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Água mineral engarrafada, climatização confortável e atenção cuidada a bordo",
+    "Bottled water and air-conditioning on board": "Água mineral engarrafada, climatização confortável e atenção cuidada a bordo",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Subida deslumbrante pelo vale de Asni e aldeias berberes do Alto Atlas",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Paragens cuidadas pelo caminho para chá marroquino, café espresso e descanso",
     "Comfortable highway cruising with fresh Atlantic breeze on arrival": "Condução confortável em autoestrada até sentir a brisa atlântica à chegada",

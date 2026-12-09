@@ -13,6 +13,35 @@ import { HERO_STEPS_EVENT, type HeroStepsRequest } from "./HeroBookingSteps";
 const val = (root: ParentNode, sel: string) =>
   ((root.querySelector(sel) as HTMLInputElement | null)?.value ?? "").trim();
 
+/**
+ * Emails a lead to us (and a copy to the visitor) through /api/leads, alongside WhatsApp.
+ * Only runs when the visitor typed a valid email. Reads the optional marketing opt-in
+ * checkbox (components/ConsentCheck.tsx) from the same form.
+ */
+function emailLead(root: ParentNode, d: { email: string; name?: string; phone?: string; message: string; source: string; route?: string }) {
+  const email = d.email.trim();
+  if (!/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]{2,}$/.test(email)) return;
+  const c = root.querySelector<HTMLInputElement>('input[name="marketingConsent"]');
+  const optIn = !!c?.checked;
+  fetch("/api/leads", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      createdAt: new Date().toISOString(),
+      email,
+      name: d.name || "",
+      phone: d.phone || undefined,
+      message: d.message,
+      source: d.source,
+      quote: d.route ? { route: d.route } : null,
+      marketingConsent: optIn,
+      consentText: optIn ? c?.dataset.consentText || null : null,
+    }),
+  }).catch(() => {
+    /* WhatsApp already opened; the email copy is a bonus */
+  });
+}
+
 function showStep(next: string) {
   document.querySelectorAll<HTMLElement>(".form-step").forEach((s) => s.classList.toggle("active", s.id === `step-${next}`));
   const n = Number(next);
@@ -208,6 +237,7 @@ export default function SiteScripts() {
         const msg = `New booking request:\n\nName: ${v("cf-name")}\nPhone: ${v("cf-phone")}\nRoute: ${v("cf-from")} → ${v("cf-to")}\nDate: ${v("cf-date")} ${v("cf-time")}\nVehicle: ${v("cf-vehicle")}\nPassengers: ${v("cf-pax")}` +
           (v("cf-flight") ? `\nFlight: ${v("cf-flight")}` : "") + (v("cf-notes") ? `\nNotes: ${v("cf-notes")}` : "");
         openWhatsApp(msg);
+        emailLead(document, { email: v("cf-email"), name: v("cf-name"), phone: v("cf-phone"), message: msg, source: "contact_form", route: `${v("cf-from")} → ${v("cf-to")}` });
         document.querySelectorAll(".form-step").forEach((s) => s.classList.toggle("active", s.id === "step-success"));
         return;
       }
@@ -282,6 +312,17 @@ export default function SiteScripts() {
       } else if (form.id === "briefForm") {
         e.preventDefault();
         const v = (n: string) => val(form, `[name=${n}]`);
+        emailLead(form, {
+          email: v("email"),
+          name: v("name"),
+          message: `Name: ${v("name")}
+Service: ${v("service")}
+Route: ${v("route")}
+Date / passengers: ${v("date") || "TBD"}
+Notes: ${v("notes") || "—"}`,
+          source: "brief_form",
+          route: v("route") || undefined,
+        });
         openWhatsApp(
           `Hello, I'd like an estimated price:\n\nName: ${v("name")}\nEmail: ${v("email") || "—"}\nService: ${v("service")}\nRoute: ${v("route")}\nDate / passengers: ${v("date") || "TBD"}\nNotes: ${v("notes") || "—"}`,
           { route: v("route") || "Trip Brief", label: "Trip Brief Form" }

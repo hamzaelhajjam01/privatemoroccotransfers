@@ -52,10 +52,10 @@
     ],
     "minibusCat": "Minibus",
     "minibus": "Privater Minibus",
-    "minibusPax": "8–14 Passagiere",
-    "minibusDesc": "Mercedes Sprinter VIP oder Ford Transit. Optimal für größere Reisegruppen, Hochzeiten, Golfreisen und Gruppenausflüge.",
+    "minibusPax": "8–12 Passagiere",
+    "minibusDesc": "Mercedes Sprinter, Ford Transit oder ähnlich. Optimal für größere Reisegruppen, Hochzeiten, Golfreisen und Gruppenausflüge.",
     "minibusSpecs": [
-      "8–14 Passagiere",
+      "8–12 Passagiere",
       "14 Koffer",
       "Klimaanlage & verstellbare Sitze"
     ],
@@ -119,8 +119,8 @@
         "desc": "Senden Sie uns Reisedatum, Abholadresse in {from} und Personenzahl per WhatsApp — schnell und ohne lange Formulare."
       },
       {
-        "title": "Schnelle Bestätigung",
-        "desc": "Wir bestätigen Ihren Fahrer, das Fahrzeugmodell und den geschätzten Gesamtpreis innerhalb von 15 Minuten. Flugverspätungen werden live berücksichtigt."
+        "title": "Schriftliche Bestätigung",
+        "desc": "Wir antworten auf WhatsApp innerhalb von 2 Stunden mit Ihrem genauen Preis und der Abholzeit. Am Vorabend erhalten Sie Namen und WhatsApp-Nummer Ihres Fahrers. Ihr Flug wird live verfolgt."
       },
       {
         "title": "Tür-zu-Tür & Bezahlung",
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "Was kostet ein Privattransfer von {from} nach {to}?",
-        "a": "Der geschätzte Preis beträgt €{price_sedan} für eine Komfort-Limousine (1–4 Personen), €{price_van} für einen geräumigen Van (5–7 Personen) und €{price_minibus} für einen privaten Minibus (8–14 Personen)."
+        "a": "Der geschätzte Preis beträgt €{price_sedan} für eine Komfort-Limousine (1–4 Personen), €{price_van} für einen geräumigen Van (5–7 Personen) und €{price_minibus} für einen privaten Minibus (8–12 Personen)."
       },
       {
         "key": "rail",
@@ -291,7 +291,7 @@
   },
   "highlightTexts": {
     "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Alle Autobahngebühren, Kraftstoff, Parken und Gepäckhilfe im Richtpreis enthalten",
-    "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Mineralwasser in Flaschen, komfortable Klimatisierung und ruhiger Fahrkomfort",
+    "Bottled water and air-conditioning on board": "Mineralwasser in Flaschen, komfortable Klimatisierung und ruhiger Fahrkomfort",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Beeindruckende Bergfahrt durch das Asni-Tal und traditionelle Berberdörfer",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Gepflegte Rastpausen für marokkanischen Minztee, Espresso und saubere Pausen",
     "Comfortable highway cruising with fresh Atlantic breeze on arrival": "Entspannte Autobahnfahrt bis zur frischen Atlantikbrise am Zielort",

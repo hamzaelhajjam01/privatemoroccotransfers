@@ -20,7 +20,14 @@ export async function processLead(lead: QuoteLeadData) {
 
   const resend = new Resend(apiKey);
   const fromEmail = process.env.RESEND_FROM_EMAIL || "Private Morocco Transfers <quotes@privatemoroccotransfers.com>";
-  const adminEmail = process.env.ADMIN_NOTIFICATION_EMAIL || SUPPORT_EMAIL;
+  // Lead alerts go to every address in ADMIN_NOTIFICATION_EMAIL (comma-separated) plus the site mailbox.
+  const adminEmails = Array.from(
+    new Set(
+      [...(process.env.ADMIN_NOTIFICATION_EMAIL || "").split(","), SUPPORT_EMAIL]
+        .map((e) => e.trim().toLowerCase())
+        .filter(Boolean),
+    ),
+  );
   const audienceId = process.env.RESEND_AUDIENCE_ID || "4f0518d3-45e0-4331-ace2-70ea14e82457";
 
   const results: Record<string, unknown> = {};
@@ -34,7 +41,7 @@ export async function processLead(lead: QuoteLeadData) {
     const { data, error } = await resend.emails.send({
       from: fromEmail,
       to: [lead.email],
-      replyTo: adminEmail,
+      replyTo: SUPPORT_EMAIL,
       subject: `Your Quote: ${routeName}${priceText} — Private Morocco Transfers`,
       html: generateQuoteEmailHtml(lead),
     });
@@ -50,7 +57,7 @@ export async function processLead(lead: QuoteLeadData) {
   try {
     const { data, error } = await resend.emails.send({
       from: fromEmail,
-      to: [adminEmail],
+      to: adminEmails,
       replyTo: lead.email,
       subject: `🔔 New Quote Lead: ${lead.name || "Traveler"} — ${lead.quote?.route || "Transfer"} (€${lead.quote?.priceEUR || 0})`,
       html: generateAdminAlertHtml(lead),

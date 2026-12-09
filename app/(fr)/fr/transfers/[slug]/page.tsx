@@ -16,6 +16,10 @@ import { getLocalizedRouteContent } from "@/lib/route-i18n";
 import { EUR_RATE } from "@/lib/pricing";
 import Icon from "@/components/Icon";
 import VehiclePriceTag from "@/components/VehiclePriceTag";
+import { hasDirectRailLink } from "@/lib/rail-network";
+import Reviews from "@/components/Reviews";
+import { getReviews } from "@/content/reviews";
+import RouteBookingCard from "@/components/RouteBookingCard";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 
 export type RouteItem = {
@@ -226,7 +230,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
       },
       {
         "@type": "Offer",
-        name: `Minibus Privé (8–14 passagers) — ${fromFr} à ${toFr}`,
+        name: `Minibus Privé (8–12 passagers) — ${fromFr} à ${toFr}`,
         price: route.price_minibus,
         priceCurrency: "EUR",
         availability: "https://schema.org/InStock",
@@ -254,6 +258,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
     },
   };
 
+  const hasRail = hasDirectRailLink(route.from, route.to);
   const dCopy = buildDirectionalRouteCopy({
     lang: "fr",
     fromLocal: fromFr,
@@ -313,8 +318,8 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
       {/* Hero Header (Dark Storey Architecture Header) */}
-      <div className="page-hero">
-        <div className="container">
+      <div className="page-hero rh">
+        <div className="container rh-grid">
           <div className="breadcrumb">
             <Link href="/">Accueil</Link>
             <span className="breadcrumb-sep">/</span>
@@ -331,6 +336,13 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             {i18nContent?.h1 || `Transfert Privé de ${fromFr} à ${toFr}`}
           </h1>
+          <RouteBookingCard
+            lang="fr"
+            from={fromFr}
+            to={toFr}
+            routeEn={`${route.from} → ${route.to}`}
+            prices={[route.price_sedan, route.price_van, route.price_minibus]}
+          />
           <p className="hero-sub" style={{ maxWidth: "750px", marginTop: "18px" }}>
             {i18nContent?.heroSub ||
               `Transfert direct sans escale avec chauffeur privé certifié bilingue (français/anglais). Prise en charge à votre porte, péages autoroutiers, carburant, assistance bagages et suivi des vols inclus.`}
@@ -515,13 +527,13 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 <span className="vehicle-fixed">Tarif estimé</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
-                <p className="vehicle-kicker">8–14 Passagers</p>
+                <p className="vehicle-kicker">8–12 Passagers</p>
                 <h3 className="vehicle-model">Minibus Privé</h3>
                 <p style={{ fontSize: "15px", color: "var(--muted)", marginBottom: "18px" }}>
-                  Mercedes Sprinter VIP ou Ford Transit. Conçu pour les groupes d'amis, retraites, mariages ou séjours golfiques.
+                  Mercedes Sprinter, Ford Transit ou similaire. Conçu pour les groupes d'amis, retraites, mariages ou séjours golfiques.
                 </p>
                 <ul className="vehicle-specs" style={{ marginBottom: "24px" }}>
-                  <li><Icon name="users" size={14} /> 8–14 passagers</li>
+                  <li><Icon name="users" size={14} /> 8–12 passagers</li>
                   <li><Icon name="luggage" size={14} /> 14 valises</li>
                   <li><Icon name="snowflake" size={14} /> Climatisation renforcée &amp; Sièges inclinables</li>
                 </ul>
@@ -801,10 +813,10 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 02
               </span>
               <h3 style={{ fontSize: "18px", fontWeight: 500, marginBottom: "12px", color: "var(--ink)" }}>
-                Confirmation Immédiate
+                Confirmation écrite
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                Nous vous confirmons en moins de 15 minutes le modèle de votre véhicule et votre tarif estimé. Les retards de vol sont suivis en direct.
+                Nous vous répondons sur WhatsApp en moins de 2 heures avec votre prix exact et l'heure de prise en charge. La veille, vous recevez le nom et le WhatsApp de votre chauffeur. Votre vol est suivi en direct.
               </p>
             </div>
 
@@ -849,6 +861,9 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                   <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500, background: "var(--gold-deep)", color: "var(--white)" }}>
                     Private Morocco Transfers
                   </th>
+                  {hasRail && (
+                    <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>Train (ONCF)</th>
+                  )}
                   <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
                     Autocar Public (CTM / Supratours)
                   </th>
@@ -861,36 +876,42 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Prise en charge &amp; Dépose</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>100% Porte-à-Porte (Riad / Hôtel / Aéroport)</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>De gare à gare (taxi aux deux bouts)</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Gare routière uniquement</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Station de taxis à station</td>
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Temps de Trajet</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Direct sans arrêt (~{route.duration})</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Horaires fixes</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Arrêts multiples (+1 à 2 h)</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Attente du remplissage des 6 places</td>
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Structure Tarifaire</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Tarif estimé tout compris par véhicule</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Billet par personne : le moins cher pour 1 à 2 voyageurs</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Ticket par personne + taxis gare</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Négociation en espèces par place</td>
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Confort &amp; Bagages</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Climatisation, coffre spacieux, sièges bébé offerts</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Grosses valises peu pratiques à bord</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Supplément bagage en soute</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>6 passagers serrés, bagages sur le toit</td>
                 </tr>
                 <tr>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Arrêts Personnalisés</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Pauses photos &amp; café sur simple demande</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Aucun arrêt à la demande</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Aucun arrêt à la demande</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Arrêts imposés par le chauffeur</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          {hasRail && <p className="cmp-note">Vous voyagez seul avec peu de bagages ? Le train ONCF est le moyen le moins cher pour ce trajet. À partir de 3 personnes, ou avec des valises, la voiture revient souvent au même prix par personne, et vous emmène de porte à porte.</p>}
         </div>
       </section>
 
@@ -919,6 +940,9 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Real Google reviews (content/reviews.ts) */}
+      <Reviews items={getReviews("fr")} />
 
       {/* FAQ Section */}
       <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
@@ -1024,7 +1048,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
         <div className="container">
           <h2 className="heading-xl">Prêt à réserver votre transfert ?</h2>
           <p>
-            Aucun paiement en avance pour les trajets de moins de 300 €. Envoyez-nous simplement votre date et votre lieu de prise en charge sur WhatsApp pour une confirmation instantanée.
+            Aucun paiement en avance pour les trajets de moins de 300 €. Envoyez-nous simplement votre date et votre lieu de prise en charge sur WhatsApp et nous confirmons votre prix par écrit.
           </p>
           <div className="cta-buttons">
             <a

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { buildMultilingualAlternates } from "@/lib/site";
+import ConsentCheck from "@/components/ConsentCheck";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact & Booking | Private Morocco Transfers" },
@@ -145,6 +146,7 @@ export default function ContactPage() {
                     {"Email"}
                   </label>
                   <input className="field-input" id="cf-email" type="email" placeholder="your@email.com" />
+                  <ConsentCheck lang="en" id="cf-consent" />
                   <label className="field-label" htmlFor="cf-phone">
                     {"Phone / WhatsApp"}
                   </label>

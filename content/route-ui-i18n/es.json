@@ -52,10 +52,10 @@
     ],
     "minibusCat": "Minibús",
     "minibus": "Minibús Privado",
-    "minibusPax": "8–14 Pasajeros",
-    "minibusDesc": "Mercedes Sprinter VIP o Ford Transit. Diseñado para grupos de amigos, bodas, golfistas y excursiones privadas.",
+    "minibusPax": "8–12 Pasajeros",
+    "minibusDesc": "Mercedes Sprinter, Ford Transit o similar. Diseñado para grupos de amigos, bodas, golfistas y excursiones privadas.",
     "minibusSpecs": [
-      "8–14 pasajeros",
+      "8–12 pasajeros",
       "14 maletas",
       "Climatización y asientos reclinables"
     ],
@@ -119,8 +119,8 @@
         "desc": "Envíenos la fecha del viaje, dirección de recogida en {from} y número de pasajeros por WhatsApp, sin formularios complicados."
       },
       {
-        "title": "Confirmación Inmediata",
-        "desc": "Confirmamos conductor, vehículo y tarifa estimada todo incluido en menos de 15 minutos. Seguimos en vivo cualquier retraso de vuelo."
+        "title": "Confirmación por escrito",
+        "desc": "Le respondemos por WhatsApp en menos de 2 horas con su precio exacto y la hora de recogida. La víspera recibe el nombre y el WhatsApp de su conductor. Seguimos su vuelo en directo."
       },
       {
         "title": "Puerta a Puerta y Pago",
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "¿Cuánto cuesta un traslado privado de {from} a {to}?",
-        "a": "El precio estimado por vehículo es de €{price_sedan} en berlina confort (1–4 pasajeros), €{price_van} en van espaciosa (5–7 pasajeros) y €{price_minibus} en minibús privado (8–14 pasajeros)."
+        "a": "El precio estimado por vehículo es de €{price_sedan} en berlina confort (1–4 pasajeros), €{price_van} en van espaciosa (5–7 pasajeros) y €{price_minibus} en minibús privado (8–12 pasajeros)."
       },
       {
         "key": "rail",
@@ -248,7 +248,7 @@
   },
   "cta": {
     "title": "¿Listo para reservar su traslado?",
-    "sub": "Envíenos su fecha y punto de recogida por WhatsApp para recibir confirmación inmediata y datos de su conductor.",
+    "sub": "Envíenos su fecha y punto de recogida por WhatsApp y le confirmamos el precio por escrito, con los datos de su conductor.",
     "btn": "Reservar por WhatsApp",
     "all": "Explorar Todas las Rutas",
     "stickyFromLabel": "Desde",
@@ -291,7 +291,7 @@
   },
   "highlightTexts": {
     "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Todos los peajes, combustible, aparcamiento y asistencia con equipaje incluidos",
-    "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Agua mineral embotellada, climatización confortable y cuidado interior a bordo",
+    "Bottled water and air-conditioning on board": "Agua mineral embotellada, climatización confortable y cuidado interior a bordo",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Espectacular ascenso por el valle de Asni y pintorescas aldeas bereberes del Alto Atlas",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Parada moderna en ruta para té morroquí, café espresso y aseos limpios",
     "Comfortable highway cruising with fresh Atlantic breeze on arrival": "Trayecto cómodo por carretera hasta recibir la brisa atlántica a la llegada",

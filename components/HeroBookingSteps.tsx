@@ -13,6 +13,7 @@ import { PHONE_DISPLAY, PHONE_E164, WHATSAPP_NUMBER, trackWhatsAppLead, whatsapp
 import { BOOKING_EXTRAS, BOOKING_T } from "./booking-i18n";
 import Icon from "./Icon";
 import CountUp from "./CountUp";
+import ConsentCheck, { consentText } from "./ConsentCheck";
 
 export const HERO_STEPS_EVENT = "pmt:hero-steps";
 export type HeroStepsRequest = {
@@ -69,6 +70,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
   const [touch, setTouch] = useState(false);
   const [email, setEmail] = useState("");
   const [mail, setMail] = useState<"idle" | "sending" | "done" | "error">("idle");
+  const [optIn, setOptIn] = useState(false);
   const [copied, setCopied] = useState(false);
   const box = useRef<HTMLDivElement>(null);
 
@@ -142,7 +144,8 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           createdAt: new Date().toISOString(),
-          marketingConsent: false,
+          marketingConsent: optIn,
+          consentText: optIn ? consentText(lang) : null,
           quote: { route, priceEUR: total, trip: message, when: [d.date, d.time].filter(Boolean).join(" ") || undefined },
           email,
           name: d.name,
@@ -296,6 +299,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
                   <button type="submit" className="hb-mail-btn" disabled={mail === "sending"}>{s.quickSend}</button>
                 </div>
               )}
+              {mail !== "done" && <ConsentCheck lang={lang} id="hb-consent" checked={optIn} onChange={setOptIn} />}
               {mail === "error" && <p className="field-error" role="alert">{isEmail(email) ? s.error : s.invalidEmail}</p>}
             </form>
             <div className="hb-call">

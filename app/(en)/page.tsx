@@ -14,6 +14,7 @@ import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
 import HomeCarRental, { FEATURED_RENTAL_CARS } from "@/components/HomeCarRental";
 import { RENTAL_CARS, RENTAL_MIN_DAYS } from "@/content/rental-cars";
+import ConsentCheck from "@/components/ConsentCheck";
 
 const RENTAL_PRICES = RENTAL_CARS.map((c) => c.priceEur);
 const RENTAL_FROM_EUR = Math.min(...RENTAL_PRICES);
@@ -573,6 +574,7 @@ export default function Home() {
                 </span>
                 <textarea name="notes" placeholder="Tell us more"></textarea>
               </label>
+              <ConsentCheck lang="en" id="bf-consent" />
               <button type="submit" className="btn btn-black btn-lg">
                 {"Submit on WhatsApp"}
               </button>

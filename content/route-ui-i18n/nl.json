@@ -52,10 +52,10 @@
     ],
     "minibusCat": "Minibus",
     "minibus": "Privé Minibus",
-    "minibusPax": "8–14 Passagiers",
-    "minibusDesc": "Mercedes Sprinter VIP of Ford Transit. Geschikt voor grotere gezelschappen, bruiloftsgasten, golfgroepen en rondreizen.",
+    "minibusPax": "8–12 Passagiers",
+    "minibusDesc": "Mercedes Sprinter, Ford Transit of vergelijkbaar. Geschikt voor grotere gezelschappen, bruiloftsgasten, golfgroepen en rondreizen.",
     "minibusSpecs": [
-      "8–14 passagiers",
+      "8–12 passagiers",
       "14 koffers",
       "Klimaatregeling & verstelbare stoelen"
     ],
@@ -119,8 +119,8 @@
         "desc": "Stuur uw reisdatum, ophaallocatie in {from} en aantal passagiers via WhatsApp — snel en zonder ingewikkelde formulieren."
       },
       {
-        "title": "Directe Bevestiging",
-        "desc": "Wij bevestigen binnen 15 minuten uw chauffeur, voertuigmodel en geschatte all-in prijs. Eventuele vluchtvertragingen volgen wij automatisch."
+        "title": "Schriftelijke bevestiging",
+        "desc": "We antwoorden binnen 2 uur op WhatsApp met je exacte prijs en ophaaltijd. De avond ervoor krijg je de naam en het WhatsApp-nummer van je chauffeur. We volgen je vlucht live."
       },
       {
         "title": "Deur-tot-Deur & Betaling",
@@ -201,7 +201,7 @@
       {
         "key": "price",
         "q": "Wat kost een privétransfer van {from} naar {to}?",
-        "a": "De geschatte prijs per voertuig is €{price_sedan} voor een comfort sedan (1–4 personen), €{price_van} voor een ruime van (5–7 personen) en €{price_minibus} voor een privé minibus (8–14 personen)."
+        "a": "De geschatte prijs per voertuig is €{price_sedan} voor een comfort sedan (1–4 personen), €{price_van} voor een ruime van (5–7 personen) en €{price_minibus} voor een privé minibus (8–12 personen)."
       },
       {
         "key": "rail",
@@ -291,7 +291,7 @@
   },
   "highlightTexts": {
     "All highway tolls, fuel, parking, and luggage assistance included in the estimate": "Alle tolwegen, brandstof, parkeergelden en bagagehulp inbegrepen in de geschatte prijs",
-    "Bottled mineral water, onboard Wi-Fi, and climate-controlled comfort": "Flesjes mineraalwater, aangename klimaatregeling en verzorgd comfort aan boord",
+    "Bottled water and air-conditioning on board": "Flesjes mineraalwater, aangename klimaatregeling en verzorgd comfort aan boord",
     "Breathtaking climb through the Asni valley and High Atlas Berber villages": "Adembenemende klim door de Asni-vallei langs authentieke Berberdorpjes",
     "Clean modern rest stop with Moroccan tea, espresso, and clean amenities": "Nette moderne tussenstops voor Marokkaanse muntthee, espresso en schone voorzieningen",
     "Comfortable highway cruising with fresh Atlantic breeze on arrival": "Ontspannen snelwegrit eindigend in de verfrissende zeebries van de Atlantische Oceaan",

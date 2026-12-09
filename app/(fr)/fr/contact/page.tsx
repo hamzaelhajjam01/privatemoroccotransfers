@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
+import ConsentCheck from "@/components/ConsentCheck";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact & Réservation — Chauffeur Privé Maroc" },
@@ -80,6 +81,7 @@ export default function FrenchContactPage() {
                     </div>
                   </div>
 
+                  <ConsentCheck lang="fr" id="bf-consent" />
                   <button
                     type="submit"
                     className="btn btn-gold btn-lg no-ring"

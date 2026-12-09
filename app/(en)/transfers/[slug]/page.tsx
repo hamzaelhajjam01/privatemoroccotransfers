@@ -16,6 +16,10 @@ import { buildDirectionalRouteCopy } from "@/lib/route-copy";
 import { EUR_RATE } from "@/lib/pricing";
 import Icon from "@/components/Icon";
 import VehiclePriceTag from "@/components/VehiclePriceTag";
+import { hasDirectRailLink } from "@/lib/rail-network";
+import Reviews from "@/components/Reviews";
+import { getReviews } from "@/content/reviews";
+import RouteBookingCard from "@/components/RouteBookingCard";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 
 export type RouteItem = {
@@ -173,7 +177,7 @@ export default async function TransferRoutePage({ params }: Props) {
       },
       {
         "@type": "Offer",
-        name: `Private Minibus (8–14 pax) — ${route.from} to ${route.to}`,
+        name: `Private Minibus (8–12 pax) — ${route.from} to ${route.to}`,
         price: route.price_minibus,
         priceCurrency: "EUR",
         availability: "https://schema.org/InStock",
@@ -200,6 +204,7 @@ export default async function TransferRoutePage({ params }: Props) {
     },
   };
 
+  const hasRail = hasDirectRailLink(route.from, route.to);
   const dCopy = buildDirectionalRouteCopy({
     lang: "en",
     fromLocal: route.from,
@@ -237,8 +242,8 @@ export default async function TransferRoutePage({ params }: Props) {
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
 
       {/* Hero Header (Dark Storey Architecture Header) */}
-      <div className="page-hero">
-        <div className="container">
+      <div className="page-hero rh">
+        <div className="container rh-grid">
           <div className="breadcrumb">
             <Link href="/">Home</Link>
             <span className="breadcrumb-sep">/</span>
@@ -255,6 +260,13 @@ export default async function TransferRoutePage({ params }: Props) {
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             {route.h1 || `Private Transfer from ${route.from} to ${route.to}`}
           </h1>
+          <RouteBookingCard
+            lang="en"
+            from={route.from}
+            to={route.to}
+            routeEn={`${route.from} → ${route.to}`}
+            prices={[route.price_sedan, route.price_van, route.price_minibus]}
+          />
           <p className="hero-sub" style={{ maxWidth: "750px", marginTop: "18px" }}>
             Direct private transfer with a licensed English and French-speaking chauffeur. Door-to-door pickup,
             highway tolls, fuel, airport delay tracking, and luggage assistance included.
@@ -439,13 +451,13 @@ export default async function TransferRoutePage({ params }: Props) {
                 <span className="vehicle-fixed">Estimated price</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
-                <p className="vehicle-kicker">8–14 Passengers</p>
+                <p className="vehicle-kicker">8–12 Passengers</p>
                 <h3 className="vehicle-model">Private Minibus</h3>
                 <p style={{ fontSize: "15px", color: "var(--muted)", marginBottom: "18px" }}>
-                  Mercedes Sprinter VIP or Ford Transit. Tailored for larger travel parties, wedding groups, golf clubs, and retreats.
+                  Mercedes Sprinter, Ford Transit or similar. Tailored for larger travel parties, wedding groups, golf clubs, and retreats.
                 </p>
                 <ul className="vehicle-specs" style={{ marginBottom: "24px" }}>
-                  <li><Icon name="users" size={14} /> 8–14 passengers</li>
+                  <li><Icon name="users" size={14} /> 8–12 passengers</li>
                   <li><Icon name="luggage" size={14} /> 14 suitcases</li>
                   <li><Icon name="snowflake" size={14} /> Climate Control &amp; Reclining</li>
                 </ul>
@@ -586,7 +598,7 @@ export default async function TransferRoutePage({ params }: Props) {
         <div className="container">
           <div className="section-header">
             <div>
-              <span className="section-label">Frictionless Process</span>
+              <span className="section-label">How it works</span>
               <h2 className="heading-lg">How your transfer works</h2>
             </div>
           </div>
@@ -614,10 +626,10 @@ export default async function TransferRoutePage({ params }: Props) {
                 02
               </span>
               <h3 style={{ fontSize: "18px", fontWeight: 500, marginBottom: "12px", color: "var(--ink)" }}>
-                Instant Confirmation
+                Written confirmation
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                We confirm your driver, vehicle model, and estimated all-inclusive rate within 15 minutes. Flight delays are tracked automatically.
+                We reply on WhatsApp within 2 hours with your exact price and pickup time. The evening before, you get your driver's name and WhatsApp number. Flights are tracked.
               </p>
             </div>
 
@@ -662,6 +674,9 @@ export default async function TransferRoutePage({ params }: Props) {
                   <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500, background: "var(--gold-deep)", color: "var(--white)" }}>
                     Private Morocco Transfers
                   </th>
+                  {hasRail && (
+                    <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>Train (ONCF)</th>
+                  )}
                   <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
                     Public Bus (CTM / Supratours)
                   </th>
@@ -674,36 +689,42 @@ export default async function TransferRoutePage({ params }: Props) {
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Pickup &amp; Drop-off</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>100% Door-to-Door (Riad / Hotel / Airport)</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Station to station (taxi at both ends)</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Bus station to bus station only</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Taxi rank to taxi rank</td>
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Travel Time</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Direct (~{route.duration})</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Fixed timetable</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Fixed stops (often 1–2 hrs longer)</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Wait until 6 seats fill</td>
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Pricing Structure</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Estimated rate per vehicle</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Per-person ticket: cheapest for 1–2 travellers</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Per person ticket + station taxis</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Cash haggling per seat</td>
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Comfort &amp; Luggage</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Clean modern A/C car, free child seats</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Big suitcases are awkward on board</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Luggage fee per bag</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>6 passengers squeezed, roof luggage</td>
                 </tr>
                 <tr>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Custom Stops</td>
                   <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Scenic photo stops &amp; cafe breaks anytime</td>
+                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>No personal stops</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>No personal stops</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Driver decides stops</td>
                 </tr>
               </tbody>
             </table>
           </div>
+          {hasRail && <p className="cmp-note">Travelling alone with light luggage? The ONCF train is the cheapest way to make this trip. For 3 or more people, or with suitcases, the car usually costs about the same per person and takes you door to door.</p>}
         </div>
       </section>
 
@@ -771,6 +792,9 @@ export default async function TransferRoutePage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Real Google reviews (content/reviews.ts) */}
+      <Reviews items={getReviews("en")} />
 
       {/* FAQ Section (Using Site's Native Accordion Classes) */}
       {allFaqs.length > 0 && (
@@ -899,7 +923,7 @@ export default async function TransferRoutePage({ params }: Props) {
         <div className="container">
           <h2 className="heading-xl">Ready to reserve your transfer?</h2>
           <p>
-            No prepayment required under €300. Send us your travel date and pickup location on WhatsApp for instant confirmation.
+            No prepayment required under €300. Send us your travel date and pickup location on WhatsApp and we confirm your price in writing.
           </p>
           <div className="cta-buttons">
             <a

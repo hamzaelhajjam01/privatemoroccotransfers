@@ -26,6 +26,7 @@ import {
   whatsappUrl,
 } from "@/lib/site";
 import { BOOKING_EXTRAS, BOOKING_T } from "./booking-i18n";
+import ConsentCheck, { consentText } from "./ConsentCheck";
 import { RENTAL_UI } from "@/lib/rental-i18n";
 import type { LanguageCode } from "@/lib/i18n";
 import Icon from "./Icon";
@@ -93,6 +94,17 @@ function fillLine(msg: string, key: keyof Details, value: string): string | null
 }
 
 /** "2026-12-20" → "Sun 20 Dec" in the page language; other formats are left as they are. */
+/** Quick date buttons at the top of the popup ("When do you travel?"). */
+const WHEN: Record<string, { q: string; today: string; tomorrow: string; other: string }> = {
+  en: { q: "When do you travel?", today: "Today", tomorrow: "Tomorrow", other: "Other date" },
+  fr: { q: "Quand voyagez-vous ?", today: "Aujourd'hui", tomorrow: "Demain", other: "Autre date" },
+  es: { q: "¿Cuándo viajas?", today: "Hoy", tomorrow: "Mañana", other: "Otra fecha" },
+  it: { q: "Quando viaggiate?", today: "Oggi", tomorrow: "Domani", other: "Altra data" },
+  de: { q: "Wann reisen Sie?", today: "Heute", tomorrow: "Morgen", other: "Anderes Datum" },
+  ar: { q: "متى تسافر؟", today: "اليوم", tomorrow: "غداً", other: "تاريخ آخر" },
+  pt: { q: "Quando viaja?", today: "Hoje", tomorrow: "Amanhã", other: "Outra data" },
+  nl: { q: "Wanneer reis je?", today: "Vandaag", tomorrow: "Morgen", other: "Andere datum" },
+};
 function prettyDate(v: string, lang: string): string {
   const m = v.match(/^(\d{4}-\d{2}-\d{2})(.*)$/);
   if (!m) return v;
@@ -202,6 +214,7 @@ export default function BookingModal() {
   const [ref, setRef] = useState("");
   const [rentalForm, setRentalForm] = useState<RentalForm>(NO_RENTAL);
   const [detailsOpen, setDetailsOpen] = useState(false);
+  const [optIn, setOptIn] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", phone: "", trip: "" });
   const [status, setStatus] = useState<"idle" | "sending" | "error">("idle");
   const [formError, setFormError] = useState("");
@@ -437,6 +450,8 @@ export default function BookingModal() {
   };
 
   async function postLead(body: Record<string, unknown>) {
+    // Marketing opt-in from the checkbox under the email field (unticked by default).
+    body = { ...body, marketingConsent: optIn, consentText: optIn ? consentText(lang) : null };
     const res = await fetch("/api/leads", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -652,6 +667,42 @@ export default function BookingModal() {
                 </div>
               )}
 
+              {!req.rental && missing.date && (() => {
+                const w = WHEN[lang] || WHEN.en;
+                const days = [0, 1, 2].map((n) => addDays(today, n));
+                const label = (v: string, n: number) =>
+                  n === 0 ? w.today : n === 1 ? w.tomorrow : new Date(`${v}T12:00:00`).toLocaleDateString(lang, { weekday: "short" });
+                const custom = !!details.date && !days.includes(details.date);
+                return (
+                  <div className="bk-when">
+                    <span className="bk-when-q">{w.q}</span>
+                    <div className="bk-when-row" role="group" aria-label={w.q}>
+                      {days.map((v, n) => (
+                        <button
+                          key={v}
+                          type="button"
+                          className={`bk-when-btn${details.date === v ? " on" : ""}`}
+                          aria-pressed={details.date === v}
+                          onClick={() => setDetails({ ...details, date: details.date === v ? "" : v })}
+                        >
+                          <strong>{label(v, n)}</strong>
+                          <small>{new Date(`${v}T12:00:00`).toLocaleDateString(lang, { day: "numeric", month: "short" })}</small>
+                        </button>
+                      ))}
+                      <button
+                        type="button"
+                        className={`bk-when-btn${custom ? " on" : ""}`}
+                        aria-pressed={custom}
+                        onClick={() => setDetailsOpen(true)}
+                      >
+                        <strong>{custom ? prettyDate(details.date, lang) : w.other}</strong>
+                        <small aria-hidden="true">📅</small>
+                      </button>
+                    </div>
+                  </div>
+                );
+              })()}
+
               {showExtras && (
                 <div className="bk-extras">
                   <button
@@ -859,6 +910,7 @@ export default function BookingModal() {
                     </button>
                   </div>
                 )}
+                {quickState !== "done" && <ConsentCheck lang={lang} id="bk-quick-consent" checked={optIn} onChange={setOptIn} />}
                 {quickState === "error" && <p className="bk-err">{isEmail(quick) ? s.error : s.invalidEmail}</p>}
               </form>
             </div>
@@ -918,6 +970,7 @@ export default function BookingModal() {
               <span>{s.trip}</span>
               <textarea rows={5} value={form.trip} onChange={(e) => setForm({ ...form, trip: e.target.value })} {...(form.name && form.email ? { "data-autofocus": "" } : {})} />
             </label>
+            <ConsentCheck lang={lang} id="bk-consent" checked={optIn} onChange={setOptIn} />
             {status === "error" && <p className="bk-err">{s.error}</p>}
             <div className="bk-actions">
               <button type="button" className="bk-btn-ghost" onClick={() => setView("choose")}>{s.back}</button>

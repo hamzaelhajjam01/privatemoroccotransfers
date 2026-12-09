@@ -27,6 +27,9 @@ import { hasDirectRailLink } from "@/lib/rail-network";
 import { EUR_RATE } from "@/lib/pricing";
 import Icon from "@/components/Icon";
 import VehiclePriceTag from "@/components/VehiclePriceTag";
+import Reviews from "@/components/Reviews";
+import { getReviews } from "@/content/reviews";
+import RouteBookingCard from "@/components/RouteBookingCard";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 import { LanguageCode, getLocalizedPlace } from "@/lib/i18n";
 
@@ -312,8 +315,8 @@ export default async function LocalizedRoutePage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       {/* 1. Hero Header */}
-      <div className="page-hero">
-        <div className="container">
+      <div className="page-hero rh">
+        <div className="container rh-grid">
           <div className="breadcrumb">
             <Link href={`/${intlLang}`}>{u.breadcrumbHome}</Link>
             <span className="breadcrumb-sep">/</span>
@@ -328,6 +331,13 @@ export default async function LocalizedRoutePage({ params }: Props) {
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             {h1Text}
           </h1>
+          <RouteBookingCard
+            lang={intlLang}
+            from={fromName}
+            to={toName}
+            routeEn={`${route.from} → ${route.to}`}
+            prices={[route.price_sedan, route.price_van, route.price_minibus]}
+          />
           <p className="hero-sub" style={{ maxWidth: "750px", marginTop: "18px" }}>
             {heroSubText}
           </p>
@@ -958,6 +968,9 @@ export default async function LocalizedRoutePage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Real Google reviews (content/reviews.ts) */}
+      <Reviews items={getReviews(intlLang)} />
 
       {/* 9. FAQ Section (1:1 synced with FAQPage JSON-LD) */}
       {finalFaqs.length > 0 && (

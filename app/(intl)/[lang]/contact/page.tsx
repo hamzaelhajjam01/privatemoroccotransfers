@@ -4,6 +4,7 @@ import Link from "next/link";
 import Icon from "@/components/Icon";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site";
 import { LanguageCode } from "@/lib/i18n";
+import ConsentCheck from "@/components/ConsentCheck";
 
 const SUPPORTED_LANGS: LanguageCode[] = ["es", "it", "de", "ar", "pt", "nl"];
 
@@ -393,6 +394,7 @@ export default async function LocalizedContactPage({ params }: Props) {
                     />
                   </div>
 
+                  <ConsentCheck lang={lang} id="bf-consent" />
                   <button
                     type="submit"
                     className="btn btn-gold btn-lg no-ring"
