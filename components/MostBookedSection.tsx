@@ -53,7 +53,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "Licensed drivers", sub: "Background-checked & insured" },
       { icon: "check", title: "Insured vehicles", sub: "Clean, modern A/C fleet" },
-      { icon: "banknote", title: "Pay on arrival", sub: "Cash in EUR or MAD · 0% deposit < €300" },
+      { icon: "banknote", title: "Pay on arrival", sub: "Cash in EUR or MAD · 0% deposit < €500" },
       { icon: "whatsapp", title: "Write to us on WhatsApp", sub: "English, French & Spanish" },
     ],
   },
@@ -85,7 +85,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "Chauffeurs agréés", sub: "Vérifiés & licenciés tourisme" },
       { icon: "check", title: "Véhicules assurés", sub: "Climatisation & entretien récent" },
-      { icon: "banknote", title: "Paiement à l'arrivée", sub: "Espèces EUR / MAD · 0% acompte < 300 €" },
+      { icon: "banknote", title: "Paiement à l'arrivée", sub: "Espèces EUR / MAD · 0% acompte < 500 €" },
       { icon: "whatsapp", title: "Écrivez-nous sur WhatsApp", sub: "Français, anglais et espagnol" },
     ],
   },
@@ -117,7 +117,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "Chóferes con licencia", sub: "Verificados y profesionales" },
       { icon: "check", title: "Vehículos asegurados", sub: "Aire acondicionado y confort" },
-      { icon: "banknote", title: "Pago el mismo día", sub: "Efectivo EUR o MAD · 0% señal < 300 €" },
+      { icon: "banknote", title: "Pago el mismo día", sub: "Efectivo EUR o MAD · 0% señal < 500 €" },
       { icon: "whatsapp", title: "Escríbanos por WhatsApp", sub: "Español, inglés y francés" },
     ],
   },
@@ -149,7 +149,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "Autisti con licenza", sub: "Qualificati e verificati" },
       { icon: "check", title: "Veicoli assicurati", sub: "Aria condizionata e comfort" },
-      { icon: "banknote", title: "Pagamento all'arrivo", sub: "Contanti EUR o MAD · 0% anticipo < 300 €" },
+      { icon: "banknote", title: "Pagamento all'arrivo", sub: "Contanti EUR o MAD · 0% anticipo < 500 €" },
       { icon: "whatsapp", title: "Scriveteci su WhatsApp", sub: "Italiano, inglese e francese" },
     ],
   },
@@ -181,7 +181,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "Lizenzierte Fahrer", sub: "Geprüft & zugelassen" },
       { icon: "check", title: "Versicherte Fahrzeuge", sub: "Modern & voll klimatisiert" },
-      { icon: "banknote", title: "Zahlung bei Ankunft", sub: "Bar in EUR / MAD · 0% Anzahlung < 300 €" },
+      { icon: "banknote", title: "Zahlung bei Ankunft", sub: "Bar in EUR / MAD · 0% Anzahlung < 500 €" },
       { icon: "whatsapp", title: "Schreiben Sie auf WhatsApp", sub: "Englisch, Französisch & Spanisch" },
     ],
   },
@@ -213,7 +213,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "سائقون مرخصون", sub: "معتمدون وذوو خبرة طويلة" },
       { icon: "check", title: "مركبات مؤمنة بالكامل", sub: "سيارات حديثة ومكيفة" },
-      { icon: "banknote", title: "الدفع يوم الوصول", sub: "نقداً باليورو أو الدرهم · بدون عربون أقل من 300€" },
+      { icon: "banknote", title: "الدفع يوم الوصول", sub: "نقداً باليورو أو الدرهم · بدون عربون أقل من 500€" },
       { icon: "whatsapp", title: "راسلنا على واتساب", sub: "العربية، الإنجليزية والفرنسية" },
     ],
   },
@@ -245,7 +245,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "Motoristas licenciados", sub: "Verificados e certificados" },
       { icon: "check", title: "Viaturas seguradas", sub: "Frota moderna com A/C" },
-      { icon: "banknote", title: "Pague no dia", sub: "Dinheiro EUR ou MAD · 0% sinal < 300 €" },
+      { icon: "banknote", title: "Pague no dia", sub: "Dinheiro EUR ou MAD · 0% sinal < 500 €" },
       { icon: "whatsapp", title: "Escreva-nos no WhatsApp", sub: "Português, inglês e francês" },
     ],
   },
@@ -277,7 +277,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     trust: [
       { icon: "shield-check", title: "Erkende chauffeurs", sub: "Gecontroleerd & gediplomeerd" },
       { icon: "check", title: "Verzekerde voertuigen", sub: "Moderne auto's met airco" },
-      { icon: "banknote", title: "Betaal op de dag zelf", sub: "Contant in EUR of MAD · 0% aanbetaling < €300" },
+      { icon: "banknote", title: "Betaal op de dag zelf", sub: "Contant in EUR of MAD · 0% aanbetaling < €500" },
       { icon: "whatsapp", title: "App ons op WhatsApp", sub: "Engels, Frans & Spaans" },
     ],
   },

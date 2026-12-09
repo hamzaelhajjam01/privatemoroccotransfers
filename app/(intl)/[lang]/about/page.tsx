@@ -60,7 +60,7 @@ const CONTENT: Record<
     val1Desc: "Carburant, péages d'autoroute et arrêts photos inclus dans l'estimation sans aucun supplément à l'arrivée.",
     val2Title: "Chauffeurs Agréés et Bilingues",
     val2Desc: "Tous nos chauffeurs détiennent les cartes professionnelles de transport touristique et parlent français et anglais.",
-    val3Title: "Zéro Acompte sous 300 €",
+    val3Title: "Zéro Acompte sous 500 €",
     val3Desc: "Réservez en toute confiance sans sortir votre carte bancaire. Vous réglez directement le jour de la prise en charge.",
   },
   es: {
@@ -83,7 +83,7 @@ const CONTENT: Record<
     val2Title: "Conductores Profesionales Licenciados",
     val2Desc: "Chóferes seleccionados con amplia experiencia en carreteras marroquíes y trato amable.",
     val3Title: "0% Anticipo en Rutas Cortas",
-    val3Desc: "Reserve sin tarjeta bancaria para viajes menores de 300 €. Pague tranquilamente el día de su viaje.",
+    val3Desc: "Reserve sin tarjeta bancaria para viajes menores de 500 €. Pague tranquilamente el día de su viaje.",
   },
   it: {
     title: `Chi Siamo — Servizio Autista Privato in Marocco`,
@@ -104,7 +104,7 @@ const CONTENT: Record<
     val1Desc: "Pedaggi, benzina e monitoraggio voli inclusi nella stima confermata prima della partenza.",
     val2Title: "Autisti Professionisti Abilitati",
     val2Desc: "Solo conducenti qualificati con patente turistica e conoscenza approfondita delle strade marocchine.",
-    val3Title: "Zero Anticipo sotto 300 €",
+    val3Title: "Zero Anticipo sotto 500 €",
     val3Desc: "Confermate la vostra prenotazione senza carta di credito. Pagate direttamente all'autista.",
   },
   de: {
@@ -126,7 +126,7 @@ const CONTENT: Record<
     val1Desc: "Treibstoff, Autobahngebühren und Wartezeiten sind komplett im geschätzten Preis enthalten.",
     val2Title: "Lizenzierte Berufschauffeure",
     val2Desc: "Erfahrene, geprüfte Fahrer mit offiziellem Touristentransport-Ausweis und gepflegten Fahrzeugen.",
-    val3Title: "0% Anzahlung unter 300 €",
+    val3Title: "0% Anzahlung unter 500 €",
     val3Desc: "Buchen Sie ohne Kreditkarte und ohne Risiko. Die Bezahlung erfolgt bequem vor Ort.",
   },
   ar: {
@@ -148,7 +148,7 @@ const CONTENT: Record<
     val1Desc: "الوقود، رسوم الطرق السريعة ووقفات التصوير كلها مشمولة في السعر التقديري الموضح.",
     val2Title: "سائقون مرخصون ومحترفون",
     val2Desc: "سائقون ذوو كفاءة عالية وخبرة بطرق المملكة مع رخص نقل سياحي معتمدة.",
-    val3Title: "بدون أي عربون مسبق تحت 300€",
+    val3Title: "بدون أي عربون مسبق تحت 500€",
     val3Desc: "احجز رحلتك بثقة كاملة بدون دفع إلكتروني مسبق، وادفع عند وصولك للسائق.",
   },
   pt: {
@@ -170,7 +170,7 @@ const CONTENT: Record<
     val1Desc: "Portagens, combustível e espera no aeroporto já estão incluídos na estimativa confirmada.",
     val2Title: "Motoristas Licenciados e Experientes",
     val2Desc: "Profissionais experientes com certificação de transporte turístico e viaturas confortáveis.",
-    val3Title: "Sem Sinal para Viagens sob 300 €",
+    val3Title: "Sem Sinal para Viagens sob 500 €",
     val3Desc: "Reserve com comodidade e sem cartão de crédito. Paga diretamente ao motorista no dia do serviço.",
   },
   nl: {
@@ -192,7 +192,7 @@ const CONTENT: Record<
     val1Desc: "Brandstof, tolwegen en luchthavenophaalservice zijn allemaal inbegrepen in het geschatte tarief.",
     val2Title: "Gediplomeerde Beroepschauffeurs",
     val2Desc: "Ervaren chauffeurs met officiële toeristenvergunning en uitstekende voertuigen.",
-    val3Title: "0% Aanbetaling onder €300",
+    val3Title: "0% Aanbetaling onder €500",
     val3Desc: "Boek zonder creditcard of financieel risico. U rekent eenvoudig af op de dag van de rit.",
   },
 };

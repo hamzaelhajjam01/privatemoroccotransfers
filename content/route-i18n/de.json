@@ -59,7 +59,7 @@
       },
       {
         "q": "Wie und wann wird der Transfer bezahlt?",
-        "a": "Bei Fahrten mit einem Gesamtbetrag unter 300 € (3.300 MAD) ist keine vorherige Kreditkartenzahlung oder Anzahlung erforderlich. Sie bezahlen den festgelegten Betrag ganz bequem bei Ankunft an Ihrem Zielort in bar direkt an den Fahrer – wahlweise in marokkanischen Dirham (MAD) oder Euro (EUR)."
+        "a": "Bei Fahrten mit einem Gesamtbetrag unter 500 € (5.500 MAD) ist keine vorherige Kreditkartenzahlung oder Anzahlung erforderlich. Sie bezahlen den festgelegten Betrag ganz bequem bei Ankunft an Ihrem Zielort in bar direkt an den Fahrer – wahlweise in marokkanischen Dirham (MAD) oder Euro (EUR)."
       },
       {
         "q": "Stellen Sie Kindersitze oder Babyschalen für den Transfer bereit?",
@@ -139,7 +139,7 @@
       },
       {
         "q": "Muss bei der Buchung eine Vorauszahlung geleistet werden?",
-        "a": "Nein, bei einem Gesamtbuchungswert von unter 300 € (3.300 MAD) benötigen wir weder Kreditkartendetails noch eine Anzahlung. Sie bezahlen die Fahrt nach erfolgreicher Ankunft am Zielort einfach in bar an Ihren Fahrer in Euro oder Dirham."
+        "a": "Nein, bei einem Gesamtbuchungswert von unter 500 € (5.500 MAD) benötigen wir weder Kreditkartendetails noch eine Anzahlung. Sie bezahlen die Fahrt nach erfolgreicher Ankunft am Zielort einfach in bar an Ihren Fahrer in Euro oder Dirham."
       }
     ]
   },
@@ -211,7 +211,7 @@
       },
       {
         "q": "Wann und wie erfolgt die Bezahlung der Fahrt?",
-        "a": "Für Transfers unter 300 € ist vorab keine Vorauszahlung nötig. Sie bezahlen den fix vereinbarten Betrag bequem bei der Ankunft in Marrakesch in bar an Ihren Chauffeur (in Euro oder Dirham)."
+        "a": "Für Transfers unter 500 € ist vorab keine Vorauszahlung nötig. Sie bezahlen den fix vereinbarten Betrag bequem bei der Ankunft in Marrakesch in bar an Ihren Chauffeur (in Euro oder Dirham)."
       },
       {
         "q": "Gibt es ausreichend Platz für großes Gepäck und Golfausrüstungen?",
@@ -287,7 +287,7 @@
       },
       {
         "q": "Welche Zahlungsmethoden werden für diese Fahrt akzeptiert?",
-        "a": "Sie können den vereinbarten Betrag bequem am Ende der Fahrt bar in marokkanischen Dirham (MAD) oder Euro (EUR) an den Chauffeur entrichten. Bei Buchungen unter 300 € ist keine Vorauszahlung nötig."
+        "a": "Sie können den vereinbarten Betrag bequem am Ende der Fahrt bar in marokkanischen Dirham (MAD) oder Euro (EUR) an den Chauffeur entrichten. Bei Buchungen unter 500 € ist keine Vorauszahlung nötig."
       },
       {
         "q": "Stehen Kindersitze für Familien mit Kleinkindern zur Verfügung?",
@@ -363,7 +363,7 @@
       },
       {
         "q": "Wie wird die Buchung bezahlt?",
-        "a": "Bei Fahrten unter 300 € zahlen Sie den Betrag ganz entspannt bei der Ankunft am Zielort direkt an Ihren Chauffeur in bar (in Euro oder marokkanischen Dirham). Keine Vorauszahlung per Kreditkarte erforderlich."
+        "a": "Bei Fahrten unter 500 € zahlen Sie den Betrag ganz entspannt bei der Ankunft am Zielort direkt an Ihren Chauffeur in bar (in Euro oder marokkanischen Dirham). Keine Vorauszahlung per Kreditkarte erforderlich."
       },
       {
         "q": "Wie viel Gepäck können wir auf dieser langen Überlandreise mitnehmen?",
@@ -439,7 +439,7 @@
       },
       {
         "q": "Wann und auf welche Weise wird die Fahrt bezahlt?",
-        "a": "Die Bezahlung erfolgt ganz unkompliziert am Ende der Reise bei der Ankunft in Marrakesch in bar an Ihren Fahrer. Sie können den fälligen Betrag wahlweise in Euro (EUR) oder marokkanischen Dirham (MAD) begleichen. Eine Vorauszahlung ist bei Fahrten unter 300 € nicht erforderlich."
+        "a": "Die Bezahlung erfolgt ganz unkompliziert am Ende der Reise bei der Ankunft in Marrakesch in bar an Ihren Fahrer. Sie können den fälligen Betrag wahlweise in Euro (EUR) oder marokkanischen Dirham (MAD) begleichen. Eine Vorauszahlung ist bei Fahrten unter 500 € nicht erforderlich."
       },
       {
         "q": "Gibt es Babyschalen und Kindersitze an Bord?",
@@ -515,7 +515,7 @@
       },
       {
         "q": "Welche Zahlungsmodalitäten gelten für diesen Transfer?",
-        "a": "Die Bezahlung erfolgt ganz einfach am Zielort in bar an den Fahrer. Sie können wahlweise in Euro (EUR) oder marokkanischen Dirham (MAD) bezahlen. Bei Buchungen unter 300 € ist keine Vorauszahlung erforderlich."
+        "a": "Die Bezahlung erfolgt ganz einfach am Zielort in bar an den Fahrer. Sie können wahlweise in Euro (EUR) oder marokkanischen Dirham (MAD) bezahlen. Bei Buchungen unter 500 € ist keine Vorauszahlung erforderlich."
       },
       {
         "q": "Gibt es Kindersitze für Babys und Kleinkinder an Bord?",
@@ -591,7 +591,7 @@
       },
       {
         "q": "Wie erfolgt die Bezahlung der Reise nach Merzouga?",
-        "a": "Für Transfers unter 300 € zahlen Sie bequem vor Ort in bar (Euro oder Dirham). Bei längeren Mehrtagestouren über 300 € vereinbaren wir transparente Zahlungsbedingungen ohne versteckte Überraschungen."
+        "a": "Für Transfers unter 500 € zahlen Sie bequem vor Ort in bar (Euro oder Dirham). Bei längeren Mehrtagestouren über 500 € vereinbaren wir transparente Zahlungsbedingungen ohne versteckte Überraschungen."
       },
       {
         "q": "Ist die Wüstenfahrt auch für Reisen mit Kindern geeignet?",
@@ -667,7 +667,7 @@
       },
       {
         "q": "Wie erfolgt die Bezahlung dieser Wüstenfahrt?",
-        "a": "Fahrten unter 300 € bezahlen Sie bequem nach Ankunft in Merzouga in bar an Ihren Fahrer in Euro oder Dirham. Keine Vorauskasse mit Kreditkarte erforderlich."
+        "a": "Fahrten unter 500 € bezahlen Sie bequem nach Ankunft in Merzouga in bar an Ihren Fahrer in Euro oder Dirham. Keine Vorauskasse mit Kreditkarte erforderlich."
       },
       {
         "q": "Welche Kleidung empfiehlt sich für die Reise in die Wüste?",
@@ -743,7 +743,7 @@
       },
       {
         "q": "Wie laufen Buchung und Bezahlung ab?",
-        "a": "Sie buchen ganz unkompliziert online ohne Vorauszahlung bei Buchungen unter 300 €. Die Bezahlung erfolgt am Ende der Fahrt bequem in bar an den Chauffeur in Euro oder marokkanischen Dirham."
+        "a": "Sie buchen ganz unkompliziert online ohne Vorauszahlung bei Buchungen unter 500 €. Die Bezahlung erfolgt am Ende der Fahrt bequem in bar an den Chauffeur in Euro oder marokkanischen Dirham."
       },
       {
         "q": "Können wir unterwegs einen Zwischenstopp an den römischen Ruinen von Volubilis einlegen?",
@@ -819,7 +819,7 @@
       },
       {
         "q": "Wie und wann wird der Transfer bezahlt?",
-        "a": "Bei Beträgen unter 300 € zahlen Sie bequem vor Ort bei Ankunft an Ihren Fahrer in bar (in Euro oder marokkanischen Dirham). Keine vorherige Kreditkartenzahlung erforderlich."
+        "a": "Bei Beträgen unter 500 € zahlen Sie bequem vor Ort bei Ankunft an Ihren Fahrer in bar (in Euro oder marokkanischen Dirham). Keine vorherige Kreditkartenzahlung erforderlich."
       },
       {
         "q": "Gibt es Kindersitze für die Fahrt im Gebirge?",
@@ -891,7 +891,7 @@
       },
       {
         "q": "Wie wird die Fahrt bezahlt?",
-        "a": "Bei Buchungen unter 300 € ist vorab keine Kreditkartenzahlung oder Anzahlung nötig. Sie bezahlen den festgelegten Betrag nach Ankunft an Ihrer Unterkunft ganz einfach in bar an den Chauffeur in Euro oder marokkanischen Dirham (MAD). Eine Quittung wird Ihnen auf Wunsch sofort ausgestellt."
+        "a": "Bei Buchungen unter 500 € ist vorab keine Kreditkartenzahlung oder Anzahlung nötig. Sie bezahlen den festgelegten Betrag nach Ankunft an Ihrer Unterkunft ganz einfach in bar an den Chauffeur in Euro oder marokkanischen Dirham (MAD). Eine Quittung wird Ihnen auf Wunsch sofort ausgestellt."
       },
       {
         "q": "Gibt es kostenlose Kindersitze für Familien mit Kleinkindern?",
@@ -971,7 +971,7 @@
       },
       {
         "q": "Wie erfolgt die Bezahlung der Fahrt?",
-        "a": "Sie bezahlen die Fahrt bequem bei Ankunft an Ihrer Unterkunft in bar an Ihren Chauffeur (wahlweise in Euro oder marokkanischen Dirham). Keine Kreditkartenvorauszahlung bei Buchungen unter 300 €. Sie erhalten von Ihrem Fahrer auf Wunsch umgehend eine Quittungsbestätigung für Ihre Reiseunterlagen."
+        "a": "Sie bezahlen die Fahrt bequem bei Ankunft an Ihrer Unterkunft in bar an Ihren Chauffeur (wahlweise in Euro oder marokkanischen Dirham). Keine Kreditkartenvorauszahlung bei Buchungen unter 500 €. Sie erhalten von Ihrem Fahrer auf Wunsch umgehend eine Quittungsbestätigung für Ihre Reiseunterlagen."
       },
       {
         "q": "Gibt es Kindersitze für mitreisende Familien?",
@@ -1048,7 +1048,7 @@
       },
       {
         "q": "Wie und wann wird die Transferfahrt bezahlt?",
-        "a": "Bei Fahrten unter 300 € zahlen Sie den Betrag ganz unkompliziert am Ende des Transfers in bar direkt an den Fahrer (wahlweise in Euro oder marokkanischen Dirham)."
+        "a": "Bei Fahrten unter 500 € zahlen Sie den Betrag ganz unkompliziert am Ende des Transfers in bar direkt an den Fahrer (wahlweise in Euro oder marokkanischen Dirham)."
       },
       {
         "q": "Gibt es zusätzliche Gebühren für Nachttransfers oder Golfgepäck?",
@@ -1125,7 +1125,7 @@
       },
       {
         "q": "Wie wird der Transfer bezahlt?",
-        "a": "Sie bezahlen die Fahrt ganz unkompliziert am Zielort in bar an Ihren Fahrer in Euro oder Dirham. Keine Kreditkartenzahlung im Voraus bei Buchungen unter 300 € nötig."
+        "a": "Sie bezahlen die Fahrt ganz unkompliziert am Zielort in bar an Ihren Fahrer in Euro oder Dirham. Keine Kreditkartenzahlung im Voraus bei Buchungen unter 500 € nötig."
       },
       {
         "q": "Stellen Sie kostenlose Kindersitze zur Verfügung?",
@@ -1197,7 +1197,7 @@
       },
       {
         "q": "Wie erfolgt die Bezahlung der Fahrt?",
-        "a": "Sie bezahlen die Fahrt bequem vor Ort in bar direkt an den Fahrer in Euro oder Dirham. Bei Beträgen unter 300 € ist vorab keine Vorauszahlung erforderlich."
+        "a": "Sie bezahlen die Fahrt bequem vor Ort in bar direkt an den Fahrer in Euro oder Dirham. Bei Beträgen unter 500 € ist vorab keine Vorauszahlung erforderlich."
       },
       {
         "q": "Können vor Ort Quad- oder Kameltouren organisiert werden?",
@@ -1354,7 +1354,7 @@
       },
       {
         "q": "Wie erfolgt die Bezahlung der Transferfahrt?",
-        "a": "Sie bezahlen die Fahrt bequem vor Ort in bar direkt an den Fahrer in Euro oder Dirham. Bei Buchungen unter 300 € ist vorab keine Vorauszahlung per Kreditkarte erforderlich."
+        "a": "Sie bezahlen die Fahrt bequem vor Ort in bar direkt an den Fahrer in Euro oder Dirham. Bei Buchungen unter 500 € ist vorab keine Vorauszahlung per Kreditkarte erforderlich."
       },
       {
         "q": "Bieten Sie auch Ganztagesausflüge mit Wartezeit in Imlil an?",
@@ -1506,7 +1506,7 @@
       },
       {
         "q": "Wie und wann erfolgt die Bezahlung der Tagestour?",
-        "a": "Sie bezahlen den Betrag bequem am Ende des Ausflugs bei der Rückkunft in Marrakesch in bar an den Fahrer in Euro oder Dirham. Keine Vorauskasse bei Buchungen unter 300 €."
+        "a": "Sie bezahlen den Betrag bequem am Ende des Ausflugs bei der Rückkunft in Marrakesch in bar an den Fahrer in Euro oder Dirham. Keine Vorauskasse bei Buchungen unter 500 €."
       },
       {
         "q": "Stellen Sie Kindersitze für die Gebirgsfahrt bereit?",

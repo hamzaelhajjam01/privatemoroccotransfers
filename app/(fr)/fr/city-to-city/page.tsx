@@ -213,7 +213,7 @@ export default function FrenchCityToCityPage() {
                   <ul className="listing-includes">
                     <li>Chauffeur professionnel bilingue</li>
                     <li>Service porte-à-porte &amp; tous péages inclus</li>
-                    <li>Paiement à l'arrivée (0% acompte &lt; 300 €)</li>
+                    <li>Paiement à l'arrivée (0% acompte &lt; 500 €)</li>
                   </ul>
                   <div className="listing-footer">
                     <div>

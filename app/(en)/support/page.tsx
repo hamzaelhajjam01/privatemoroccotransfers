@@ -100,7 +100,7 @@ export default function SupportPage() {
               <span className="section-label">Changes &amp; Cancellations</span>
               <h3 className="heading-sm mt-12">Free Modifications Up to 24 Hours Prior</h3>
               <p style={{ fontSize: "0.92rem", color: "var(--muted)", lineHeight: 1.6, marginTop: "10px" }}>
-                Plans evolve. Message us on WhatsApp at least 24 hours before pickup to shift departure times, swap your riad or hotel address, or add child booster seats for free. Bookings under €300 (3,300 MAD) carry zero advance deposit and are paid in cash on arrival.
+                Plans evolve. Message us on WhatsApp at least 24 hours before pickup to shift departure times, swap your riad or hotel address, or add child booster seats for free. Bookings under €500 (5,500 MAD) carry zero advance deposit and are paid in cash on arrival.
               </p>
             </div>
             <div style={{ border: "1px solid var(--rule)", padding: "28px", background: "var(--sand)" }}>

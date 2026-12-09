@@ -59,7 +59,7 @@ export default function TermsPage() {
               {"4. Payment"}
             </h2>
             <p>
-              {"Transfers and day trips under €300 require zero deposit and are paid directly to the driver at the end of the journey in Moroccan Dirhams (MAD) or Euros. Bookings exceeding €300 require a 30% confirmation deposit."}
+              {"Transfers and day trips under €500 require zero deposit and are paid directly to the driver at the end of the journey in Moroccan Dirhams (MAD) or Euros. Bookings of €500 or more require a 30% confirmation deposit."}
             </p>
             <h2>
               {"5. Cancellation"}

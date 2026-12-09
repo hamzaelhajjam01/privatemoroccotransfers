@@ -41,7 +41,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "Do I need to pay a deposit?",
-    a: "No deposit is needed for transfers and day trips under €300; you pay the driver in cash, in euros or dirhams. Multi-day trips over €300 need a 30% deposit to confirm, with the rest paid in Morocco.",
+    a: "No deposit is needed for transfers and day trips under €500; you pay the driver in cash, in euros or dirhams. Multi-day trips of €500 or more need a 30% deposit to confirm, with the rest paid in Morocco.",
   },
   {
     q: "Should I tip my driver in Morocco?",
@@ -190,7 +190,7 @@ export default function Content() {
 
       <h2>{"How to pay"}</h2>
       <p>
-        {"Transfers and day trips under €300 need no deposit: you pay the driver in cash at the end, in euros or dirhams. Multi-day trips over €300 need a 30% deposit to secure the car and driver, and the remaining 70% is paid in Morocco."}
+        {"Transfers and day trips under €500 need no deposit: you pay the driver in cash at the end, in euros or dirhams. Multi-day trips of €500 or more need a 30% deposit to secure the car and driver, and the remaining 70% is paid in Morocco."}
       </p>
 
       <h2>{"Is a private driver worth it?"}</h2>

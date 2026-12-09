@@ -67,7 +67,7 @@ const homeFaqLd = {
       name: "Come si effettua il pagamento?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Per trasferimenti ed escursioni sotto i 300 €, nessun anticipo è richiesto. Si paga comodamente in contanti direttamente all'autista all'arrivo (in Euro o Dirham marocchini).",
+        text: "Per trasferimenti ed escursioni sotto i 500 €, nessun anticipo è richiesto. Si paga comodamente in contanti direttamente all'autista all'arrivo (in Euro o Dirham marocchini).",
       },
     },
   ],
@@ -252,7 +252,7 @@ export default function ItalianHomePage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">{"Prenotate il vostro transfer privato in Marocco"}</h2>
-          <p>{"Conferma immediata su WhatsApp. Nessun anticipo sotto i 300 €."}</p>
+          <p>{"Conferma immediata su WhatsApp. Nessun anticipo sotto i 500 €."}</p>
           <div className="cta-buttons">
             <a
               href="https://wa.me/212760426269?text=Buongiorno!%20Vorrei%20prenotare%20un%20trasferimento%20privato%20in%20Marocco.%20Potete%20indicarmi%20la%20disponibilit%C3%A0%20%3F"

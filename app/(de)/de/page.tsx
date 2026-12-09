@@ -67,7 +67,7 @@ const homeFaqLd = {
       name: "Wie erfolgt die Bezahlung?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Für Fahrten unter 300 € ist keine Anzahlung erforderlich. Sie bezahlen bei Ankunft direkt in bar beim Fahrer (in Euro oder marokkanischen Dirham).",
+        text: "Für Fahrten unter 500 € ist keine Anzahlung erforderlich. Sie bezahlen bei Ankunft direkt in bar beim Fahrer (in Euro oder marokkanischen Dirham).",
       },
     },
   ],
@@ -252,7 +252,7 @@ export default function GermanHomePage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">{"Buchen Sie Ihren privaten Chauffeur in Marokko"}</h2>
-          <p>{"Sofortige Bestätigung über WhatsApp. 0% Anzahlung für Fahrten unter 300 €."}</p>
+          <p>{"Sofortige Bestätigung über WhatsApp. 0% Anzahlung für Fahrten unter 500 €."}</p>
           <div className="cta-buttons">
             <a
               href="https://wa.me/212760426269?text=Guten%20Tag!%20Ich%20m%C3%B6chte%20einen%20privaten%20Transfer%20in%20Marokko%20buchen.%20K%C3%B6nnen%20Sie%20die%20Verf%C3%BCgbarkeit%20best%C3%A4tigen%3F"

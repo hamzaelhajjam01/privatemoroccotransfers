@@ -58,7 +58,7 @@
       },
       {
         "q": "Comment s'effectue le paiement de la course ?",
-        "a": "Pour tous les trajets de moins de 300 € (3 300 MAD), aucun acompte ni carte bancaire n'est exigé à l'avance. Vous réglez directement votre chauffeur en espèces à l'arrivée en Dirhams marocains ou en Euros."
+        "a": "Pour tous les trajets de moins de 500 € (5 500 MAD), aucun acompte ni carte bancaire n'est exigé à l'avance. Vous réglez directement votre chauffeur en espèces à l'arrivée en Dirhams marocains ou en Euros."
       },
       {
         "q": "Mettez-vous à disposition des sièges auto pour bébés et enfants ?",
@@ -137,7 +137,7 @@
       },
       {
         "q": "Faut-il verser un acompte à la commande ?",
-        "a": "Aucun acompte n'est demandé pour les réservations inférieures à 300 € (3 300 MAD). Vous confirmez simplement votre date et horaire par WhatsApp et vous réglez l'intégralité directement à votre chauffeur lors de votre arrivée à Essaouira."
+        "a": "Aucun acompte n'est demandé pour les réservations inférieures à 500 € (5 500 MAD). Vous confirmez simplement votre date et horaire par WhatsApp et vous réglez l'intégralité directement à votre chauffeur lors de votre arrivée à Essaouira."
       }
     ]
   },
@@ -158,7 +158,7 @@
       "Zéro correspondance ferroviaire, zéro manipulation répétée de bagages lourds.",
       "Suivi automatique des retards d'avion avec 45 minutes d'attente offerte à l'atterrissage.",
       "Péages d'autoroute, carburant et rafraîchissements à bord inclus dans le tarif forfaitaire.",
-      "Paiement sur place à l'arrivée à Marrakech sans avance bancaire pour les trajets sous 300 €."
+      "Paiement sur place à l'arrivée à Marrakech sans avance bancaire pour les trajets sous 500 €."
     ],
     "whatToSeeTitle": "Repères Géographiques le Long de l'Autoroute A3",
     "whatToSeeIntro": "L'autoroute reliant Casablanca à Marrakech offre une coupe transversale remarquable des paysages du centre du Maroc.",
@@ -280,7 +280,7 @@
       },
       {
         "q": "Quels sont les modes de paiement acceptés pour cette course ?",
-        "a": "Le paiement s'effectue simplement à l'arrivée en espèces auprès du chauffeur, en Dirhams ou en Euros. Pour les trajets inférieurs à 300 €, aucun acompte bancaire n'est requis à la commande."
+        "a": "Le paiement s'effectue simplement à l'arrivée en espèces auprès du chauffeur, en Dirhams ou en Euros. Pour les trajets inférieurs à 500 €, aucun acompte bancaire n'est requis à la commande."
       },
       {
         "q": "Des sièges bébés ou enfants sont-ils disponibles à bord ?",
@@ -355,7 +355,7 @@
       },
       {
         "q": "Comment se déroule la réservation pour ce grand trajet ?",
-        "a": "La réservation est confirmée instantanément via WhatsApp. Si le montant dépasse 300 €, un acompte de 30 % garantit le blocage exclusif de votre véhicule, le solde étant réglé sur place à l'arrivée."
+        "a": "La réservation est confirmée instantanément via WhatsApp. Si le montant dépasse 500 €, un acompte de 30 % garantit le blocage exclusif de votre véhicule, le solde étant réglé sur place à l'arrivée."
       }
     ]
   },
@@ -419,7 +419,7 @@
       },
       {
         "q": "Comment réserver et quand s'effectue le paiement ?",
-        "a": "La réservation se fait sans formalité lourde sur WhatsApp. Pour les trajets inférieurs à 300 € (3 300 MAD), aucun acompte n'est requis : vous réglez en espèces à l'arrivée auprès de votre chauffeur."
+        "a": "La réservation se fait sans formalité lourde sur WhatsApp. Pour les trajets inférieurs à 500 € (5 500 MAD), aucun acompte n'est requis : vous réglez en espèces à l'arrivée auprès de votre chauffeur."
       },
       {
         "q": "Pouvons-nous choisir l'itinéraire autoroutier plutôt que montagnard ?",
@@ -499,7 +499,7 @@
       },
       {
         "q": "Comment fonctionne le règlement de la course ?",
-        "a": "Pour tous les trajets de moins de 300 € (3 300 MAD), aucun prépaiement n'est exigé. Vous réglez directement le chauffeur en liquide (Euros ou Dirhams) à votre arrivée à votre hébergement à Agadir."
+        "a": "Pour tous les trajets de moins de 500 € (5 500 MAD), aucun prépaiement n'est exigé. Vous réglez directement le chauffeur en liquide (Euros ou Dirhams) à votre arrivée à votre hébergement à Agadir."
       },
       {
         "q": "Le chauffeur peut-il venir nous chercher à l'aéroport de Marrakech pour aller à Agadir ?",
@@ -571,7 +571,7 @@
       },
       {
         "q": "Comment réserver et régler cette excursion ?",
-        "a": "La confirmation se fait facilement sur WhatsApp. Pour les réservations excédant 300 € (3 300 MAD), un acompte de 30 % est demandé pour bloquer le véhicule et le chauffeur, le solde étant réglé sur place."
+        "a": "La confirmation se fait facilement sur WhatsApp. Pour les réservations excédant 500 € (5 500 MAD), un acompte de 30 % est demandé pour bloquer le véhicule et le chauffeur, le solde étant réglé sur place."
       },
       {
         "q": "Pouvons-nous visiter la Kasbah d'Aït Ben Haddou en chemin ?",
@@ -643,7 +643,7 @@
       },
       {
         "q": "Quelles sont les modalités de réservation et d'acompte ?",
-        "a": "La réservation s'effectue par WhatsApp. Pour ce trajet supérieur à 300 €, un acompte de 30 % valide la réservation, et le solde est payable directement sur place."
+        "a": "La réservation s'effectue par WhatsApp. Pour ce trajet supérieur à 500 €, un acompte de 30 % valide la réservation, et le solde est payable directement sur place."
       },
       {
         "q": "Peut-on acheter des dattes ou des fossiles authentiques à Erfoud ?",
@@ -715,7 +715,7 @@
       },
       {
         "q": "Quelle est la politique d'acompte pour cette liaison longue distance ?",
-        "a": "Pour ce trajet supérieur à 300 €, un acompte de confirmation de 30 % est demandé lors de la réservation sur WhatsApp, le reliquat étant versé directement au chauffeur à l'arrivée."
+        "a": "Pour ce trajet supérieur à 500 €, un acompte de confirmation de 30 % est demandé lors de la réservation sur WhatsApp, le reliquat étant versé directement au chauffeur à l'arrivée."
       },
       {
         "q": "Y a-t-il des sièges enfants homologués pour ce long déplacement ?",
@@ -795,7 +795,7 @@
       },
       {
         "q": "Comment s'effectue le paiement de la réservation ?",
-        "a": "Aucun acompte n'est requis pour les réservations inférieures à 300 € (3 300 MAD). Vous payez directement en espèces (Euros ou Dirhams) à votre chauffeur lors de votre arrivée à Chefchaouen."
+        "a": "Aucun acompte n'est requis pour les réservations inférieures à 500 € (5 500 MAD). Vous payez directement en espèces (Euros ou Dirhams) à votre chauffeur lors de votre arrivée à Chefchaouen."
       },
       {
         "q": "Des sièges bébés ou rehausseurs sont-ils mis à disposition ?",
@@ -871,7 +871,7 @@
       },
       {
         "q": "Faut-il payer un acompte pour réserver ce trajet ?",
-        "a": "Non, pour les réservations inférieures à 300 € (3 300 MAD), aucun acompte ni carte bancaire n'est requis. Vous réglez directement le chauffeur en espèces à l'arrivée à Chefchaouen."
+        "a": "Non, pour les réservations inférieures à 500 € (5 500 MAD), aucun acompte ni carte bancaire n'est requis. Vous réglez directement le chauffeur en espèces à l'arrivée à Chefchaouen."
       },
       {
         "q": "Peut-on réserver le trajet retour de Chefchaouen à Fès en même temps ?",
@@ -943,7 +943,7 @@
       },
       {
         "q": "Comment s'effectue le paiement de la course ?",
-        "a": "Pour tous les trajets de moins de 300 € (3 300 MAD), aucun prépaiement n'est exigé lors de la réservation. Vous réglez directement votre chauffeur en espèces (Euros ou Dirhams) à votre arrivée à Taghazout."
+        "a": "Pour tous les trajets de moins de 500 € (5 500 MAD), aucun prépaiement n'est exigé lors de la réservation. Vous réglez directement votre chauffeur en espèces (Euros ou Dirhams) à votre arrivée à Taghazout."
       },
       {
         "q": "Proposez-vous des sièges auto pour bébés ?",
@@ -1019,7 +1019,7 @@
       },
       {
         "q": "Comment s'effectue le paiement ?",
-        "a": "Pour tous les trajets de moins de 300 € (3 300 MAD), aucun paiement n'est exigé à l'avance. Vous réglez directement votre chauffeur en espèces (Euros ou Dirhams) à l'arrivée à votre hôtel."
+        "a": "Pour tous les trajets de moins de 500 € (5 500 MAD), aucun paiement n'est exigé à l'avance. Vous réglez directement votre chauffeur en espèces (Euros ou Dirhams) à l'arrivée à votre hôtel."
       },
       {
         "q": "Fournissez-vous des sièges auto pour bébés ?",
@@ -1095,7 +1095,7 @@
       },
       {
         "q": "Faut-il payer à l'avance lors de la réservation ?",
-        "a": "Non, pour les réservations inférieures à 300 € (3 300 MAD), aucun paiement en ligne n'est requis. Vous confirmez simplement sur WhatsApp et vous réglez en espèces (Euros ou Dirhams) directement à votre chauffeur à l'arrivée à Essaouira."
+        "a": "Non, pour les réservations inférieures à 500 € (5 500 MAD), aucun paiement en ligne n'est requis. Vous confirmez simplement sur WhatsApp et vous réglez en espèces (Euros ou Dirhams) directement à votre chauffeur à l'arrivée à Essaouira."
       },
       {
         "q": "Des sièges pour bébés sont-ils disponibles ?",
@@ -1171,7 +1171,7 @@
       },
       {
         "q": "Comment régler ma réservation pour Agafay ?",
-        "a": "Le règlement s'effectue simplement en espèces directement auprès de votre chauffeur à l'arrivée au camp ou au retour à Marrakech. Aucun acompte n'est requis sous 300 €."
+        "a": "Le règlement s'effectue simplement en espèces directement auprès de votre chauffeur à l'arrivée au camp ou au retour à Marrakech. Aucun acompte n'est requis sous 500 €."
       },
       {
         "q": "Peut-on organiser une activité de dromadaires ou de quad sur place ?",
@@ -1327,7 +1327,7 @@
       },
       {
         "q": "Comment réserver et quel est le mode de règlement ?",
-        "a": "La réservation s'effectue simplement sur WhatsApp. Le paiement s'effectue en espèces directement au chauffeur à l'arrivée (sans aucun acompte pour les montants inférieurs à 300 €)."
+        "a": "La réservation s'effectue simplement sur WhatsApp. Le paiement s'effectue en espèces directement au chauffeur à l'arrivée (sans aucun acompte pour les montants inférieurs à 500 €)."
       },
       {
         "q": "Proposez-vous une formule journée complète avec attente ?",
@@ -1479,7 +1479,7 @@
       },
       {
         "q": "Comment réserver et comment se passe le règlement ?",
-        "a": "La réservation s'effectue facilement sur WhatsApp. Aucun acompte n'est requis pour les réservations sous 300 € : vous payez en espèces à votre chauffeur lors de votre retour à Marrakech."
+        "a": "La réservation s'effectue facilement sur WhatsApp. Aucun acompte n'est requis pour les réservations sous 500 € : vous payez en espèces à votre chauffeur lors de votre retour à Marrakech."
       },
       {
         "q": "Des sièges adaptés pour enfants sont-ils disponibles ?",

@@ -5,7 +5,7 @@ import ConsentCheck from "@/components/ConsentCheck";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact & Réservation — Chauffeur Privé Maroc" },
-  description: "Réservez votre chauffeur privé au Maroc. Envoyez votre itinéraire et vos dates pour obtenir un tarif estimé sur WhatsApp. Aucun paiement requis à la réservation sous 300 €.",
+  description: "Réservez votre chauffeur privé au Maroc. Envoyez votre itinéraire et vos dates pour obtenir un tarif estimé sur WhatsApp. Aucun paiement requis à la réservation sous 500 €.",
   alternates: buildMultilingualAlternates("/contact", "fr"),
 };
 
@@ -29,7 +29,7 @@ export default function FrenchContactPage() {
             Chauffeur Privé
           </h1>
           <p className="hero-sub">
-            Indiquez-nous vos détails de voyage ci-dessous pour recevoir une confirmation rapide de votre tarif estimé. Aucun paiement d'avance requis sous 300 €.
+            Indiquez-nous vos détails de voyage ci-dessous pour recevoir une confirmation rapide de votre tarif estimé. Aucun paiement d'avance requis sous 500 €.
           </p>
         </div>
       </div>
@@ -120,7 +120,7 @@ export default function FrenchContactPage() {
                     Nos Engagements &amp; Garanties
                   </h4>
                   <ul style={{ fontSize: "14px", color: "var(--muted)", paddingLeft: "18px", margin: 0, lineHeight: 1.8 }}>
-                    <li>0% d'acompte requis pour les réservations &lt; 300 €</li>
+                    <li>0% d'acompte requis pour les réservations &lt; 500 €</li>
                     <li>Règlement en espèces à votre chauffeur à l'arrivée (EUR ou MAD)</li>
                     <li>Suivi de vol en direct &amp; 45 min d'attente offerte à l'aéroport</li>
                     <li>Annulation sans frais jusqu'à 48 heures avant le départ</li>

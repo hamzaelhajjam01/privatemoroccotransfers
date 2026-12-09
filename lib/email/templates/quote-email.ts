@@ -166,7 +166,7 @@ I would like to confirm availability and finalize my booking.`;
                     <table width="100%" border="0" cellpadding="0" cellspacing="0">
                       <tr>
                         <td width="50%" style="padding: 8px 10px; vertical-align: top;">
-                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ 0% Deposit under €300</strong>
+                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ 0% Deposit under €500</strong>
                           <span style="font-size: 12px; color: #9c9c9c; line-height: 1.4; display: block; margin-top: 2px;">Pay directly in cash (EUR/MAD) or card upon arrival.</span>
                         </td>
                         <td width="50%" style="padding: 8px 10px; vertical-align: top;">

@@ -8,7 +8,7 @@
     "descCandidates": [
       "Transfer privato da {from} a {to}: {distance}, durata {duration} con autista privato a €{price} stima a veicolo. Carburante e pedaggi inclusi.",
       "Transfer da {from} a {to} ({distance}, {duration}) con autista privato a €{price} stima. Carburante e pedaggi inclusi.",
-      "Auto privata {from} a {to}: {distance}, {duration}, €{price} stima a veicolo. Autista, pedaggi, carburante inclusi. Zero anticipo < €300.",
+      "Auto privata {from} a {to}: {distance}, {duration}, €{price} stima a veicolo. Autista, pedaggi, carburante inclusi. Zero anticipo < €500.",
       "{from} → {to}: {distance} in {duration}, €{price} stima per auto privata con autista, carburante e pedaggi inclusi."
     ]
   },
@@ -70,7 +70,7 @@
       },
       {
         "title": "Condizioni di Pagamento Chiare",
-        "desc": "Sotto €300 nessun anticipo e pagamento diretto all'autista in Marocco; oltre tale soglia è richiesto un acconto del 30% con saldo in Marocco."
+        "desc": "Sotto €500 nessun anticipo e pagamento diretto all'autista in Marocco; oltre tale soglia è richiesto un acconto del 30% con saldo in Marocco."
       },
       {
         "title": "Accoglienza Porta a Porta",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Come si prenota e come funziona il pagamento?",
-        "a": "Potete prenotare su WhatsApp comunicando data, orario, passeggeri e punto di prelievo. Le tratte sotto €300 si pagano direttamente all'autista senza anticipo; oltre questa soglia serve un acconto del 30% con saldo in Marocco. Prenotando andata e ritorno avete il 5% di sconto sul rientro."
+        "a": "Potete prenotare su WhatsApp comunicando data, orario, passeggeri e punto di prelievo. Le tratte sotto €500 si pagano direttamente all'autista senza anticipo; oltre questa soglia serve un acconto del 30% con saldo in Marocco. Prenotando andata e ritorno avete il 5% di sconto sul rientro."
       }
     ]
   },

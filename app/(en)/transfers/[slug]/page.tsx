@@ -512,7 +512,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
-                Zero deposit required under €300 (3,300 MAD). Pay in cash directly to your chauffeur upon reaching your destination.
+                Zero deposit required under €500 (5,500 MAD). Pay in cash directly to your chauffeur upon reaching your destination.
               </p>
             </div>
 
@@ -617,7 +617,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 WhatsApp Request
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                Send your travel date, pickup location in {route.from}, and passenger count. No payment forms or deposits required under €300.
+                Send your travel date, pickup location in {route.from}, and passenger count. No payment forms or deposits required under €500.
               </p>
             </div>
 
@@ -893,7 +893,7 @@ export default async function TransferRoutePage({ params }: Props) {
                     <ul className="listing-includes">
                       <li>Professional English-speaking driver</li>
                       <li>Door-to-door &amp; tolls included</li>
-                      <li>Pay on arrival (Zero deposit &lt; €300)</li>
+                      <li>Pay on arrival (Zero deposit &lt; €500)</li>
                     </ul>
                     <div className="listing-footer">
                       <div>
@@ -923,7 +923,7 @@ export default async function TransferRoutePage({ params }: Props) {
         <div className="container">
           <h2 className="heading-xl">Ready to reserve your transfer?</h2>
           <p>
-            No prepayment required under €300. Send us your travel date and pickup location on WhatsApp and we confirm your price in writing.
+            No prepayment required under €500. Send us your travel date and pickup location on WhatsApp and we confirm your price in writing.
           </p>
           <div className="cta-buttons">
             <a

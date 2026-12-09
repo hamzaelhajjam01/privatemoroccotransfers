@@ -287,7 +287,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
     },
     {
       q: `Comment et quand s'effectue le paiement ?`,
-      a: `Pour tous les trajets inférieurs à 300 € (3 300 MAD), aucun acompte n'est exigé à la réservation. Vous réglez directement votre chauffeur à l'arrivée en espèces (Euros ou Dirhams marocains) ou par carte bancaire sur demande.`
+      a: `Pour tous les trajets inférieurs à 500 € (5 500 MAD), aucun acompte n'est exigé à la réservation. Vous réglez directement votre chauffeur à l'arrivée en espèces (Euros ou Dirhams marocains) ou par carte bancaire sur demande.`
     },
     {
       q: `Proposez-vous des sièges bébés ou rehausseurs ?`,
@@ -588,7 +588,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
-                Aucun acompte requis pour les trajets inférieurs à 300 € (3 300 MAD). Réglez en espèces directement à votre chauffeur.
+                Aucun acompte requis pour les trajets inférieurs à 500 € (5 500 MAD). Réglez en espèces directement à votre chauffeur.
               </p>
             </div>
 
@@ -804,7 +804,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 Demande sur WhatsApp
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                Indiquez votre date de voyage, votre lieu de prise en charge à {fromFr} et le nombre de passagers. Aucun paiement ni acompte requis sous 300 €.
+                Indiquez votre date de voyage, votre lieu de prise en charge à {fromFr} et le nombre de passagers. Aucun paiement ni acompte requis sous 500 €.
               </p>
             </div>
 
@@ -1017,7 +1017,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                       <ul className="listing-includes">
                         <li>Chauffeur professionnel bilingue</li>
                         <li>Service porte-à-porte &amp; péages inclus</li>
-                        <li>Paiement à l'arrivée (0% acompte &lt; 300 €)</li>
+                        <li>Paiement à l'arrivée (0% acompte &lt; 500 €)</li>
                       </ul>
                       <div className="listing-footer">
                         <div>
@@ -1048,7 +1048,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
         <div className="container">
           <h2 className="heading-xl">Prêt à réserver votre transfert ?</h2>
           <p>
-            Aucun paiement en avance pour les trajets de moins de 300 €. Envoyez-nous simplement votre date et votre lieu de prise en charge sur WhatsApp et nous confirmons votre prix par écrit.
+            Aucun paiement en avance pour les trajets de moins de 500 €. Envoyez-nous simplement votre date et votre lieu de prise en charge sur WhatsApp et nous confirmons votre prix par écrit.
           </p>
           <div className="cta-buttons">
             <a

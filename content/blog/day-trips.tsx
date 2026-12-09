@@ -177,7 +177,7 @@ export default function Content() {
 
       <h2>{"How to book a day trip"}</h2>
       <p>
-        {"Send us a WhatsApp message with the destination, your date, your riad or hotel address and the number of passengers. We confirm an estimated price per vehicle, and no deposit is needed for trips under €300. See all options on our "}
+        {"Send us a WhatsApp message with the destination, your date, your riad or hotel address and the number of passengers. We confirm an estimated price per vehicle, and no deposit is needed for trips under €500. See all options on our "}
         <Link href="/day-trips">{"day trips page"}</Link>
         {", or "}
         <Link href="/private-driver">{"hire a private driver"}</Link>

@@ -251,7 +251,7 @@ export default function FrenchAirportTransfersPage() {
         <div className="container">
           <h2 className="heading-xl">Besoin d'un transfert aéroport personnalisé ?</h2>
           <p>
-            Réservez en 1 minute sur WhatsApp. 0% d'acompte sous 300 €, règlement en espèces à votre chauffeur à l'arrivée.
+            Réservez en 1 minute sur WhatsApp. 0% d'acompte sous 500 €, règlement en espèces à votre chauffeur à l'arrivée.
           </p>
           <div className="cta-buttons">
             <a

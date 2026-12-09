@@ -67,7 +67,7 @@ const homeFaqLd = {
       name: "Hoe werkt de betaling?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Voor transfers en dagtochten onder €300 is geen aanbetaling nodig. U betaalt bij aankomst direct contant aan de chauffeur (in euro's of Marokkaanse dirham).",
+        text: "Voor transfers en dagtochten onder €500 is geen aanbetaling nodig. U betaalt bij aankomst direct contant aan de chauffeur (in euro's of Marokkaanse dirham).",
       },
     },
   ],
@@ -252,7 +252,7 @@ export default function DutchHomePage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">{"Boek uw privé transfer in Marokko"}</h2>
-          <p>{"Directe bevestiging via WhatsApp. Geen aanbetaling voor ritten onder €300."}</p>
+          <p>{"Directe bevestiging via WhatsApp. Geen aanbetaling voor ritten onder €500."}</p>
           <div className="cta-buttons">
             <a
               href="https://wa.me/212760426269?text=Hallo!%20Ik%20wil%20graag%20een%20priv%C3%A9%20transfer%20boeken%20in%20Marokko.%20Kunt%20u%20de%20beschikbaarheid%20bevestigen%3F"

@@ -67,7 +67,7 @@ const homeFaqLd = {
       name: "Como é feito o pagamento?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Para viagens e passeios inferiores a 300 €, não é necessário sinal. Paga diretamente em dinheiro ao seu motorista à chegada (em Euros ou Dirhams marroquinos).",
+        text: "Para viagens e passeios inferiores a 500 €, não é necessário sinal. Paga diretamente em dinheiro ao seu motorista à chegada (em Euros ou Dirhams marroquinos).",
       },
     },
   ],
@@ -252,7 +252,7 @@ export default function PortugueseHomePage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">{"Reserve o seu transfer privado em Marrocos"}</h2>
-          <p>{"Confirmação rápida por WhatsApp. Sem entrada para reservas sob 300 €."}</p>
+          <p>{"Confirmação rápida por WhatsApp. Sem entrada para reservas sob 500 €."}</p>
           <div className="cta-buttons">
             <a
               href="https://wa.me/212760426269?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20um%20transfer%20privado%20em%20Marrocos.%20Poderiam%20confirmar%20a%20disponibilidade%3F"

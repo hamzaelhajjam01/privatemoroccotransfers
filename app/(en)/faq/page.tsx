@@ -34,7 +34,7 @@ const faqLd = {
     "name": "Do I need to pay a deposit?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Transfers and day trips under €300 require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). For multi-day itineraries or services exceeding €300, a transparent 30% deposit secures your vehicle."
+      "text": "Transfers and day trips under €500 require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). For multi-day itineraries or services of €500 or more, a transparent 30% deposit secures your vehicle."
     }
   },
   {
@@ -202,7 +202,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Transfers and day trips under €300 require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). For multi-day itineraries or services exceeding €300, a transparent 30% deposit secures your vehicle."}
+                    {"Transfers and day trips under €500 require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). For multi-day itineraries or services of €500 or more, a transparent 30% deposit secures your vehicle."}
                   </div>
                 </div>
                 <div className="faq-item">

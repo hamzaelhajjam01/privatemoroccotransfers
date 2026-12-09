@@ -184,7 +184,7 @@ export default function Content() {
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your pickup address in Marrakech, your riad or hotel in Fes, your travel date, the number of passengers and bags, and whether you'd like the motorway, the Middle Atlas route or an overnight stop. We confirm an estimated price per vehicle. No deposit is needed for trips under €300; longer trips need a 30% deposit."}
+        {"Send us a WhatsApp message with your pickup address in Marrakech, your riad or hotel in Fes, your travel date, the number of passengers and bags, and whether you'd like the motorway, the Middle Atlas route or an overnight stop. We confirm an estimated price per vehicle. No deposit is needed for trips under €500; longer trips need a 30% deposit."}
       </p>
     </GuidePost>
   );

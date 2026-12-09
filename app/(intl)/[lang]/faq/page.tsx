@@ -44,7 +44,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Dois-je verser un acompte à la réservation ?",
-        a: "Non, pour tous les transferts et excursions de moins de 300 €, aucun acompte n'est requis. Vous réglez directement le chauffeur à votre arrivée (en EUR ou MAD).",
+        a: "Non, pour tous les transferts et excursions de moins de 500 €, aucun acompte n'est requis. Vous réglez directement le chauffeur à votre arrivée (en EUR ou MAD).",
       },
       {
         q: "Quelle est votre politique d'annulation ?",
@@ -75,7 +75,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "¿Es necesario pagar un anticipo para reservar?",
-        a: "Para la gran mayoría de rutas y excursiones de menos de 300 €, no requerimos anticipo ni tarjeta bancaria. Se abona en efectivo (EUR o MAD) al conductor.",
+        a: "Para la gran mayoría de rutas y excursiones de menos de 500 €, no requerimos anticipo ni tarjeta bancaria. Se abona en efectivo (EUR o MAD) al conductor.",
       },
       {
         q: "¿Puedo cancelar mi reserva de forma gratuita?",
@@ -106,7 +106,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Serve un anticipo con carta di credito?",
-        a: "Per tutti i transfer sotto i 300 € non è richiesto alcun anticipo né carta di credito. Pagate direttamente all'autista all'arrivo in contanti (EUR o MAD).",
+        a: "Per tutti i transfer sotto i 500 € non è richiesto alcun anticipo né carta di credito. Pagate direttamente all'autista all'arrivo in contanti (EUR o MAD).",
       },
       {
         q: "Qual è la politica di cancellazione?",
@@ -137,7 +137,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Muss ich bei der Buchung eine Anzahlung leisten?",
-        a: "Nein, für Transfers und Tagesausflüge unter 300 € ist keine Vorauszahlung nötig. Sie bezahlen bequem vor Ort in bar (EUR oder MAD) direkt beim Fahrer.",
+        a: "Nein, für Transfers und Tagesausflüge unter 500 € ist keine Vorauszahlung nötig. Sie bezahlen bequem vor Ort in bar (EUR oder MAD) direkt beim Fahrer.",
       },
       {
         q: "Kann ich kostenlos stornieren?",
@@ -168,7 +168,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "هل يتطلب الحجز دفع أي عربون مسبق؟",
-        a: "لا، جميع التنقلات والرحلات اليومية الأقل من 300 يورو لا تتطلب أي عربون مسبق. الدفع نقداً عند الوصول (باليورو أو الدرهم المغربي).",
+        a: "لا، جميع التنقلات والرحلات اليومية الأقل من 500 يورو لا تتطلب أي عربون مسبق. الدفع نقداً عند الوصول (باليورو أو الدرهم المغربي).",
       },
       {
         q: "ما هي سياسة إلغاء الحجز؟",
@@ -199,7 +199,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "É necessário adiantar algum valor para reservar?",
-        a: "Para a grande maioria dos transfers sob 300 €, não cobramos sinal nem pedimos cartão. O pagamento é feito em dinheiro diretamente ao condutor no dia.",
+        a: "Para a grande maioria dos transfers sob 500 €, não cobramos sinal nem pedimos cartão. O pagamento é feito em dinheiro diretamente ao condutor no dia.",
       },
       {
         q: "Como funciona o cancelamento gratuito?",
@@ -230,7 +230,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Moet ik een aanbetaling doen bij boeking?",
-        a: "Nee, voor ritten en dagtochten onder €300 vragen wij geen aanbetaling. U rekent eenvoudig contant af bij aankomst (in EUR of MAD) bij uw chauffeur.",
+        a: "Nee, voor ritten en dagtochten onder €500 vragen wij geen aanbetaling. U rekent eenvoudig contant af bij aankomst (in EUR of MAD) bij uw chauffeur.",
       },
       {
         q: "Kan ik gratis annuleren?",

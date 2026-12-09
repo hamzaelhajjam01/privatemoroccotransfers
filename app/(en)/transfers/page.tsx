@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Private Transfers & Private Drivers in Morocco — 119 Estimated Routes",
     description:
-      "Door-to-door private chauffeur transfers across Morocco. Estimated rates per car, licensed drivers, zero upfront deposit under €300.",
+      "Door-to-door private chauffeur transfers across Morocco. Estimated rates per car, licensed drivers, zero upfront deposit under €500.",
     url: `${SITE_URL}/transfers`,
     siteName: SITE_NAME,
     type: "website",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
 const DIRECTORY_FAQS = [
   {
     q: "How does booking a private transfer with Private Morocco Transfers work?",
-    a: "Booking is frictionless via WhatsApp. Simply pick your route or tell us your departure and destination. We confirm your driver and estimated all-inclusive price within minutes. There are no registration forms and no upfront deposit required for bookings of €300 (3,300 MAD) or less.",
+    a: "Booking is frictionless via WhatsApp. Simply pick your route or tell us your departure and destination. We confirm your driver and estimated all-inclusive price within minutes. There are no registration forms and no upfront deposit required for bookings under €500 (5,500 MAD).",
   },
   {
     q: "Is the price per person or per vehicle?",
@@ -54,7 +54,7 @@ const DIRECTORY_FAQS = [
   },
   {
     q: "How do I pay for my transfer?",
-    a: "You pay in cash directly to your driver upon reaching your destination. We accept Moroccan Dirhams (MAD), Euros (EUR), US Dollars (USD), and British Pounds (GBP). For bookings over €300, a modest 30% confirmation deposit applies.",
+    a: "You pay in cash directly to your driver upon reaching your destination. We accept Moroccan Dirhams (MAD), Euros (EUR), US Dollars (USD), and British Pounds (GBP). For bookings of €500 or more, a modest 30% confirmation deposit applies.",
   },
   {
     q: "Can I book a transfer that is not listed in the directory?",
@@ -137,7 +137,7 @@ export default function TransfersDirectoryPage() {
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <Icon name="shield-check" size={16} />
-              <span style={{ fontSize: "15px", color: "var(--white)" }}>Pay on Arrival (0% Deposit &lt; €300)</span>
+              <span style={{ fontSize: "15px", color: "var(--white)" }}>Pay on Arrival (0% Deposit &lt; €500)</span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <Icon name="clock" size={16} />

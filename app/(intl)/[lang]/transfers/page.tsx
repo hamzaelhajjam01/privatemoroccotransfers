@@ -29,14 +29,14 @@ const TITLES: Record<string, { title: string; desc: string; h1: string; sub: str
   },
   it: {
     title: "Catalogo Transfer Privati Marocco — 119 Tariffe Stimate",
-    desc: "119 tratte di transfer privati in Marocco. Prezzi stimati per veicolo, nessun anticipo sotto i 300 €. Autisti professionisti con licenza. WhatsApp 24/7.",
+    desc: "119 tratte di transfer privati in Marocco. Prezzi stimati per veicolo, nessun anticipo sotto i 500 €. Autisti professionisti con licenza. WhatsApp 24/7.",
     h1: "Tutti i Trasferimenti Privati in Marocco",
     sub: "Tariffe stimate per transfer aeroportuali e collegamenti tra tutte le città del Marocco.",
     badge: "119 Tratte · Prezzi Stimati",
   },
   de: {
     title: "Privattransfer-Katalog Marokko — 119 Richtpreise",
-    desc: "119 private Transferrouten in Marokko. Geschätzte Preise pro Fahrzeug, lizenzierte Chauffeure, 0% Anzahlung unter 300 €. Buchung über WhatsApp.",
+    desc: "119 private Transferrouten in Marokko. Geschätzte Preise pro Fahrzeug, lizenzierte Chauffeure, 0% Anzahlung unter 500 €. Buchung über WhatsApp.",
     h1: "Alle Privattransfers in Marokko",
     sub: "Transparente Richtpreise für Flughafen-Pickups und Fernstrecken zwischen allen Städten.",
     badge: "119 Routen · Richtpreise",
@@ -50,14 +50,14 @@ const TITLES: Record<string, { title: string; desc: string; h1: string; sub: str
   },
   pt: {
     title: "Catálogo Transfers Privados Marrocos — 119 Preços Estimados",
-    desc: "119 rotas de transfer privado em Marrocos. Preços estimados por viatura, sem sinal para reservas sob 300 €. Motoristas licenciados. WhatsApp 24/7.",
+    desc: "119 rotas de transfer privado em Marrocos. Preços estimados por viatura, sem sinal para reservas sob 500 €. Motoristas licenciados. WhatsApp 24/7.",
     h1: "Todos os Transfers Privados em Marrocos",
     sub: "Consulte os nossos preços estimados para aeroportos e viagens entre cidades.",
     badge: "119 Rotas · Preços Estimados",
   },
   nl: {
     title: "Privé Transfers Marokko — 119 Geschatte Tarieven",
-    desc: "119 privé transferroutes in Marokko. Geschatte prijzen per voertuig, geen aanbetaling onder €300. Ervaren chauffeurs en 24/7 WhatsApp service.",
+    desc: "119 privé transferroutes in Marokko. Geschatte prijzen per voertuig, geen aanbetaling onder €500. Ervaren chauffeurs en 24/7 WhatsApp service.",
     h1: "Alle Privé Transfers in Marokko",
     sub: "Transparante geschatte tarieven voor vliegveldvervoer en ritten tussen alle Marokkaanse steden.",
     badge: "119 Routes · Geschatte Prijzen",

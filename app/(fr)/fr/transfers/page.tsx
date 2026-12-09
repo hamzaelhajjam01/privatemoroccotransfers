@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Catalogue des Transferts Privés au Maroc — 119 Liaisons & Tarifs Estimés",
     description:
-      "Chauffeurs privés porte-à-porte dans tout le Maroc. Tarifs estimés par voiture, chauffeurs professionnels agréés, 0% d'acompte sous 300 €.",
+      "Chauffeurs privés porte-à-porte dans tout le Maroc. Tarifs estimés par voiture, chauffeurs professionnels agréés, 0% d'acompte sous 500 €.",
     url: `${SITE_URL}/fr/transfers`,
     siteName: SITE_NAME,
     locale: "fr_FR",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
 const DIRECTORY_FAQS = [
   {
     q: "Comment fonctionne la réservation d'un transfert avec Private Morocco Transfers ?",
-    a: "La réservation s'effectue directement et simplement via WhatsApp. Choisissez votre trajet ou indiquez-nous votre point de départ et votre destination. Nous vous confirmons votre chauffeur et votre tarif estimé rapidement. Aucun formulaire complexe ni paiement préalable n'est requis pour les réservations de moins de 300 € (3 300 MAD).",
+    a: "La réservation s'effectue directement et simplement via WhatsApp. Choisissez votre trajet ou indiquez-nous votre point de départ et votre destination. Nous vous confirmons votre chauffeur et votre tarif estimé rapidement. Aucun formulaire complexe ni paiement préalable n'est requis pour les réservations de moins de 500 € (5 500 MAD).",
   },
   {
     q: "Le tarif est-il par personne ou par véhicule ?",
@@ -55,7 +55,7 @@ const DIRECTORY_FAQS = [
   },
   {
     q: "Comment s'effectue le règlement ?",
-    a: "Vous réglez en espèces directement à votre chauffeur lors de votre arrivée à destination. Nous acceptons les Dirhams marocains (MAD) et les Euros (EUR). Pour les circuits excédant 300 €, un acompte de 30% est demandé pour bloquer le véhicule.",
+    a: "Vous réglez en espèces directement à votre chauffeur lors de votre arrivée à destination. Nous acceptons les Dirhams marocains (MAD) et les Euros (EUR). Pour les circuits excédant 500 €, un acompte de 30% est demandé pour bloquer le véhicule.",
   },
   {
     q: "Puis-je réserver un itinéraire personnalisé non listé dans l'annuaire ?",
@@ -151,7 +151,7 @@ export default function FrenchTransfersDirectoryPage() {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="shield-check" size={16} />
               <span style={{ fontSize: "14px", color: "var(--white)" }}>
-                0% d'acompte &lt; 300 € · Règlement à l'arrivée
+                0% d'acompte &lt; 500 € · Règlement à l'arrivée
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>

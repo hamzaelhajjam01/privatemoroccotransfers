@@ -8,7 +8,7 @@
     "descCandidates": [
       "Traslado privado de {from} a {to}: {distance}, tiempo aprox. {duration}, €{price} est. por vehículo. Chófer, combustible y peajes incluidos.",
       "Traslado {from} a {to} ({distance}, {duration}) con chófer privado desde €{price} est. por vehículo. Peajes incluidos. Reserve en WhatsApp.",
-      "Coche privado {from} a {to}: {distance}, {duration}, €{price} est. por vehículo todo incluido. Chófer y peajes. Sin anticipo bajo €300.",
+      "Coche privado {from} a {to}: {distance}, {duration}, €{price} est. por vehículo todo incluido. Chófer y peajes. Sin anticipo bajo €500.",
       "{from} → {to}: {distance} en {duration} por €{price} est. en vehículo privado con chófer, combustible y peajes incluidos."
     ]
   },
@@ -70,7 +70,7 @@
       },
       {
         "title": "Condiciones de Pago Claras",
-        "desc": "Por debajo de €300 no requiere anticipo y paga directo al conductor; por encima de esa cifra requiere un 30% de señal con el resto en Marruecos."
+        "desc": "Por debajo de €500 no requiere anticipo y paga directo al conductor; por encima de esa cifra requiere un 30% de señal con el resto en Marruecos."
       },
       {
         "title": "Recibimiento Puerta a Puerta",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "¿Cómo se reserva y cuándo se realiza el pago?",
-        "a": "Se reserva fácilmente por WhatsApp indicando fecha, hora, pasajeros y punto de recogida. Los viajes bajo €300 se pagan directo al chófer sin anticipo; por encima de ese importe se solicita un 30% de señal y el resto en Marruecos. Ofrecemos 5% de descuento en el regreso."
+        "a": "Se reserva fácilmente por WhatsApp indicando fecha, hora, pasajeros y punto de recogida. Los viajes bajo €500 se pagan directo al chófer sin anticipo; por encima de ese importe se solicita un 30% de señal y el resto en Marruecos. Ofrecemos 5% de descuento en el regreso."
       }
     ]
   },

@@ -270,7 +270,7 @@ export default function Content() {
 
       <h2>{"How to book a private driver"}</h2>
       <p>
-        {"Send us a WhatsApp message with your route or itinerary, dates, number of passengers and luggage. We reply with an estimated price per vehicle. No deposit is needed for trips under €300, and multi-day trips need a 30% deposit."}
+        {"Send us a WhatsApp message with your route or itinerary, dates, number of passengers and luggage. We reply with an estimated price per vehicle. No deposit is needed for trips under €500, and multi-day trips need a 30% deposit."}
       </p>
     </GuidePost>
   );

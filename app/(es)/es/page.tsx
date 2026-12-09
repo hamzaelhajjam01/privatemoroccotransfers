@@ -67,7 +67,7 @@ const homeFaqLd = {
       name: "¿Cómo se realiza el pago?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Para traslados y excursiones de menos de 300 €, no requerimos anticipo. Paga en efectivo directamente a su conductor a la llegada (en Euros o Dírhams marroquíes).",
+        text: "Para traslados y excursiones de menos de 500 €, no requerimos anticipo. Paga en efectivo directamente a su conductor a la llegada (en Euros o Dírhams marroquíes).",
       },
     },
   ],
@@ -259,7 +259,7 @@ export default function SpanishHomePage() {
         <div className="container">
           <h2 className="heading-xl">{"Reserve su traslado privado en Marruecos"}</h2>
           <p>
-            {"Confirmación inmediata en WhatsApp. 0% de anticipo para viajes de menos de 300 €."}
+            {"Confirmación inmediata en WhatsApp. 0% de anticipo para viajes de menos de 500 €."}
           </p>
           <div className="cta-buttons">
             <a

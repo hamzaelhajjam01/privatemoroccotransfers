@@ -58,7 +58,7 @@
       },
       {
         "q": "¿Cómo se realiza el pago del traslado y cuándo se abona?",
-        "a": "Para todos los trayectos de importe inferior a 300 € (o 3.300 MAD), no exigimos ningún pago por adelantado ni tarjeta bancaria previa. Podrá abonar el importe íntegro en efectivo directamente a su chófer al finalizar el servicio en su destino, tanto en dirhams marroquíes como en euros, según su propia preferencia."
+        "a": "Para todos los trayectos de importe inferior a 500 € (o 5.500 MAD), no exigimos ningún pago por adelantado ni tarjeta bancaria previa. Podrá abonar el importe íntegro en efectivo directamente a su chófer al finalizar el servicio en su destino, tanto en dirhams marroquíes como en euros, según su propia preferencia."
       },
       {
         "q": "¿Disponen de sillas de seguridad para bebés y niños pequeños?",
@@ -137,7 +137,7 @@
       },
       {
         "q": "¿Es obligatorio realizar un pago por adelantado para confirmar la reserva?",
-        "a": "Para las reservas individuales con un importe inferior a 300 € (3.300 MAD), no requerimos fianza ni anticipos bancarios. Simplemente confirma sus datos de recogida vía WhatsApp y abona el total en efectivo a su llegada a Esauira directamente a su conductor."
+        "a": "Para las reservas individuales con un importe inferior a 500 € (5.500 MAD), no requerimos fianza ni anticipos bancarios. Simplemente confirma sus datos de recogida vía WhatsApp y abona el total en efectivo a su llegada a Esauira directamente a su conductor."
       }
     ]
   },
@@ -158,7 +158,7 @@
       "Cero cambios de tren, cero esperas en estaciones y sin tener que arrastrar pesados equipajes.",
       "Seguimiento telemático de vuelos con 45 minutos de cortesía incluidos tras el aterrizaje efectivo.",
       "Peajes de autopista, combustible y botellas de agua fresca incluidos en el precio pactado.",
-      "Pago directo en metálico al llegar a Marrakech sin necesidad de anticipos para reservas de menos de 300 €."
+      "Pago directo en metálico al llegar a Marrakech sin necesidad de anticipos para reservas de menos de 500 €."
     ],
     "whatToSeeTitle": "Hitos Geográficos a lo Largo de la Autopista A3",
     "whatToSeeIntro": "El recorrido por autopista desde Casablanca hacia Marrakech ofrece una magnífica panorámica de la geografía y los campos del centro de Marruecos.",
@@ -280,7 +280,7 @@
       },
       {
         "q": "¿Qué métodos de abono se aceptan para este traslado?",
-        "a": "El pago se realiza en efectivo de forma directa al chófer al llegar a Marrakech, en dirhams marroquíes o en euros. En reservas de importe inferior a 300 €, no requerimos ningún anticipo bancario para confirmar el servicio."
+        "a": "El pago se realiza en efectivo de forma directa al chófer al llegar a Marrakech, en dirhams marroquíes o en euros. En reservas de importe inferior a 500 €, no requerimos ningún anticipo bancario para confirmar el servicio."
       },
       {
         "q": "¿Facilitan asientos de seguridad para bebés o niños?",
@@ -355,7 +355,7 @@
       },
       {
         "q": "¿Cómo se formaliza la reserva para este recorrido de larga distancia?",
-        "a": "La reserva se gestiona con rapidez a través de WhatsApp. Al superar el importe los 300 €, se solicita un anticipo del 30 % mediante enlace de pago seguro para garantizar el bloqueo exclusivo del vehículo y del chófer, liquidándose el 70 % restante en mano al chófer a la llegada a Fez."
+        "a": "La reserva se gestiona con rapidez a través de WhatsApp. Al superar el importe los 500 €, se solicita un anticipo del 30 % mediante enlace de pago seguro para garantizar el bloqueo exclusivo del vehículo y del chófer, liquidándose el 70 % restante en mano al chófer a la llegada a Fez."
       }
     ]
   },
@@ -419,7 +419,7 @@
       },
       {
         "q": "¿Cómo se formaliza la reserva y cuándo se realiza el pago?",
-        "a": "La reserva se confirma de forma ágil a través de WhatsApp. Al superar el importe los 300 €, se abona un anticipo del 30 % mediante pasarela de pago segura en línea para bloquear el vehículo y el 70 % restante se liquida en metálico al chófer al llegar a Marrakech."
+        "a": "La reserva se confirma de forma ágil a través de WhatsApp. Al superar el importe los 500 €, se abona un anticipo del 30 % mediante pasarela de pago segura en línea para bloquear el vehículo y el 70 % restante se liquida en metálico al chófer al llegar a Marrakech."
       },
       {
         "q": "¿Podemos elegir el trayecto por autopista en lugar de la ruta de montaña?",
@@ -499,7 +499,7 @@
       },
       {
         "q": "¿Cómo se realiza el pago del traslado?",
-        "a": "El importe total se abona en metálico al chófer al llegar a su destino en Agadir, tanto en dirhams marroquíes como en euros. Para importes inferiores a 300 €, no requerimos ningún anticipo bancario."
+        "a": "El importe total se abona en metálico al chófer al llegar a su destino en Agadir, tanto en dirhams marroquíes como en euros. Para importes inferiores a 500 €, no requerimos ningún anticipo bancario."
       },
       {
         "q": "¿El chófer puede recogernos en el Aeropuerto de Marrakech para ir directamente a Agadir?",
@@ -571,7 +571,7 @@
       },
       {
         "q": "¿Cómo se reserva este viaje al desierto y cómo se realiza el pago?",
-        "a": "La reserva se formaliza por WhatsApp. Al superar el importe los 300 €, se abona un 30 % en concepto de anticipo mediante pago seguro con tarjeta para reservar en exclusiva el vehículo, liquidando el 70 % restante en mano al chófer a la llegada."
+        "a": "La reserva se formaliza por WhatsApp. Al superar el importe los 500 €, se abona un 30 % en concepto de anticipo mediante pago seguro con tarjeta para reservar en exclusiva el vehículo, liquidando el 70 % restante en mano al chófer a la llegada."
       },
       {
         "q": "¿Podemos visitar el ksar de Ait Ben Hadu en el camino?",
@@ -643,7 +643,7 @@
       },
       {
         "q": "¿Cómo se formaliza la reserva y qué anticipo se solicita?",
-        "a": "La reserva se gestiona mediante WhatsApp. Al superar el importe los 300 €, se realiza el pago de un 30 % mediante pasarela bancaria segura para formalizar el compromiso del vehículo y el 70 % restante se abona en metálico al chófer al llegar a destino."
+        "a": "La reserva se gestiona mediante WhatsApp. Al superar el importe los 500 €, se realiza el pago de un 30 % mediante pasarela bancaria segura para formalizar el compromiso del vehículo y el 70 % restante se abona en metálico al chófer al llegar a destino."
       },
       {
         "q": "¿Es posible hacer una parada para comprar dátiles auténticos o fósiles en Erfud?",
@@ -715,7 +715,7 @@
       },
       {
         "q": "¿Cuál es la política de anticipo para esta ruta de larga distancia?",
-        "a": "Al superar el importe los 300 €, solicitamos un anticipo del 30 % mediante pasarela de pago bancario en línea para confirmar la reserva de forma garantizada, liquidándose el 70 % restante en mano al chófer a la llegada a Chauen."
+        "a": "Al superar el importe los 500 €, solicitamos un anticipo del 30 % mediante pasarela de pago bancario en línea para confirmar la reserva de forma garantizada, liquidándose el 70 % restante en mano al chófer a la llegada a Chauen."
       },
       {
         "q": "¿Disponen de sillas infantiles para este desplazamiento tan largo?",
@@ -795,7 +795,7 @@
       },
       {
         "q": "¿Cómo se efectúa el pago de la reserva del traslado?",
-        "a": "Para traslados de menos de 300 €, no exigimos ningún pago adelantado. Podrá abonar el importe total en efectivo directamente a su chófer al llegar a Chauen, en euros o en dirhams marroquíes."
+        "a": "Para traslados de menos de 500 €, no exigimos ningún pago adelantado. Podrá abonar el importe total en efectivo directamente a su chófer al llegar a Chauen, en euros o en dirhams marroquíes."
       },
       {
         "q": "¿Disponen de sillas infantiles homologadas para bebés y niños?",
@@ -871,7 +871,7 @@
       },
       {
         "q": "¿Es necesario abonar un depósito para confirmar la reserva?",
-        "a": "Para traslados de menos de 300 €, no se precisa señal bancaria previa. La reserva se confirma directamente por WhatsApp y el pago total se entrega en mano al chófer a la llegada en dirhams o euros."
+        "a": "Para traslados de menos de 500 €, no se precisa señal bancaria previa. La reserva se confirma directamente por WhatsApp y el pago total se entrega en mano al chófer a la llegada en dirhams o euros."
       },
       {
         "q": "¿Se puede reservar el traslado de vuelta de Chauen a Fez con antelación?",
@@ -943,7 +943,7 @@
       },
       {
         "q": "¿Cómo se realiza el pago del traslado?",
-        "a": "El abono se efectúa en efectivo directamente a su chófer a la llegada a Taghazout, ya sea en dirhams marroquíes o en euros. Para traslados de menos de 300 €, no solicitamos fianza previa."
+        "a": "El abono se efectúa en efectivo directamente a su chófer a la llegada a Taghazout, ya sea en dirhams marroquíes o en euros. Para traslados de menos de 500 €, no solicitamos fianza previa."
       },
       {
         "q": "¿Facilitan asientos de seguridad para bebés y niños pequeños?",
@@ -1019,7 +1019,7 @@
       },
       {
         "q": "¿Cómo se realiza el pago del servicio?",
-        "a": "El pago se realiza en efectivo al chófer una vez que hayan llegado a su hotel o residencia en Agadir, tanto en dirhams marroquíes como en euros. En servicios de importe inferior a 300 €, no pedimos anticipo previo."
+        "a": "El pago se realiza en efectivo al chófer una vez que hayan llegado a su hotel o residencia en Agadir, tanto en dirhams marroquíes como en euros. En servicios de importe inferior a 500 €, no pedimos anticipo previo."
       },
       {
         "q": "¿Proporcionan sillas de seguridad para bebés o niños pequeños?",
@@ -1095,7 +1095,7 @@
       },
       {
         "q": "¿Es necesario pagar por anticipado al solicitar la reserva?",
-        "a": "Para traslados cuyo coste sea inferior a 300 €, no exigimos ningún depósito ni tarjeta bancaria previa. Podrá liquidar el importe total en efectivo directamente al chófer al llegar a Esauira, en euros o dirhams."
+        "a": "Para traslados cuyo coste sea inferior a 500 €, no exigimos ningún depósito ni tarjeta bancaria previa. Podrá liquidar el importe total en efectivo directamente al chófer al llegar a Esauira, en euros o dirhams."
       },
       {
         "q": "¿Hay asientos para bebés y niños disponibles para este viaje?",
@@ -1171,7 +1171,7 @@
       },
       {
         "q": "¿Cómo se realiza el pago del traslado?",
-        "a": "El importe se abona al contado directamente a su chófer, tanto en dirhams marroquíes como en euros. En traslados inferiores a 300 €, no requerimos ningún pago por adelantado al tramitar la reserva por WhatsApp."
+        "a": "El importe se abona al contado directamente a su chófer, tanto en dirhams marroquíes como en euros. En traslados inferiores a 500 €, no requerimos ningún pago por adelantado al tramitar la reserva por WhatsApp."
       },
       {
         "q": "¿Podemos organizar una actividad de paseo en dromedario o quads en el lugar?",
@@ -1251,7 +1251,7 @@
       },
       {
         "q": "¿Cómo se reserva la excursión y cuál es el procedimiento de pago?",
-        "a": "La reserva se formaliza por WhatsApp en unos minutos. Para servicios inferiores a 300 €, no requerimos anticipo bancario; liquidará el importe en efectivo a su chófer al finalizar la excursión de vuelta en Marrakech."
+        "a": "La reserva se formaliza por WhatsApp en unos minutos. Para servicios inferiores a 500 €, no requerimos anticipo bancario; liquidará el importe en efectivo a su chófer al finalizar la excursión de vuelta en Marrakech."
       },
       {
         "q": "¿Se proporcionan asientos infantiles y alzadores de seguridad para niños?",
@@ -1327,7 +1327,7 @@
       },
       {
         "q": "¿Cómo se formaliza la reserva y cuándo se realiza el pago?",
-        "a": "La reserva se confirma al instante por WhatsApp. En importes inferiores a 300 €, no pedimos anticipo previo y el pago se entrega en mano al conductor al llegar a destino en dirhams o euros."
+        "a": "La reserva se confirma al instante por WhatsApp. En importes inferiores a 500 €, no pedimos anticipo previo y el pago se entrega en mano al conductor al llegar a destino en dirhams o euros."
       },
       {
         "q": "¿Tienen una opción de excursión de un día con chófer a nuestra disposición?",
@@ -1403,7 +1403,7 @@
       },
       {
         "q": "¿Cómo se realiza la reserva y cuál es la forma de pago?",
-        "a": "La reserva se formaliza con sencillez a través de WhatsApp. Para excursiones inferiores a 300 €, no solicitamos anticipo; abonará el importe total en mano a su chófer al regresar a Marrakech."
+        "a": "La reserva se formaliza con sencillez a través de WhatsApp. Para excursiones inferiores a 500 €, no solicitamos anticipo; abonará el importe total en mano a su chófer al regresar a Marrakech."
       },
       {
         "q": "¿Disponen de sillas infantiles homologadas a bordo?",
@@ -1479,7 +1479,7 @@
       },
       {
         "q": "¿Cómo se reserva la excursión y cómo se efectúa el pago?",
-        "a": "La reserva se formaliza de forma ágil a través de WhatsApp. Para servicios inferiores a 300 €, no exigimos ningún pago adelantado y el importe se abona en efectivo directamente al chófer al regresar a Marrakech."
+        "a": "La reserva se formaliza de forma ágil a través de WhatsApp. Para servicios inferiores a 500 €, no exigimos ningún pago adelantado y el importe se abona en efectivo directamente al chófer al regresar a Marrakech."
       },
       {
         "q": "¿Facilitan asientos homologados de seguridad para niños?",

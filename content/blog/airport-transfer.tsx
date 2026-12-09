@@ -170,7 +170,7 @@ export default function Content() {
 
       <h2>{"How to book your airport transfer"}</h2>
       <p>
-        {"Send us a WhatsApp message, ideally at least 24 hours before you fly, with your flight number, arrival time, number of passengers and bags, and your hotel or riad address. We confirm an estimated price and send your driver's details before you land. No deposit is needed for trips under €300, and you can cancel free of charge up to 48 hours before pickup."}
+        {"Send us a WhatsApp message, ideally at least 24 hours before you fly, with your flight number, arrival time, number of passengers and bags, and your hotel or riad address. We confirm an estimated price and send your driver's details before you land. No deposit is needed for trips under €500, and you can cancel free of charge up to 48 hours before pickup."}
       </p>
     </GuidePost>
   );

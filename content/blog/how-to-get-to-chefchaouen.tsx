@@ -191,7 +191,7 @@ export default function Content() {
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your pickup point (hotel, airport or train station), your guesthouse in Chefchaouen, the date, and the number of passengers and bags. We confirm an estimated price per vehicle. No deposit is needed for trips under €300."}
+        {"Send us a WhatsApp message with your pickup point (hotel, airport or train station), your guesthouse in Chefchaouen, the date, and the number of passengers and bags. We confirm an estimated price per vehicle. No deposit is needed for trips under €500."}
       </p>
     </GuidePost>
   );

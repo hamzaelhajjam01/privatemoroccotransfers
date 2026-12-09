@@ -37,7 +37,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How do I book a private driver in Morocco?",
-    a: "Send us a WhatsApp message with your route, date, number of passengers and luggage. We confirm an estimated price per vehicle. No deposit is needed for trips under €300; you pay the driver in cash in euros or dirhams.",
+    a: "Send us a WhatsApp message with your route, date, number of passengers and luggage. We confirm an estimated price per vehicle. No deposit is needed for trips under €500; you pay the driver in cash in euros or dirhams.",
   },
 ];
 

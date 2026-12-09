@@ -163,7 +163,7 @@ export default function Content() {
 
       <h2>{"How to book"}</h2>
       <p>
-        {"Send us a WhatsApp message with your pickup address in Marrakech (or your flight number), your preferred departure time, the number of passengers and whether you want one way, a return trip or a day trip. We confirm an estimated price on WhatsApp. No deposit is needed for trips under €300."}
+        {"Send us a WhatsApp message with your pickup address in Marrakech (or your flight number), your preferred departure time, the number of passengers and whether you want one way, a return trip or a day trip. We confirm an estimated price on WhatsApp. No deposit is needed for trips under €500."}
       </p>
     </GuidePost>
   );

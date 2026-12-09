@@ -58,7 +58,7 @@
       },
       {
         "q": "Quali sono le modalità di pagamento previste per il transfer?",
-        "a": "Per tutte le tratte e i transfer con importo inferiore a 300 € (3.300 MAD), non è richiesto alcun anticipo né i dati della carta di credito al momento della prenotazione. Pagherete direttamente l'autista in contanti al vostro arrivo, a scelta in Euro o in Dirham marocchini."
+        "a": "Per tutte le tratte e i transfer con importo inferiore a 500 € (5.500 MAD), non è richiesto alcun anticipo né i dati della carta di credito al momento della prenotazione. Pagherete direttamente l'autista in contanti al vostro arrivo, a scelta in Euro o in Dirham marocchini."
       },
       {
         "q": "Fornite gratuitamente seggiolini per neonati e bambini piccoli?",
@@ -137,7 +137,7 @@
       },
       {
         "q": "Come e quando si effettua il saldo del pagamento?",
-        "a": "Il pagamento avviene comodamente in contanti al termine della corsa all'arrivo a destinazione, pagando l'autista in Euro oppure in Dirham marocchini. Non è richiesto alcun versamento anticipato o carta di credito alla prenotazione per importi inferiori a 300 €."
+        "a": "Il pagamento avviene comodamente in contanti al termine della corsa all'arrivo a destinazione, pagando l'autista in Euro oppure in Dirham marocchini. Non è richiesto alcun versamento anticipato o carta di credito alla prenotazione per importi inferiori a 500 €."
       }
     ]
   },
@@ -158,7 +158,7 @@
       "Zero cambi di treno, zero attese in banchina e nessuna movimentazione faticosa di valigie pesanti.",
       "Monitoraggio costante del volo con 45 minuti di attesa gratuita inclusi all'atterraggio.",
       "Pedaggi autostradali, carburante e bottigliette d'acqua minerale a bordo compresi nella tariffa forfettaria.",
-      "Pagamento in contanti direttamente all'arrivo a Marrakech senza alcun anticipo per tragitti sotto i 300 €."
+      "Pagamento in contanti direttamente all'arrivo a Marrakech senza alcun anticipo per tragitti sotto i 500 €."
     ],
     "whatToSeeTitle": "Punti Panoramici Lungo la Direttrice Autostradale A3",
     "whatToSeeIntro": "L'autostrada che connette Casablanca a Marrakech offre un suggestivo spaccato della geografia e dei paesaggi mutevoli del Marocco centrale.",
@@ -284,7 +284,7 @@
       },
       {
         "q": "Come viene gestito il pagamento del servizio?",
-        "a": "Il saldo avviene in contanti direttamente con l'autista all'arrivo a destinazione a Marrakech, in Euro o in Dirham marocchini. Non è richiesto alcun versamento di caparra né carta di credito anticipata per tutte le prenotazioni inferiori a 300 €."
+        "a": "Il saldo avviene in contanti direttamente con l'autista all'arrivo a destinazione a Marrakech, in Euro o in Dirham marocchini. Non è richiesto alcun versamento di caparra né carta di credito anticipata per tutte le prenotazioni inferiori a 500 €."
       }
     ]
   },
@@ -355,7 +355,7 @@
       },
       {
         "q": "Come si prenota e quali sono i termini di cancellazione e pagamento?",
-        "a": "È possibile prenotare in pochi istanti via WhatsApp. Per tratte di questo tipo inferiori a 300 € non occorre versare caparre: salderete l'importo direttamente con l'autista in contanti al vostro arrivo a Fès."
+        "a": "È possibile prenotare in pochi istanti via WhatsApp. Per tratte di questo tipo inferiori a 500 € non occorre versare caparre: salderete l'importo direttamente con l'autista in contanti al vostro arrivo a Fès."
       }
     ]
   },
@@ -427,7 +427,7 @@
       },
       {
         "q": "Come viene gestito il pagamento di questo transfer?",
-        "a": "Per importi inferiori a 300 € (3.300 MAD), la prenotazione è immediata senza alcun anticipo o carta di credito: salderete l'importo concordato direttamente con l'autista all'arrivo a Marrakech in contanti, in Euro o Dirham marocchini."
+        "a": "Per importi inferiori a 500 € (5.500 MAD), la prenotazione è immediata senza alcun anticipo o carta di credito: salderete l'importo concordato direttamente con l'autista all'arrivo a Marrakech in contanti, in Euro o Dirham marocchini."
       },
       {
         "q": "È possibile richiedere seggiolini di sicurezza per bambini piccoli?",
@@ -503,7 +503,7 @@
       },
       {
         "q": "Come si prenota il viaggio e quando si effettua il pagamento?",
-        "a": "La prenotazione si conferma in pochi secondi tramite WhatsApp indicando orario e luogo di partenza. Per importi sotto i 300 € non serve alcun anticipo: pagherete l'autista in contanti al vostro arrivo ad Agadir, in Euro o Dirham."
+        "a": "La prenotazione si conferma in pochi secondi tramite WhatsApp indicando orario e luogo di partenza. Per importi sotto i 500 € non serve alcun anticipo: pagherete l'autista in contanti al vostro arrivo ad Agadir, in Euro o Dirham."
       },
       {
         "q": "Il servizio è disponibile anche per viaggi notturni o transfer all'alba?",
@@ -571,7 +571,7 @@
       },
       {
         "q": "Quali sono le modalità di prenotazione e caparra per questo lungo viaggio?",
-        "a": "Poiché l'importo della tratta supera la soglia di 300 €, per confermare la prenotazione su WhatsApp è previsto un acconto di garanzia del 30%, mentre il saldo rimanente verrà versato comodamente in contanti all'autista durante il viaggio."
+        "a": "Poiché l'importo della tratta supera la soglia di 500 €, per confermare la prenotazione su WhatsApp è previsto un acconto di garanzia del 30%, mentre il saldo rimanente verrà versato comodamente in contanti all'autista durante il viaggio."
       },
       {
         "q": "Cosa dobbiamo mettere nel bagaglio a mano per la notte nel deserto?",
@@ -643,7 +643,7 @@
       },
       {
         "q": "Quali sono le modalità di prenotazione e caparra per questo transfer?",
-        "a": "La prenotazione si effettua comodamente via WhatsApp. Trattandosi di un tragitto a lungo raggio superiore a 300 €, è richiesto un acconto di conferma del 30%, mentre la quota restante viene saldata in loco all'autista."
+        "a": "La prenotazione si effettua comodamente via WhatsApp. Trattandosi di un tragitto a lungo raggio superiore a 500 €, è richiesto un acconto di conferma del 30%, mentre la quota restante viene saldata in loco all'autista."
       },
       {
         "q": "Possiamo acquistare datteri e manufatti fossili a Erfoud?",
@@ -715,7 +715,7 @@
       },
       {
         "q": "Quali sono le condizioni di prenotazione e caparra?",
-        "a": "Per questo tragitto a lungo raggio superiore a 300 €, per confermare il servizio via WhatsApp è richiesto un anticipo del 30%, mentre il saldo viene corrisposto direttamente all'autista all'arrivo a Chefchaouen."
+        "a": "Per questo tragitto a lungo raggio superiore a 500 €, per confermare il servizio via WhatsApp è richiesto un anticipo del 30%, mentre il saldo viene corrisposto direttamente all'autista all'arrivo a Chefchaouen."
       },
       {
         "q": "Sono disponibili seggiolini auto omologati per bambini piccoli?",
@@ -795,7 +795,7 @@
       },
       {
         "q": "Come si effettua il pagamento del tragitto?",
-        "a": "Per importi inferiori a 300 € non occorre alcun versamento anticipato: pagherete l'autista direttamente all'arrivo a destinazione a Chefchaouen in contanti, in Euro o in Dirham marocchini."
+        "a": "Per importi inferiori a 500 € non occorre alcun versamento anticipato: pagherete l'autista direttamente all'arrivo a destinazione a Chefchaouen in contanti, in Euro o in Dirham marocchini."
       },
       {
         "q": "Fornite seggiolini auto omologati per bambini?",
@@ -871,7 +871,7 @@
       },
       {
         "q": "Come si effettua il pagamento del servizio?",
-        "a": "Il pagamento avviene comodamente in contanti al vostro arrivo a Chefchaouen, in Euro o in Dirham marocchini. Per importi inferiori a 300 € non è richiesto alcun anticipo alla prenotazione."
+        "a": "Il pagamento avviene comodamente in contanti al vostro arrivo a Chefchaouen, in Euro o in Dirham marocchini. Per importi inferiori a 500 € non è richiesto alcun anticipo alla prenotazione."
       },
       {
         "q": "I veicoli sono dotati di spazio sufficiente per grandi valigie?",
@@ -973,7 +973,7 @@
       "Tragitto diretto porta a porta di appena 30 minuti fino alla reception del vostro hotel.",
       "Flotta moderna di berline, comodi van Mercedes Vito e minibus puliti e climatizzati.",
       "Tariffa stimata per veicolo senza tassametro, senza sorprese e senza costi notturni.",
-      "Nessun anticipo richiesto per prenotazioni sotto i 300 €: saldo all'arrivo in contanti."
+      "Nessun anticipo richiesto per prenotazioni sotto i 500 €: saldo all'arrivo in contanti."
     ],
     "whatToSeeTitle": "Cosa Vedere Durante il Tragitto dall'Aeroporto di Agadir",
     "whatToSeeIntro": "Il breve viaggio tra l'aeroporto e la baia costiera svela il volto moderno, luminoso e curato della grande città del Souss.",
@@ -1099,7 +1099,7 @@
       },
       {
         "q": "Come si effettua il pagamento del servizio?",
-        "a": "Per importi inferiori a 300 € non serve alcun anticipo: salderete l'importo direttamente con l'autista all'arrivo a destinazione a Essaouira in contanti, in Euro o in Dirham marocchini."
+        "a": "Per importi inferiori a 500 € non serve alcun anticipo: salderete l'importo direttamente con l'autista all'arrivo a destinazione a Essaouira in contanti, in Euro o in Dirham marocchini."
       },
       {
         "q": "È possibile trasportare attrezzature da surf o kitesurf?",

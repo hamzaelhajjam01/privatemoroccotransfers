@@ -28,7 +28,7 @@ const FAQ = [
   },
   {
     q: "How do I book a private driver?",
-    a: "Message us on WhatsApp with your route and dates. We reply within about 2 hours with an estimated price. No deposit is needed for trips under €300 — you pay your driver on arrival in EUR, MAD, USD or GBP.",
+    a: "Message us on WhatsApp with your route and dates. We reply within about 2 hours with an estimated price. No deposit is needed for trips under €500 — you pay your driver on arrival in EUR, MAD, USD or GBP.",
   },
 ];
 
@@ -135,7 +135,7 @@ export default function PrivateDriverPage() {
             {"Hiring a private driver in Morocco means a dedicated chauffeur who collects you door-to-door and stays with you for as long as you need — an airport run, a day in the Atlas, or a two-week loop of the country. You travel in a modern, air-conditioned vehicle, never a shared shuttle, and the price is agreed before you set off."}
           </p>
           <p className="statement" style={{ marginBottom: "20px" }}>
-            {"Every price is per vehicle and includes the driver, fuel and all highway tolls. There is no deposit for trips under €300: you pay your driver directly on arrival in euros, dirhams, dollars or pounds. Your driver knows the roads, the viewpoints and the best stops, so you see more and worry about nothing."}
+            {"Every price is per vehicle and includes the driver, fuel and all highway tolls. There is no deposit for trips under €500: you pay your driver directly on arrival in euros, dirhams, dollars or pounds. Your driver knows the roads, the viewpoints and the best stops, so you see more and worry about nothing."}
           </p>
         </div>
       </section>

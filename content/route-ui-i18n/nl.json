@@ -8,7 +8,7 @@
     "descCandidates": [
       "Privétransfer van {from} naar {to}: {distance}, ca. {duration} voor €{price} gesch. per voertuig. Chauffeur, brandstof en tol inbegrepen.",
       "Transfer {from} naar {to} ({distance}, {duration}) met privéchauffeur vanaf €{price} gesch. per auto. Tol en brandstof. Boek via WhatsApp.",
-      "Privéauto {from} naar {to}: {distance}, {duration}, €{price} gesch. per auto incl. chauffeur, tol en brandstof. Geen aanbetaling < €300.",
+      "Privéauto {from} naar {to}: {distance}, {duration}, €{price} gesch. per auto incl. chauffeur, tol en brandstof. Geen aanbetaling < €500.",
       "{from} → {to}: {distance} in {duration} voor €{price} gesch. per privévoertuig inclusief chauffeur, brandstof en tolwegen."
     ]
   },
@@ -70,7 +70,7 @@
       },
       {
         "title": "Duidelijke Betaalvoorwaarden",
-        "desc": "Onder €300 geen aanbetaling en rechtstreeks te betalen aan de chauffeur; daarboven geldt een aanbetaling van 30% en de rest in Marokko."
+        "desc": "Onder €500 geen aanbetaling en rechtstreeks te betalen aan de chauffeur; daarboven geldt een aanbetaling van 30% en de rest in Marokko."
       },
       {
         "title": "Deur-tot-Deur Service",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Hoe werkt het boeken en betalen?",
-        "a": "U boekt eenvoudig via WhatsApp met datum, tijd, aantal passagiers en adres. Ritten onder €300 betaalt u direct aan de chauffeur zonder aanbetaling; boven dit bedrag geldt 30% aanbetaling met de rest in Marokko. Bij heen- en terugreis krijgt u 5% korting op de terugweg."
+        "a": "U boekt eenvoudig via WhatsApp met datum, tijd, aantal passagiers en adres. Ritten onder €500 betaalt u direct aan de chauffeur zonder aanbetaling; boven dit bedrag geldt 30% aanbetaling met de rest in Marokko. Bij heen- en terugreis krijgt u 5% korting op de terugweg."
       }
     ]
   },

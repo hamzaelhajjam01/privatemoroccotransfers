@@ -58,7 +58,7 @@
       },
       {
         "q": "Como é efetuado o pagamento do serviço de transfer?",
-        "a": "Para todas as deslocações pontuais com valor inferior a 300 € (3.300 MAD), não é cobrado qualquer sinal ou depósito prévio com cartão de crédito. Poderá efetuar o pagamento com toda a segurança diretamente ao motorista no final do percurso, em dinheiro físico, quer em Dirhams marroquinos quer em Euros."
+        "a": "Para todas as deslocações pontuais com valor inferior a 500 € (5.500 MAD), não é cobrado qualquer sinal ou depósito prévio com cartão de crédito. Poderá efetuar o pagamento com toda a segurança diretamente ao motorista no final do percurso, em dinheiro físico, quer em Dirhams marroquinos quer em Euros."
       },
       {
         "q": "Disponibilizam cadeiras de segurança para bebés e crianças pequenas?",
@@ -137,7 +137,7 @@
       },
       {
         "q": "É necessário pagar adiantamento ou fornecer cartão de crédito para reservar?",
-        "a": "Para viagens cujo montante total seja inferior a 300 € (3.300 MAD), não exigimos qualquer pagamento prévio ou caução bancária. A confirmação é tratada rapidamente por WhatsApp e o valor integral é liquidado em numerário diretamente ao motorista quando chegar ao seu destino."
+        "a": "Para viagens cujo montante total seja inferior a 500 € (5.500 MAD), não exigimos qualquer pagamento prévio ou caução bancária. A confirmação é tratada rapidamente por WhatsApp e o valor integral é liquidado em numerário diretamente ao motorista quando chegar ao seu destino."
       }
     ]
   },
@@ -208,7 +208,7 @@
       },
       {
         "q": "Como é feito o pagamento deste transfer longo?",
-        "a": "Para viagens até 300 € (3.300 MAD), não é requerido qualquer adiantamento ou caução. A reserva é processada pelo WhatsApp e o pagamento é feito diretamente ao motorista no destino, aceitando-se tanto Dirhams marroquinos como Euros."
+        "a": "Para viagens até 500 € (5.500 MAD), não é requerido qualquer adiantamento ou caução. A reserva é processada pelo WhatsApp e o pagamento é feito diretamente ao motorista no destino, aceitando-se tanto Dirhams marroquinos como Euros."
       }
     ]
   },
@@ -356,7 +356,7 @@
       },
       {
         "q": "Como se confirma a reserva de uma viagem interurbana desta dimensão?",
-        "a": "A reserva pode ser rapidamente efetuada via WhatsApp. Para rotas longas cujo montante exceda 300 €, um pequeno sinal de 30% garante o bloqueio imediato e exclusivo da viatura e do motorista, sendo o remanescente pago confortavelmente no final do percurso em Fez."
+        "a": "A reserva pode ser rapidamente efetuada via WhatsApp. Para rotas longas cujo montante exceda 500 €, um pequeno sinal de 30% garante o bloqueio imediato e exclusivo da viatura e do motorista, sendo o remanescente pago confortavelmente no final do percurso em Fez."
       }
     ]
   },
@@ -432,7 +432,7 @@
       },
       {
         "q": "Como é formalizado o pagamento da viagem?",
-        "a": "Para percursos interurbanos longos cujo montante ultrapasse os 300 €, é solicitado um sinal de 30% para confirmação firme da reserva e garantia da viatura, sendo os restantes 70% pagos em dinheiro diretamente ao motorista quando chegar ao seu destino em Marraquexe."
+        "a": "Para percursos interurbanos longos cujo montante ultrapasse os 500 €, é solicitado um sinal de 30% para confirmação firme da reserva e garantia da viatura, sendo os restantes 70% pagos em dinheiro diretamente ao motorista quando chegar ao seu destino em Marraquexe."
       }
     ]
   },
@@ -500,7 +500,7 @@
       },
       {
         "q": "Como funciona o pagamento do transfer?",
-        "a": "Para viagens cujo montante não exceda os 300 € (3.300 MAD), não é solicitado qualquer pagamento antecipado. O valor total é liquidado em dinheiro (Euros ou Dirhams marroquinos) ao motorista no momento da chegada ao seu hotel em Agadir."
+        "a": "Para viagens cujo montante não exceda os 500 € (5.500 MAD), não é solicitado qualquer pagamento antecipado. O valor total é liquidado em dinheiro (Euros ou Dirhams marroquinos) ao motorista no momento da chegada ao seu hotel em Agadir."
       },
       {
         "q": "O motorista pode recolher-nos diretamente no Aeroporto de Marraquexe para seguir para Agadir?",
@@ -580,7 +580,7 @@
       },
       {
         "q": "Qual é a política de pagamento para esta rota pré-saariana?",
-        "a": "Sendo uma viagem de grande distância cujo valor é superior a 300 €, é solicitado um depósito de confirmação de 30% no ato da reserva via WhatsApp, sendo o montante remanescente liquidado em dinheiro ao motorista no dia da viagem."
+        "a": "Sendo uma viagem de grande distância cujo valor é superior a 500 €, é solicitado um depósito de confirmação de 30% no ato da reserva via WhatsApp, sendo o montante remanescente liquidado em dinheiro ao motorista no dia da viagem."
       }
     ]
   },
@@ -652,7 +652,7 @@
       },
       {
         "q": "Como se processa a confirmação e o pagamento da reserva?",
-        "a": "A confirmação é imediata após contacto por WhatsApp. Sendo uma rota de grande distância com valor superior a 300 €, solicitamos um adiantamento de 30% para garantir a exclusividade da viatura, sendo os restantes 70% pagos em numerário ao motorista no destino."
+        "a": "A confirmação é imediata após contacto por WhatsApp. Sendo uma rota de grande distância com valor superior a 500 €, solicitamos um adiantamento de 30% para garantir a exclusividade da viatura, sendo os restantes 70% pagos em numerário ao motorista no destino."
       }
     ]
   },
@@ -716,7 +716,7 @@
       },
       {
         "q": "Qual é a política de sinal ou pagamento para esta ligação de longa distância?",
-        "a": "Para esta viagem cujo montante ultrapassa os 300 €, é requerido um sinal de confirmação de 30% aquando da reserva por WhatsApp, sendo o restante valor pago diretamente em dinheiro ao motorista quando chegar ao destino."
+        "a": "Para esta viagem cujo montante ultrapassa os 500 €, é requerido um sinal de confirmação de 30% aquando da reserva por WhatsApp, sendo o restante valor pago diretamente em dinheiro ao motorista quando chegar ao destino."
       },
       {
         "q": "Disponibilizam cadeiras auto homologadas para crianças nesta rota?",
@@ -796,7 +796,7 @@
       },
       {
         "q": "É necessário pagar adiantamento para confirmar o transfer?",
-        "a": "Para viagens cujo montante não ultrapasse 300 € (3.300 MAD), não cobramos adiantamentos. Confirma facilmente a data e o horário pelo WhatsApp e efetua o pagamento integral em dinheiro físico (Euros ou Dirhams) diretamente ao motorista à chegada a Chefchaouen."
+        "a": "Para viagens cujo montante não ultrapasse 500 € (5.500 MAD), não cobramos adiantamentos. Confirma facilmente a data e o horário pelo WhatsApp e efetua o pagamento integral em dinheiro físico (Euros ou Dirhams) diretamente ao motorista à chegada a Chefchaouen."
       },
       {
         "q": "Podemos marcar o regresso a Tânger com antecedência?",
@@ -872,7 +872,7 @@
       },
       {
         "q": "Como funciona o pagamento deste trajeto?",
-        "a": "Para viagens cujo valor não exceda os 300 € (3.300 MAD), não é cobrado qualquer sinal prévio. Confirma pelo WhatsApp e o pagamento é efetuado diretamente em dinheiro físico ao motorista quando chegar ao seu alojamento em Chefchaouen."
+        "a": "Para viagens cujo valor não exceda os 500 € (5.500 MAD), não é cobrado qualquer sinal prévio. Confirma pelo WhatsApp e o pagamento é efetuado diretamente em dinheiro físico ao motorista quando chegar ao seu alojamento em Chefchaouen."
       },
       {
         "q": "Existe desconto para quem marcar o regresso para Fez?",
@@ -944,7 +944,7 @@
       },
       {
         "q": "Como é feito o pagamento do transfer?",
-        "a": "Para viagens cujo montante não ultrapasse os 300 € (3.300 MAD), não é cobrado qualquer sinal no ato da marcação. Paga diretamente ao motorista em dinheiro (Euros ou Dirhams marroquinos) quando chegar ao seu alojamento."
+        "a": "Para viagens cujo montante não ultrapasse os 500 € (5.500 MAD), não é cobrado qualquer sinal no ato da marcação. Paga diretamente ao motorista em dinheiro (Euros ou Dirhams marroquinos) quando chegar ao seu alojamento."
       },
       {
         "q": "Disponibilizam cadeiras de segurança para crianças e bebés?",
@@ -1020,7 +1020,7 @@
       },
       {
         "q": "Como é efetuado o pagamento do serviço?",
-        "a": "Para viagens cujo montante seja inferior a 300 € (3.300 MAD), não cobramos adiantamentos. O pagamento é realizado integralmente em dinheiro (Euros ou Dirhams) diretamente ao motorista no destino."
+        "a": "Para viagens cujo montante seja inferior a 500 € (5.500 MAD), não cobramos adiantamentos. O pagamento é realizado integralmente em dinheiro (Euros ou Dirhams) diretamente ao motorista no destino."
       },
       {
         "q": "Existe algum custo adicional para chegadas noturnas ou madrugadas?",
@@ -1096,7 +1096,7 @@
       },
       {
         "q": "É necessário pagar adiantado no ato da reserva?",
-        "a": "Não, para reservas com valor inferior a 300 € (3.300 MAD), não cobramos adiantamentos com cartão. Confirma rapidamente por WhatsApp e liquida o valor total em dinheiro diretamente ao motorista quando chegar a Essaouira."
+        "a": "Não, para reservas com valor inferior a 500 € (5.500 MAD), não cobramos adiantamentos com cartão. Confirma rapidamente por WhatsApp e liquida o valor total em dinheiro diretamente ao motorista quando chegar a Essaouira."
       },
       {
         "q": "Disponibilizam cadeiras de segurança para crianças e bebés?",
@@ -1176,7 +1176,7 @@
       },
       {
         "q": "Como funciona o pagamento do transfer para Agafay?",
-        "a": "Para reservas com valor inferior a 300 € (3.300 MAD), não é cobrado qualquer sinal prévio. Confirma facilmente pelo WhatsApp e o pagamento é liquidado diretamente ao motorista em dinheiro no dia do serviço."
+        "a": "Para reservas com valor inferior a 500 € (5.500 MAD), não é cobrado qualquer sinal prévio. Confirma facilmente pelo WhatsApp e o pagamento é liquidado diretamente ao motorista em dinheiro no dia do serviço."
       },
       {
         "q": "Disponibilizam cadeiras para crianças para este trajeto?",
@@ -1252,7 +1252,7 @@
       },
       {
         "q": "Como se realiza a reserva e quando é feito o pagamento?",
-        "a": "A reserva faz-se rapidamente por WhatsApp. Não é exigido qualquer sinal prévio para montantes sob 300 €: paga o valor combinado diretamente em dinheiro ao motorista no final do dia, à chegada a Marraquexe."
+        "a": "A reserva faz-se rapidamente por WhatsApp. Não é exigido qualquer sinal prévio para montantes sob 500 €: paga o valor combinado diretamente em dinheiro ao motorista no final do dia, à chegada a Marraquexe."
       },
       {
         "q": "Disponibilizam cadeirinhas auto para bebés gratuitamente?",
@@ -1328,7 +1328,7 @@
       },
       {
         "q": "Como funciona o processo de reserva e pagamento?",
-        "a": "A reserva faz-se de forma simples e rápida pelo WhatsApp. O pagamento é feito diretamente em dinheiro ao motorista à chegada a Imlil, sem necessidade de adiantamento bancário para valores sob 300 €."
+        "a": "A reserva faz-se de forma simples e rápida pelo WhatsApp. O pagamento é feito diretamente em dinheiro ao motorista à chegada a Imlil, sem necessidade de adiantamento bancário para valores sob 500 €."
       },
       {
         "q": "Oferecem a opção de excursão de dia inteiro com espera em Imlil?",
@@ -1480,7 +1480,7 @@
       },
       {
         "q": "Como funciona o pagamento do transfer?",
-        "a": "A reserva efetua-se diretamente pelo WhatsApp de forma descomplicada. Para viagens cujo total não exceda 300 €, não cobramos sinal: o valor é pago diretamente ao motorista em dinheiro quando regressar a Marraquexe."
+        "a": "A reserva efetua-se diretamente pelo WhatsApp de forma descomplicada. Para viagens cujo total não exceda 500 €, não cobramos sinal: o valor é pago diretamente ao motorista em dinheiro quando regressar a Marraquexe."
       },
       {
         "q": "Disponibilizam assentos adequados para crianças?",

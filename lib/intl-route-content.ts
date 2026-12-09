@@ -340,7 +340,7 @@ export function translateHighlight(
     });
   }
 
-  // Pattern 4: Guaranteed fixed rate / Estimated price €X per vehicle with 0% deposit under €300
+  // Pattern 4: Guaranteed fixed rate / Estimated price €X per vehicle with 0% deposit under €500
   const mRate =
     rawHighlight.match(/^Guaranteed fixed rate of €(\d+) per vehicle/) ||
     rawHighlight.match(/^Estimated rate of €(\d+) per vehicle/) ||

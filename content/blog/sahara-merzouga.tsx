@@ -124,7 +124,7 @@ export default function Content() {
       <p>
         {"For a two- or three-day trip with the same driver, including the return to Marrakech or onward to Fes, see our "}
         <Link href="/multi-day-tours">{"multi-day tours"}</Link>
-        {" or send us your dates for a fixed quote. Multi-day trips over €300 need a 30% deposit; the rest is paid in Morocco."}
+        {" or send us your dates for a fixed quote. Multi-day trips of €500 or more need a 30% deposit; the rest is paid in Morocco."}
       </p>
 
       <h2>{"What to do in Merzouga"}</h2>

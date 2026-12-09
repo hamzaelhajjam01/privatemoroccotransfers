@@ -8,7 +8,7 @@
     "descCandidates": [
       "Transfer privado de {from} para {to}: {distance}, duração {duration}, €{price} est. por viatura. Motorista, combustível e portagens incluídos.",
       "Transfer {from} para {to} ({distance}, {duration}) com motorista privado desde €{price} est. por viatura. Portagens incluídas no WhatsApp.",
-      "Carro privado {from} a {to}: {distance}, {duration}, €{price} est. por viatura tudo incluído. Motorista e portagens. Sem sinal < €300.",
+      "Carro privado {from} a {to}: {distance}, {duration}, €{price} est. por viatura tudo incluído. Motorista e portagens. Sem sinal < €500.",
       "{from} → {to}: {distance} em {duration} por €{price} est. em viatura privada com motorista, combustível e portagens incluídos."
     ]
   },
@@ -70,7 +70,7 @@
       },
       {
         "title": "Condições de Pagamento Claras",
-        "desc": "Abaixo de €300 sem adiantamento e paga diretamente ao motorista; acima desse valor exige sinal de 30% com o restante pago em Marrocos."
+        "desc": "Abaixo de €500 sem adiantamento e paga diretamente ao motorista; acima desse valor exige sinal de 30% com o restante pago em Marrocos."
       },
       {
         "title": "Receção Porta a Porta",
@@ -227,7 +227,7 @@
       {
         "key": "booking_payment",
         "q": "Como reservar e como funciona o pagamento?",
-        "a": "Reserve pelo WhatsApp indicando data, hora, número de passageiros e morada de recolha. Viagens abaixo de €300 pagam-se diretamente ao motorista sem adiantamento; acima desse montante é exigido sinal de 30% com o restante pago em Marrocos. Reservas de ida e volta têm 5% de desconto no regresso."
+        "a": "Reserve pelo WhatsApp indicando data, hora, número de passageiros e morada de recolha. Viagens abaixo de €500 pagam-se diretamente ao motorista sem adiantamento; acima desse montante é exigido sinal de 30% com o restante pago em Marrocos. Reservas de ida e volta têm 5% de desconto no regresso."
       }
     ]
   },

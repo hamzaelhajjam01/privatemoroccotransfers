@@ -188,7 +188,7 @@ export default function Content() {
 
       <h2>{"How to book a private transfer"}</h2>
       <p>
-        {"Send us your flight number (or hotel address in Casablanca), your arrival time, the number of passengers and bags, and your address in Marrakech. We confirm an estimated price on WhatsApp, and your driver tracks your flight and waits in arrivals with a name sign. No deposit is needed for trips under €300."}
+        {"Send us your flight number (or hotel address in Casablanca), your arrival time, the number of passengers and bags, and your address in Marrakech. We confirm an estimated price on WhatsApp, and your driver tracks your flight and waits in arrivals with a name sign. No deposit is needed for trips under €500."}
       </p>
     </GuidePost>
   );

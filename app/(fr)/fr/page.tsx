@@ -75,7 +75,7 @@ const homeFaqLd = {
       name: "Quelles sont les modalités de paiement ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Pour tous les transferts et excursions de moins de 300 €, aucun acompte n'est requis à la réservation. Vous réglez directement votre chauffeur en espèces (Euros ou Dirhams marocains) à l'arrivée.",
+        text: "Pour tous les transferts et excursions de moins de 500 €, aucun acompte n'est requis à la réservation. Vous réglez directement votre chauffeur en espèces (Euros ou Dirhams marocains) à l'arrivée.",
       },
     },
     {
@@ -337,7 +337,7 @@ export default function FrenchHomePage() {
                 <span className="faq-icon">+</span>
               </button>
               <div className="faq-answer">
-                <p>{"Pour tous les trajets inférieurs à 300 €, aucun paiement en amont n'est demandé. Vous réglez directement votre chauffeur à l'arrivée en espèces (en Euros ou en Dirhams marocains au choix)."}</p>
+                <p>{"Pour tous les trajets inférieurs à 500 €, aucun paiement en amont n'est demandé. Vous réglez directement votre chauffeur à l'arrivée en espèces (en Euros ou en Dirhams marocains au choix)."}</p>
               </div>
             </div>
             <div className="faq-item">
@@ -357,7 +357,7 @@ export default function FrenchHomePage() {
         <div className="container">
           <h2 className="heading-xl">{"Réservez votre transfert privé au Maroc"}</h2>
           <p>
-            {"Confirmation immédiate sur WhatsApp. Aucun paiement préalable pour les trajets de moins de 300 €."}
+            {"Confirmation immédiate sur WhatsApp. Aucun paiement préalable pour les trajets de moins de 500 €."}
           </p>
           <div className="cta-buttons">
             <a
