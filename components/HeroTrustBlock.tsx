@@ -19,7 +19,7 @@ type TrustCopy = {
 const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   en: {
     ratingText: "5.0 rated on Google",
-    verifiedLabel: "900+ transfers completed",
+    verifiedLabel: "900+ transfers in 2026",
     checks: [
       "Driver's name & WhatsApp before pickup",
       "Stops are yours — never a sales stop",
@@ -37,7 +37,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   },
   fr: {
     ratingText: "Noté 5.0 sur Google",
-    verifiedLabel: "Plus de 900 transferts réalisés",
+    verifiedLabel: "Plus de 900 transferts en 2026",
     checks: [
       "Nom & WhatsApp du chauffeur avant le départ",
       "Vos arrêts au choix — aucun arrêt commercial",
@@ -55,7 +55,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   },
   es: {
     ratingText: "Valorados con 5.0 en Google",
-    verifiedLabel: "Más de 900 traslados realizados",
+    verifiedLabel: "Más de 900 traslados en 2026",
     checks: [
       "Nombre y WhatsApp del chófer antes del viaje",
       "Sus paradas a medida — nunca paradas comerciales",
@@ -73,7 +73,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   },
   it: {
     ratingText: "Valutati 5.0 su Google",
-    verifiedLabel: "Oltre 900 transfer effettuati",
+    verifiedLabel: "Oltre 900 transfer nel 2026",
     checks: [
       "Nome e WhatsApp dell'autista prima del viaggio",
       "Soste a vostra scelta — mai soste commerciali",
@@ -91,7 +91,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   },
   de: {
     ratingText: "5,0 bei Google bewertet",
-    verifiedLabel: "Über 900 durchgeführte Transfers",
+    verifiedLabel: "Über 900 Transfers im Jahr 2026",
     checks: [
       "Fahrername & WhatsApp vor der Abholung",
       "Ihre Wunschstopps — keine Verkaufsstopps",
@@ -109,7 +109,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   },
   ar: {
     ratingText: "تقييم 5.0 على Google",
-    verifiedLabel: "أكثر من 900 رحلة توصيل منجزة",
+    verifiedLabel: "أكثر من 900 رحلة توصيل في 2026",
     checks: [
       "اسم السائق ورقم واتساب قبل الرحلة",
       "الوقفات باختيارك — بدون أي توقف تسويقي",
@@ -127,7 +127,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   },
   pt: {
     ratingText: "Avaliados com 5.0 no Google",
-    verifiedLabel: "Mais de 900 transfers realizados",
+    verifiedLabel: "Mais de 900 transfers em 2026",
     checks: [
       "Nome e WhatsApp do motorista antes da viagem",
       "Paragens à sua escolha — nunca paragens comerciais",
@@ -145,7 +145,7 @@ const HERO_TRUST_COPY: Record<LanguageCode, TrustCopy> = {
   },
   nl: {
     ratingText: "Beoordeeld met 5.0 op Google",
-    verifiedLabel: "Meer dan 900 transfers uitgevoerd",
+    verifiedLabel: "Meer dan 900 transfers in 2026",
     checks: [
       "Naam & WhatsApp van chauffeur voor vertrek",
       "Uw eigen stops — nooit een verkoopstop",

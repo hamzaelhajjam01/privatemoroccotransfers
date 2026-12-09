@@ -25,7 +25,7 @@ import {
   trackWhatsAppLead,
   whatsappUrl,
 } from "@/lib/site";
-import { BOOKING_T } from "./booking-i18n";
+import { BOOKING_EXTRAS, BOOKING_T } from "./booking-i18n";
 import { RENTAL_UI } from "@/lib/rental-i18n";
 import type { LanguageCode } from "@/lib/i18n";
 import Icon from "./Icon";
@@ -156,6 +156,20 @@ const Check = ({ size = 14 }: { size?: number }) => (
 type View = "choose" | "email" | "sent";
 type Details = { date: string; time: string; pax: string; pickup: string; flight: string };
 const NO_DETAILS: Details = { date: "", time: "", pax: "", pickup: "", flight: "" };
+type Extras = { child: boolean; ret: boolean; notes: string };
+const NO_EXTRAS: Extras = { child: false, ret: false, notes: "" };
+/** Round trip = one way × 1.95 (5% off the return leg), same as the route price table. */
+const roundTripTotal = (oneWay: number) => Math.round(oneWay * 1.95);
+/** Message already asks for a round trip (price table "Round trip" tab, calculator…). */
+const ROUND_TRIP = /round[\s-]?trip|aller[\s-]retour|ida y vuelta|andata e ritorno|hin- und r[üu]ck|ذهاب وعودة|ida e volta|retourrit|\bretour\b/i;
+/** Short booking reference so leads can be matched across WhatsApp, email and the agency. */
+function newRef(): string {
+  const d = new Date();
+  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  let r = "";
+  for (let i = 0; i < 4; i++) r += chars[Math.floor(Math.random() * chars.length)];
+  return `PMT-${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${r}`;
+}
 type RentalPlace = "marrakech" | "airport" | "other";
 type RentalForm = { start: string; end: string; time: string; place: RentalPlace; city: string };
 const NO_RENTAL: RentalForm = { start: "", end: "", time: "", place: "marrakech", city: "" };
@@ -184,6 +198,8 @@ export default function BookingModal() {
   const [lang, setLang] = useState("en");
   const [touch, setTouch] = useState(false);
   const [details, setDetails] = useState<Details>(NO_DETAILS);
+  const [extras, setExtras] = useState<Extras>(NO_EXTRAS);
+  const [ref, setRef] = useState("");
   const [rentalForm, setRentalForm] = useState<RentalForm>(NO_RENTAL);
   const [detailsOpen, setDetailsOpen] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", phone: "", trip: "" });
@@ -225,6 +241,8 @@ export default function BookingModal() {
       setQuickState("idle");
       setCopied(false);
       setDetails(NO_DETAILS);
+      setExtras(NO_EXTRAS);
+      setRef(newRef());
       setRentalForm(NO_RENTAL);
       setDetailsOpen(false);
       const c = readContact();
@@ -286,6 +304,9 @@ export default function BookingModal() {
   }, [req, view, close]);
 
   const s = BOOKING_T[lang] || BOOKING_T.en;
+  const x = BOOKING_EXTRAS[lang] || BOOKING_EXTRAS.en;
+  /** "Ref: PMT-1209-K4QZ · en · /transfers/…" closes every message. */
+  const refLine = ref ? `Ref: ${ref} · ${lang} · ${typeof window !== "undefined" ? window.location.pathname : ""}` : "";
   const ru = RENTAL_UI[lang as LanguageCode] || RENTAL_UI.en;
 
   /** The WhatsApp/QR/email message: the CTA's text plus any trip details the visitor added. */
@@ -324,6 +345,7 @@ export default function BookingModal() {
         lines.push(`• Rental: ${rentalCalc.billedDays} days × €${r.priceEur} = €${rentalCalc.total}${rentalCalc.deliveryMad ? ` + ${rentalCalc.deliveryMad} MAD delivery` : ""}`);
       }
       lines.push("", "Is this car available? Thank you!");
+      if (refLine) lines.push("", refLine);
       return lines.join("\n");
     }
     let base = req.message;
@@ -351,7 +373,12 @@ export default function BookingModal() {
       add("pickup", s.mPickup, details.pickup.trim());
       if (legNow) add("flight", s.mFlight, details.flight.trim());
     }
-    if (!lines.length) return base;
+    if (extras.child) lines.push(`${x.mChild}: ${x.mChildVal}`);
+    const oneWay = summarize(req).price;
+    if (extras.ret && oneWay) lines.push(`${x.mReturn}: ${x.mReturnVal.replace("{total}", String(roundTripTotal(oneWay)))}`);
+    if (extras.notes.trim()) lines.push(`${x.mNotes}: ${extras.notes.trim()}`);
+    const withRef = (m: string) => (refLine ? `${m}\n\n${refLine}` : m);
+    if (!lines.length) return withRef(base);
     // Put new lines right after the message's own "Label: value" lines (before "Thank you!"), else at the end.
     const rows = base.split("\n");
     let last = -1;
@@ -361,16 +388,19 @@ export default function BookingModal() {
     if (last >= 0) {
       const bullet = rows[last].match(/^[\s•*\-]*/)?.[0] || "";
       rows.splice(last + 1, 0, ...lines.map((l) => bullet + l));
-      return rows.join("\n");
+      return withRef(rows.join("\n"));
     }
-    return `${base}\n\n${lines.join("\n")}`;
-  }, [req, details, lang, s, rentalForm, rentalCalc]);
+    return withRef(`${base}\n\n${lines.join("\n")}`);
+  }, [req, details, extras, x, refLine, lang, s, rentalForm, rentalCalc]);
 
   if (!req) return null;
 
   const summary = summarize(req);
   const route = req.rental ? `${req.rental.model} · ${req.rental.colour}` : summary.route;
-  const price = req.rental ? (rentalCalc && rentalCalc.total > 0 ? rentalCalc.total : undefined) : summary.price;
+  const showExtras = !req.rental && !!summary.route;
+  const canReturn = showExtras && !!summary.price && !ROUND_TRIP.test(req.message);
+  const oneWayPrice = req.rental ? (rentalCalc && rentalCalc.total > 0 ? rentalCalc.total : undefined) : summary.price;
+  const price = canReturn && extras.ret && oneWayPrice ? roundTripTotal(oneWayPrice) : oneWayPrice;
   const known = readKnown(req.message);
   const leg = airportLeg(route, req.message);
   const missing = {
@@ -518,7 +548,11 @@ export default function BookingModal() {
                   {(route || price) && (
                     <p className="bk-trip">
                       {route && <span className="bk-trip-route">{route}</span>}
-                      {price ? <span className="bk-trip-price">€{price}{req.rental ? ` ${ru.total}` : ""}</span> : null}
+                      {price ? (
+                        <span className="bk-trip-price">
+                          {canReturn && extras.ret ? x.roundTotal.replace("{total}", String(price)) : `€${price}${req.rental ? ` ${ru.total}` : ""}`}
+                        </span>
+                      ) : null}
                       {req.rental && !price ? <span className="bk-trip-price">€{req.rental.priceEur}{ru.perDay}</span> : null}
                     </p>
                   )}
@@ -615,6 +649,40 @@ export default function BookingModal() {
                       </a>
                     </div>
                   </div>
+                </div>
+              )}
+
+              {showExtras && (
+                <div className="bk-extras">
+                  <button
+                    type="button"
+                    className={`bk-extra${extras.child ? " on" : ""}`}
+                    aria-pressed={extras.child}
+                    onClick={() => setExtras((e) => ({ ...e, child: !e.child }))}
+                  >
+                    <span className="bk-extra-box" aria-hidden="true">{extras.child && <Check size={11} />}</span>
+                    {x.childSeat} <span className="bk-extra-tag">{x.free}</span>
+                  </button>
+                  {canReturn && (
+                    <button
+                      type="button"
+                      className={`bk-extra${extras.ret ? " on" : ""}`}
+                      aria-pressed={extras.ret}
+                      onClick={() => setExtras((e) => ({ ...e, ret: !e.ret }))}
+                    >
+                      <span className="bk-extra-box" aria-hidden="true">{extras.ret && <Check size={11} />}</span>
+                      {x.returnTrip} <span className="bk-extra-tag">{x.returnOff}</span>
+                    </button>
+                  )}
+                  <input
+                    className="bk-extra-notes"
+                    type="text"
+                    maxLength={200}
+                    aria-label={x.mNotes}
+                    placeholder={x.notesPh}
+                    value={extras.notes}
+                    onChange={(e) => setExtras((v) => ({ ...v, notes: e.target.value }))}
+                  />
                 </div>
               )}
 

@@ -349,3 +349,24 @@ html.bk-lock, html.bk-lock body { overflow: hidden; }
   .rpt-off { font-size: 10px; padding: 2px 5px; }
   .rpt-switch button { gap: 6px; font-size: 14px; }
 }
+
+/* Extras: child seat, return trip, notes */
+.bk-extras { display: flex; flex-wrap: wrap; gap: 8px; }
+.bk-extra {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; cursor: pointer;
+  border: 1px solid var(--bk-rule); background: #fff; color: var(--bk-ink); font: inherit; font-size: 14px; border-radius: 0;
+  transition: border-color .15s, background .15s;
+}
+.bk-extra:hover { border-color: var(--bk-rule-strong); }
+.bk-extra.on { border-color: var(--bk-gold); background: var(--bk-sand); }
+.bk-extra-box {
+  display: grid; place-items: center; width: 16px; height: 16px; flex: none;
+  border: 1.5px solid var(--bk-rule-strong); background: #fff; color: #fff;
+}
+.bk-extra.on .bk-extra-box { border-color: var(--bk-gold-deep); background: var(--bk-gold-deep); }
+.bk-extra-tag { font-size: 12px; font-weight: 600; color: var(--bk-gold-ink); }
+.bk-extra-notes {
+  flex: 1 1 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--bk-rule); border-radius: 0;
+  font: inherit; font-size: 14px; color: var(--bk-ink); background: #fff;
+}
+.bk-extra-notes:focus { outline: none; border-color: var(--bk-gold); }

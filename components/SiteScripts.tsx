@@ -8,6 +8,7 @@
  */
 import { useEffect } from "react";
 import { openWhatsApp, trackWhatsAppLead, type RentalInfo } from "@/lib/site";
+import { HERO_STEPS_EVENT, type HeroStepsRequest } from "./HeroBookingSteps";
 
 const val = (root: ParentNode, sel: string) =>
   ((root.querySelector(sel) as HTMLInputElement | null)?.value ?? "").trim();
@@ -240,8 +241,12 @@ export default function SiteScripts() {
         }
         clearWidgetErrors(form);
 
-        const date = val(form, "[name=date]") || "TBD";
+        const heroSteps = form.id === "bookingWidget" && (window as unknown as { __pmtHeroSteps?: boolean }).__pmtHeroSteps;
+        const rawDate = val(form, "[name=date]");
+        const date = heroSteps ? "TBD" : rawDate || "TBD";
         const pass = val(form, "[name=passengers]") || "1–3";
+        const paxEl = form.querySelector<HTMLSelectElement>("[name=passengers]");
+        const pax = (paxEl?.selectedOptions?.[0]?.textContent || pass).trim();
 
         let text = `Hello, I'd like an estimated price quote:\n\nFrom: ${from}\nTo: ${to}\nDate: ${date}\nPassengers: ${pass}\n\nThank you!`;
         if (isFr) text = `Bonjour! Je souhaite obtenir un devis estimé:\n\nDépart: ${from}\nArrivée: ${to}\nDate: ${date}\nPassagers: ${pass}\n\nMerci!`;
@@ -262,6 +267,16 @@ export default function SiteScripts() {
         if (serviceLabel && form.dataset.service && form.dataset.service !== "airport") {
           // e.g. "Service: City-to-City" right before the From line.
           text = text.replace(/\n\n/, `\n\n${WIDGET_COPY[widgetLang()].service}: ${serviceLabel}\n`);
+        }
+        if (heroSteps) {
+          const detail: HeroStepsRequest = {
+            text, from, to, date: rawDate, pax,
+            price: form.dataset.price ? Number(form.dataset.price) : undefined,
+            service: (form.dataset.service as HeroStepsRequest["service"]) || "airport",
+          };
+          window.dispatchEvent(new CustomEvent<HeroStepsRequest>(HERO_STEPS_EVENT, { detail }));
+          trackWhatsAppLead({ route: `${from} → ${to}`, label: "Hero steps: trip entered", value: detail.price });
+          return;
         }
         openWhatsApp(text, { route: `${from} → ${to}`, label: `Hero Booking Widget (${form.dataset.service || "airport"})` });
       } else if (form.id === "briefForm") {

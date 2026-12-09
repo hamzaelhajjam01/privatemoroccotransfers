@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Fleet from "@/components/Fleet";
 import Reviews from "@/components/Reviews";
 import { RENTAL_CARS } from "@/content/rental-cars";
+import HeroBookingSteps from "@/components/HeroBookingSteps";
+import PaxStepper from "@/components/PaxStepper";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
@@ -186,24 +188,16 @@ export default function FrenchHomePage() {
                   </label>
                   <input id="bw-date" className="field-input" name="date" type="date" />
                 </div>
-                <div>
-                  <label className="field-label" htmlFor="bw-passengers">
-                    {"Passagers"}
-                  </label>
-                  <select id="bw-passengers" className="calc-select" name="passengers">
-                    <option>{"1–3 (berline)"}</option>
-                    <option>{"4–5 (SUV)"}</option>
-                    <option>{"6–8 (van)"}</option>
-                  </select>
-                </div>
+                <PaxStepper lang="fr" label={"Passagers"} />
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"Obtenir mon prix sur WhatsApp"}
+                {"Réserver"}
               </button>
               <p className="field-note">
                 {"Devis gratuit, sans paiement. Nous vous répondons sur WhatsApp avec votre prix fixe."}
               </p>
             </form>
+            <HeroBookingSteps lang="fr" />
           </div>
         </div>
       </HeroCarousel>

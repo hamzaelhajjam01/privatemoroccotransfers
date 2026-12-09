@@ -11,6 +11,7 @@
  */
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import routeData from "@/content/route-prices.json";
+import CountUp from "./CountUp";
 import { FROM_GROUPS, LOCATIONS, LOC_COPY, type Loc, type LocGroup } from "./widget-locations";
 
 type Route = { from: string; to: string; price_sedan: number; price_van: number; price_minibus: number };
@@ -366,7 +367,8 @@ export default function LocationFields({
     return () => sel.removeEventListener("change", update);
   }, []);
 
-  const info = from && to ? priceBetween(from, to, tier) : undefined;
+  // Tier 4 = 13+ passengers (PaxStepper): price on request, so no estimate.
+  const info = from && to && tier < 4 ? priceBetween(from, to, tier) : undefined;
   const price = info?.price;
 
   // Let the widget's submit code put the price in the WhatsApp message.
@@ -382,7 +384,7 @@ export default function LocationFields({
     }
   }, [info?.price, info?.fixed, tier, c]);
 
-  const priceFor = from ? (loc: Loc) => priceBetween(from, loc, tier) : undefined;
+  const priceFor = from && tier < 4 ? (loc: Loc) => priceBetween(from, loc, tier) : undefined;
 
   return (
     <>
@@ -394,7 +396,7 @@ export default function LocationFields({
         {info ? (
           <>
             <span className="lc-quote-label">{c.est}</span>
-            <strong>{info.fixed ? "" : "≈ "}€{price} {c.estShort}</strong>
+            <strong>{info.fixed ? "" : "≈ "}€<CountUp value={price ?? 0} /> {c.estShort}</strong>
             <span className="lc-quote-sub">
               {c.perVehicle} · {c.vehicles[Math.min(tier, 3)]} · {c.estNote}
             </span>

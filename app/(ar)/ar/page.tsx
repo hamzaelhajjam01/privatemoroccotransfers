@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Fleet from "@/components/Fleet";
 import Reviews from "@/components/Reviews";
 import { RENTAL_CARS } from "@/content/rental-cars";
+import HeroBookingSteps from "@/components/HeroBookingSteps";
+import PaxStepper from "@/components/PaxStepper";
 import ServicesCarousel from "@/components/ServicesCarousel";
 import Link from "next/link";
 import HeroCarousel, { HeroLines } from "@/components/HeroCarousel";
@@ -135,24 +137,16 @@ export default function ArabicHomePage() {
                   </label>
                   <input id="bw-date" className="field-input" name="date" type="date" />
                 </div>
-                <div>
-                  <label className="field-label" htmlFor="bw-passengers">
-                    {"عدد الركاب"}
-                  </label>
-                  <select id="bw-passengers" className="calc-select" name="passengers">
-                    <option>{"1–3 (صالون فاخرة)"}</option>
-                    <option>{"4–5 (SUV)"}</option>
-                    <option>{"6–8 (فان عائلي)"}</option>
-                  </select>
-                </div>
+                <PaxStepper lang="ar" label={"عدد الركاب"} />
               </div>
               <button type="submit" className="btn btn-whatsapp">
-                {"احصل على سعري عبر واتساب"}
+                {"احجز الآن"}
               </button>
               <p className="field-note">
                 {"عرض سعر مجاني دون أي دفع. نرد عليك عبر واتساب بسعرك الثابت."}
               </p>
             </form>
+            <HeroBookingSteps lang="ar" />
           </div>
         </div>
       </HeroCarousel>

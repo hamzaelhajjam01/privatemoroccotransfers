@@ -533,3 +533,36 @@ export const BOOKING_T: Record<string, BookingStrings> = {
     invalidEmail: "Vul een geldig e-mailadres in.",
   },
 };
+
+/** Extras in the booking popup: child seat, return trip, notes. {total} = estimated round-trip total. */
+export type BookingExtras = {
+  childSeat: string; free: string; returnTrip: string; returnOff: string; notesPh: string;
+  mChild: string; mChildVal: string; mReturn: string; mReturnVal: string; mNotes: string; roundTotal: string;
+  step2Title: string; editTrip: string; next: string; readyTitle: string; readySub: string; nameOpt: string; total: string; perVehicle: string;
+};
+export const BOOKING_EXTRAS: Record<string, BookingExtras> = {
+  en: { childSeat: "Child seat", free: "Free", returnTrip: "Return trip", returnOff: "−5% on return", notesPh: "Anything else? Luggage, stops, hotel…",
+    mChild: "Child seat", mChildVal: "yes (free)", mReturn: "Return trip", mReturnVal: "yes, 5% off the return · €{total} est. total", mNotes: "Notes", roundTotal: "€{total} return",
+    step2Title: "Trip details", editTrip: "Edit trip", next: "Continue", readyTitle: "Your trip is ready to send", readySub: "Send it on WhatsApp, or get it by email. We reply within 2 hours.", nameOpt: "Your name (optional)", total: "Total for your group", perVehicle: "per vehicle" },
+  fr: { childSeat: "Siège enfant", free: "Gratuit", returnTrip: "Aller-retour", returnOff: "−5 % sur le retour", notesPh: "Autre chose ? Bagages, arrêts, hôtel…",
+    mChild: "Siège enfant", mChildVal: "oui (gratuit)", mReturn: "Aller-retour", mReturnVal: "oui, −5 % sur le retour · total estimé {total} €", mNotes: "Remarques", roundTotal: "{total} € aller-retour",
+    step2Title: "Détails du trajet", editTrip: "Modifier le trajet", next: "Continuer", readyTitle: "Votre trajet est prêt à envoyer", readySub: "Envoyez-le sur WhatsApp ou recevez-le par e-mail. Réponse sous 2 heures.", nameOpt: "Votre nom (facultatif)", total: "Total pour votre groupe", perVehicle: "par véhicule" },
+  es: { childSeat: "Silla infantil", free: "Gratis", returnTrip: "Ida y vuelta", returnOff: "−5% en la vuelta", notesPh: "¿Algo más? Equipaje, paradas, hotel…",
+    mChild: "Silla infantil", mChildVal: "sí (gratis)", mReturn: "Ida y vuelta", mReturnVal: "sí, 5% de descuento en la vuelta · total est. {total} €", mNotes: "Notas", roundTotal: "{total} € ida y vuelta",
+    step2Title: "Detalles del viaje", editTrip: "Editar viaje", next: "Continuar", readyTitle: "Su viaje está listo para enviar", readySub: "Envíelo por WhatsApp o recíbalo por email. Respondemos en 2 horas.", nameOpt: "Su nombre (opcional)", total: "Total para su grupo", perVehicle: "por vehículo" },
+  it: { childSeat: "Seggiolino", free: "Gratis", returnTrip: "Andata e ritorno", returnOff: "−5% sul ritorno", notesPh: "Altro? Bagagli, soste, hotel…",
+    mChild: "Seggiolino", mChildVal: "sì (gratis)", mReturn: "Andata e ritorno", mReturnVal: "sì, 5% di sconto sul ritorno · totale stimato {total} €", mNotes: "Note", roundTotal: "{total} € A/R",
+    step2Title: "Dettagli del viaggio", editTrip: "Modifica viaggio", next: "Continua", readyTitle: "Il tuo viaggio è pronto da inviare", readySub: "Invialo su WhatsApp o ricevilo via email. Rispondiamo entro 2 ore.", nameOpt: "Il tuo nome (facoltativo)", total: "Totale per il gruppo", perVehicle: "per veicolo" },
+  de: { childSeat: "Kindersitz", free: "Gratis", returnTrip: "Hin- und Rückfahrt", returnOff: "−5 % auf die Rückfahrt", notesPh: "Noch etwas? Gepäck, Stopps, Hotel…",
+    mChild: "Kindersitz", mChildVal: "ja (gratis)", mReturn: "Hin- und Rückfahrt", mReturnVal: "ja, 5 % Rabatt auf die Rückfahrt · ca. {total} € gesamt", mNotes: "Hinweise", roundTotal: "{total} € hin & zurück",
+    step2Title: "Reisedetails", editTrip: "Fahrt ändern", next: "Weiter", readyTitle: "Ihre Fahrt ist bereit zum Senden", readySub: "Per WhatsApp senden oder per E-Mail erhalten. Antwort innerhalb von 2 Stunden.", nameOpt: "Ihr Name (optional)", total: "Gesamt für Ihre Gruppe", perVehicle: "pro Fahrzeug" },
+  ar: { childSeat: "مقعد أطفال", free: "مجاني", returnTrip: "ذهاب وعودة", returnOff: "خصم 5% على العودة", notesPh: "شيء آخر؟ أمتعة، توقفات، فندق…",
+    mChild: "مقعد أطفال", mChildVal: "نعم (مجاني)", mReturn: "ذهاب وعودة", mReturnVal: "نعم، خصم 5% على العودة · المجموع التقديري {total} €", mNotes: "ملاحظات", roundTotal: "{total} € ذهاب وعودة",
+    step2Title: "تفاصيل الرحلة", editTrip: "تعديل الرحلة", next: "متابعة", readyTitle: "رحلتك جاهزة للإرسال", readySub: "أرسلها عبر واتساب أو استلمها بالبريد الإلكتروني. نرد خلال ساعتين.", nameOpt: "اسمك (اختياري)", total: "المجموع لمجموعتك", perVehicle: "للسيارة" },
+  pt: { childSeat: "Cadeira de criança", free: "Grátis", returnTrip: "Ida e volta", returnOff: "−5% no regresso", notesPh: "Mais alguma coisa? Bagagem, paragens, hotel…",
+    mChild: "Cadeira de criança", mChildVal: "sim (grátis)", mReturn: "Ida e volta", mReturnVal: "sim, 5% de desconto no regresso · total est. {total} €", mNotes: "Notas", roundTotal: "{total} € ida e volta",
+    step2Title: "Detalhes da viagem", editTrip: "Editar viagem", next: "Continuar", readyTitle: "A sua viagem está pronta a enviar", readySub: "Envie pelo WhatsApp ou receba por email. Respondemos em 2 horas.", nameOpt: "O seu nome (opcional)", total: "Total para o grupo", perVehicle: "por viatura" },
+  nl: { childSeat: "Kinderzitje", free: "Gratis", returnTrip: "Retourrit", returnOff: "−5% op de terugreis", notesPh: "Nog iets? Bagage, stops, hotel…",
+    mChild: "Kinderzitje", mChildVal: "ja (gratis)", mReturn: "Retourrit", mReturnVal: "ja, 5% korting op de terugreis · totaal ca. € {total}", mNotes: "Opmerkingen", roundTotal: "€ {total} retour",
+    step2Title: "Reisgegevens", editTrip: "Rit wijzigen", next: "Doorgaan", readyTitle: "Uw rit is klaar om te versturen", readySub: "Stuur via WhatsApp of ontvang per e-mail. We antwoorden binnen 2 uur.", nameOpt: "Uw naam (optioneel)", total: "Totaal voor uw groep", perVehicle: "per voertuig" },
+};
