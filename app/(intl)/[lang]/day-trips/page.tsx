@@ -30,7 +30,7 @@ const DAY_TRIPS = [
     duration: "10h",
     priceEur: 215,
     priceMad: 2360,
-    bg: "/img/routes/marrakech-essaouira.webp",
+    bg: "/img/cities/essaouira.jpg",
   },
   {
     title: {
@@ -45,7 +45,7 @@ const DAY_TRIPS = [
     duration: "8h",
     priceEur: 140,
     priceMad: 1540,
-    bg: "/img/hero-day-trips.webp",
+    bg: "/img/cities/ourika.jpg",
   },
   {
     title: {
@@ -60,7 +60,7 @@ const DAY_TRIPS = [
     duration: "8h",
     priceEur: 150,
     priceMad: 1650,
-    bg: "/img/hero-city-to-city.webp",
+    bg: "/img/cities/imlil.jpg",
   },
   {
     title: {
@@ -75,7 +75,7 @@ const DAY_TRIPS = [
     duration: "11h",
     priceEur: 285,
     priceMad: 3140,
-    bg: "/img/fleet-scenes/toyota-prado.webp",
+    bg: "/img/cities/ouarzazate.jpg",
   },
   {
     title: {
@@ -90,7 +90,7 @@ const DAY_TRIPS = [
     duration: "9h",
     priceEur: 195,
     priceMad: 2140,
-    bg: "/img/blog/day-trips.webp",
+    bg: "/img/cities/ouzoud.jpg",
   },
   {
     title: {
@@ -105,7 +105,7 @@ const DAY_TRIPS = [
     duration: "5h",
     priceEur: 140,
     priceMad: 1540,
-    bg: "/img/blog/sahara-merzouga.webp",
+    bg: "/img/cities/agafay.jpg",
   },
 ];
 

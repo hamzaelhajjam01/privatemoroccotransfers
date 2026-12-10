@@ -95,7 +95,7 @@ export default function DayTripsPage() {
           </div>
           <div className="listing-grid">
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-essaouira.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/essaouira.jpg)" }}>
                 <span className="listing-badge">
                   {"Day trip"}
                 </span>
@@ -145,7 +145,7 @@ export default function DayTripsPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/hero-day-trips.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/ourika.jpg)" }}>
                 <span className="listing-badge">
                   {"Day trip"}
                 </span>
@@ -195,7 +195,7 @@ export default function DayTripsPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/hero-city-to-city.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/imlil.jpg)" }}>
                 <span className="listing-badge">
                   {"Day trip"}
                 </span>
@@ -245,7 +245,7 @@ export default function DayTripsPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/routes/marrakech-merzouga.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/ouarzazate.jpg)" }}>
                 <span className="listing-badge">
                   {"Day trip"}
                 </span>
@@ -295,7 +295,7 @@ export default function DayTripsPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/blog/day-trips-card.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/ouzoud.jpg)" }}>
                 <span className="listing-badge">
                   {"Day trip"}
                 </span>
@@ -345,7 +345,7 @@ export default function DayTripsPage() {
               </div>
             </div>
             <div className="listing-card">
-              <div className="listing-img" style={{ backgroundImage: "url(/img/hero-tours.webp)" }}>
+              <div className="listing-img" style={{ backgroundImage: "url(/img/cities/agafay.jpg)" }}>
                 <span className="listing-badge">
                   {"Day trip"}
                 </span>

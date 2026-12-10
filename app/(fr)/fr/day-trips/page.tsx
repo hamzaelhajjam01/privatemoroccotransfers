@@ -57,7 +57,7 @@ const DAY_TRIPS = [
     priceEur: 140,
     priceMad: 1540,
     desc: "Villages berbères suspendus, coopératives d'huile d'argan et balade rafraîchissante le long de la rivière de montagne.",
-    bg: "/img/hero-day-trips.webp",
+    bg: "/img/cities/ourika.jpg",
   },
   {
     category: "nature",
@@ -67,7 +67,7 @@ const DAY_TRIPS = [
     priceEur: 195,
     priceMad: 2140,
     desc: "Les plus hautes chutes d'eau d'Afrique du Nord, avec singes magots en liberté et traversée en barque traditionnelle.",
-    bg: "/img/blog/day-trips.webp",
+    bg: "/img/cities/ouzoud.jpg",
   },
   {
     category: "coastal",
@@ -77,7 +77,7 @@ const DAY_TRIPS = [
     priceEur: 215,
     priceMad: 2360,
     desc: "Remparts maritimes portugais, port de pêche animé, médina UNESCO et dégustation de poissons frais face à l'océan.",
-    bg: "/img/routes/marrakech-essaouira.webp",
+    bg: "/img/cities/essaouira.jpg",
   },
   {
     category: "desert",
@@ -87,7 +87,7 @@ const DAY_TRIPS = [
     priceEur: 140,
     priceMad: 1540,
     desc: "Désert de pierres et de collines arides à 45 minutes de Marrakech. Coucher de soleil magique et dîner sous tente nomade en option.",
-    bg: "/img/blog/sahara-merzouga.webp",
+    bg: "/img/cities/agafay.jpg",
   },
   {
     category: "mountain",
@@ -97,7 +97,7 @@ const DAY_TRIPS = [
     priceEur: 150,
     priceMad: 1650,
     desc: "Au cœur du parc national du Toubkal. Paysages alpins, terrasses agricoles et authenticité de la vie montagnarde berbère.",
-    bg: "/img/hero-city-to-city.webp",
+    bg: "/img/cities/imlil.jpg",
   },
   {
     category: "heritage",
@@ -107,7 +107,7 @@ const DAY_TRIPS = [
     priceEur: 285,
     priceMad: 3140,
     desc: "Passage spectaculaire du col du Tizi n'Tichka et visite du ksar fortifié classé UNESCO où ont été tournés Gladiator et Game of Thrones.",
-    bg: "/img/fleet-scenes/toyota-prado.webp",
+    bg: "/img/cities/ouarzazate.jpg",
   },
 ];
 
