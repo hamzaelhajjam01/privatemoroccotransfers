@@ -20,6 +20,7 @@ import { hasDirectRailLink } from "@/lib/rail-network";
 import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
+import RouteHeroTrust from "@/components/RouteHeroTrust";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 
 export type RouteItem = {
@@ -386,6 +387,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
               </span>
             </div>
           </div>
+          <RouteHeroTrust lang="fr" />
         </div>
       </div>
 

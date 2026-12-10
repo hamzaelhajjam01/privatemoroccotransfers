@@ -30,6 +30,7 @@ import VehiclePriceTag from "@/components/VehiclePriceTag";
 import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
+import RouteHeroTrust from "@/components/RouteHeroTrust";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 import { LanguageCode, getLocalizedPlace } from "@/lib/i18n";
 
@@ -380,6 +381,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
               </span>
             </div>
           </div>
+          <RouteHeroTrust lang={intlLang} />
         </div>
       </div>
 

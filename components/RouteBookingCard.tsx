@@ -1,17 +1,18 @@
 "use client";
 
 /**
- * Price card at the top of every route page (/transfers/[slug], all 8 languages).
- * Google rating, 3 vehicle tiles to tap (car / van / minibus), 13+ quote link, return-trip
- * checkbox with the group total, one "Book now — €X" button that opens the booking popup,
- * and the reasons to trust us right under the button.
- * Prices follow the header currency selector (pmt_currency).
+ * Conversion-optimized booking card at the top of every route page (/transfers/[slug], all 8 languages).
+ * Features: Google rating + review count, 3 vehicle tiles (car / van / minibus), 13+ quote link,
+ * optional pickup date, cash/card payment preference, −5% return-trip toggle, Book CTA,
+ * evening-before driver reassurance, and a verified Google review snippet.
  */
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import Icon from "./Icon";
 import CountUp from "./CountUp";
 import { GBP_URL, openWhatsApp } from "@/lib/site";
 import { CURRENCIES, type Currency } from "@/lib/currency";
+import { getReviews, type Lang } from "@/content/reviews";
 import { BOOKING_EXTRAS } from "./booking-i18n";
 
 type L = {
@@ -23,11 +24,19 @@ type L = {
   est: string;
   large: string;
   quote: string;
+  dateField: string;
+  dateLabel: string;
+  payCash: string;
+  payCard: string;
+  payNoteCash: string;
+  payNoteCard: string;
+  payLabel: string;
   ret: string;
   retSub: string;
   book: string;
   trust: [string, string, string];
-  note: string;
+  evening: string;
+  reviewBy: string;
   hello: string;
   from: string;
   to: string;
@@ -40,7 +49,7 @@ type L = {
 
 const T: Record<string, L> = {
   en: {
-    rating: "5.0 on Google",
+    rating: "5.0 rated on Google · 900+ transfers in 2026",
     tiers: ["Car", "Van", "Minibus"],
     pax: ["1–4 passengers", "5–7 passengers", "8–12 passengers"],
     bags: ["About 3 suitcases", "About 6 large bags", "About 14 suitcases"],
@@ -48,11 +57,24 @@ const T: Record<string, L> = {
     est: "est.",
     large: "13+ passengers",
     quote: "Get a quote",
+    dateField: "Pickup date (optional)",
+    dateLabel: "Date",
+    payCash: "Cash to driver",
+    payCard: "Card via secure link",
+    payNoteCash: "Pay cash in EUR or MAD on the day — zero deposit under €500.",
+    payNoteCard: "Request a secure card payment link when your ride is confirmed.",
+    payLabel: "Payment",
     ret: "Add the return trip",
     retSub: "Save 5% on the way back: {one} + {back} = {total} for your group",
     book: "Book now",
-    trust: ["Free cancellation up to 48h before", "No deposit under €500: pay your driver on arrival", "Driver's name and WhatsApp before pickup"],
-    note: "Your exact price is confirmed in writing before you travel.",
+    trust: [
+      "Free cancellation up to 48h before",
+      "No deposit under €500 · EUR or MAD cash",
+      "Confirmed price before you travel",
+    ],
+    evening:
+      "The evening before pickup, your driver sends his name, WhatsApp number and car details.",
+    reviewBy: "Max B. · Google review",
     hello: "Hello, I'd like to book this transfer:",
     from: "From",
     to: "To",
@@ -63,7 +85,7 @@ const T: Record<string, L> = {
     largeMsg: "13 or more (please quote)",
   },
   fr: {
-    rating: "5,0 sur Google",
+    rating: "Noté 5.0 sur Google · 900+ transferts en 2026",
     tiers: ["Berline", "Van", "Minibus"],
     pax: ["1 à 4 passagers", "5 à 7 passagers", "8 à 12 passagers"],
     bags: ["Environ 3 valises", "Environ 6 grands sacs", "Environ 14 valises"],
@@ -71,11 +93,24 @@ const T: Record<string, L> = {
     est: "est.",
     large: "13 passagers et plus",
     quote: "Demander un devis",
+    dateField: "Date souhaitée (optionnel)",
+    dateLabel: "Date",
+    payCash: "Espèces au chauffeur",
+    payCard: "Carte (lien sécurisé)",
+    payNoteCash: "Réglez en espèces (EUR ou MAD) le jour même — aucun acompte < 500 €.",
+    payNoteCard: "Recevez un lien de paiement par carte sécurisé dès la confirmation.",
+    payLabel: "Paiement",
     ret: "Ajouter le retour",
     retSub: "−5 % sur le retour : {one} + {back} = {total} pour votre groupe",
     book: "Réserver",
-    trust: ["Annulation gratuite jusqu'à 48 h avant", "Sans acompte sous 500 € : payez le chauffeur à l'arrivée", "Nom et WhatsApp du chauffeur avant la prise en charge"],
-    note: "Votre prix exact est confirmé par écrit avant le départ.",
+    trust: [
+      "Annulation gratuite jusqu'à 48 h avant",
+      "Sans acompte < 500 € · Espèces EUR ou MAD",
+      "Tarif confirmé avant votre départ",
+    ],
+    evening:
+      "La veille au soir, votre chauffeur vous envoie son nom, son WhatsApp et son véhicule.",
+    reviewBy: "Max B. · Avis Google",
     hello: "Bonjour, je souhaite réserver ce transfert :",
     from: "Départ",
     to: "Arrivée",
@@ -86,7 +121,7 @@ const T: Record<string, L> = {
     largeMsg: "13 ou plus (merci pour le devis)",
   },
   es: {
-    rating: "5,0 en Google",
+    rating: "Valorados con 5.0 en Google · +900 traslados",
     tiers: ["Coche", "Van", "Minibús"],
     pax: ["1–4 pasajeros", "5–7 pasajeros", "8–12 pasajeros"],
     bags: ["Unas 3 maletas", "Unas 6 maletas grandes", "Unas 14 maletas"],
@@ -94,11 +129,24 @@ const T: Record<string, L> = {
     est: "est.",
     large: "13+ pasajeros",
     quote: "Pedir presupuesto",
+    dateField: "Fecha de recogida (opcional)",
+    dateLabel: "Fecha",
+    payCash: "Efectivo al chófer",
+    payCard: "Tarjeta (enlace seguro)",
+    payNoteCash: "Paga al chófer en EUR o MAD el día del viaje — sin depósito < 500 €.",
+    payNoteCard: "Recibe un enlace seguro de pago con tarjeta al confirmar.",
+    payLabel: "Pago",
     ret: "Añadir la vuelta",
     retSub: "Ahorra un 5% en la vuelta: {one} + {back} = {total} para tu grupo",
     book: "Reservar",
-    trust: ["Cancelación gratuita hasta 48 h antes", "Sin depósito por debajo de 500 €: pagas al conductor al llegar", "Nombre y WhatsApp del conductor antes de la recogida"],
-    note: "Tu precio exacto se confirma por escrito antes del viaje.",
+    trust: [
+      "Cancelación gratuita hasta 48 h antes",
+      "Sin depósito < 500 € · Efectivo EUR o MAD",
+      "Precio confirmado antes de viajar",
+    ],
+    evening:
+      "La tarde anterior, tu chófer te envía su nombre, WhatsApp y los datos del coche.",
+    reviewBy: "Max B. · Reseña Google",
     hello: "Hola, quiero reservar este traslado:",
     from: "Desde",
     to: "Hasta",
@@ -109,7 +157,7 @@ const T: Record<string, L> = {
     largeMsg: "13 o más (pido presupuesto)",
   },
   it: {
-    rating: "5,0 su Google",
+    rating: "Valutati 5.0 su Google · +900 transfer",
     tiers: ["Auto", "Van", "Minibus"],
     pax: ["1–4 passeggeri", "5–7 passeggeri", "8–12 passeggeri"],
     bags: ["Circa 3 valigie", "Circa 6 borse grandi", "Circa 14 valigie"],
@@ -117,11 +165,24 @@ const T: Record<string, L> = {
     est: "stim.",
     large: "13+ passeggeri",
     quote: "Chiedi un preventivo",
+    dateField: "Data di ritiro (opzionale)",
+    dateLabel: "Data",
+    payCash: "Contanti all'autista",
+    payCard: "Carta (link sicuro)",
+    payNoteCash: "Paga in contanti (EUR o MAD) il giorno stesso — nessun acconto < 500 €.",
+    payNoteCard: "Ricevi un link sicuro per pagare con carta alla conferma.",
+    payLabel: "Pagamento",
     ret: "Aggiungi il ritorno",
     retSub: "Risparmia il 5% sul ritorno: {one} + {back} = {total} per il gruppo",
     book: "Prenota",
-    trust: ["Cancellazione gratuita fino a 48 h prima", "Nessun acconto sotto i 500 €: paghi l'autista all'arrivo", "Nome e WhatsApp dell'autista prima del ritiro"],
-    note: "Il prezzo esatto è confermato per iscritto prima della partenza.",
+    trust: [
+      "Cancellazione gratuita fino a 48 h prima",
+      "Nessun acconto < 500 € · Contanti EUR/MAD",
+      "Prezzo confermato prima della partenza",
+    ],
+    evening:
+      "La sera prima, l'autista ti invia nome, numero WhatsApp e modello dell'auto.",
+    reviewBy: "Max B. · Recensione Google",
     hello: "Buongiorno, vorrei prenotare questo transfer:",
     from: "Da",
     to: "A",
@@ -132,7 +193,7 @@ const T: Record<string, L> = {
     largeMsg: "13 o più (chiedo un preventivo)",
   },
   de: {
-    rating: "5,0 bei Google",
+    rating: "5,0 bei Google · 900+ Transfers in 2026",
     tiers: ["Pkw", "Van", "Minibus"],
     pax: ["1–4 Personen", "5–7 Personen", "8–12 Personen"],
     bags: ["Etwa 3 Koffer", "Etwa 6 große Taschen", "Etwa 14 Koffer"],
@@ -140,11 +201,24 @@ const T: Record<string, L> = {
     est: "ca.",
     large: "Ab 13 Personen",
     quote: "Angebot anfragen",
+    dateField: "Abholdatum (optional)",
+    dateLabel: "Datum",
+    payCash: "Bar beim Fahrer",
+    payCard: "Karte (sicherer Link)",
+    payNoteCash: "Barzahlung in EUR oder MAD am Reisetag — keine Anzahlung unter 500 €.",
+    payNoteCard: "Auf Wunsch sicherer Kartenzahlungs-Link bei Bestätigung.",
+    payLabel: "Zahlung",
     ret: "Rückfahrt hinzufügen",
     retSub: "5 % Rabatt auf die Rückfahrt: {one} + {back} = {total} für Ihre Gruppe",
     book: "Jetzt buchen",
-    trust: ["Kostenlose Stornierung bis 48 h vorher", "Keine Anzahlung unter 500 €: Sie zahlen den Fahrer bei Ankunft", "Name und WhatsApp des Fahrers vor der Abholung"],
-    note: "Ihr genauer Preis wird vor der Reise schriftlich bestätigt.",
+    trust: [
+      "Kostenlose Stornierung bis 48 h vorher",
+      "Keine Anzahlung < 500 € · Bar EUR/MAD",
+      "Preis schriftlich vorab bestätigt",
+    ],
+    evening:
+      "Am Vorabend sendet Ihr Fahrer Ihnen seinen Namen, WhatsApp & das Fahrzeug.",
+    reviewBy: "Max B. · Google-Bewertung",
     hello: "Hallo, ich möchte diesen Transfer buchen:",
     from: "Von",
     to: "Nach",
@@ -155,7 +229,7 @@ const T: Record<string, L> = {
     largeMsg: "13 oder mehr (bitte um Angebot)",
   },
   ar: {
-    rating: "5.0 على Google",
+    rating: "تقييم 5.0 على Google · +900 رحلة في 2026",
     tiers: ["سيارة", "فان", "ميني باص"],
     pax: ["1–4 ركاب", "5–7 ركاب", "8–12 راكباً"],
     bags: ["حوالي 3 حقائب", "حوالي 6 حقائب كبيرة", "حوالي 14 حقيبة"],
@@ -163,11 +237,24 @@ const T: Record<string, L> = {
     est: "تقديري",
     large: "13 راكباً أو أكثر",
     quote: "اطلب عرض سعر",
+    dateField: "تاريخ الاستقبال (اختياري)",
+    dateLabel: "التاريخ",
+    payCash: "نقداً للسائق",
+    payCard: "بطاقة عبر رابط آمن",
+    payNoteCash: "ادفع نقداً باليورو أو الدرهم يوم الرحلة — بدون عربون أقل من 500€.",
+    payNoteCard: "نرسل لك رابط دفع آمن بالبطاقة فور تأكيد الحجز.",
+    payLabel: "الدفع",
     ret: "أضف رحلة العودة",
     retSub: "وفّر 5% على العودة: {one} + {back} = {total} لمجموعتك",
     book: "احجز الآن",
-    trust: ["إلغاء مجاني حتى 48 ساعة قبل الرحلة", "بدون عربون أقل من 500€: ادفع للسائق عند الوصول", "اسم السائق ورقم واتساب قبل الاستقبال"],
-    note: "يتم تأكيد سعرك النهائي كتابياً قبل السفر.",
+    trust: [
+      "إلغاء مجاني حتى 48 ساعة قبل الرحلة",
+      "بدون عربون < 500€ · نقداً عند الوصول",
+      "سعر مؤكد قبل السفر",
+    ],
+    evening:
+      "في مساء اليوم السابق للرحلة، يرسل لك السائق اسمه ورقم الواتساب ونوع السيارة.",
+    reviewBy: "Max B. · تقييم Google",
     hello: "مرحباً، أود حجز هذا التوصيل:",
     from: "من",
     to: "إلى",
@@ -178,7 +265,7 @@ const T: Record<string, L> = {
     largeMsg: "13 أو أكثر (أرجو عرض سعر)",
   },
   pt: {
-    rating: "5,0 no Google",
+    rating: "5.0 no Google · +900 transfers em 2026",
     tiers: ["Carro", "Carrinha", "Minibus"],
     pax: ["1–4 passageiros", "5–7 passageiros", "8–12 passageiros"],
     bags: ["Cerca de 3 malas", "Cerca de 6 malas grandes", "Cerca de 14 malas"],
@@ -186,11 +273,24 @@ const T: Record<string, L> = {
     est: "est.",
     large: "13+ passageiros",
     quote: "Pedir orçamento",
+    dateField: "Data de recolha (opcional)",
+    dateLabel: "Data",
+    payCash: "Numerário ao motorista",
+    payCard: "Cartão (link seguro)",
+    payNoteCash: "Pague ao motorista em EUR ou MAD no próprio dia — sem sinal < 500 €.",
+    payNoteCard: "Receba um link seguro de pagamento com cartão após confirmação.",
+    payLabel: "Pagamento",
     ret: "Adicionar o regresso",
     retSub: "Poupe 5% no regresso: {one} + {back} = {total} para o grupo",
     book: "Reservar",
-    trust: ["Cancelamento grátis até 48 h antes", "Sem depósito abaixo de 500 €: paga ao motorista à chegada", "Nome e WhatsApp do motorista antes da recolha"],
-    note: "O preço exato é confirmado por escrito antes da viagem.",
+    trust: [
+      "Cancelamento grátis até 48 h antes",
+      "Sem sinal < 500 € · EUR ou MAD no dia",
+      "Preço confirmado antes da viagem",
+    ],
+    evening:
+      "Na véspera à noite, o motorista envia o nome, WhatsApp e os dados do carro.",
+    reviewBy: "Max B. · Avaliação Google",
     hello: "Olá, gostaria de reservar este transfer:",
     from: "De",
     to: "Para",
@@ -201,7 +301,7 @@ const T: Record<string, L> = {
     largeMsg: "13 ou mais (peço orçamento)",
   },
   nl: {
-    rating: "5,0 op Google",
+    rating: "5.0 op Google · 900+ transfers in 2026",
     tiers: ["Auto", "Van", "Minibus"],
     pax: ["1–4 passagiers", "5–7 passagiers", "8–12 passagiers"],
     bags: ["Ongeveer 3 koffers", "Ongeveer 6 grote tassen", "Ongeveer 14 koffers"],
@@ -209,11 +309,24 @@ const T: Record<string, L> = {
     est: "ca.",
     large: "13+ passagiers",
     quote: "Offerte vragen",
+    dateField: "Ophaaldatum (optioneel)",
+    dateLabel: "Datum",
+    payCash: "Contant bij chauffeur",
+    payCard: "Kaart (veilige link)",
+    payNoteCash: "Betaal contant in EUR of MAD op de reisdag — geen aanbetaling < €500.",
+    payNoteCard: "Ontvang bij bevestiging een veilige betaallink per kaart.",
+    payLabel: "Betaling",
     ret: "Terugrit toevoegen",
     retSub: "5% korting op de terugrit: {one} + {back} = {total} voor je groep",
     book: "Nu boeken",
-    trust: ["Gratis annuleren tot 48 uur vooraf", "Geen aanbetaling onder €500: je betaalt de chauffeur bij aankomst", "Naam en WhatsApp van de chauffeur vóór het ophalen"],
-    note: "Je exacte prijs wordt vóór de reis schriftelijk bevestigd.",
+    trust: [
+      "Gratis annuleren tot 48 uur vooraf",
+      "Geen aanbetaling < €500 · EUR of MAD",
+      "Exacte prijs vooraf bevestigd",
+    ],
+    evening:
+      "De avond vooraf stuurt uw chauffeur zijn naam, WhatsApp-nummer en auto.",
+    reviewBy: "Max B. · Google-review",
     hello: "Hallo, ik wil deze transfer boeken:",
     from: "Van",
     to: "Naar",
@@ -243,8 +356,12 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
   const [tier, setTier] = useState(0);
   const [ret, setRet] = useState(false);
   const [cur, setCur] = useState<Currency>("EUR");
+  const [pickupDate, setPickupDate] = useState("");
+  const [todayIso, setTodayIso] = useState("");
+  const [payment, setPayment] = useState<"cash" | "card">("cash");
 
   useEffect(() => {
+    setTodayIso(new Date().toISOString().slice(0, 10));
     try {
       const saved = localStorage.getItem("pmt_currency") as Currency | null;
       if (saved && CURRENCIES[saved]) setCur(saved);
@@ -262,7 +379,6 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
   const c = CURRENCIES[cur];
   const conv = (eur: number) => Math.round(eur * c.rate);
   const money = (eur: number) => (cur === "MAD" ? `${conv(eur).toLocaleString()} MAD` : `${c.symbol}${conv(eur)}`);
-  // Plain function (not a component) so CountUp keeps its state between renders.
   const moneyEl = (eur: number) =>
     cur === "MAD" ? (
       <>
@@ -277,6 +393,8 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
 
   const one = prices[tier];
   const total = ret ? round(one) : one;
+  const safeLang = (lang in T ? lang : "en") as Lang;
+  const quoteItem = getReviews(safeLang).find((r) => r.name.startsWith("Max")) || getReviews(safeLang)[0];
 
   const book = (large = false) => {
     const lines = [
@@ -286,6 +404,8 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
       `${t.to}: ${to}`,
       `${t.paxLabel}: ${large ? t.largeMsg : `${t.pax[tier]} (${t.tiers[tier].toLowerCase()})`}`,
     ];
+    if (pickupDate) lines.push(`${t.dateLabel}: ${pickupDate}`);
+    lines.push(`${t.payLabel}: ${payment === "cash" ? t.payCash : t.payCard}`);
     if (!large) {
       lines.push(`${t.priceLabel}: €${one} ${t.est}`);
       if (ret) lines.push(`${t.roundLabel}: ${x.mReturnVal.replace("{total}", String(round(one)))}`);
@@ -293,7 +413,7 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
     lines.push("", t.thanks);
     openWhatsApp(lines.join("\n"), {
       route: `${from} → ${to}`,
-      label: `Route card: ${routeEn}${large ? " (13+)" : ret ? " (round trip)" : ""}`,
+      label: `Route card: ${routeEn}${large ? " (13+)" : ret ? " (round trip)" : ""} [${payment}]`,
       value: large ? undefined : total,
       currency: "EUR",
     });
@@ -301,9 +421,9 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
 
   return (
     <aside className="rbc" aria-label={`${from} → ${to}`}>
-      <a className="rbc-rating" href={GBP_URL} target="_blank" rel="noopener">
+      <Link className="rbc-rating" href={lang === "en" ? "/#reviews" : `/${lang}#reviews`}>
         <span className="rbc-star" aria-hidden="true">★</span> {t.rating}
-      </a>
+      </Link>
 
       <div className="rbc-tiles" role="radiogroup" aria-label={t.paxLabel}>
         {prices.map((p, i) => (
@@ -323,10 +443,7 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
       </div>
 
       <div className="rbc-price">
-        <strong>
-          {moneyEl(total)}
-        </strong>{" "}
-        <em>{t.est}</em>
+        <strong>{moneyEl(total)}</strong> <em>{t.est}</em>
         <span>{t.group}</span>
         <span>{t.bags[tier]}</span>
       </div>
@@ -334,6 +451,46 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
       <div className="rbc-large">
         <span>{t.large}</span>
         <button type="button" onClick={() => book(true)}>{t.quote}</button>
+      </div>
+
+      <div className="rbc-controls">
+        <div className="rbc-field">
+          <label htmlFor={`rbc-date-${lang}`}>{t.dateField}</label>
+          <input
+            id={`rbc-date-${lang}`}
+            type="date"
+            className="rbc-date"
+            min={todayIso || undefined}
+            value={pickupDate}
+            onChange={(e) => setPickupDate(e.target.value)}
+          />
+        </div>
+
+        <div>
+          <div className="rbc-pay" role="radiogroup" aria-label={t.payLabel}>
+            <button
+              type="button"
+              role="radio"
+              aria-checked={payment === "cash"}
+              className={payment === "cash" ? "on" : ""}
+              onClick={() => setPayment("cash")}
+            >
+              {t.payCash}
+            </button>
+            <button
+              type="button"
+              role="radio"
+              aria-checked={payment === "card"}
+              className={payment === "card" ? "on" : ""}
+              onClick={() => setPayment("card")}
+            >
+              {t.payCard}
+            </button>
+          </div>
+          <p className="rbc-pay-sub">
+            {payment === "cash" ? t.payNoteCash : t.payNoteCard}
+          </p>
+        </div>
       </div>
 
       <button type="button" className={`rbc-ret${ret ? " on" : ""}`} aria-pressed={ret} onClick={() => setRet(!ret)}>
@@ -359,7 +516,17 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
           </li>
         ))}
       </ul>
-      <p className="rbc-note">{t.note}</p>
+
+      <p className="rbc-evening">{t.evening}</p>
+
+      {quoteItem && (
+        <a href={GBP_URL} target="_blank" rel="noopener" className="rbc-quote">
+          <span className="rbc-quote-txt">&ldquo;{quoteItem.text}&rdquo;</span>
+          <span className="rbc-quote-meta">
+            <span className="rbc-star" aria-hidden="true">★★★★★</span> {t.reviewBy}
+          </span>
+        </a>
+      )}
     </aside>
   );
 }

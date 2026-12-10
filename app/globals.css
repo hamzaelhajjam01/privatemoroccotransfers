@@ -1527,6 +1527,46 @@ html, body { overflow-x: clip; }
 .rbc-trust li { display: flex; gap: 8px; align-items: flex-start; font-size: 13.5px; line-height: 1.35; }
 .rbc-trust li svg { flex: none; margin-top: 2px; color: #4F8A55; }
 .rbc-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+.rbc-controls { display: grid; gap: 10px; margin: 12px 0; }
+.rbc-field label {
+  display: block; font-family: var(--mono); font-size: 11px; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); margin-bottom: 5px;
+}
+.rbc-date {
+  width: 100%; height: 42px; padding: 0 12px; border: 1px solid var(--rule);
+  background: #fff; color: #000; font: inherit; font-size: 14px; border-radius: 0;
+}
+.rbc-date:focus { outline: none; border-color: var(--ink); }
+.rbc-pay { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--ink); }
+.rbc-pay button {
+  padding: 9px 8px; border: 0; border-radius: 0; background: #fff; color: #000;
+  font: inherit; font-size: 12.5px; cursor: pointer; text-align: center;
+  transition: background-color .14s, color .14s;
+}
+.rbc-pay button + button { border-inline-start: 1px solid var(--ink); }
+.rbc-pay button.on { background: #000; color: #fff; font-weight: 500; }
+.rbc-pay-sub { margin: 5px 0 0; font-size: 12px; line-height: 1.35; color: var(--muted); }
+.rbc-evening {
+  margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--rule);
+  font-size: 12.5px; line-height: 1.45; color: var(--ink);
+}
+.rbc-quote {
+  display: flex; flex-direction: column; gap: 6px; margin-top: 12px; padding: 11px 12px;
+  background: #F4EEE4; border: 1px solid var(--rule); text-decoration: none; color: var(--ink);
+}
+.rbc-quote:hover { border-color: var(--gold); }
+.rbc-quote-txt { font-size: 12.5px; line-height: 1.45; color: #2B2B2B; }
+.rbc-quote-meta { font-size: 11.5px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+.rbc-quote-meta .rbc-star { font-size: 13px; }
+.rh-trust-block { margin-top: 24px; max-width: 750px; }
+.rh-trust-meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  font-size: 14px; color: rgba(255, 255, 255, 0.85); margin-bottom: 10px;
+}
+.rh-trust-rating { display: inline-flex; align-items: center; gap: 6px; color: #fff; text-decoration: none; }
+.rh-trust-rating:hover { text-decoration: underline; }
+.rh-trust-dot { color: rgba(255, 255, 255, 0.45); }
+.rh-trust-copy { font-size: 15.5px; line-height: 1.6; color: rgba(255, 255, 255, 0.78); margin: 0; }
 @media (max-width: 1023px) {
   .page-hero.rh { padding-top: 92px; }
   .rh .hero-rule, .rh .section-label { display: none; }
