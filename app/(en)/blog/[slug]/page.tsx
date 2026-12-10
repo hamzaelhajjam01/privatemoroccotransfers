@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { preload } from "react-dom";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { BLOG_IMAGES } from "@/lib/blog-images";
 import * as AirportTransfer from "@/content/blog/airport-transfer";
 import * as DayTrips from "@/content/blog/day-trips";
 import * as DriverCost from "@/content/blog/driver-cost";
@@ -72,6 +73,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = PAGES[slug as Slug];
   if (!page) return {};
   const canonicalUrl = `${SITE_URL}/blog/${slug}`;
+  const ogImage = BLOG_IMAGES[slug as Slug];
   const rawBlogTitle = page.title.replace(/\s*\|\s*Private Morocco Transfers$/i, "").trim();
   const metaTitle =
     rawBlogTitle.length <= 65
@@ -95,13 +97,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       modifiedTime: iso(POST_META[slug as Slug].modified),
       section: POST_META[slug as Slug].section,
       authors: [SITE_URL],
-      images: [{ url: `/img/blog/${slug}.webp`, width: 1600, height: 900 }],
+      images: [{ url: ogImage, width: 1280, height: 853 }],
     },
     twitter: {
       card: "summary_large_image",
       title: metaTitle,
       description: page.description,
-      images: [`/img/blog/${slug}.webp`],
+      images: [ogImage],
     },
   };
 }
@@ -111,9 +113,10 @@ export default async function Page({ params }: Props) {
   const page = PAGES[slug as Slug];
   if (!page) notFound();
   const meta = POST_META[slug as Slug];
+  const heroImage = BLOG_IMAGES[slug as Slug];
   // The feature photo is a CSS background (found late by the browser) and is the
   // largest element on the page, so fetch it first.
-  preload(`/img/blog/${slug}.webp`, { as: "image", fetchPriority: "high" });
+  preload(heroImage, { as: "image", fetchPriority: "high" });
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -133,7 +136,7 @@ export default async function Page({ params }: Props) {
         description: page.description,
         url: `${SITE_URL}/blog/${slug}`,
         mainEntityOfPage: { "@type": "WebPage", "@id": `${SITE_URL}/blog/${slug}` },
-        image: { "@type": "ImageObject", url: `${SITE_URL}/img/blog/${slug}.webp`, width: 1600, height: 900 },
+        image: { "@type": "ImageObject", url: `${SITE_URL}${heroImage}`, width: 1280, height: 853 },
         datePublished: iso(meta.published),
         dateModified: iso(meta.modified),
         articleSection: meta.section,

@@ -37,9 +37,8 @@ export default function Content() {
       h1="Ourika Valley Day Trip from Marrakech: Waterfalls, Villages & Tips"
       date="2026-11-14"
       readTime="7 min read"
-      image="/img/blog/ourika-valley.webp"
-      imageAlt="Riverside café tables and cushions along the Ourika river, with willow trees and a footbridge"
-      imageCredit={{ name: "Matthew Fainman", url: "https://unsplash.com/photos/a-group-of-people-sitting-at-a-table-next-to-a-river-3yonP2JaGTU" }}
+      image="/img/cities/ourika.jpg"
+      imageAlt="Cascading waterfalls above Setti Fatma in the Ourika Valley, High Atlas Mountains"
       faqs={faqs}
       cta={{
         title: "Planning a day in the Ourika Valley?",
@@ -49,9 +48,9 @@ export default function Content() {
         wa: "Hello! I read your Ourika Valley guide and would like a private day trip to the Ourika Valley.",
       }}
       related={[
-        { href: "/blog/agafay-desert", img: "/img/blog/agafay-desert-card.webp", tag: "Day Trips", title: "Agafay Desert from Marrakech", excerpt: "A stone desert, camel rides and sunset dinners 45 minutes from the city.", date: "2026-11-14" },
-        { href: "/blog/day-trips", img: "/img/blog/day-trips-card.webp", tag: "Morocco Tips", title: "Top 7 Day Trips from Marrakech with a Private Driver", excerpt: "The best day excursions from Marrakech.", date: "2026-10-20" },
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Getting Around Morocco in 2026", excerpt: "Train, bus, grand taxi or private driver: costs and comfort compared.", date: "2026-11-06" },
+        { href: "/blog/agafay-desert", img: "/img/cities/agafay.jpg", tag: "Day Trips", title: "Agafay Desert from Marrakech", excerpt: "A stone desert, camel rides and sunset dinners 45 minutes from the city.", date: "2026-11-14" },
+        { href: "/blog/day-trips", img: "/img/cities/ouarzazate.jpg", tag: "Morocco Tips", title: "Top 7 Day Trips from Marrakech with a Private Driver", excerpt: "The best day excursions from Marrakech.", date: "2026-10-20" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Getting Around Morocco in 2026", excerpt: "Train, bus, grand taxi or private driver: costs and comfort compared.", date: "2026-11-06" },
       ]}
     >
       <p>

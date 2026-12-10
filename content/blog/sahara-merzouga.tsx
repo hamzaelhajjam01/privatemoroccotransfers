@@ -49,7 +49,7 @@ export default function Content() {
       h1="Marrakech to Merzouga: Route, Stops and Private Driver Prices"
       date="2026-10-15"
       readTime="8 min read"
-      image="/img/blog/sahara-merzouga.webp"
+      image="/img/cities/merzouga.jpg"
       imageAlt="Black 4x4 on a desert track below the orange dunes of Erg Chebbi near Merzouga at sunset"
       faqs={faqs}
       cta={{
@@ -60,9 +60,9 @@ export default function Content() {
         wa: "Hello! I read your Marrakech to Merzouga guide and would like a price for a trip to the Sahara.",
       }}
       related={[
-        { href: "/blog/day-trips", img: "/img/blog/day-trips-card.webp", tag: "Day Trips", title: "Top 7 Day Trips from Marrakech", excerpt: "Agafay, Aït Benhaddou, Ouzoud and more with a private driver.", date: "2026-10-20" },
-        { href: "/blog/driver-cost", img: "/img/blog/driver-cost-card.webp", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
-        { href: "/blog/fes-tanneries-guide", img: "/img/blog/fes-tanneries-guide-card.webp", tag: "Morocco Tips", title: "Fes Tanneries Guide", excerpt: "Visiting Chouara and the best day trips from Fes.", date: "2026-11-06" },
+        { href: "/blog/day-trips", img: "/img/cities/ouarzazate.jpg", tag: "Day Trips", title: "Top 7 Day Trips from Marrakech", excerpt: "Agafay, Aït Benhaddou, Ouzoud and more with a private driver.", date: "2026-10-20" },
+        { href: "/blog/driver-cost", img: "/img/cities/marrakech.jpg", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
+        { href: "/blog/fes-tanneries-guide", img: "/img/cities/fes-tanneries.jpg", tag: "Morocco Tips", title: "Fes Tanneries Guide", excerpt: "Visiting Chouara and the best day trips from Fes.", date: "2026-11-06" },
       ]}
     >
       <p>

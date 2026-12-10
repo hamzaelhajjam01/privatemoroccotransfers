@@ -59,7 +59,7 @@ export default function Content() {
       h1="How to Get to Chefchaouen: From Tangier, Fes, Casablanca or Marrakech"
       date="2026-12-01"
       readTime="8 min read"
-      image="/img/blog/how-to-get-to-chefchaouen.webp"
+      image="/img/cities/chefchaouen.jpg"
       imageAlt="Stepped blue alley with flower pots in the Chefchaouen medina, with the green Rif mountains rising behind"
       faqs={faqs}
       cta={{
@@ -70,9 +70,9 @@ export default function Content() {
         wa: "Hello! I read your Chefchaouen guide and would like a private transfer to Chefchaouen.",
       }}
       related={[
-        { href: "/blog/fes-tanneries-guide", img: "/img/blog/fes-tanneries-guide-card.webp", tag: "Morocco Tips", title: "Fes Tanneries Guide", excerpt: "Visiting Chouara and the best day trips from Fes.", date: "2026-11-06" },
-        { href: "/blog/marrakech-to-fes", img: "/img/blog/marrakech-to-fes-card.webp", tag: "Route Guides", title: "Marrakech to Fes: Train, Bus or Private Driver?", excerpt: "Every way to get to Fes, including the Middle Atlas route.", date: "2026-11-29" },
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/fes-tanneries-guide", img: "/img/cities/fes-tanneries.jpg", tag: "Morocco Tips", title: "Fes Tanneries Guide", excerpt: "Visiting Chouara and the best day trips from Fes.", date: "2026-11-06" },
+        { href: "/blog/marrakech-to-fes", img: "/img/cities/fes.jpg", tag: "Route Guides", title: "Marrakech to Fes: Train, Bus or Private Driver?", excerpt: "Every way to get to Fes, including the Middle Atlas route.", date: "2026-11-29" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
       ]}
     >
       <p>

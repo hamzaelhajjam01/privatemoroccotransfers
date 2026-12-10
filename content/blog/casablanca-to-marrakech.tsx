@@ -48,7 +48,7 @@ export default function Content() {
       h1="Casablanca to Marrakech: Train, Bus or Private Driver?"
       date="2026-11-26"
       readTime="7 min read"
-      image="/img/blog/casablanca-to-marrakech.webp"
+      image="/img/cities/casablanca.jpg"
       imageAlt="A black passenger van on a motorway crossing golden plains towards distant hills in late afternoon light"
       faqs={faqs}
       cta={{
@@ -59,9 +59,9 @@ export default function Content() {
         wa: "Hello! I read your Casablanca to Marrakech guide and would like a private transfer to Marrakech.",
       }}
       related={[
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
-        { href: "/blog/grand-taxi-vs-private-driver", img: "/img/blog/grand-taxi-vs-private-driver-card.webp", tag: "Morocco Tips", title: "Grand Taxi vs Private Driver in Morocco", excerpt: "How shared grand taxis work and when a private driver is worth it.", date: "2026-11-06" },
-        { href: "/blog/airport-transfer", img: "/img/blog/airport-transfer-card.webp", tag: "Airport Guides", title: "Marrakech Airport Transfer Guide", excerpt: "What happens when you land and how to reach your riad.", date: "2026-10-10" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/grand-taxi-vs-private-driver", img: "/img/cities/grand-taxi.jpg", tag: "Morocco Tips", title: "Grand Taxi vs Private Driver in Morocco", excerpt: "How shared grand taxis work and when a private driver is worth it.", date: "2026-11-06" },
+        { href: "/blog/airport-transfer", img: "/img/cities/marrakech-airport.jpg", tag: "Airport Guides", title: "Marrakech Airport Transfer Guide", excerpt: "What happens when you land and how to reach your riad.", date: "2026-10-10" },
       ]}
     >
       <p>

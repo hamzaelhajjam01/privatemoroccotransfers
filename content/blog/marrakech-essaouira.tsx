@@ -47,7 +47,7 @@ export default function Content() {
       h1="Marrakech to Essaouira: Bus, Day Trip or Private Driver?"
       date="2026-11-01"
       readTime="7 min read"
-      image="/img/blog/marrakech-essaouira.webp"
+      image="/img/cities/essaouira.jpg"
       imageAlt="Private transfer van on the coast road to Essaouira at sunset, with goats in an argan tree"
       faqs={faqs}
       cta={{
@@ -58,9 +58,9 @@ export default function Content() {
         wa: "Hello! I read your Marrakech to Essaouira guide and would like to book a private transfer to Essaouira.",
       }}
       related={[
-        { href: "/blog/day-trips", img: "/img/blog/day-trips-card.webp", tag: "Day Trips", title: "Top 7 Day Trips from Marrakech", excerpt: "Essaouira, Ourika, Agafay and more with a private driver.", date: "2026-10-20" },
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
-        { href: "/blog/driver-cost", img: "/img/blog/driver-cost-card.webp", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
+        { href: "/blog/day-trips", img: "/img/cities/ouarzazate.jpg", tag: "Day Trips", title: "Top 7 Day Trips from Marrakech", excerpt: "Essaouira, Ourika, Agafay and more with a private driver.", date: "2026-10-20" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/driver-cost", img: "/img/cities/marrakech.jpg", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
       ]}
     >
       <p>

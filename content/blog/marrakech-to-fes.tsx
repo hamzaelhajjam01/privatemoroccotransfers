@@ -51,7 +51,7 @@ export default function Content() {
       h1="Marrakech to Fes: Train, Bus or Private Driver?"
       date="2026-11-29"
       readTime="8 min read"
-      image="/img/blog/marrakech-to-fes.webp"
+      image="/img/cities/fes.jpg"
       imageAlt="Black sedan on a misty road through the Middle Atlas cedar forest near Azrou, with Barbary macaques at the roadside"
       faqs={faqs}
       cta={{
@@ -62,9 +62,9 @@ export default function Content() {
         wa: "Hello! I read your Marrakech to Fes guide and would like a private transfer to Fes.",
       }}
       related={[
-        { href: "/blog/sahara-merzouga", img: "/img/blog/sahara-merzouga-card.webp", tag: "Route Guides", title: "Marrakech to Merzouga: Route, Stops and Prices", excerpt: "Going to Fes via the Sahara instead?", date: "2026-10-15" },
-        { href: "/blog/fes-tanneries-guide", img: "/img/blog/fes-tanneries-guide-card.webp", tag: "Morocco Tips", title: "Fes Tanneries Guide", excerpt: "Visiting Chouara and the best day trips from Fes.", date: "2026-11-06" },
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/sahara-merzouga", img: "/img/cities/merzouga.jpg", tag: "Route Guides", title: "Marrakech to Merzouga: Route, Stops and Prices", excerpt: "Going to Fes via the Sahara instead?", date: "2026-10-15" },
+        { href: "/blog/fes-tanneries-guide", img: "/img/cities/fes-tanneries.jpg", tag: "Morocco Tips", title: "Fes Tanneries Guide", excerpt: "Visiting Chouara and the best day trips from Fes.", date: "2026-11-06" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
       ]}
     >
       <p>

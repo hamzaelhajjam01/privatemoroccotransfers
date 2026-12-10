@@ -52,7 +52,7 @@ export default function Content() {
       h1="7 Best Day Trips from Marrakech with a Private Driver"
       date="2026-10-20"
       readTime="8 min read"
-      image="/img/blog/day-trips.webp"
+      image="/img/cities/ouarzazate.jpg"
       imageAlt="Two travellers looking over a Berber village in a green High Atlas valley next to a black SUV"
       faqs={faqs}
       cta={{
@@ -63,9 +63,9 @@ export default function Content() {
         wa: "Hello! I read your day trips guide and would like to book a day trip from Marrakech.",
       }}
       related={[
-        { href: "/blog/marrakech-essaouira", img: "/img/blog/marrakech-essaouira-card.webp", tag: "Route Guides", title: "Marrakech to Essaouira: Bus, Day Trip or Private Driver?", excerpt: "Everything you need for the trip to the coast.", date: "2026-11-01" },
-        { href: "/blog/ourika-valley", img: "/img/blog/ourika-valley-card.webp", tag: "Day Trips", title: "Ourika Valley Day Trip Guide", excerpt: "Setti Fatma waterfalls and Berber villages.", date: "2026-11-06" },
-        { href: "/blog/agafay-desert", img: "/img/blog/agafay-desert-card.webp", tag: "Day Trips", title: "Agafay Desert Guide", excerpt: "A desert sunset 45 minutes from Marrakech.", date: "2026-11-06" },
+        { href: "/blog/marrakech-essaouira", img: "/img/cities/essaouira.jpg", tag: "Route Guides", title: "Marrakech to Essaouira: Bus, Day Trip or Private Driver?", excerpt: "Everything you need for the trip to the coast.", date: "2026-11-01" },
+        { href: "/blog/ourika-valley", img: "/img/cities/ourika.jpg", tag: "Day Trips", title: "Ourika Valley Day Trip Guide", excerpt: "Setti Fatma waterfalls and Berber villages.", date: "2026-11-06" },
+        { href: "/blog/agafay-desert", img: "/img/cities/agafay.jpg", tag: "Day Trips", title: "Agafay Desert Guide", excerpt: "A desert sunset 45 minutes from Marrakech.", date: "2026-11-06" },
       ]}
     >
       <p>

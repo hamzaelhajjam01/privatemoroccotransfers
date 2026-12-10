@@ -62,7 +62,7 @@ export default function Content() {
       h1="How Much Does a Private Driver Cost in Morocco? 2026 Prices"
       date="2026-10-28"
       readTime="7 min read"
-      image="/img/blog/driver-cost.webp"
+      image="/img/cities/marrakech.jpg"
       imageAlt="Chauffeur in a dark suit holding open the door of a black Mercedes sedan outside a riad in Marrakech"
       faqs={faqs}
       cta={{
@@ -73,9 +73,9 @@ export default function Content() {
         wa: "Hello! I read your private driver cost guide and would like a price for my trip.",
       }}
       related={[
-        { href: "/blog/grand-taxi-vs-private-driver", img: "/img/blog/grand-taxi-vs-private-driver-card.webp", tag: "Morocco Tips", title: "Grand Taxi vs Private Driver in Morocco", excerpt: "Price, comfort and safety compared.", date: "2026-11-06" },
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
-        { href: "/blog/airport-transfer", img: "/img/blog/airport-transfer-card.webp", tag: "Airport Guides", title: "Marrakech Airport Transfer: Taxi, Bus or Private Driver?", excerpt: "Every way from RAK to your riad.", date: "2026-10-10" },
+        { href: "/blog/grand-taxi-vs-private-driver", img: "/img/cities/grand-taxi.jpg", tag: "Morocco Tips", title: "Grand Taxi vs Private Driver in Morocco", excerpt: "Price, comfort and safety compared.", date: "2026-11-06" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/airport-transfer", img: "/img/cities/marrakech-airport.jpg", tag: "Airport Guides", title: "Marrakech Airport Transfer: Taxi, Bus or Private Driver?", excerpt: "Every way from RAK to your riad.", date: "2026-10-10" },
       ]}
     >
       <p>

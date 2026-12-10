@@ -50,7 +50,7 @@ export default function Content() {
       h1="Marrakech Airport Transfer: Taxi, Bus or Private Driver?"
       date="2026-10-10"
       readTime="7 min read"
-      image="/img/blog/airport-transfer.webp"
+      image="/img/cities/marrakech-airport.jpg"
       imageAlt="A driver holding a name sign outside Marrakech Menara Airport at night, with a black sedan waiting"
       faqs={faqs}
       cta={{
@@ -61,9 +61,9 @@ export default function Content() {
         wa: "Hello! I read your Marrakech airport guide and would like to book an airport transfer.",
       }}
       related={[
-        { href: "/blog/casablanca-to-marrakech", img: "/img/blog/casablanca-to-marrakech-card.webp", tag: "Route Guides", title: "Casablanca to Marrakech: Train, Bus or Private Driver?", excerpt: "Landing in Casablanca instead? Every option compared.", date: "2026-11-26" },
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
-        { href: "/blog/day-trips", img: "/img/blog/day-trips-card.webp", tag: "Day Trips", title: "Top 7 Day Trips from Marrakech", excerpt: "Essaouira, Ourika, Agafay and more with a private driver.", date: "2026-10-20" },
+        { href: "/blog/casablanca-to-marrakech", img: "/img/cities/casablanca.jpg", tag: "Route Guides", title: "Casablanca to Marrakech: Train, Bus or Private Driver?", excerpt: "Landing in Casablanca instead? Every option compared.", date: "2026-11-26" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, grand taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/day-trips", img: "/img/cities/ouarzazate.jpg", tag: "Day Trips", title: "Top 7 Day Trips from Marrakech", excerpt: "Essaouira, Ourika, Agafay and more with a private driver.", date: "2026-10-20" },
       ]}
     >
       <p>

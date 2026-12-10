@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { BLOG_IMAGES } from "@/lib/blog-images";
 
 export const metadata: Metadata = {
   title: { absolute: "Morocco Travel Blog & Driver Guides | Private Morocco Transfers" },
@@ -75,7 +76,7 @@ export default function BlogPage() {
         <div className="container">
           <div className="blog-grid">
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/rent-a-car-in-morocco-card.webp)" }}></div>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["rent-a-car-in-morocco"]})` }}></div>
               <span className="blog-tag">
                 {"Morocco Tips"}
               </span>
@@ -97,7 +98,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/how-to-get-to-chefchaouen-card.webp)" }}></div>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["how-to-get-to-chefchaouen"]})` }}></div>
               <span className="blog-tag">
                 {"Route Guides"}
               </span>
@@ -119,7 +120,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/marrakech-to-fes-card.webp)" }}></div>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["marrakech-to-fes"]})` }}></div>
               <span className="blog-tag">
                 {"Route Guides"}
               </span>
@@ -141,7 +142,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/casablanca-to-marrakech-card.webp)" }}></div>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["casablanca-to-marrakech"]})` }}></div>
               <span className="blog-tag">
                 {"Route Guides"}
               </span>
@@ -163,7 +164,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/agafay-desert-card.webp)" }}></div>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["agafay-desert"]})` }}></div>
               <span className="blog-tag">
                 {"Day Trips"}
               </span>
@@ -185,7 +186,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/ourika-valley-card.webp)" }}></div>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["ourika-valley"]})` }}></div>
               <span className="blog-tag">
                 {"Day Trips"}
               </span>
@@ -207,7 +208,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/getting-around-morocco-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["getting-around-morocco"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Transport · 2026 Guide"}
                 </div>
@@ -233,7 +234,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/fes-tanneries-guide-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["fes-tanneries-guide"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Fes · Culture"}
                 </div>
@@ -259,7 +260,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/grand-taxi-vs-private-driver-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["grand-taxi-vs-private-driver"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Transport · Morocco"}
                 </div>
@@ -285,7 +286,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="route">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/marrakech-essaouira-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["marrakech-essaouira"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Marrakech · Essaouira"}
                 </div>
@@ -311,7 +312,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="faq">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/driver-cost-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["driver-cost"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Pricing · Morocco"}
                 </div>
@@ -337,7 +338,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/day-trips-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["day-trips"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Day Trips · Marrakech"}
                 </div>
@@ -363,7 +364,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="route">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/sahara-merzouga-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["sahara-merzouga"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Sahara · Merzouga"}
                 </div>
@@ -389,7 +390,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="airport">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/airport-transfer-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["airport-transfer"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Airport · Marrakech"}
                 </div>
@@ -415,7 +416,7 @@ export default function BlogPage() {
               </div>
             </div>
             <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: "url(/img/blog/getting-around-card.webp)" }}>
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["getting-around"]})` }}>
                 <div className="blog-img-label" style={{ display: "none" }}>
                   {"Morocco · Travel Tips"}
                 </div>

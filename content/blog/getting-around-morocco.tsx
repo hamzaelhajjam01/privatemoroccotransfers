@@ -68,7 +68,7 @@ export default function Content() {
       h1="Transportation in Morocco: Train, Bus, Taxi or Private Driver?"
       date="2026-11-06"
       readTime="10 min read"
-      image="/img/blog/getting-around-morocco.webp"
+      image="/img/cities/al-boraq.jpg"
       imageAlt="Black Mercedes van with suitcases outside a hotel entrance in Morocco at sunset"
       faqs={faqs}
       cta={{
@@ -79,9 +79,9 @@ export default function Content() {
         wa: "Hello! I read your guide to getting around Morocco and would like help planning my transport.",
       }}
       related={[
-        { href: "/blog/grand-taxi-vs-private-driver", img: "/img/blog/grand-taxi-vs-private-driver-card.webp", tag: "Morocco Tips", title: "Grand Taxi vs Private Driver in Morocco", excerpt: "Price, comfort and safety compared.", date: "2026-11-06" },
-        { href: "/blog/airport-transfer", img: "/img/blog/airport-transfer-card.webp", tag: "Airport Guides", title: "Marrakech Airport Transfer: Taxi, Bus or Private Driver?", excerpt: "Every way from RAK to your riad.", date: "2026-10-10" },
-        { href: "/blog/driver-cost", img: "/img/blog/driver-cost-card.webp", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
+        { href: "/blog/grand-taxi-vs-private-driver", img: "/img/cities/grand-taxi.jpg", tag: "Morocco Tips", title: "Grand Taxi vs Private Driver in Morocco", excerpt: "Price, comfort and safety compared.", date: "2026-11-06" },
+        { href: "/blog/airport-transfer", img: "/img/cities/marrakech-airport.jpg", tag: "Airport Guides", title: "Marrakech Airport Transfer: Taxi, Bus or Private Driver?", excerpt: "Every way from RAK to your riad.", date: "2026-10-10" },
+        { href: "/blog/driver-cost", img: "/img/cities/marrakech.jpg", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
       ]}
     >
       <p>

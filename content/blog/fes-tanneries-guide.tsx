@@ -48,7 +48,7 @@ export default function Content() {
       h1="Fes Tanneries Guide: How to Visit the Chouara Tannery"
       date="2026-11-06"
       readTime="8 min read"
-      image="/img/blog/fes-tanneries-guide.webp"
+      image="/img/cities/fes-tanneries.jpg"
       imageAlt="The Chouara Tannery in Fes seen from a rooftop terrace, with round stone dye vats and the old medina houses around it"
       faqs={faqs}
       cta={{
@@ -59,9 +59,9 @@ export default function Content() {
         wa: "Hello! I read your Fes tanneries guide and would like a price for a transfer from Fes.",
       }}
       related={[
-        { href: "/blog/marrakech-to-fes", img: "/img/blog/marrakech-to-fes-card.webp", tag: "Route Guides", title: "Marrakech to Fes: Train, Bus or Private Driver?", excerpt: "Every way to get to Fes, including the Middle Atlas route.", date: "2026-11-29" },
-        { href: "/blog/sahara-merzouga", img: "/img/blog/sahara-merzouga-card.webp", tag: "Route Guides", title: "Marrakech to Merzouga: Route, Stops and Prices", excerpt: "Heading to the Sahara from Fes or Marrakech.", date: "2026-10-15" },
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/marrakech-to-fes", img: "/img/cities/fes.jpg", tag: "Route Guides", title: "Marrakech to Fes: Train, Bus or Private Driver?", excerpt: "Every way to get to Fes, including the Middle Atlas route.", date: "2026-11-29" },
+        { href: "/blog/sahara-merzouga", img: "/img/cities/merzouga.jpg", tag: "Route Guides", title: "Marrakech to Merzouga: Route, Stops and Prices", excerpt: "Heading to the Sahara from Fes or Marrakech.", date: "2026-10-15" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
       ]}
     >
       <p>

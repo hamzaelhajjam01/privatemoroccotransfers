@@ -55,7 +55,7 @@ export default function Content() {
       h1="Rent a Car in Morocco or Hire a Driver?"
       date="2026-12-05"
       readTime="9 min read"
-      image="/img/blog/rent-a-car-in-morocco.webp"
+      image="/img/cities/tizi-ntichka.jpg"
       imageAlt="Kia Sportage SUV available for car rental in Morocco"
       faqs={faqs}
       cta={{
@@ -66,9 +66,9 @@ export default function Content() {
         wa: "Hello! I read your guide on renting a car in Morocco and I'd like to know more.",
       }}
       related={[
-        { href: "/blog/getting-around-morocco", img: "/img/blog/getting-around-morocco-card.webp", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
-        { href: "/blog/driver-cost", img: "/img/blog/driver-cost-card.webp", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
-        { href: "/blog/sahara-merzouga", img: "/img/blog/sahara-merzouga-card.webp", tag: "Route Guides", title: "Marrakech to Merzouga: Route, Stops and Prices", excerpt: "The road over the Atlas to the Sahara.", date: "2026-10-15" },
+        { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },
+        { href: "/blog/driver-cost", img: "/img/cities/marrakech.jpg", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
+        { href: "/blog/sahara-merzouga", img: "/img/cities/merzouga.jpg", tag: "Route Guides", title: "Marrakech to Merzouga: Route, Stops and Prices", excerpt: "The road over the Atlas to the Sahara.", date: "2026-10-15" },
       ]}
     >
       <p>
