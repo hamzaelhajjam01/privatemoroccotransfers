@@ -21,6 +21,7 @@ import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
+import { getCityRouteImage } from "@/lib/city-images";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 
 export type RouteItem = {
@@ -868,7 +869,12 @@ export default async function TransferRoutePage({ params }: Props) {
             <div className="listing-grid">
               {fallbackRoutes.map((rel) => (
                 <div key={rel.slug} className="listing-card">
-                  <div className="listing-card-head">
+                  <div
+                    className="listing-img"
+                    style={{
+                      backgroundImage: `url(${getCityRouteImage(rel.to, rel.from, rel.slug)})`,
+                    }}
+                  >
                     <span className="listing-badge">Private Transfer</span>
                     <span className="listing-fixed-badge">Estimated Price</span>
                   </div>

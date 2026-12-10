@@ -21,6 +21,7 @@ import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
+import { getCityRouteImage } from "@/lib/city-images";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 
 export type RouteItem = {
@@ -992,7 +993,12 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 const relToFr = getFrPlace(rel.to);
                 return (
                   <div key={rel.slug} className="listing-card">
-                    <div className="listing-card-head">
+                    <div
+                      className="listing-img"
+                      style={{
+                        backgroundImage: `url(${getCityRouteImage(rel.to, rel.from, rel.slug)})`,
+                      }}
+                    >
                       <span className="listing-badge">Transfert Privé</span>
                       <span className="listing-fixed-badge">Tarif Estimé</span>
                     </div>
