@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Icon from "./Icon";
 import type { LanguageCode } from "@/lib/i18n";
-import { WHATSAPP_NUMBER, GBP_REVIEW_URL, FACEBOOK_URL } from "@/lib/site";
+import { WHATSAPP_NUMBER, GBP_REVIEW_URL, FACEBOOK_URL, INSTAGRAM_URL, TIKTOK_URL } from "@/lib/site";
 import { RENTAL_LINK_LABEL, rentalPath } from "@/lib/rental-i18n";
 
 const FOOTER_I18N: Record<
@@ -365,8 +365,14 @@ export default function Footer({ lang }: { lang: LanguageCode }) {
             <a href={GBP_REVIEW_URL} target="_blank" rel="noopener">
               {t.leaveReview}
             </a>
+            <a href={INSTAGRAM_URL} target="_blank" rel="noopener">
+              {"Instagram"}
+            </a>
             <a href={FACEBOOK_URL} target="_blank" rel="noopener">
               {"Facebook"}
+            </a>
+            <a href={TIKTOK_URL} target="_blank" rel="noopener">
+              {"TikTok"}
             </a>
           </div>
         </div>

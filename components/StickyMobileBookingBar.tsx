@@ -2,8 +2,13 @@
 
 import { useEffect, useState } from "react";
 import Icon from "./Icon";
-import { trackWhatsAppLead } from "@/lib/site";
+import { openWhatsApp, trackWhatsAppLead, whatsappUrl } from "@/lib/site";
 import { convertPrice, type Currency } from "@/lib/currency";
+import {
+  getInitialRouteSelection,
+  ROUTE_SELECTION_EVENT,
+  type RouteSelection,
+} from "@/lib/route-selection";
 
 type Props = {
   from: string;
@@ -30,8 +35,13 @@ export default function StickyMobileBookingBar({
 }: Props) {
   const [visible, setVisible] = useState(false);
   const [currency, setCurrency] = useState<Currency>("EUR");
+  const [sel, setSel] = useState<RouteSelection | null>(null);
 
   useEffect(() => {
+    setSel(getInitialRouteSelection());
+    const onSel = (e: Event) => setSel((e as CustomEvent<RouteSelection>).detail);
+    window.addEventListener(ROUTE_SELECTION_EVENT, onSel);
+
     try {
       const saved = localStorage.getItem("pmt_currency") as Currency;
       if (saved) setCurrency(saved);
@@ -45,7 +55,10 @@ export default function StickyMobileBookingBar({
     };
 
     window.addEventListener("pmt_currency_changed", onCurrencyChange);
-    return () => window.removeEventListener("pmt_currency_changed", onCurrencyChange);
+    return () => {
+      window.removeEventListener(ROUTE_SELECTION_EVENT, onSel);
+      window.removeEventListener("pmt_currency_changed", onCurrencyChange);
+    };
   }, []);
 
   useEffect(() => {
@@ -55,7 +68,6 @@ export default function StickyMobileBookingBar({
       ticking = true;
       requestAnimationFrame(() => {
         const y = window.scrollY;
-        // Show after scrolling past hero (350px)
         setVisible(y > 350);
         ticking = false;
       });
@@ -67,14 +79,25 @@ export default function StickyMobileBookingBar({
 
   if (!visible) return null;
 
-  const converted = convertPrice(priceSedan, currency);
+  const activeEur = sel ? sel.totalEur : priceSedan;
+  const converted = convertPrice(activeEur, currency);
 
-  const handleClick = () => {
+  const handleBookClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (sel?.message) {
+      e.preventDefault();
+      openWhatsApp(sel.message, {
+        route: sel.route || `${from} → ${to}`,
+        label: "Sticky Mobile Booking Bar",
+        value: converted.amount,
+        currency,
+      });
+      return;
+    }
     trackWhatsAppLead({
       route: `${from} → ${to}`,
       label: "Sticky Mobile Booking Bar",
       value: converted.amount,
-      currency: currency,
+      currency,
     });
   };
 
@@ -87,9 +110,10 @@ export default function StickyMobileBookingBar({
         <div className="sticky-booking-meta">
           <span className="sticky-booking-route">
             {from} → {to}
+            {sel ? ` · ${sel.tierLabel}${sel.ret ? " ×2" : ""}` : ""}
           </span>
           <span className="sticky-booking-price">
-            <span className="sticky-booking-from">{fromLabel || (isFr ? "Dès" : "From")}</span>
+            <span className="sticky-booking-from">{sel ? "" : `${fromLabel || (isFr ? "Dès" : "From")} `}</span>
             <strong>
               {converted.formatted}
               {estLabel ? (
@@ -100,16 +124,16 @@ export default function StickyMobileBookingBar({
             </strong>
             {currency !== "MAD" && (
               <small className="sticky-booking-mad">
-                ≈ {Math.round(priceSedan * 11)} MAD
+                ≈ {Math.round(activeEur * 11)} MAD
               </small>
             )}
           </span>
         </div>
         <a
-          href={waUrl}
+          href={sel?.message ? whatsappUrl(sel.message) : waUrl}
           target="_blank"
           rel="noopener"
-          onClick={handleClick}
+          onClick={handleBookClick}
           className="btn btn-gold btn-sm no-ring sticky-booking-btn"
         >
           <Icon name="whatsapp" size={16} />

@@ -223,9 +223,9 @@ html.bk-lock, html.bk-lock body { overflow: hidden; }
 .bk-sent-wa p { margin: 0; font-size: 14.5px; }
 
 @keyframes bk-fade { from { opacity: 0; } to { opacity: 1; } }
-@keyframes bk-pop { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes bk-pop { from { opacity: 1; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 @keyframes bk-rot { to { transform: rotate(360deg); } }
-@keyframes bk-sheet { from { transform: translateY(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes bk-sheet { from { transform: translateY(24px); opacity: 1; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .bk-overlay, .bk-dialog, .bk-details-body { animation: none; } }
 
 @media (max-width: 760px) {

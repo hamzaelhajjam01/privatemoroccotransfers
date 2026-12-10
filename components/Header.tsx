@@ -261,7 +261,10 @@ export default function Header() {
   };
 
   const onRentalPage = isRentalPath(pathname);
-  const offers = offersFor(currentLang, RENTAL_FROM_EUR, !onRentalPage);
+  const hideRentalOffer =
+    onRentalPage ||
+    /^\/(?:[a-z]{2}\/)?(?:transfers|airport-transfers|city-to-city)(?:\/|$)/.test(pathname || "");
+  const offers = offersFor(currentLang, RENTAL_FROM_EUR, !hideRentalOffer);
   const offer = offers[offerIdx % offers.length];
   const lp = (p: string) => (currentLang === "en" ? `/${p}` : `/${currentLang}/${p}`);
   const offerHref: Record<OfferKey, string> = {

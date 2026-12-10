@@ -21,6 +21,8 @@ import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
+import RouteFaqAccordion from "@/components/RouteFaqAccordion";
+import RouteBottomCta from "@/components/RouteBottomCta";
 import { getCityRouteImage } from "@/lib/city-images";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 
@@ -312,12 +314,17 @@ export default async function TransferRoutePage({ params }: Props) {
               </span>
             </div>
           </div>
-          <RouteHeroTrust lang="en" />
+          <RouteHeroTrust
+            lang="en"
+            fromEn={route.from}
+            toEn={route.to}
+            hasFaqs={allFaqs.length > 0}
+          />
         </div>
       </div>
 
       {/* Main Pricing & Booking Section */}
-      <section className="section">
+      <section id="vehicles" style={{ scrollMarginTop: "112px" }} className="section">
         <div className="container">
           <div className="section-header">
             <div>
@@ -527,7 +534,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
-                Door-to-door pickup at your hotel, riad, or airport arrival terminal with 45 minutes free delay waiting.
+                Door-to-door pickup at your hotel, riad, or airport arrival terminal with 60 minutes free delay waiting.
               </p>
             </div>
 
@@ -632,7 +639,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 Written confirmation
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                We reply on WhatsApp within 2 hours with your exact price and pickup time. The evening before, you get your driver's name and WhatsApp number. Flights are tracked.
+                We reply quickly on WhatsApp with your confirmed price and pickup time. The evening before, you get your driver&apos;s name and WhatsApp number. Flights are tracked.
               </p>
             </div>
 
@@ -799,9 +806,9 @@ export default async function TransferRoutePage({ params }: Props) {
       {/* Real Google reviews (content/reviews.ts) */}
       <Reviews items={getReviews("en")} />
 
-      {/* FAQ Section (Using Site's Native Accordion Classes) */}
+      {/* FAQ Section (Interactive Accordion + Synced Inline CTAs) */}
       {allFaqs.length > 0 && (
-        <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+        <section id="route-faq" className="section" style={{ borderTop: "1px solid var(--rule)", scrollMarginTop: "112px" }}>
           <div className="container" style={{ maxWidth: "900px" }}>
             <div className="section-header" style={{ display: "block", paddingBottom: "24px", marginBottom: "32px" }}>
               <span className="section-label" style={{ display: "block", marginBottom: "12px" }}>
@@ -809,19 +816,13 @@ export default async function TransferRoutePage({ params }: Props) {
               </span>
               <h2 className="heading-lg">FAQs for {route.from} to {route.to}</h2>
             </div>
-            <div className="faq-list">
-              {allFaqs.map((faq, idx) => (
-                <div key={idx} className="faq-item">
-                  <div className="faq-question">
-                    <span>{faq.q}</span>
-                    <span className="faq-icon">+</span>
-                  </div>
-                  <div className="faq-answer">
-                    {faq.a}
-                  </div>
-                </div>
-              ))}
-            </div>
+            <RouteFaqAccordion
+              faqs={allFaqs}
+              lang="en"
+              from={route.from}
+              to={route.to}
+              priceSedan={route.price_sedan}
+            />
           </div>
         </section>
       )}
@@ -918,29 +919,17 @@ export default async function TransferRoutePage({ params }: Props) {
       )}
 
       {/* Sticky Bottom Call-to-Action Bar */}
-      <section className="cta-band">
-        <div className="container">
-          <h2 className="heading-xl">Ready to reserve your transfer?</h2>
-          <p>
-            No prepayment required under €500. Send us your travel date and pickup location on WhatsApp and we confirm your price in writing.
-          </p>
-          <div className="cta-buttons">
-            <a
-              href={whatsappUrl(
-                `Salam! I would like to book a private transfer from ${route.from} to ${route.to}. Can you confirm availability?`
-              )}
-              target="_blank"
-              rel="noopener"
-              className="btn btn-gold btn-lg no-ring"
-            >
-              <Icon name="whatsapp" size={18} /> Book on WhatsApp
-            </a>
-            <Link href="/transfers" className="btn btn-outline-white btn-lg">
-              Explore All Routes
-            </Link>
-          </div>
-        </div>
-      </section>
+      <RouteBottomCta
+        lang="en"
+        from={route.from}
+        to={route.to}
+        priceSedan={route.price_sedan}
+        title="Ready to reserve your transfer?"
+        body="Zero deposit for standard transfers under €500. Send us your travel date and pickup location on WhatsApp and we confirm your price in writing."
+        waLabel="Book on WhatsApp"
+        allRoutesLabel="Explore All Routes"
+        allRoutesHref="/transfers"
+      />
 
       <StickyMobileBookingBar
         from={route.from}

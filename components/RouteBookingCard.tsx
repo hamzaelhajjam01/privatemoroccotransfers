@@ -2,17 +2,19 @@
 
 /**
  * Conversion-optimized booking card at the top of every route page (/transfers/[slug], all 8 languages).
- * Features: Google rating + review count, 3 vehicle tiles (car / van / minibus), 13+ quote link,
- * optional pickup date, cash/card payment preference, −5% return-trip toggle, Book CTA,
- * evening-before driver reassurance, and a verified Google review snippet.
+ * Features: Google rating + volume, 3 vehicle tiles (car / van / minibus), 13+ quote link,
+ * optional pickup date, cash/card payment preference, −5% return-trip toggle, dynamic <€500 deposit copy,
+ * Book CTA (with explicit aria-label price), evening-before driver reassurance, verified review snippet,
+ * and global `pmt_route_selection` broadcast for sticky/FAQ/bottom CTAs.
  */
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import Icon from "./Icon";
 import CountUp from "./CountUp";
-import { GBP_URL, openWhatsApp } from "@/lib/site";
+import { openWhatsApp } from "@/lib/site";
 import { CURRENCIES, type Currency } from "@/lib/currency";
 import { getReviews, type Lang } from "@/content/reviews";
+import { broadcastRouteSelection } from "@/lib/route-selection";
 import { BOOKING_EXTRAS } from "./booking-i18n";
 
 type L = {
@@ -29,12 +31,16 @@ type L = {
   payCash: string;
   payCard: string;
   payNoteCash: string;
+  payNoteOver500: string;
   payNoteCard: string;
   payLabel: string;
   ret: string;
   retSub: string;
   book: string;
-  trust: [string, string, string];
+  trustCancel: string;
+  trustNoDeposit: string;
+  trustDepositOver: string;
+  trustConfirmed: string;
   evening: string;
   reviewBy: string;
   hello: string;
@@ -61,17 +67,17 @@ const T: Record<string, L> = {
     dateLabel: "Date",
     payCash: "Cash to driver",
     payCard: "Card via secure link",
-    payNoteCash: "Pay cash in EUR or MAD on the day — zero deposit under €500.",
+    payNoteCash: "Zero deposit — pay your driver cash in EUR or MAD on arrival.",
+    payNoteOver500: "Deposit required from €500; pay the balance in cash on arrival.",
     payNoteCard: "Request a secure card payment link when your ride is confirmed.",
     payLabel: "Payment",
     ret: "Add the return trip",
     retSub: "Save 5% on the way back: {one} + {back} = {total} for your group",
     book: "Book now",
-    trust: [
-      "Free cancellation up to 48h before",
-      "No deposit under €500 · EUR or MAD cash",
-      "Confirmed price before you travel",
-    ],
+    trustCancel: "Free cancellation up to 48h before",
+    trustNoDeposit: "Zero deposit · pay your driver on arrival",
+    trustDepositOver: "Deposit from €500 · balance cash on arrival",
+    trustConfirmed: "Confirmed price in writing before travel",
     evening:
       "The evening before pickup, your driver sends his name, WhatsApp number and car details.",
     reviewBy: "Max B. · Google review",
@@ -97,17 +103,17 @@ const T: Record<string, L> = {
     dateLabel: "Date",
     payCash: "Espèces au chauffeur",
     payCard: "Carte (lien sécurisé)",
-    payNoteCash: "Réglez en espèces (EUR ou MAD) le jour même — aucun acompte < 500 €.",
+    payNoteCash: "Zéro acompte — réglez le chauffeur en espèces (EUR ou MAD) à l'arrivée.",
+    payNoteOver500: "Acompte demandé dès 500 € ; solde en espèces à l'arrivée.",
     payNoteCard: "Recevez un lien de paiement par carte sécurisé dès la confirmation.",
     payLabel: "Paiement",
     ret: "Ajouter le retour",
     retSub: "−5 % sur le retour : {one} + {back} = {total} pour votre groupe",
     book: "Réserver",
-    trust: [
-      "Annulation gratuite jusqu'à 48 h avant",
-      "Sans acompte < 500 € · Espèces EUR ou MAD",
-      "Tarif confirmé avant votre départ",
-    ],
+    trustCancel: "Annulation gratuite jusqu'à 48 h avant",
+    trustNoDeposit: "Zéro acompte · paiement au chauffeur à l'arrivée",
+    trustDepositOver: "Acompte dès 500 € · solde à l'arrivée",
+    trustConfirmed: "Tarif confirmé par écrit avant le départ",
     evening:
       "La veille au soir, votre chauffeur vous envoie son nom, son WhatsApp et son véhicule.",
     reviewBy: "Max B. · Avis Google",
@@ -133,17 +139,17 @@ const T: Record<string, L> = {
     dateLabel: "Fecha",
     payCash: "Efectivo al chófer",
     payCard: "Tarjeta (enlace seguro)",
-    payNoteCash: "Paga al chófer en EUR o MAD el día del viaje — sin depósito < 500 €.",
+    payNoteCash: "Sin depósito — paga al chófer en EUR o MAD al llegar.",
+    payNoteOver500: "Depósito requerido a partir de 500 €; resto en efectivo al llegar.",
     payNoteCard: "Recibe un enlace seguro de pago con tarjeta al confirmar.",
     payLabel: "Pago",
     ret: "Añadir la vuelta",
     retSub: "Ahorra un 5% en la vuelta: {one} + {back} = {total} para tu grupo",
     book: "Reservar",
-    trust: [
-      "Cancelación gratuita hasta 48 h antes",
-      "Sin depósito < 500 € · Efectivo EUR o MAD",
-      "Precio confirmado antes de viajar",
-    ],
+    trustCancel: "Cancelación gratuita hasta 48 h antes",
+    trustNoDeposit: "Sin depósito · pago al chófer al llegar",
+    trustDepositOver: "Depósito desde 500 € · resto al llegar",
+    trustConfirmed: "Precio confirmado por escrito antes de viajar",
     evening:
       "La tarde anterior, tu chófer te envía su nombre, WhatsApp y los datos del coche.",
     reviewBy: "Max B. · Reseña Google",
@@ -169,17 +175,17 @@ const T: Record<string, L> = {
     dateLabel: "Data",
     payCash: "Contanti all'autista",
     payCard: "Carta (link sicuro)",
-    payNoteCash: "Paga in contanti (EUR o MAD) il giorno stesso — nessun acconto < 500 €.",
+    payNoteCash: "Nessun acconto — paga l'autista in EUR o MAD all'arrivo.",
+    payNoteOver500: "Acconto richiesto da 500 €; saldo in contanti all'arrivo.",
     payNoteCard: "Ricevi un link sicuro per pagare con carta alla conferma.",
     payLabel: "Pagamento",
     ret: "Aggiungi il ritorno",
     retSub: "Risparmia il 5% sul ritorno: {one} + {back} = {total} per il gruppo",
     book: "Prenota",
-    trust: [
-      "Cancellazione gratuita fino a 48 h prima",
-      "Nessun acconto < 500 € · Contanti EUR/MAD",
-      "Prezzo confermato prima della partenza",
-    ],
+    trustCancel: "Cancellazione gratuita fino a 48 h prima",
+    trustNoDeposit: "Zero acconto · paghi l'autista all'arrivo",
+    trustDepositOver: "Acconto da 500 € · saldo all'arrivo",
+    trustConfirmed: "Prezzo confermato per iscritto prima del viaggio",
     evening:
       "La sera prima, l'autista ti invia nome, numero WhatsApp e modello dell'auto.",
     reviewBy: "Max B. · Recensione Google",
@@ -205,17 +211,17 @@ const T: Record<string, L> = {
     dateLabel: "Datum",
     payCash: "Bar beim Fahrer",
     payCard: "Karte (sicherer Link)",
-    payNoteCash: "Barzahlung in EUR oder MAD am Reisetag — keine Anzahlung unter 500 €.",
+    payNoteCash: "Keine Anzahlung — zahlen Sie bei Ankunft bar in EUR oder MAD.",
+    payNoteOver500: "Anzahlung ab 500 € erforderlich; Restzahlung bar bei Ankunft.",
     payNoteCard: "Auf Wunsch sicherer Kartenzahlungs-Link bei Bestätigung.",
     payLabel: "Zahlung",
     ret: "Rückfahrt hinzufügen",
     retSub: "5 % Rabatt auf die Rückfahrt: {one} + {back} = {total} für Ihre Gruppe",
     book: "Jetzt buchen",
-    trust: [
-      "Kostenlose Stornierung bis 48 h vorher",
-      "Keine Anzahlung < 500 € · Bar EUR/MAD",
-      "Preis schriftlich vorab bestätigt",
-    ],
+    trustCancel: "Kostenlose Stornierung bis 48 h vorher",
+    trustNoDeposit: "Keine Anzahlung · Zahlung bei Ankunft",
+    trustDepositOver: "Anzahlung ab 500 € · Rest bei Ankunft",
+    trustConfirmed: "Preis schriftlich vorab bestätigt",
     evening:
       "Am Vorabend sendet Ihr Fahrer Ihnen seinen Namen, WhatsApp & das Fahrzeug.",
     reviewBy: "Max B. · Google-Bewertung",
@@ -241,17 +247,17 @@ const T: Record<string, L> = {
     dateLabel: "التاريخ",
     payCash: "نقداً للسائق",
     payCard: "بطاقة عبر رابط آمن",
-    payNoteCash: "ادفع نقداً باليورو أو الدرهم يوم الرحلة — بدون عربون أقل من 500€.",
+    payNoteCash: "بدون عربون — ادفع للسائق نقداً باليورو أو الدرهم عند الوصول.",
+    payNoteOver500: "عربون مطلوب ابتداءً من 500€ والباقي نقداً عند الوصول.",
     payNoteCard: "نرسل لك رابط دفع آمن بالبطاقة فور تأكيد الحجز.",
     payLabel: "الدفع",
     ret: "أضف رحلة العودة",
     retSub: "وفّر 5% على العودة: {one} + {back} = {total} لمجموعتك",
     book: "احجز الآن",
-    trust: [
-      "إلغاء مجاني حتى 48 ساعة قبل الرحلة",
-      "بدون عربون < 500€ · نقداً عند الوصول",
-      "سعر مؤكد قبل السفر",
-    ],
+    trustCancel: "إلغاء مجاني حتى 48 ساعة قبل الرحلة",
+    trustNoDeposit: "بدون عربون · الدفع عند الوصول",
+    trustDepositOver: "عربون من 500€ · الباقي عند الوصول",
+    trustConfirmed: "سعر مؤكد كتابياً قبل السفر",
     evening:
       "في مساء اليوم السابق للرحلة، يرسل لك السائق اسمه ورقم الواتساب ونوع السيارة.",
     reviewBy: "Max B. · تقييم Google",
@@ -277,17 +283,17 @@ const T: Record<string, L> = {
     dateLabel: "Data",
     payCash: "Numerário ao motorista",
     payCard: "Cartão (link seguro)",
-    payNoteCash: "Pague ao motorista em EUR ou MAD no próprio dia — sem sinal < 500 €.",
+    payNoteCash: "Sem sinal — pague ao motorista em EUR ou MAD à chegada.",
+    payNoteOver500: "Sinal necessário a partir de 500 €; saldo em dinheiro à chegada.",
     payNoteCard: "Receba um link seguro de pagamento com cartão após confirmação.",
     payLabel: "Pagamento",
     ret: "Adicionar o regresso",
     retSub: "Poupe 5% no regresso: {one} + {back} = {total} para o grupo",
     book: "Reservar",
-    trust: [
-      "Cancelamento grátis até 48 h antes",
-      "Sem sinal < 500 € · EUR ou MAD no dia",
-      "Preço confirmado antes da viagem",
-    ],
+    trustCancel: "Cancelamento grátis até 48 h antes",
+    trustNoDeposit: "Sem sinal · pague ao motorista à chegada",
+    trustDepositOver: "Sinal desde 500 € · restante à chegada",
+    trustConfirmed: "Preço confirmado por escrito antes da viagem",
     evening:
       "Na véspera à noite, o motorista envia o nome, WhatsApp e os dados do carro.",
     reviewBy: "Max B. · Avaliação Google",
@@ -313,17 +319,17 @@ const T: Record<string, L> = {
     dateLabel: "Datum",
     payCash: "Contant bij chauffeur",
     payCard: "Kaart (veilige link)",
-    payNoteCash: "Betaal contant in EUR of MAD op de reisdag — geen aanbetaling < €500.",
+    payNoteCash: "Geen aanbetaling — betaal uw chauffeur contant in EUR of MAD bij aankomst.",
+    payNoteOver500: "Aanbetaling vanaf €500 vereist; restant contant bij aankomst.",
     payNoteCard: "Ontvang bij bevestiging een veilige betaallink per kaart.",
     payLabel: "Betaling",
     ret: "Terugrit toevoegen",
     retSub: "5% korting op de terugrit: {one} + {back} = {total} voor je groep",
     book: "Nu boeken",
-    trust: [
-      "Gratis annuleren tot 48 uur vooraf",
-      "Geen aanbetaling < €500 · EUR of MAD",
-      "Exacte prijs vooraf bevestigd",
-    ],
+    trustCancel: "Gratis annuleren tot 48 uur vooraf",
+    trustNoDeposit: "Geen aanbetaling · betaal bij aankomst",
+    trustDepositOver: "Aanbetaling vanaf €500 · rest bij aankomst",
+    trustConfirmed: "Exacte prijs schriftelijk bevestigd",
     evening:
       "De avond vooraf stuurt uw chauffeur zijn naam, WhatsApp-nummer en auto.",
     reviewBy: "Max B. · Google-review",
@@ -393,10 +399,11 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
 
   const one = prices[tier];
   const total = ret ? round(one) : one;
+  const under500 = total < 500;
   const safeLang = (lang in T ? lang : "en") as Lang;
   const quoteItem = getReviews(safeLang).find((r) => r.name.startsWith("Max")) || getReviews(safeLang)[0];
 
-  const book = (large = false) => {
+  const buildMessage = (large = false) => {
     const lines = [
       t.hello,
       "",
@@ -411,13 +418,38 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
       if (ret) lines.push(`${t.roundLabel}: ${x.mReturnVal.replace("{total}", String(round(one)))}`);
     }
     lines.push("", t.thanks);
-    openWhatsApp(lines.join("\n"), {
+    return lines.join("\n");
+  };
+
+  useEffect(() => {
+    broadcastRouteSelection({
+      route: `${from} → ${to}`,
+      routeEn,
+      totalEur: total,
+      tierLabel: t.tiers[tier],
+      paxLabel: t.pax[tier],
+      ret,
+      pickupDate,
+      payment,
+      message: buildMessage(false),
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [from, to, routeEn, total, tier, ret, pickupDate, payment, lang]);
+
+  const book = (large = false) => {
+    openWhatsApp(buildMessage(large), {
       route: `${from} → ${to}`,
       label: `Route card: ${routeEn}${large ? " (13+)" : ret ? " (round trip)" : ""} [${payment}]`,
       value: large ? undefined : total,
       currency: "EUR",
     });
   };
+
+  const trustLines = [
+    t.trustCancel,
+    under500 ? t.trustNoDeposit : t.trustDepositOver,
+    t.trustConfirmed,
+  ];
 
   return (
     <aside className="rbc" aria-label={`${from} → ${to}`}>
@@ -488,7 +520,7 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
             </button>
           </div>
           <p className="rbc-pay-sub">
-            {payment === "cash" ? t.payNoteCash : t.payNoteCard}
+            {payment === "cash" ? (under500 ? t.payNoteCash : t.payNoteOver500) : t.payNoteCard}
           </p>
         </div>
       </div>
@@ -505,12 +537,17 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
         </span>
       </button>
 
-      <button type="button" className="btn btn-gold rbc-book" onClick={() => book()}>
+      <button
+        type="button"
+        className="btn btn-gold rbc-book"
+        aria-label={`${t.book} — ${money(total)}`}
+        onClick={() => book()}
+      >
         <span>{t.book} — {moneyEl(total)}</span>
       </button>
 
       <ul className="rbc-trust">
-        {t.trust.map((s) => (
+        {trustLines.map((s) => (
           <li key={s}>
             <Icon name="check" size={14} /> {s}
           </li>
@@ -520,12 +557,12 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
       <p className="rbc-evening">{t.evening}</p>
 
       {quoteItem && (
-        <a href={GBP_URL} target="_blank" rel="noopener" className="rbc-quote">
+        <Link href={lang === "en" ? "/#reviews" : `/${lang}#reviews`} className="rbc-quote">
           <span className="rbc-quote-txt">&ldquo;{quoteItem.text}&rdquo;</span>
           <span className="rbc-quote-meta">
             <span className="rbc-star" aria-hidden="true">★★★★★</span> {t.reviewBy}
           </span>
-        </a>
+        </Link>
       )}
     </aside>
   );

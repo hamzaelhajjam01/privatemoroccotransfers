@@ -21,6 +21,8 @@ import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
+import RouteFaqAccordion from "@/components/RouteFaqAccordion";
+import RouteBottomCta from "@/components/RouteBottomCta";
 import { getCityRouteImage } from "@/lib/city-images";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 
@@ -388,12 +390,17 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
               </span>
             </div>
           </div>
-          <RouteHeroTrust lang="fr" />
+          <RouteHeroTrust
+            lang="fr"
+            fromEn={route.from}
+            toEn={route.to}
+            hasFaqs={finalFaqs.length > 0}
+          />
         </div>
       </div>
 
       {/* Main Pricing & Booking Section */}
-      <section className="section">
+      <section id="vehicles" style={{ scrollMarginTop: "112px" }} className="section">
         <div className="container">
           <div className="section-header">
             <div>
@@ -819,7 +826,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 Confirmation écrite
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                Nous vous répondons sur WhatsApp en moins de 2 heures avec votre prix exact et l'heure de prise en charge. La veille, vous recevez le nom et le WhatsApp de votre chauffeur. Votre vol est suivi en direct.
+                Nous vous répondons rapidement sur WhatsApp avec votre tarif confirmé et l&apos;heure de prise en charge. La veille, vous recevez le nom et le WhatsApp de votre chauffeur. Votre vol est suivi en direct.
               </p>
             </div>
 
@@ -948,7 +955,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
       <Reviews items={getReviews("fr")} />
 
       {/* FAQ Section */}
-      <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+      <section id="route-faq" className="section" style={{ borderTop: "1px solid var(--rule)", scrollMarginTop: "112px" }}>
         <div className="container" style={{ maxWidth: "900px" }}>
           <div className="section-header" style={{ display: "block", paddingBottom: "24px", marginBottom: "32px" }}>
             <span className="section-label" style={{ display: "block", marginBottom: "12px" }}>
@@ -958,19 +965,13 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
               {i18nContent?.faqsTitle || `Tout savoir sur le trajet ${fromFr} à ${toFr}`}
             </h2>
           </div>
-          <div className="faq-list">
-            {finalFaqs.map((faq, idx) => (
-              <div key={idx} className="faq-item">
-                <div className="faq-question">
-                  <span>{faq.q}</span>
-                  <span className="faq-icon">+</span>
-                </div>
-                <div className="faq-answer">
-                  {faq.a}
-                </div>
-              </div>
-            ))}
-          </div>
+          <RouteFaqAccordion
+            faqs={finalFaqs}
+            lang="fr"
+            from={fromFr}
+            to={toFr}
+            priceSedan={route.price_sedan}
+          />
         </div>
       </section>
 
@@ -1043,29 +1044,17 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
       )}
 
       {/* Sticky Bottom Call-to-Action Bar */}
-      <section className="cta-band">
-        <div className="container">
-          <h2 className="heading-xl">Prêt à réserver votre transfert ?</h2>
-          <p>
-            Aucun paiement en avance pour les trajets de moins de 500 €. Envoyez-nous simplement votre date et votre lieu de prise en charge sur WhatsApp et nous confirmons votre prix par écrit.
-          </p>
-          <div className="cta-buttons">
-            <a
-              href={whatsappUrl(
-                `Bonjour! Je souhaite réserver un transfert privé de ${fromFr} à ${toFr}. Avez-vous de la disponibilité ?`
-              )}
-              target="_blank"
-              rel="noopener"
-              className="btn btn-gold btn-lg no-ring"
-            >
-              <Icon name="whatsapp" size={18} /> Réserver sur WhatsApp
-            </a>
-            <Link href="/transfers" className="btn btn-outline-white btn-lg">
-              Consulter Toutes les Liaisons
-            </Link>
-          </div>
-        </div>
-      </section>
+      <RouteBottomCta
+        lang="fr"
+        from={fromFr}
+        to={toFr}
+        priceSedan={route.price_sedan}
+        title="Prêt à réserver votre transfert ?"
+        body="Zéro acompte pour les trajets standards sous 500 €. Envoyez-nous simplement votre date et lieu de prise en charge sur WhatsApp pour confirmation écrite."
+        waLabel="Réserver sur WhatsApp"
+        allRoutesLabel="Consulter Toutes les Liaisons"
+        allRoutesHref="/fr/transfers"
+      />
 
       <StickyMobileBookingBar
         from={fromFr}

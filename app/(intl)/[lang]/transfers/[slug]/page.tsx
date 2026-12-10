@@ -31,6 +31,8 @@ import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
+import RouteFaqAccordion from "@/components/RouteFaqAccordion";
+import RouteBottomCta from "@/components/RouteBottomCta";
 import { getCityRouteImage } from "@/lib/city-images";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 import { LanguageCode, getLocalizedPlace } from "@/lib/i18n";
@@ -382,7 +384,12 @@ export default async function LocalizedRoutePage({ params }: Props) {
               </span>
             </div>
           </div>
-          <RouteHeroTrust lang={intlLang} />
+          <RouteHeroTrust
+            lang={intlLang}
+            fromEn={route.from}
+            toEn={route.to}
+            hasFaqs={finalFaqs.length > 0}
+          />
         </div>
       </div>
 
@@ -396,7 +403,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
       </section>
 
       {/* 3. Fixed Price Cards & Guarantees */}
-      <section className="section">
+      <section id="vehicles" style={{ scrollMarginTop: "112px" }} className="section">
         <div className="container">
           <div className="section-header">
             <div>
@@ -977,7 +984,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
 
       {/* 9. FAQ Section (1:1 synced with FAQPage JSON-LD) */}
       {finalFaqs.length > 0 && (
-        <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+        <section id="route-faq" className="section" style={{ borderTop: "1px solid var(--rule)", scrollMarginTop: "112px" }}>
           <div className="container" style={{ maxWidth: "900px" }}>
             <div className="section-header" style={{ display: "block", paddingBottom: "24px", marginBottom: "32px" }}>
               <span className="section-label" style={{ display: "block", marginBottom: "12px" }}>
@@ -987,17 +994,13 @@ export default async function LocalizedRoutePage({ params }: Props) {
                 {i18nContent?.faqsTitle || interpolateTemplate(u.faqs.title, tplVars)}
               </h2>
             </div>
-            <div className="faq-list">
-              {finalFaqs.map((faq, idx) => (
-                <div key={idx} className="faq-item">
-                  <div className="faq-question">
-                    <span>{faq.q}</span>
-                    <span className="faq-icon">+</span>
-                  </div>
-                  <div className="faq-answer">{faq.a}</div>
-                </div>
-              ))}
-            </div>
+            <RouteFaqAccordion
+              faqs={finalFaqs}
+              lang={intlLang}
+              from={fromName}
+              to={toName}
+              priceSedan={route.price_sedan}
+            />
           </div>
         </section>
       )}
@@ -1071,32 +1074,17 @@ export default async function LocalizedRoutePage({ params }: Props) {
       )}
 
       {/* 11. Bottom Booking CTA Band */}
-      <section className="cta-band">
-        <div className="container">
-          <h2 className="heading-xl">{u.cta.title}</h2>
-          <p>{u.cta.sub}</p>
-          <div className="cta-buttons">
-            <a
-              href={whatsappUrl(
-                interpolateTemplate(u.pricing.waMsg, {
-                  from: fromName,
-                  to: toName,
-                  veh: u.pricing.sedan,
-                  price: route.price_sedan,
-                })
-              )}
-              target="_blank"
-              rel="noopener"
-              className="btn btn-gold btn-lg no-ring"
-            >
-              <Icon name="whatsapp" size={18} /> {u.cta.btn}
-            </a>
-            <Link href={`/${intlLang}/transfers`} className="btn btn-outline-white btn-lg">
-              {u.cta.all}
-            </Link>
-          </div>
-        </div>
-      </section>
+      <RouteBottomCta
+        lang={intlLang}
+        from={fromName}
+        to={toName}
+        priceSedan={route.price_sedan}
+        title={u.cta.title}
+        body={u.cta.sub}
+        waLabel={u.cta.btn}
+        allRoutesLabel={u.cta.all}
+        allRoutesHref={`/${intlLang}/transfers`}
+      />
 
       <StickyMobileBookingBar
         from={fromName}

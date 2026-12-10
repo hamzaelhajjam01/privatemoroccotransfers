@@ -48,10 +48,10 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         heading: `Votre prise en charge à ${p.fromLocal} vers ${p.toLocal}`,
         introParagraph: `À votre atterrissage à ${p.fromLocal}, notre équipe suit l'horaire réel de votre vol avant même votre sortie des contrôles douaniers. Votre chauffeur vous accueille personnellement dans le hall des arrivées avec une pancarte à votre nom, prend en charge vos bagages et vous conduit directement vers ${p.toLocal} via ${road} (${p.distance}, environ ${p.duration}).`,
         logisticsBullets: [
-          `Suivi GPS des vols en direct à ${p.fromLocal} avec 45 min d'attente offerte après l'atterrissage.`,
+          `Suivi GPS des vols en direct à ${p.fromLocal} avec 60 min d'attente offerte après l'atterrissage.`,
           `Accueil nominatif dès la sortie bagages sans aucun supplément en cas de retard aérien.`,
           `Dépose devant votre hôtel, villa ou point d'accès riad le plus proche à ${p.toLocal} avec porteur au besoin.`,
-          `Trajet direct de ${p.distance} en véhicule climatisé estimé à €${p.priceSedan} par berline.`,
+          `Trajet direct de ${p.distance} en véhicule climatisé tout compris à €${p.priceSedan} par berline.`,
         ],
         faqs: [
           {
@@ -243,10 +243,10 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
       heading: `Landing at ${p.fromLocal} → Direct Drop-Off in ${p.toLocal}`,
       introParagraph: `When touching down at ${p.fromLocal}, your chauffeur monitors your live flight status from touchdown through baggage claim. We greet you inside the Arrivals Hall with a printed nameboard, load your luggage, and drive ${p.distance} (~${p.duration}) via ${road} straight to your hotel, villa, or nearest accessible riad gate in ${p.toLocal}.`,
       logisticsBullets: [
-        `Real-time flight tracking at ${p.fromLocal} plus 45 minutes complimentary terminal waiting after landing.`,
+        `Real-time flight tracking at ${p.fromLocal} plus 60 minutes complimentary terminal waiting after landing.`,
         `Named meet-and-greet inside arrivals — no extra surge fees if passport control or baggage takes longer.`,
         `Direct door-to-door drop-off in ${p.toLocal}, with riad porter coordination if staying inside pedestrian alleys.`,
-        `Estimated rate of €${p.priceSedan} per sedan covering highway tolls, fuel, and luggage assistance.`,
+        `All-inclusive rate of €${p.priceSedan} per sedan covering highway tolls, fuel, and luggage assistance.`,
       ],
       faqs: [
         {
@@ -255,7 +255,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         {
           q: `What if my inbound flight to ${p.fromLocal} is delayed?`,
-          a: `Our dispatch monitors live flight telemetry using your flight number. Your pickup shifts automatically at zero extra cost, and 45 minutes of landing buffer wait time is always included.`,
+          a: `Our dispatch monitors live flight telemetry using your flight number. Your pickup shifts automatically at zero extra cost, and 60 minutes of landing buffer wait time is always included.`,
         },
       ],
     };
@@ -314,7 +314,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
       `Depart at any time of day or night directly from your accommodation in ${p.fromLocal}.`,
       `Smooth ${p.distance} private drive along ${road} (~${p.duration}) straight to your drop-off in ${p.toLocal}.`,
       `Complimentary scenic viewpoints and clean motorway rest stops along the way.`,
-      `Single guaranteed rate of €${p.priceSedan} per car covering fuel, highway tolls, and A/C vehicle.`,
+      `All-inclusive rate of €${p.priceSedan} per car covering fuel, highway tolls, and A/C vehicle.`,
     ],
     faqs: [
       {
