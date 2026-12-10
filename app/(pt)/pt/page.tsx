@@ -17,7 +17,7 @@ import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "Motorista Privado e Transfers em Marrocos — Preços Estimados" },
-  description: "Serviço de motorista privado e transfers em Marrocos com preços estimados transparentes. Recolha em aeroportos, viagens entre cidades e passeios no deserto. Confirmação rápida por WhatsApp 24/7.",
+  description: "Motorista privado em Marrocos: transfers de aeroporto, viagens entre cidades e deserto a preço estimado por veículo. Reserva por WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/pt`,
     languages: {

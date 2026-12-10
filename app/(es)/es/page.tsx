@@ -17,7 +17,7 @@ import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "Chófer Privado y Traslados en Marruecos — Precios Estimados" },
-  description: "Servicio de chófer privado y traslados en Marruecos a precios estimados. Recogidas en aeropuerto, traslados interurbanos y excursiones con conductores profesionales. WhatsApp 24/7.",
+  description: "Chófer privado en Marruecos: traslados de aeropuerto, entre ciudades y excursiones a precio estimado por vehículo. Reserva por WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/es`,
     languages: {

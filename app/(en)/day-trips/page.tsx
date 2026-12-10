@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 
 export const metadata: Metadata = {
   title: { absolute: "Day Trips from Marrakech & Morocco | Private Morocco Transfers" },
-  description: "Book a private driver for full-day excursions across Morocco: Atlas Mountains, Ourika Valley, Essaouira, Agafay Desert, Ouzoud Waterfalls. Estimated prices per vehicle.",
+  description: "Day trips from Marrakech with a private driver: Atlas Mountains, Ourika Valley, Essaouira, Agafay Desert, Ouzoud Waterfalls. Price per car, not per person.",
   alternates: buildMultilingualAlternates("/day-trips", "en"),
 };
 

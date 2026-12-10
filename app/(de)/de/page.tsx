@@ -17,7 +17,7 @@ import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "Privatchauffeur & Transfers in Marokko — Richtpreise" },
-  description: "Zuverlässiger Chauffeurservice und Transfers in Marokko zu transparenten Richtpreisen. Flughafen-Abholung, Fernstrecken und Wüstentouren mit lizenzierten Fahrern. 24/7 WhatsApp Buchung.",
+  description: "Privatchauffeur in Marokko: Flughafentransfers, Überlandfahrten und Wüstentouren zum Richtpreis pro Fahrzeug. Buchung per WhatsApp rund um die Uhr.",
   alternates: {
     canonical: `${SITE_URL}/de`,
     languages: {

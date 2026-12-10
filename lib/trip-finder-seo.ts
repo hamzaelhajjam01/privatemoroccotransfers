@@ -49,9 +49,9 @@ const LANGUAGE_ALTERNATES = {
 export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   en: {
     ogLocale: "en_US",
-    metaTitle: `Morocco Private Driver & Instant Trip Quote | ${SITE_NAME}`,
+    metaTitle: `Morocco Private Driver Quote | ${SITE_NAME}`,
     metaDesc:
-      "Get an instant estimated price quote for a private driver in Morocco. Book airport transfers (RAK, CMN, AGA, ESU, FEZ), Marrakech to Essaouira or Fes city-to-city rides, Atlas day trips & Sahara tours — fuel and tolls included.",
+      "Instant estimated price for a private driver in Morocco: airport transfers, city-to-city rides, Atlas and Sahara trips. Fuel and tolls included.",
     keywords: [
       "private driver Morocco",
       "Morocco private transfers",
@@ -87,9 +87,9 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   fr: {
     ogLocale: "fr_FR",
-    metaTitle: `Chauffeur Privé Maroc & Devis Transfert Estimé | ${SITE_NAME}`,
+    metaTitle: "Chauffeur Privé Maroc : Devis Instantané & Prix Estimé",
     metaDesc:
-      "Calculez votre devis à tarif estimé pour un chauffeur privé au Maroc : transferts aéroport Marrakech, Casablanca, Agadir, Fès, trajets intervilles, excursions Atlas et circuits désert Merzouga carburant et péages inclus.",
+      "Prix estimé immédiat pour votre chauffeur privé au Maroc : transferts aéroport, trajets entre villes, Atlas et Sahara. Carburant et péages inclus.",
     keywords: [
       "chauffeur privé Maroc",
       "transfert privé Maroc",
@@ -123,9 +123,9 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   es: {
     ogLocale: "es_ES",
-    metaTitle: `Chófer Privado Marruecos · Presupuesto y Precio Estimado | ${SITE_NAME}`,
+    metaTitle: "Chófer Privado en Marruecos: Presupuesto al Instante",
     metaDesc:
-      "Calcula al instante el precio estimado de tu chófer privado en Marruecos: traslados aeropuertos de Marrakech, Casablanca, Agadir y Fez, rutas entre ciudades, excursiones al Atlas y tours al desierto todo incluido.",
+      "Precio estimado al instante para tu chófer privado en Marruecos: traslados de aeropuerto, entre ciudades, Atlas y Sáhara. Combustible y peajes incluidos.",
     keywords: [
       "chófer privado Marruecos",
       "traslados privados Marruecos",
@@ -158,9 +158,9 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   it: {
     ogLocale: "it_IT",
-    metaTitle: `Autista Privato Marocco · Preventivo Transfer Prezzo Stimato | ${SITE_NAME}`,
+    metaTitle: "Autista Privato in Marocco: Preventivo Immediato",
     metaDesc:
-      "Calcola subito il preventivo a prezzo stimato per autista privato in Marocco: transfer aeroporti Marrakech, Casablanca, Agadir e Fes, tratte interurbane, escursioni Atlante e tour nel deserto tutto incluso.",
+      "Prezzo stimato immediato per il tuo autista privato in Marocco: transfer aeroporto, tra città, Atlante e Sahara. Carburante e pedaggi inclusi.",
     keywords: [
       "autista privato Marocco",
       "transfer privati Marocco",
@@ -193,9 +193,9 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   de: {
     ogLocale: "de_DE",
-    metaTitle: `Privatchauffeur Marokko · Transfer-Rechner Geschätzter Preis | ${SITE_NAME}`,
+    metaTitle: "Privatchauffeur Marokko: Preis sofort berechnen",
     metaDesc:
-      "Berechnen Sie sofort Ihren geschätzten Preis für Privatchauffeur und Flughafentransfer in Marokko: Marrakesch, Casablanca, Agadir, Fès, Überlandtransfers, Atlas-Ausflüge & Wüstentouren inklusive Kraftstoff und Maut.",
+      "Sofort den Richtpreis für Ihren Privatchauffeur in Marokko: Flughafentransfers, Überlandfahrten, Atlas und Sahara. Kraftstoff und Maut inklusive.",
     keywords: [
       "Privatchauffeur Marokko",
       "Flughafentransfer Marrakesch",
@@ -228,9 +228,9 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   ar: {
     ogLocale: "ar_MA",
-    metaTitle: `سائق خاص في المغرب · حاسبة أسعار التوصيل والرحلات | ${SITE_NAME}`,
+    metaTitle: "سائق خاص في المغرب · احسب السعر فوراً",
     metaDesc:
-      "احسب السعر التقديري الشامل لخدمة سائق خاص في المغرب: توصيل مطار مراكش والدار البيضاء وأكادير وفاس، التنقل بين المدن، رحلات جبال الأطلس والصحراء شاملة الوقود ورسوم الطرق السريعة.",
+      "احسب فوراً السعر التقديري لسائق خاص في المغرب: توصيل المطارات، التنقل بين المدن، رحلات الأطلس والصحراء. الوقود ورسوم الطرق مشمولة.",
     keywords: [
       "سائق خاص في المغرب",
       "توصيل مطار مراكش",
@@ -263,9 +263,9 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   pt: {
     ogLocale: "pt_PT",
-    metaTitle: `Motorista Privado Marrocos · Orçamento Transfer Preço Estimado | ${SITE_NAME}`,
+    metaTitle: "Motorista Privado em Marrocos: Orçamento Imediato",
     metaDesc:
-      "Calcule de imediato o preço estimado para motorista privado em Marrocos: transfers de aeroporto Marraquexe, Casablanca, Agadir e Fez, rotas interurbanas, Atlas e circuitos no deserto tudo incluído.",
+      "Preço estimado imediato para o seu motorista privado em Marrocos: transfers de aeroporto, entre cidades, Atlas e Sahara. Combustível e portagens incluídos.",
     keywords: [
       "motorista privado Marrocos",
       "transfer privado Marrocos",
@@ -298,9 +298,9 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   nl: {
     ogLocale: "nl_NL",
-    metaTitle: `Privéchauffeur Marokko · Transfer Calculator Geschatte Prijs | ${SITE_NAME}`,
+    metaTitle: "Privéchauffeur Marokko: Direct Uw Prijs Berekenen",
     metaDesc:
-      "Bereken direct uw geschatte all-in prijs voor een privéchauffeur in Marokko: luchthaventransfers Marrakech, Casablanca, Agadir & Fes, intercity ritten, Atlas dagtrips en woestijntours inclusief brandstof en tol.",
+      "Direct een geschatte prijs voor uw privéchauffeur in Marokko: luchthaventransfers, ritten tussen steden, Atlas en Sahara. Brandstof en tol inbegrepen.",
     keywords: [
       "privéchauffeur Marokko",
       "luchthaventransfer Marrakech",

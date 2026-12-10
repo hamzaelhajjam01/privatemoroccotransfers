@@ -109,10 +109,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const i18nContent = getLocalizedRouteContent("fr", route.slug, route);
 
   const title = i18nContent
-    ? `${i18nContent.h1} | €${route.price_sedan} est.`
+    ? `${i18nContent.metaTitle ?? i18nContent.h1} | €${route.price_sedan} est.`
     : buildRouteMetaTitle(fromFr, toFr, route.price_sedan, "fr");
   const description = i18nContent
-    ? i18nContent.heroSub
+    ? i18nContent.metaDesc ?? i18nContent.heroSub
     : buildRouteMetaDescription(fromFr, toFr, route.price_sedan, "fr");
   const canonicalUrl = `${SITE_URL}/fr/transfers/${route.slug}`;
 

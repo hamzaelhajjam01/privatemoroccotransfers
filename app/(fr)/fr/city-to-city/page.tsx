@@ -5,7 +5,7 @@ import { getRoutePriceEur } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: { absolute: "Transferts Intervilles Maroc — Tarifs Estimés" },
-  description: "Transferts intervilles privés à tarifs estimés entre toutes les villes du Maroc. Marrakech à Essaouira, Casablanca à Marrakech, Agadir, Ouarzazate et Sahara. Péages, carburant et arrêts photos inclus.",
+  description: "Transferts privés entre villes du Maroc : Marrakech Essaouira, Casablanca Marrakech, Agadir, Fès, Sahara. Prix par véhicule, péages et arrêts photos inclus.",
   alternates: buildMultilingualAlternates("/city-to-city", "fr"),
 };
 

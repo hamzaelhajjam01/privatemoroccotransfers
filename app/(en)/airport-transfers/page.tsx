@@ -11,7 +11,7 @@ const fezPrice = getRoutePriceEur("fes-airport-to-fes", 59);
 
 export const metadata: Metadata = {
   title: { absolute: "Airport Transfers Morocco — Estimated Rates & Flight Tracking" },
-  description: "Reliable airport transfers across Morocco with transparent estimated prices. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU), and Fes (FEZ). 45-min free wait time and flight tracking included.",
+  description: "Morocco airport transfers from RAK, CMN, AGA, ESU and FEZ with a driver holding your name. Flight tracking, 45 min free wait, pay on arrival.",
   alternates: buildMultilingualAlternates("/airport-transfers", "en"),
 };
 

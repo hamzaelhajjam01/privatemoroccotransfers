@@ -17,7 +17,7 @@ import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "Autista Privato e Trasferimenti in Marocco — Prezzi Stimati" },
-  description: "Servizio di autista privato e transfer in Marocco a prezzi stimati trasparenti. Accoglienza in aeroporto, tratte tra città ed escursioni con autisti esperti. Prenotazione WhatsApp 24/7.",
+  description: "Autista privato in Marocco: transfer aeroporto, tratte tra città ed escursioni a prezzo stimato per veicolo. Prenotazione WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/it`,
     languages: {

@@ -5,7 +5,7 @@ import { getRoutePriceEur } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: { absolute: "Transferts Aéroport Maroc — Tarifs Estimés & Suivi de Vol" },
-  description: "Transferts aéroport fiables à tarifs estimés au Maroc. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) et Fès (FEZ). Suivi de vol en direct et 45 min d'attente offerte.",
+  description: "Transfert aéroport au Maroc (RAK, CMN, AGA, ESU, FEZ) avec accueil pancarte. Suivi de vol, 45 min d'attente offerte, paiement au chauffeur.",
   alternates: buildMultilingualAlternates("/airport-transfers", "fr"),
 };
 

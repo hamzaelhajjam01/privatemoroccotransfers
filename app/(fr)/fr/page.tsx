@@ -17,7 +17,7 @@ import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "Chauffeur Privé & Transferts au Maroc — Tarifs Estimés" },
-  description: "Service de chauffeur privé et transferts au Maroc à tarifs estimés. Accueil aéroport personnalisé, liaisons intervilles et excursions. Chauffeurs professionnels bilingues, réservation WhatsApp 24/7.",
+  description: "Chauffeur privé au Maroc : transferts aéroport, trajets entre villes et excursions à prix estimé par véhicule. Chauffeurs bilingues, réservation WhatsApp.",
   alternates: {
     canonical: `${SITE_URL}/fr`,
     languages: {

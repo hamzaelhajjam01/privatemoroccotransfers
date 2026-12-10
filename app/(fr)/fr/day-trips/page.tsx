@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 
 export const metadata: Metadata = {
   title: { absolute: "Excursions à la Journée Maroc — Chauffeur Privé" },
-  description: "Réservez un chauffeur privé pour vos excursions à la journée au Maroc : Haut Atlas, Vallée de l'Ourika, Cascades d'Ouzoud, Essaouira, Désert d'Agafay. Tarifs estimés par véhicule.",
+  description: "Excursions depuis Marrakech avec chauffeur privé : Vallée de l'Ourika, Cascades d'Ouzoud, Désert d'Agafay, Imlil, Essaouira. Prix par véhicule.",
   alternates: buildMultilingualAlternates("/day-trips", "fr"),
 };
 

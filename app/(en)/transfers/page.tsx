@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     absolute: `Private Transfers in Morocco — 119 Routes & Estimated Prices`,
   },
   description:
-    "Explore 119 private transfer routes across Morocco. Transparent estimated rates per vehicle between Marrakech, Casablanca, Essaouira, Agadir, Fes, Ouarzazate, Merzouga, and all international airports. 24/7 WhatsApp booking.",
+    "119 private transfer routes across Morocco with estimated prices per car: Marrakech, Casablanca, Essaouira, Agadir, Fes and every airport. Book on WhatsApp.",
   alternates: buildMultilingualAlternates("/transfers", "en"),
   openGraph: {
     title: "Private Transfers & Private Drivers in Morocco — 119 Estimated Routes",

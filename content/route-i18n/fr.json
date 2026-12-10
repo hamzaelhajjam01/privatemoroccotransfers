@@ -2,6 +2,8 @@
   "marrakech-airport-to-marrakech": {
     "h1": "Transfert Privé Aéroport de Marrakech à Marrakech Médina & Ville",
     "heroSub": "Accueil personnalisé dans le hall des arrivées de Marrakech-Ménara (RAK) et transfert direct vers votre riad, hôtel ou résidence en berline, monospace ou minibus privé à tarif estimé.",
+    "metaTitle": "Transfert Aéroport Marrakech (RAK) → Médina & Hôtels",
+    "metaDesc": "Transfert aéroport Marrakech vers votre riad ou hôtel, dès {price_sedan} est. par véhicule. Accueil avec pancarte, suivi de vol, 0 % d'acompte.",
     "routeOverviewTitle": "Votre Arrivée à Marrakech en Chauffeur Privé : Déroulement et Logistique",
     "routeOverview": [
       "L'aéroport international de Marrakech-Ménara (RAK) est situé à environ 6 kilomètres au sud-ouest du cœur historique de la ville ocre. Bien que la distance paraisse courte avec un temps de trajet moyen de 15 à 25 minutes selon l'emplacement de votre hébergement, l'arrivée à Marrakech peut s'avérer intimidante sans réservation préalable. Entre les négociations confuses à la sortie des terminaux, les files d'attente interminables de taxis vétustes et les tarifs fluctuants annoncés à la tête du client, faire appel à un chauffeur privé professionnel garantit un atterrissage en toute sérénité dès votre passage des douanes marocaines.",
@@ -73,6 +75,8 @@
   "marrakech-to-essaouira": {
     "h1": "Transfert Privé Marrakech à Essaouira (Mogador) en Chauffeur",
     "heroSub": "Voyagez en toute quiétude de Marrakech à Essaouira (180 km, 2h30). Trajet porte-à-porte tout compris avec arrêts photos et visite facultative d'une coopérative féminine d'huile d'argan.",
+    "metaTitle": "Transfert Marrakech Essaouira en Chauffeur Privé",
+    "metaDesc": "Marrakech → Essaouira en 2h30 avec chauffeur privé, dès {price_sedan} est. par véhicule. Arrêts photos inclus, paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "De la Ville Ocre aux Remparts Atlantiques : Tout Savoir sur le Trajet",
     "routeOverview": [
       "La liaison routière entre Marrakech et la cité fortifiée d'Essaouira s'étend sur environ 180 kilomètres vers l'ouest en empruntant la route nationale N8 puis la route régionale R207 via la localité de Chichaoua. Le trajet en véhicule privé dure approximativement 2 heures et demie, contre plus de 3 heures et demie à 4 heures en autocar public ou en grand taxi partagé. Vous quittez l'effervescence et la chaleur sèche de la plaine du Haouz pour rejoindre la fraîcheur océanique et les alizés vivifiants de l'Atlantique dans les meilleures conditions de confort.",
@@ -144,6 +148,8 @@
   "casablanca-airport-to-marrakech": {
     "h1": "Transfert Privé Aéroport Casablanca (CMN) à Marrakech",
     "heroSub": "Évitez les correspondances de train et les taxis urbains : transfert direct sans escale de l'Aéroport Mohammed V (CMN) à votre hôtel ou riad à Marrakech par autoroute A3 en 2h45.",
+    "metaTitle": "Transfert Aéroport Casablanca (CMN) → Marrakech",
+    "metaDesc": "Aéroport Mohammed V → Marrakech en 2h45, sans train ni taxi, dès {price_sedan} est. Accueil avec pancarte, suivi de vol, paiement au chauffeur.",
     "routeOverviewTitle": "Votre Transfert Direct depuis l'Aéroport Mohammed V vers Marrakech",
     "routeOverview": [
       "L'aéroport international Mohammed V de Casablanca (CMN) constitue la principale porte d'entrée aérienne internationale du Maroc. Pour les nombreux voyageurs atterrissant à Casablanca mais séjournant à Marrakech, la liaison terrestre de 220 kilomètres représente souvent un défi logistique. Les trains régionaux Al Bidaoui nécessitent un changement de quai et de rame fastidieux à la gare de Casa-Voyageurs avec toutes vos valises, suivi de 2h40 de trajet ferroviaire et d'un second transfert en taxi à l'arrivée. Notre service de chauffeur privé direct supprime l'intégralité de ces contraintes pour vous transporter en 2h45 de porte à porte sans la moindre escale.",
@@ -215,6 +221,8 @@
   "casablanca-to-marrakech": {
     "h1": "Transfert Privé Casablanca Centre-Ville à Marrakech",
     "heroSub": "Service de transport avec chauffeur privé de porte à porte depuis votre hôtel, bureau ou domicile à Casablanca jusqu'à Marrakech. Voyagez sur l'autoroute A3 en 3h dans un confort d'exception.",
+    "metaTitle": "Transfert Privé Casablanca → Marrakech",
+    "metaDesc": "Casablanca → Marrakech porte à porte en 3h par l'autoroute, dès {price_sedan} est. par véhicule. Paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "Voyager Entre Casablanca et Marrakech en Chauffeur Privé",
     "routeOverview": [
       "La liaison interurbaine reliant la capitale économique du Royaume à Marrakech représente l'un des corridors les plus fréquentés du Maroc (environ 240 kilomètres). Que vous voyagiez pour des motifs professionnels, une escapade touristique ou un séjour prolongé, le choix d'un véhicule privé avec chauffeur dédié offre un niveau de sérénité et d'efficacité incomparable par rapport aux contraintes des trains de ligne ou des taxis partagés.",
@@ -291,6 +299,8 @@
   "marrakech-to-fes": {
     "h1": "Transfert Privé Marrakech à Fès en Chauffeur Professionnel",
     "heroSub": "Reliez les deux capitales impériales les plus prestigieuses du Maroc (530 km, 6h30). Confort haut de gamme, paysages grandioses du Moyen Atlas et arrêts découverte à Béni Mellal, Ifrane et Azrou.",
+    "metaTitle": "Transfert Marrakech Fès en Chauffeur Privé",
+    "metaDesc": "Marrakech → Fès (530 km) avec chauffeur privé, arrêts à Ifrane ou Azrou, dès {price_sedan} est. par véhicule. Paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "L'Épopée des Villes Impériales : De Marrakech à Fès en Chauffeur",
     "routeOverview": [
       "Le trajet reliant Marrakech à Fès est l'un des voyages terrestres les plus fascinants du Maroc, totalisant environ 530 kilomètres. Deux itinéraires principaux existent : la route panoramique par le piémont de l'Atlas via Béni Mellal, Azrou et Ifrane (la plus spectaculaire), ou l'itinéraire autoroutier via Casablanca et Rabat. En voyageant avec un chauffeur privé chevronné, cette longue étape se transforme en une véritable excursion immersive à travers la diversité géographique et culturelle du pays.",
@@ -362,6 +372,8 @@
   "fes-to-marrakech": {
     "h1": "Transfert Privé Fès à Marrakech en Chauffeur Privé",
     "heroSub": "Trajet retour direct ou circuit panoramique de Fès à Marrakech (530 km, 6h30). Traversez le Moyen Atlas, la forêt d'Azrou et les vergers de Béni Mellal dans un véhicule privé tout confort.",
+    "metaTitle": "Transfert Privé Fès → Marrakech",
+    "metaDesc": "Fès → Marrakech (530 km) par le Moyen Atlas avec chauffeur privé, dès {price_sedan} est. par véhicule. Paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "Votre Voyage Panoramique de Fès à Marrakech en Véhicule Privé",
     "routeOverview": [
       "Effectuer le trajet de Fès à Marrakech avec un chauffeur privé professionnel vous permet de relier la capitale spirituelle du Royaume à la ville ocre dans des conditions optimales de sécurité et de confort. Sur cet itinéraire d'environ 530 kilomètres, vous laissez derrière vous les collines d'oliviers du Saïss pour vous élever vers les hauts plateaux boisés du Moyen Atlas avant de redescendre vers les plaines ensoleillées du Haouz.",
@@ -438,6 +450,8 @@
   "marrakech-to-agadir": {
     "h1": "Transfert Privé Marrakech à Agadir & Taghazout Bay",
     "heroSub": "Voyagez confortablement de Marrakech à Agadir (240 km, 3h). Liaison 100 % autoroute A7 à travers le Haut Atlas occidental et le tunnel Zaouiat, avec dépose directe à votre hôtel ou resort côtier.",
+    "metaTitle": "Transfert Marrakech Agadir en Chauffeur Privé",
+    "metaDesc": "Marrakech → Agadir en 3h par l'autoroute A7, dépose à votre hôtel, dès {price_sedan} est. par véhicule. Paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "Votre Liaison Directe Marrakech - Agadir par l'Autoroute A7",
     "routeOverview": [
       "Rejoindre la grande station balnéaire d'Agadir ou les spots de surf réputés de Taghazout depuis Marrakech représente un trajet d'environ 240 kilomètres. Grâce à l'autoroute à péage A7 inaugurée à travers le Haut Atlas occidental, cette liaison qui réclamait autrefois plus de 5 heures de virages dangereux sur l'ancienne route de montagne s'effectue aujourd'hui en seulement 3 heures dans des conditions de sécurité et de confort optimales.",
@@ -514,6 +528,8 @@
   "marrakech-to-merzouga": {
     "h1": "Transfert Privé Marrakech à Merzouga & Dunes de l'Erg Chebbi",
     "heroSub": "Expédition privée d'exception de Marrakech aux dunes du Sahara de Merzouga (560 km, 8h30). Franchissement du col du Tizi n'Tichka (2 260 m), Vallée du Dadès, Gorges du Todgha et bivouac de luxe.",
+    "metaTitle": "Transfert Privé Marrakech → Merzouga (Erg Chebbi)",
+    "metaDesc": "Marrakech → Merzouga par le Tizi n'Tichka et les gorges du Todgha, dès {price_sedan} est. par véhicule. Arrêts libres, paiement au chauffeur.",
     "routeOverviewTitle": "La Grande Traversée Saharienne : De Marrakech aux Dunes de Merzouga",
     "routeOverview": [
       "Le trajet reliant Marrakech à Merzouga est la plus mythique des routes du désert marocain, couvrant environ 560 kilomètres à travers le Haut Atlas, la route des mille kasbahs et les palmeraies présahariennes. C'est le voyage d'une vie qui vous emmène des jardins de la ville ocre jusqu'aux majestueuses dunes dorées de l'Erg Chebbi, hautes de plus de 150 mètres aux portes du grand Sahara.",
@@ -586,6 +602,8 @@
   "fes-to-merzouga": {
     "h1": "Transfert Privé Fès à Merzouga (Désert du Sahara)",
     "heroSub": "La porte d'accès la plus directe au Sahara : 460 km en 7h00 de Fès à l'Erg Chebbi via Ifrane, les singes de la forêt d'Azrou, le col du Zad, Midelt et les impressionnantes Gorges du Ziz.",
+    "metaTitle": "Transfert Privé Fès → Merzouga (Sahara)",
+    "metaDesc": "Fès → Merzouga en 7h via Ifrane, Azrou et les gorges du Ziz, dès {price_sedan} est. par véhicule. Arrêts libres, paiement au chauffeur.",
     "routeOverviewTitle": "De Fès aux Sables du Sahara : La Traversée de la Vallée du Ziz",
     "routeOverview": [
       "La liaison entre Fès et Merzouga représente la route d'accès la plus directe et la plus rapide pour rejoindre les spectaculaires dunes de l'Erg Chebbi depuis le nord du Maroc (environ 460 kilomètres, 7 heures de route). Cet itinéraire remarquable sur la route nationale N13 traverse le Moyen Atlas, franchit le col du Zad (2 178 m), longe les contreforts de la Haute Moulouya, puis pénètre dans le canyon spectaculaire et les palmeraies luxuriantes de la Vallée du Ziz.",
@@ -882,6 +900,8 @@
   "agadir-airport-to-taghazout": {
     "h1": "Transfert Privé Aéroport d'Agadir (AGA) à Taghazout & Tamraght",
     "heroSub": "Transfert direct sans attente de l'Aéroport Al Massira (AGA) à Taghazout Bay, Anchor Point et Tamraght. 45 km en 45 min en berline ou van spacieux avec transport gratuit des planches de surf.",
+    "metaTitle": "Transfert Aéroport Agadir → Taghazout & Tamraght",
+    "metaDesc": "Aéroport d'Agadir → Taghazout en 45 min, dès {price_sedan} est. Planches de surf gratuites, accueil avec pancarte, suivi de vol, 0 % d'acompte.",
     "routeOverviewTitle": "Votre Arrivée à Taghazout depuis l'Aéroport Al Massira en Chauffeur Privé",
     "routeOverview": [
       "L'aéroport international Al Massira d'Agadir (AGA) se trouve à environ 45 kilomètres au sud-est du célèbre village de pêcheurs et haut lieu mondial du surf de Taghazout. À la sortie du terminal, la recherche d'un taxi local pour rejoindre Taghazout est souvent synonyme de négociations ardues, de refus de prise en charge pour les planches de surf ou de véhicules étroits et sans climatisation. Réserver à l'avance votre chauffeur privé dédié vous garantit une arrivée fluide, sécurisée et parfaitement relaxante dès la récupération de vos bagages.",
@@ -958,6 +978,8 @@
   "agadir-airport-to-agadir": {
     "h1": "Transfert Privé Aéroport d'Agadir (AGA) à Agadir Centre & Front de Mer",
     "heroSub": "Votre navette privée à tarif estimé de l'Aéroport Al Massira (AGA) vers votre hôtel ou résidence à Agadir (25 km, 30 min). Accueil avec pancarte, suivi de vol et 0% d'acompte.",
+    "metaTitle": "Transfert Aéroport Agadir (AGA) → Votre Hôtel",
+    "metaDesc": "Transfert privé aéroport d'Agadir vers votre hôtel en 30 min, dès {price_sedan} est. Accueil avec pancarte, suivi de vol, 0 % d'acompte.",
     "routeOverviewTitle": "Votre Arrivée à Agadir en Toute Sérénité avec Chauffeur Privé",
     "routeOverview": [
       "L'aéroport international Al Massira d'Agadir (AGA) est implanté à 25 kilomètres au sud-est du centre-ville et de la grande baie balnéaire d'Agadir. À l'atterrissage, de nombreux voyageurs se heurtent au chaos des files d'attente de taxis collectifs, aux négociations de prix arbitraires en l'absence de compteur enclenché ou à l'obligation de partager un véhicule exigu sans climatisation fonctionnelle. Choisir notre service de chauffeur privé dédié vous épargne tout désagrément et vous garantit un accueil chaleureux et professionnel dès votre sortie de l'aérogare.",
@@ -1034,6 +1056,8 @@
   "marrakech-airport-to-essaouira": {
     "h1": "Transfert Privé Aéroport Marrakech (RAK) à Essaouira",
     "heroSub": "Transfert direct sans escale de l'Aéroport de Marrakech-Ménara (RAK) à Essaouira (180 km, 2h30). Accueil nominatif à l'atterrissage, zéro transit urbain et dépose à votre hôtel ou riad.",
+    "metaTitle": "Transfert Aéroport Marrakech → Essaouira",
+    "metaDesc": "Aéroport de Marrakech → Essaouira en 2h30, direct à votre riad, dès {price_sedan} est. Accueil avec pancarte, suivi de vol, paiement au chauffeur.",
     "routeOverviewTitle": "Votre Navette Directe de l'Aéroport de Marrakech à Essaouira",
     "routeOverview": [
       "Atterrir à l'aéroport international de Marrakech-Ménara (RAK) pour séjourner directement à Essaouira est le choix de nombreux voyageurs désireux de profiter des alizés et du charme marin de l'Atlantique sans s'attarder dans la métropole touristique. Cependant, rejoindre Essaouira depuis l'aéroport sans chauffeur privé implique de prendre un taxi urbain coûteux pour rejoindre la gare routière en ville, d'attendre un autocar de ligne aux horaires contraignants, puis d'effectuer 3h30 de trajet supplémentaire avec toutes vos valises. Notre navette privée directe supprime toutes ces contraintes pour vous transporter en 2h30 de porte à porte sans la moindre perte de temps.",
@@ -1110,6 +1134,8 @@
   "marrakech-to-agafay-desert": {
     "h1": "Transfert Privé Marrakech au Désert d'Agafay (Camps & Coucher de Soleil)",
     "heroSub": "Échappez-vous dans le désert de pierres d'Agafay (30 km, 45 min). Transfert direct vers tous les camps de luxe, dîners nomades et bivouacs avec chauffeur privé et attente sur place en option.",
+    "metaTitle": "Transfert Privé Marrakech → Désert d'Agafay",
+    "metaDesc": "Désert d'Agafay à 45 min de Marrakech : chauffeur privé jusqu'à votre camp, dès {price_sedan} est. par véhicule. Paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "Votre Échappée Belle de Marrakech au Désert d'Agafay",
     "routeOverview": [
       "Situé à seulement 30 kilomètres au sud-ouest de Marrakech, le désert d'Agafay offre un dépaysement saharien saisissant sans avoir à accomplir les 9 heures de route menant aux grandes dunes de Merzouga. Ce reg minéral d'exception, composé de collines lunaires aux tons beiges et dorés qui ondulent face aux cimes enneigées du Haut Atlas, est devenu l'une des destinations les plus magiques pour une soirée sous les étoiles, un dîner romantique aux chandelles ou un séjour de glamping en bivouac de luxe.",
@@ -1186,6 +1212,8 @@
   "marrakech-to-ourika-valley": {
     "h1": "Transfert Privé & Excursion Marrakech à la Vallée de l'Ourika",
     "heroSub": "Échappez à la chaleur de Marrakech vers la fraîcheur de la Vallée de l'Ourika et les cascades de Setti Fatma (45 km, 1h). Chauffeur privé dédié, villages berbères et déjeuner au bord de l'eau.",
+    "metaTitle": "Excursion Vallée de l'Ourika depuis Marrakech",
+    "metaDesc": "Vallée de l'Ourika et cascades de Setti Fatma à 1h de Marrakech, avec chauffeur privé, dès {price_sedan} est. Paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "Votre Échappée Nature dans la Vallée de l'Ourika en Chauffeur Privé",
     "routeOverview": [
       "Nichée au pied des contreforts du Haut Atlas à seulement 45 kilomètres au sud de Marrakech, la Vallée de l'Ourika est l'un des havres de verdure et de fraîcheur les plus appréciés du Maroc. C'est la destination privilégiée pour fuir la touffeur estivale de la ville ocre, respirer l'air pur montagnard, longer une rivière vive bordée de saules pleureurs et découvrir l'authenticité séculaire des villages berbères en pisé accrochés aux flancs de collines d'argile rouge.",
@@ -1262,6 +1290,8 @@
   "marrakech-to-imlil": {
     "h1": "Transfert Privé Marrakech à Imlil (Massif du Mont Toubkal)",
     "heroSub": "Prenez de la hauteur vers le village montagnard d'Imlil au pied du Mont Toubkal (65 km, 1h30). Chauffeur privé spécialiste de la montagne, dépose au départ des treks ou à la Kasbah du Toubkal.",
+    "metaTitle": "Transfert Privé Marrakech → Imlil (Toubkal)",
+    "metaDesc": "Marrakech → Imlil en 1h30, au pied du Toubkal, avec chauffeur privé, dès {price_sedan} est. Dépose au départ des treks, annulation gratuite 48 h.",
     "routeOverviewTitle": "Votre Ascension vers Imlil et le Toit de l'Afrique du Nord",
     "routeOverview": [
       "Perché à 1 740 mètres d'altitude au cœur du Parc National du Toubkal, le village berbère d'Imlil est le point de départ mythique pour l'ascension du mont Toubkal (culminant à 4 167 mètres, plus haut sommet de l'Afrique du Nord) et le centre névralgique de toutes les grandes randonnées pédestres du Haut Atlas. C'est également un havre de paix montagnard exceptionnel pour séjourner dans des écolodges de réputation mondiale comme la célèbre Kasbah du Toubkal.",
@@ -1338,6 +1368,8 @@
   "marrakech-to-ouzoud-waterfalls": {
     "h1": "Transfert Privé & Excursion Marrakech aux Cascades d'Ouzoud",
     "heroSub": "Découvrez les plus hautes chutes d'eau du Maroc (110 mètres de haut). Trajet direct de 155 km en 2h30 avec chauffeur privé dédié, singes magots en liberté et balade en barque.",
+    "metaTitle": "Cascades d'Ouzoud depuis Marrakech, Chauffeur Privé",
+    "metaDesc": "Cascades d'Ouzoud (110 m) à 2h30 de Marrakech avec chauffeur privé, dès {price_sedan} est. par véhicule. Paiement au chauffeur, annulation gratuite 48 h.",
     "routeOverviewTitle": "Votre Échappée Grandiose aux Cascades d'Ouzoud en Chauffeur Privé",
     "routeOverview": [
       "Situées dans le Moyen Atlas à environ 155 kilomètres au nord-est de Marrakech, les Cascades d'Ouzoud constituent le site naturel aquatique le plus spectaculaire du Maroc. Ces chutes vertigineuses hautes de 110 mètres se déversent en trois paliers successifs dans une gorge calcaire d'argile rougeoyante, entourées d'oliveraies verdoyantes, de moulins à huile ancestraux et d'une faune espiègle composée de familles de singes macaques de Barbarie vivant en liberté.",
@@ -1414,6 +1446,8 @@
   "marrakech-to-ait-ben-haddou": {
     "h1": "Transfert Privé & Excursion Marrakech à Aït Ben Haddou",
     "heroSub": "Franchissez le col du Tizi n'Tichka (2 260 m) vers le ksar d'Aït Ben Haddou classé par l'UNESCO (200 km, 4h). Chauffeur privé spécialiste de l'Atlas, Vallée d'Ounila et forteresses d'adobe.",
+    "metaTitle": "Excursion Aït Ben Haddou depuis Marrakech",
+    "metaDesc": "Aït Ben Haddou (UNESCO) par le col du Tizi n'Tichka avec chauffeur privé, dès {price_sedan} est. par véhicule. Arrêts photos libres, paiement au chauffeur.",
     "routeOverviewTitle": "Votre Épopée à Travers l'Atlas vers le Ksar Mythique d'Aït Ben Haddou",
     "routeOverview": [
       "Inscrit au patrimoine mondial de l'UNESCO depuis 1987, le ksar d'Aït Ben Haddou est le chef-d'œuvre absolu de l'architecture traditionnelle en terre cuite du Sud marocain. Dressé sur un éperon rocheux au bord de l'oued Mellah, ce village fortifié aux tours crénelées et aux motifs géométriques sculptés a servi de décor spectaculaire à des chefs-d'œuvre du cinéma mondial comme Gladiator, Lawrence d'Arabie, La Momie et la série Game of Thrones.",

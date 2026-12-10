@@ -17,7 +17,7 @@ import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "Privé Chauffeur & Transfers in Marokko — Geschatte Prijzen" },
-  description: "Betrouwbare transfers en privéchauffeur service in Marokko met transparante geschatte prijzen. Vliegveldtransfers, stedenritten en woestijntrips met ervaren chauffeurs. WhatsApp 24/7.",
+  description: "Privéchauffeur in Marokko: luchthaventransfers, ritten tussen steden en woestijntrips tegen een geschatte prijs per auto. Boeken via WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/nl`,
     languages: {

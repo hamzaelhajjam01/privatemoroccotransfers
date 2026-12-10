@@ -22,7 +22,7 @@ export function generateStaticParams() {
 const TITLES: Record<string, { title: string; desc: string; h1: string; sub: string; badge: string }> = {
   es: {
     title: "Catálogo Traslados Privados Marruecos — 119 Tarifas Estimadas",
-    desc: "Descubra 119 rutas de traslados privados en Marruecos. Precios estimados por vehículo, sin costes ocultos. Chóferes profesionales bilingües. Reserva instantánea en WhatsApp.",
+    desc: "119 traslados privados en Marruecos con precio estimado por vehículo, sin costes ocultos. Chóferes bilingües y reserva al instante por WhatsApp.",
     h1: "Todos los Traslados Privados en Marruecos",
     sub: "Consulte nuestras tarifas estimadas para traslados de aeropuerto y rutas interurbanas.",
     badge: "119 Rutas · Tarifas Estimadas",

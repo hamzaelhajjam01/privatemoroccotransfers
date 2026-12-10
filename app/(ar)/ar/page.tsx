@@ -17,7 +17,7 @@ import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
   title: { absolute: "سائق خاص وتوصيل VIP في المغرب — أسعار تقديرية شفافة" },
-  description: "خدمة سائق خاص وتوصيل فندقي ومطارات في المغرب بأسعار تقديرية شفافة. استقبال بالمطارات، جولات سياحية بين المدن ورحلات صحراوية بسيارات فخمة وسائقين مرخصين. حجز فوري عبر واتساب.",
+  description: "سائق خاص في المغرب: توصيل من المطارات، التنقل بين المدن ورحلات الصحراء بسعر تقديري لكل سيارة. حجز فوري عبر واتساب.",
   alternates: {
     canonical: `${SITE_URL}/ar`,
     languages: {

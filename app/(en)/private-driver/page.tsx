@@ -5,7 +5,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 export const metadata: Metadata = {
   title: { absolute: "Private Driver in Morocco — Hire a Chauffeur, Estimated Prices" },
   description:
-    "Hire a private driver in Morocco for airport pickups, city-to-city trips and full multi-day tours. Your own car and English-speaking chauffeur, estimated price per vehicle, no shared rides.",
+    "Hire a private driver in Morocco for airport pickups, city-to-city trips and multi-day tours. Your own car and English-speaking driver, never shared.",
   alternates: buildMultilingualAlternates("/private-driver", "en"),
 };
 

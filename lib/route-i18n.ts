@@ -20,6 +20,10 @@ export type LocalizedRouteFaq = {
 export type LocalizedRouteContent = {
   h1: string;
   heroSub: string;
+  /** Optional shorter title for Google (about 60 characters with the price); the page heading keeps h1. */
+  metaTitle?: string;
+  /** Optional shorter description for Google (about 155 characters); the page keeps heroSub. */
+  metaDesc?: string;
   routeOverviewTitle: string;
   routeOverview: string[];
   highlightsTitle: string;
@@ -82,6 +86,8 @@ export function getLocalizedRouteContent(
   return {
     h1: interpolateRouteI18n(raw.h1, pricing),
     heroSub: interpolateRouteI18n(raw.heroSub, pricing),
+    metaTitle: raw.metaTitle ? interpolateRouteI18n(raw.metaTitle, pricing) : undefined,
+    metaDesc: raw.metaDesc ? interpolateRouteI18n(raw.metaDesc, pricing) : undefined,
     routeOverviewTitle: interpolateRouteI18n(raw.routeOverviewTitle, pricing),
     routeOverview: raw.routeOverview.map((p) => interpolateRouteI18n(p, pricing)),
     highlightsTitle: interpolateRouteI18n(raw.highlightsTitle, pricing),

@@ -12,7 +12,7 @@ const rakOuarPrice = getRoutePriceEur("marrakech-to-ouarzazate", 159);
 
 export const metadata: Metadata = {
   title: { absolute: "City-to-City Transfers Morocco — Estimated Rates per Vehicle" },
-  description: "Estimated-price intercity transfers between all major Moroccan cities. Marrakech to Essaouira, Casablanca to Marrakech, Agadir, Ouarzazate & Merzouga. Transparent rates per car, tolls and fuel included.",
+  description: "Private city-to-city transfers in Morocco: Marrakech to Essaouira, Casablanca to Marrakech, Agadir, Fes and Merzouga. Price per car, fuel and tolls included.",
   alternates: buildMultilingualAlternates("/city-to-city", "en"),
 };
 

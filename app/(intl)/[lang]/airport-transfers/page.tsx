@@ -150,7 +150,7 @@ const AIRPORT_CONTENT: Record<
 > = {
   es: {
     title: `Traslados de Aeropuerto en Marruecos — Precio Estimado`,
-    desc: "Traslados fiables en todos los aeropuertos de Marruecos. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU), Fez (FEZ). Seguimiento de vuelos y 45 min de espera gratis.",
+    desc: "Traslados de aeropuerto en Marruecos (RAK, CMN, AGA, ESU, FEZ) con cartel con su nombre. Seguimiento de vuelo y 45 min de espera gratis.",
     home: "Inicio",
     breadcrumb: "Traslados de Aeropuerto",
     tag: "Precio Estimado · Bienvenida con Cartel Incluida",
@@ -179,7 +179,7 @@ const AIRPORT_CONTENT: Record<
   },
   it: {
     title: `Transfer Aeroporto in Marocco — Prezzi Stimati`,
-    desc: "Transfer aeroportuali puntuali in Marocco. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU), Fes (FEZ). Monitoraggio voli e 45 min di attesa gratuita.",
+    desc: "Transfer aeroporto in Marocco (RAK, CMN, AGA, ESU, FEZ) con cartello con il vostro nome. Monitoraggio voli e 45 min di attesa gratuita.",
     home: "Home",
     breadcrumb: "Transfer Aeroporto",
     tag: "Tariffa Stimata · Accoglienza con Cartello Inclusa",
@@ -208,7 +208,7 @@ const AIRPORT_CONTENT: Record<
   },
   de: {
     title: `Flughafentransfer Marokko — Transparente Richtpreise`,
-    desc: "Zuverlässige Flughafentransfers in ganz Marokko. Marrakesch (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU), Fès (FEZ). Live-Flugverfolgung und 45 Min. Wartezeit inklusive.",
+    desc: "Flughafentransfer in Marokko (RAK, CMN, AGA, ESU, FEZ) mit Namensschild. Flugverfolgung und 45 Min. kostenlose Wartezeit inklusive.",
     home: "Startseite",
     breadcrumb: "Flughafentransfers",
     tag: "Richtpreis · Persönlicher Empfang Inklusive",
@@ -266,7 +266,7 @@ const AIRPORT_CONTENT: Record<
   },
   pt: {
     title: `Transfers de Aeroporto em Marrocos — Preços Estimados`,
-    desc: "Transfers pontuais em todos os aeroportos de Marrocos. Marraquexe (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU), Fez (FEZ). Rastreio de voos e 45 min de espera grátis.",
+    desc: "Transfer de aeroporto em Marrocos (RAK, CMN, AGA, ESU, FEZ) com placa com o seu nome. Rastreio de voo e 45 min de espera grátis.",
     home: "Início",
     breadcrumb: "Transfers de Aeroporto",
     tag: "Preço Estimado · Receção com Placa Incluída",
@@ -295,7 +295,7 @@ const AIRPORT_CONTENT: Record<
   },
   nl: {
     title: `Luchthaven Transfers Marokko — Geschatte Prijzen`,
-    desc: "Betrouwbaar vliegveldvervoer in heel Marokko. Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU), Fes (FEZ). Vluchtmonitoring en 45 min gratis wachttijd.",
+    desc: "Luchthaventransfer in Marokko (RAK, CMN, AGA, ESU, FEZ) met naambord. Vluchtmonitoring en 45 min gratis wachttijd inbegrepen.",
     home: "Home",
     breadcrumb: "Luchthaven Transfers",
     tag: "Geschatte Prijs · Persoonlijk Ontvangst Inbegrepen",

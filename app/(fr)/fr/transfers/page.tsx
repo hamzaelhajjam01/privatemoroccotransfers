@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     absolute: `Catalogue Transferts Privés Maroc — 119 Tarifs Estimés 2026`,
   },
   description:
-    "Découvrez 119 transferts privés à travers le Maroc. Tarifs estimés par véhicule entre Marrakech, Casablanca, Essaouira, Agadir, Fès, Ouarzazate, Merzouga et tous les aéroports. Réservation WhatsApp 24/7.",
+    "119 transferts privés au Maroc à prix estimé par véhicule : Marrakech, Casablanca, Essaouira, Agadir, Fès, Merzouga et aéroports. Réservation WhatsApp.",
   alternates: buildMultilingualAlternates("/transfers", "fr"),
   openGraph: {
     title: "Catalogue des Transferts Privés au Maroc — 119 Liaisons & Tarifs Estimés",

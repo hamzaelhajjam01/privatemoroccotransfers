@@ -5,7 +5,7 @@ import { SITE_NAME, SITE_URL, buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Calculateur de Prix — Chauffeur Privé au Maroc" },
-  description: "Calculez le tarif estimé de votre transfert privé au Maroc. Estimation immédiate pour chaque trajet — Marrakech, Casablanca, Agadir, Fès, Essaouira et aéroports.",
+  description: "Calculez le prix estimé de votre transfert privé au Maroc : Marrakech, Casablanca, Agadir, Fès, Essaouira et aéroports. Résultat immédiat.",
   alternates: buildMultilingualAlternates("/calculator", "fr"),
   openGraph: {
     title: "Calculateur de Tarif Chauffeur Privé Maroc | Tarifs Estimés Immédiats",

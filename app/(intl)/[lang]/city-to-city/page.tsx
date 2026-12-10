@@ -148,7 +148,7 @@ const CONTENT: Record<
 > = {
   es: {
     title: `Traslados Entre Ciudades en Marruecos — Precio Estimado`,
-    desc: "Traslados privados puerta a puerta entre las principales ciudades de Marruecos. Marrakech a Essaouira, Casablanca a Marrakech, Agadir a Taghazout y Ouarzazate. Precios estimados por coche.",
+    desc: "Traslados privados puerta a puerta entre ciudades de Marruecos: Marrakech a Essaouira, Casablanca a Marrakech, Agadir, Fez. Precio estimado por coche.",
     home: "Inicio",
     breadcrumb: "Rutas Entre Ciudades",
     tag: "Servicio Puerta a Puerta · Tarifas Estimadas Transparentes",

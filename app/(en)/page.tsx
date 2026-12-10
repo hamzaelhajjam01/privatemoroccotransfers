@@ -21,7 +21,7 @@ const RENTAL_FROM_EUR = Math.min(...RENTAL_PRICES);
 const RENTAL_MAX_EUR = Math.max(...RENTAL_PRICES);
 
 export const metadata: Metadata = {
-  title: { absolute: "Private Morocco Transfers | Private Driver, Airport Transfers & Car Rental" },
+  title: { absolute: "Private Morocco Transfers – Private Driver & Airport Transfers" },
   description: `Private Morocco Transfers: private drivers, airport transfers, and Marrakech car rental from €${RENTAL_FROM_EUR}/day (full insurance, unlimited km) across Morocco.`,
   alternates: {
     canonical: SITE_URL,
