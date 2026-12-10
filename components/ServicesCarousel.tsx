@@ -146,7 +146,7 @@ export default function ServicesCarousel({ items = SERVICES }: Props) {
       >
         {items.map((s, i) => (
           <article key={s.title} className={`svc-card${i === index ? " is-active" : ""}`} aria-label={`${i + 1} of ${items.length}: ${s.title}`}>
-            <div className="svc-card-img" style={{ backgroundImage: `url(${s.image})` }} />
+            <div className="svc-card-img" data-bg={s.image} />
             <div className="svc-card-body">
               <span className="svc-card-num">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="svc-card-title">{s.title}</h3>

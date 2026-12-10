@@ -254,9 +254,9 @@ export default function Home() {
           </div>
         </div>
         <div className="wrap img-row">
-          <div className="ph" style={{ backgroundImage: "url(/img/routes/marrakech-essaouira.webp)" }}></div>
-          <div className="ph" style={{ backgroundImage: "url(/img/textures/zellige.webp)" }}></div>
-          <div className="ph" style={{ backgroundImage: "url(/img/textures/brass-lantern.webp?v=2)" }}></div>
+          <div className="ph" data-bg="/img/routes/marrakech-essaouira.webp"></div>
+          <div className="ph" data-bg="/img/textures/zellige.webp"></div>
+          <div className="ph" data-bg="/img/textures/brass-lantern.webp?v=2"></div>
         </div>
       </section>
       <section id="prices" style={{ scrollMarginTop: "112px" }} className="section">
@@ -322,7 +322,7 @@ export default function Home() {
                 {"About us"}
               </Link>
             </div>
-            <div className="ph purpose-photo" role="img" aria-label="Black Ford Tourneo on the Atlantic coast road near Agadir at sunset" style={{ backgroundImage: "url(/img/routes/marrakech-agadir.webp)" }}></div>
+            <div className="ph purpose-photo" role="img" aria-label="Black Ford Tourneo on the Atlantic coast road near Agadir at sunset" data-bg="/img/routes/marrakech-agadir.webp"></div>
           </div>
           <div className="split">
             <p className="statement">
@@ -351,7 +351,7 @@ export default function Home() {
             </div>
           </div>
           <Link className="post-row" href="/blog/agafay-desert">
-            <div className="ph light" style={{ backgroundImage: "url(/img/blog/agafay-desert-card.webp)" }}></div>
+            <div className="ph light" data-bg="/img/blog/agafay-desert-card.webp"></div>
             <div className="post-right">
               <div>
                 <span className="label">
@@ -372,7 +372,7 @@ export default function Home() {
             </div>
           </Link>
           <Link className="post-row" href="/blog/driver-cost">
-            <div className="ph light" style={{ backgroundImage: "url(/img/blog/driver-cost-card.webp)" }}></div>
+            <div className="ph light" data-bg="/img/blog/driver-cost-card.webp"></div>
             <div className="post-right">
               <div>
                 <span className="label">
@@ -393,7 +393,7 @@ export default function Home() {
             </div>
           </Link>
           <Link className="post-row" href="/blog/day-trips">
-            <div className="ph light" style={{ backgroundImage: "url(/img/blog/day-trips-card.webp)" }}></div>
+            <div className="ph light" data-bg="/img/blog/day-trips-card.webp"></div>
             <div className="post-right">
               <div>
                 <span className="label">
@@ -515,7 +515,7 @@ export default function Home() {
             </p>
           </div>
           <div className="split">
-            <div className="ph light" style={{ backgroundImage: "url(/img/textures/tadelakt.webp)", minHeight: "420px" }}></div>
+            <div className="ph light" data-bg="/img/textures/tadelakt.webp" style={{ minHeight: "420px" }}></div>
             <form className="brief" id="briefForm">
               <div className="brief-head">
                 <span>

@@ -127,7 +127,7 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
           <div className="listing-grid">
             {MULTI_DAY_TOURS.map((t) => (
               <div className="listing-card" key={t.title.en}>
-                <div className="listing-img" style={{ backgroundImage: `url(${t.img})` }}>
+                <div className="listing-img" data-bg={t.img}>
                   <span className="listing-badge">{t.days[lang]}</span>
                   <span className="listing-fixed-badge">{c.fixed}</span>
                 </div>

@@ -206,7 +206,7 @@ export default function PortugueseHomePage() {
               className="ph purpose-photo"
               role="img"
               aria-label="Viatura de transfer privado em Marrocos"
-              style={{ backgroundImage: "url(/img/routes/marrakech-agadir.webp)" }}
+              data-bg="/img/routes/marrakech-agadir.webp"
             ></div>
           </div>
           <div className="split">

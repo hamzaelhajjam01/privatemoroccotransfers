@@ -206,7 +206,7 @@ export default function GermanHomePage() {
               className="ph purpose-photo"
               role="img"
               aria-label="Transferfahrzeug in Marokko"
-              style={{ backgroundImage: "url(/img/routes/marrakech-agadir.webp)" }}
+              data-bg="/img/routes/marrakech-agadir.webp"
             ></div>
           </div>
           <div className="split">

@@ -206,7 +206,7 @@ export default function DutchHomePage() {
               className="ph purpose-photo"
               role="img"
               aria-label="Transfervoertuig in Marokko"
-              style={{ backgroundImage: "url(/img/routes/marrakech-agadir.webp)" }}
+              data-bg="/img/routes/marrakech-agadir.webp"
             ></div>
           </div>
           <div className="split">

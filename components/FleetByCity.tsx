@@ -206,7 +206,7 @@ function VehicleCard({
       <Link
         href={detail && lang === "fr" ? `/fr/details/${detail}` : fleetHubUrl}
         className={`vehicle-img${v.scene ? " scene" : photo ? " has-photo" : " no-photo"}`}
-        style={photo ? { backgroundImage: `url(${photo})` } : undefined}
+        data-bg={photo || undefined}
         aria-label={`${v.model} — details`}
       >
         {!photo && <span className="vehicle-ph">{v.model}</span>}

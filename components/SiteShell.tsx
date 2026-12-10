@@ -7,6 +7,7 @@ import FooterGate from "@/components/FooterGate";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import CookieBanner from "@/components/CookieBanner";
 import SiteScripts from "@/components/SiteScripts";
+import LazyBackgrounds from "@/components/LazyBackgrounds";
 import Motion from "@/components/Motion";
 import BookingModal from "@/components/BookingModal";
 import { SITE_URL, WHATSAPP_NUMBER, SOCIAL_LINKS, GBP_URL } from "@/lib/site";
@@ -236,6 +237,7 @@ export default function SiteShell({ lang, children }: { lang: LanguageCode; chil
         <WhatsAppFloat />
         <CookieBanner />
         <SiteScripts />
+        <LazyBackgrounds />
         <BookingModal />
         <Motion />
       </body>

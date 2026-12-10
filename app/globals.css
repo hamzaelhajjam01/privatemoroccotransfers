@@ -1615,3 +1615,11 @@ html, body { overflow-x: clip; }
 .consent-chk input:focus-visible + .consent-box { outline: 2px solid #8C6D3C; outline-offset: 2px; }
 .dark .consent-chk, .section.dark .consent-chk, .consent-chk.dark { color: rgba(255,255,255,.75); }
 @media (prefers-reduced-motion: reduce) { .consent-box, .consent-chk input:checked + .consent-box::after { transition: none; animation: none; } }
+
+/* ── Speed: the browser skips drawing sections below the screen (and their background photos)
+   until the visitor scrolls near them. The size hint keeps the scrollbar steady. ── */
+main section.section:not(:has(.detail-aside)),
+main section.marquee {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
+}

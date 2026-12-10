@@ -118,7 +118,7 @@ export default function GuidePost({ category, h1, date, readTime, image, imageAl
           <div className="blog-grid">
             {related.map((r) => (
               <div className="blog-card" key={r.href}>
-                <div className="blog-img" style={{ backgroundImage: `url(${r.img})` }}></div>
+                <div className="blog-img" data-bg={r.img}></div>
                 <span className="blog-tag">{r.tag}</span>
                 <h3 className="blog-title"><Link href={r.href}>{r.title}</Link></h3>
                 <p className="blog-excerpt">{r.excerpt}</p>
