@@ -199,23 +199,30 @@ export default function SiteShell({ lang, children }: { lang: LanguageCode; chil
   return (
     <html lang={lang} className={`${interTight.variable} ${plexMono.variable}`}>
       <head>
-        <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-TM2P4CWT"
-          strategy="lazyOnload"
-        />
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-8GZHQFFZ4Z"
-          strategy="lazyOnload"
-        />
-        <Script id="google-analytics" strategy="lazyOnload">
+        {/* Google tags (GTM, Analytics, Ads) are ~550 KB and block the phone for ~0.8 s,
+            so they load on the visitor's first scroll, tap or key press (or after 15 s).
+            gtag() is defined straight away, so events sent before that are queued, not lost. */}
+        <Script id="google-tags" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
+            window.gtag = gtag;
             gtag('js', new Date());
-            gtag('config', 'G-8GZHQFFZ4Z', {
-              page_path: window.location.pathname,
-            });
+            gtag('config', 'G-8GZHQFFZ4Z', { page_path: window.location.pathname });
             gtag('config', 'AW-587649176');
+            (function () {
+              var done = false, evs = ['scroll', 'pointerdown', 'keydown', 'touchstart'];
+              function load() {
+                if (done) return; done = true;
+                evs.forEach(function (e) { removeEventListener(e, load, true); });
+                ['https://www.googletagmanager.com/gtm.js?id=GTM-TM2P4CWT',
+                 'https://www.googletagmanager.com/gtag/js?id=G-8GZHQFFZ4Z'].forEach(function (src) {
+                  var s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s);
+                });
+              }
+              evs.forEach(function (e) { addEventListener(e, load, { capture: true, passive: true, once: true }); });
+              setTimeout(load, 15000);
+            })();
           `}
         </Script>
       </head>
