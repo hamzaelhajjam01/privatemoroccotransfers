@@ -197,8 +197,12 @@ const jsonLd = {
 /** Shared <html> shell. Each language has its own root layout so <html lang> matches the page. */
 export default function SiteShell({ lang, children }: { lang: LanguageCode; children: React.ReactNode }) {
   return (
-    <html lang={lang} className={`${interTight.variable} ${plexMono.variable}`}>
+    <html lang={lang} className={`${interTight.variable} ${plexMono.variable}`} suppressHydrationWarning>
       <head>
+        {/* Hide the offer bar before paint if it was closed this session (no layout jump). */}
+        <Script id="rent-bar-state" strategy="beforeInteractive">
+          {`try{if(sessionStorage.getItem("pmt_rent_bar_closed")==="1")document.documentElement.classList.add("rb-closed")}catch(e){}`}
+        </Script>
         {/* Google tags (GTM, Analytics, Ads) are ~550 KB and block the phone for ~0.8 s,
             so they load on the visitor's first scroll, tap or key press (or after 15 s).
             gtag() is defined straight away, so events sent before that are queued, not lost. */}

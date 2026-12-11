@@ -151,7 +151,9 @@ export default function Header() {
   const isHome = pathname === "/" || LANGUAGE_CODES.some((l) => pathname === `/${l}`);
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const [rentBarClosed, setRentBarClosed] = useState(true);
+  // Shown in the first HTML so it doesn't push the page down after load; a visitor who closed it
+  // this session is hidden before paint by the "rb-closed" class set in SiteShell.
+  const [rentBarClosed, setRentBarClosed] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [currency, setCurrency] = useState<string>("EUR");
   const [offerIdx, setOfferIdx] = useState(0);
@@ -230,9 +232,9 @@ export default function Header() {
 
   useEffect(() => {
     try {
-      setRentBarClosed(sessionStorage.getItem("pmt_rent_bar_closed") === "1");
+      if (sessionStorage.getItem("pmt_rent_bar_closed") === "1") setRentBarClosed(true);
     } catch {
-      setRentBarClosed(false);
+      // ignore
     }
   }, []);
 
