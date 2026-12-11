@@ -16,7 +16,15 @@ import "@/components/booking-modal.css";
 import type { LanguageCode } from "@/lib/i18n";
 
 const interTight = Inter_Tight({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-inter-tight" });
-const plexMono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400"], variable: "--font-plex-mono" });
+// Plex Mono is monospaced: a monospaced stand-in (same letter widths) keeps lines from re-wrapping
+// when the font arrives. The default Arial-based stand-in caused a layout jump on mobile.
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-plex-mono",
+  adjustFontFallback: false,
+  fallback: ["Courier New", "ui-monospace", "monospace"],
+});
 
 export const siteMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
