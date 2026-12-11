@@ -20,6 +20,7 @@ import { hasDirectRailLink } from "@/lib/rail-network";
 import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
+import { routeAnswer } from "@/lib/route-answer";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
 import RouteFaqAccordion from "@/components/RouteFaqAccordion";
 import RouteBottomCta from "@/components/RouteBottomCta";
@@ -271,9 +272,8 @@ export default async function TransferRoutePage({ params }: Props) {
             routeEn={`${route.from} → ${route.to}`}
             prices={[route.price_sedan, route.price_van, route.price_minibus]}
           />
-          <p className="hero-sub" style={{ maxWidth: "750px", marginTop: "18px" }}>
-            Direct private transfer with a licensed English and French-speaking chauffeur. Door-to-door pickup,
-            highway tolls, fuel, airport delay tracking, and luggage assistance included.
+          <p className="hero-sub route-answer" style={{ maxWidth: "750px", marginTop: "18px" }}>
+            {routeAnswer("en", { from: route.from, to: route.to, duration: route.duration, distance: route.distance, sedan: route.price_sedan, van: route.price_van, minibus: route.price_minibus })}
           </p>
 
           {/* Quick Route Facts Strip */}

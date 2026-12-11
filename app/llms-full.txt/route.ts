@@ -19,7 +19,7 @@ const rows = (routes as Route[]).map(
 const body = [
   intro,
   "",
-  "| Departure | Destination | Distance | Duration | Sedan (1–4 pax) | Van (5–7 pax) | Minibus (8–14 pax) | Direct URL |",
+  "| Departure | Destination | Distance | Duration | Sedan (1–4 pax) | Van (5–7 pax) | Minibus (8–12 pax) | Direct URL |",
   "|---|---|---|---|---|---|---|---|",
   ...rows,
   "",

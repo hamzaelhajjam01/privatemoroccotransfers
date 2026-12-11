@@ -90,13 +90,6 @@ const jsonLd = {
       email: "contact@privatemoroccotransfers.com",
       image: `${SITE_URL}/brand/logo-gold.svg`,
       priceRange: "€30 - €660",
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: "5.0",
-        reviewCount: 7,
-        bestRating: "5",
-        worstRating: "1",
-      },
       currenciesAccepted: "EUR, MAD, USD, GBP",
       paymentAccepted: "Cash, Credit Card",
       areaServed: [

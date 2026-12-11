@@ -147,7 +147,7 @@ export default function RoutePricingTable({
           className="rpt-group-link"
           onClick={() =>
             openWhatsApp(c.groupMsg, {
-              route: "Group 15+ custom quote",
+              route: "Group 13+ custom quote",
               value: 0,
               label: "Custom group quote",
             })

@@ -42,7 +42,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato dall'Aeroporto di Marrakech al centro città?",
-        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (da 1 a 4 passeggeri), di {price_van} ({price_van_mad}) per un van spazioso ideale per famiglie (da 5 a 7 passeggeri) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (da 8 a 14 passeggeri). I prezzi indicati sono fissi per veicolo e includono l'accoglienza in sala arrivi, l'assistenza per i bagagli e l'attesa del volo."
+        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (da 1 a 4 passeggeri), di {price_van} ({price_van_mad}) per un van spazioso ideale per famiglie (da 5 a 7 passeggeri) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (da 8 a 12 passeggeri). I prezzi indicati sono fissi per veicolo e includono l'accoglienza in sala arrivi, l'assistenza per i bagagli e l'attesa del volo."
       },
       {
         "q": "Dove incontrerò esattamente il mio autista all'uscita dall'aereo?",
@@ -113,7 +113,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Marrakech a Essaouira?",
-        "a": "Il prezzo stimato per la tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un van familiare da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. I prezzi si intendono per l'intero veicolo e comprendono carburante, pedaggi e soste intermedie."
+        "a": "Il prezzo stimato per la tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un van familiare da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. I prezzi si intendono per l'intero veicolo e comprendono carburante, pedaggi e soste intermedie."
       },
       {
         "q": "Quanto dura il viaggio in auto privata tra Marrakech ed Essaouira?",
@@ -184,7 +184,7 @@
     "faqs": [
       {
         "q": "Qual è il costo di un autista privato dall'Aeroporto di Casablanca a Marrakech?",
-        "a": "La tariffa forfettaria bloccata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (1-4 persone), di {price_van} ({price_van_mad}) per un van familiare Mercedes-Benz Vito (5-7 persone) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (8-14 persone). I pedaggi dell'autostrada A3 e il carburante sono inclusi al 100%."
+        "a": "La tariffa forfettaria bloccata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (1-4 persone), di {price_van} ({price_van_mad}) per un van familiare Mercedes-Benz Vito (5-7 persone) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (8-12 persone). I pedaggi dell'autostrada A3 e il carburante sono inclusi al 100%."
       },
       {
         "q": "Quanto tempo occorre per arrivare a Marrakech dall'aeroporto CMN?",
@@ -331,7 +331,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato tra Marrakech e Fès?",
-        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 persone), di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo comprende l'intero itinerario, il carburante, i pedaggi e tutte le soste concordate lungo la via."
+        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 persone), di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo comprende l'intero itinerario, il carburante, i pedaggi e tutte le soste concordate lungo la via."
       },
       {
         "q": "Quanto dura complessivamente il viaggio da Marrakech a Fès?",
@@ -403,7 +403,7 @@
     "faqs": [
       {
         "q": "Quanto costa il transfer privato da Fès a Marrakech?",
-        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un grande van Mercedes-Benz Vito da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo è fisso per veicolo e include autista, carburante, pedaggi e tutte le soste concordate."
+        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un grande van Mercedes-Benz Vito da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo è fisso per veicolo e include autista, carburante, pedaggi e tutte le soste concordate."
       },
       {
         "q": "Quanto tempo occorre per completare il viaggio?",
@@ -479,7 +479,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Marrakech ad Agadir?",
-        "a": "Il prezzo stimato per l'intero veicolo è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Tutti i pedaggi dell'autostrada A7 e il carburante sono inclusi al 100%."
+        "a": "Il prezzo stimato per l'intero veicolo è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (fino a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Tutti i pedaggi dell'autostrada A7 e il carburante sono inclusi al 100%."
       },
       {
         "q": "Quanto dura il tragitto in auto privata tra Marrakech e Agadir?",
@@ -555,7 +555,7 @@
     "faqs": [
       {
         "q": "Qual è il costo di un transfer privato da Marrakech a Merzouga?",
-        "a": "La tariffa forfettaria diretta è di {price_sedan} ({price_sedan_mad}) per una berlina confortevole da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un capiente van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Tutti i costi di carburante, pedaggi e compenso dell'autista sono compresi."
+        "a": "La tariffa forfettaria diretta è di {price_sedan} ({price_sedan_mad}) per una berlina confortevole da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un capiente van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Tutti i costi di carburante, pedaggi e compenso dell'autista sono compresi."
       },
       {
         "q": "È consigliabile compiere il viaggio in una sola giornata o in più tappe?",
@@ -627,7 +627,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Fès a Merzouga?",
-        "a": "La tariffa forfettaria per l'intera tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Tutti i costi di carburante e autista sono inclusi."
+        "a": "La tariffa forfettaria per l'intera tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Tutti i costi di carburante e autista sono inclusi."
       },
       {
         "q": "Quanto dura complessivamente la giornata di viaggio?",
@@ -699,7 +699,7 @@
     "faqs": [
       {
         "q": "Quanto costa il transfer privato diretto da Marrakech a Chefchaouen?",
-        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un capiente van Mercedes Vito da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. I pedaggi autostradali e il carburante sono inclusi al 100%."
+        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un capiente van Mercedes Vito da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. I pedaggi autostradali e il carburante sono inclusi al 100%."
       },
       {
         "q": "Quanto tempo richiede il viaggio da Marrakech a Chefchaouen?",
@@ -771,7 +771,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Tangeri a Chefchaouen?",
-        "a": "La tariffa forfettaria garantita è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (da 1 a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van Mercedes Vito (da 5 a 7 passeggeri) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (da 8 a 14 posti). Il prezzo si intende per l'intero veicolo senza costi aggiuntivi."
+        "a": "La tariffa forfettaria garantita è di {price_sedan} ({price_sedan_mad}) per una berlina comfort (da 1 a 4 passeggeri), di {price_van} ({price_van_mad}) per un comodo van Mercedes Vito (da 5 a 7 passeggeri) e di {price_minibus} ({price_minibus_mad}) per un minibus privato (da 8 a 12 posti). Il prezzo si intende per l'intero veicolo senza costi aggiuntivi."
       },
       {
         "q": "Potete venirci a prendere al Porto di Tanger Med?",
@@ -847,7 +847,7 @@
     "faqs": [
       {
         "q": "Quanto costa il transfer privato da Fès a Chefchaouen?",
-        "a": "La tariffa forfettaria per l'intero mezzo è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 persone e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Tutti i costi di carburante e autista sono compresi."
+        "a": "La tariffa forfettaria per l'intero mezzo è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 persone e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Tutti i costi di carburante e autista sono compresi."
       },
       {
         "q": "Quanto dura il viaggio in auto tra Fès e Chefchaouen?",
@@ -923,7 +923,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato tra l'Aeroporto di Agadir e Taghazout?",
-        "a": "La tariffa forfettaria bloccata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il trasporto di tutte le tavole da surf è gratuito al 100%."
+        "a": "La tariffa forfettaria bloccata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il trasporto di tutte le tavole da surf è gratuito al 100%."
       },
       {
         "q": "Dove troveremo l'autista al nostro atterraggio all'Aeroporto Al Massira?",
@@ -999,7 +999,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato dall'Aeroporto di Agadir al centro o al lungomare?",
-        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un comodo van familiare da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo è totale per il veicolo e comprende tutti i bagagli."
+        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un comodo van familiare da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo è totale per il veicolo e comprende tutti i bagagli."
       },
       {
         "q": "Dove troveremo l'autista all'arrivo in aeroporto ad Agadir?",
@@ -1075,7 +1075,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato dall'Aeroporto di Marrakech a Essaouira?",
-        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo è fisso per veicolo e include tutti i pedaggi e il carburante."
+        "a": "La tariffa forfettaria è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 passeggeri, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo è fisso per veicolo e include tutti i pedaggi e il carburante."
       },
       {
         "q": "Dove incontreremo l'autista al nostro sbarco all'aeroporto RAK?",
@@ -1151,7 +1151,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Marrakech al Deserto di Agafay?",
-        "a": "La tariffa forfettaria per la sola andata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo include la guida su pista sterrata fino al vostro campo."
+        "a": "La tariffa forfettaria per la sola andata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo include la guida su pista sterrata fino al vostro campo."
       },
       {
         "q": "Quanto dura il tragitto da Marrakech ad Agafay?",
@@ -1227,7 +1227,7 @@
     "faqs": [
       {
         "q": "Quanto costa un'escursione privata da Marrakech alla Valle dell'Ourika?",
-        "a": "La tariffa forfettaria per l'intera giornata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo include il tragitto di andata e ritorno, l'autista a disposizione e il carburante."
+        "a": "La tariffa forfettaria per l'intera giornata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo include il tragitto di andata e ritorno, l'autista a disposizione e il carburante."
       },
       {
         "q": "Quali sono gli orari tipici per l'escursione di un giorno?",
@@ -1303,7 +1303,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato da Marrakech a Imlil?",
-        "a": "La tariffa forfettaria per la tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo include tutti i costi di autista, carburante e bagagli."
+        "a": "La tariffa forfettaria per la tratta è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo include tutti i costi di autista, carburante e bagagli."
       },
       {
         "q": "Quanto tempo occorre per arrivare a Imlil da Marrakech?",
@@ -1379,7 +1379,7 @@
     "faqs": [
       {
         "q": "Quanto costa un transfer privato ed escursione da Marrakech alle Cascate di Ouzoud?",
-        "a": "La tariffa forfettaria per l'intera giornata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo comprende viaggio di andata e ritorno, carburante e attesa dell'autista sul posto."
+        "a": "La tariffa forfettaria per l'intera giornata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo comprende viaggio di andata e ritorno, carburante e attesa dell'autista sul posto."
       },
       {
         "q": "Quanto dura il viaggio da Marrakech a Ouzoud?",
@@ -1455,7 +1455,7 @@
     "faqs": [
       {
         "q": "Quanto costa un'escursione o transfer privato da Marrakech ad Aït-Ben-Haddou?",
-        "a": "La tariffa forfettaria per l'intera giornata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 14 posti. Il prezzo comprende autista a disposizione, carburante e tutte le spese di strada."
+        "a": "La tariffa forfettaria per l'intera giornata è di {price_sedan} ({price_sedan_mad}) per una berlina comfort da 1 a 4 persone, di {price_van} ({price_van_mad}) per un comodo van da 5 a 7 passeggeri e di {price_minibus} ({price_minibus_mad}) per un minibus privato da 8 a 12 posti. Il prezzo comprende autista a disposizione, carburante e tutte le spese di strada."
       },
       {
         "q": "Quanto tempo occorre per raggiungere Aït-Ben-Haddou da Marrakech?",

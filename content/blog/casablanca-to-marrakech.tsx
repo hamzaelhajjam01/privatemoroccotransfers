@@ -29,7 +29,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private driver from Casablanca airport to Marrakech?",
-    a: `With Private Morocco Transfers it is a fixed €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). The price is per vehicle, not per person, and includes fuel, tolls and waiting for delayed flights.`,
+    a: `With Private Morocco Transfers it is a fixed €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). The price is per vehicle, not per person, and includes fuel, tolls and waiting for delayed flights.`,
   },
   {
     q: "Can I stop on the way from Casablanca to Marrakech?",
@@ -115,7 +115,7 @@ export default function Content() {
       <p>
         {`A fixed-price `}
         <Link href="/transfers/casablanca-airport-to-marrakech">{"Casablanca airport to Marrakech transfer"}</Link>
-        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). From Casablanca city, the `}
+        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). From Casablanca city, the `}
         <Link href="/transfers/casablanca-to-marrakech">{"Casablanca to Marrakech transfer"}</Link>
         {` is from €${citySedan}. Prices are per vehicle, not per person, and include fuel, motorway tolls and waiting if your flight is late.`}
       </p>

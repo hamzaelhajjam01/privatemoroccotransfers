@@ -43,7 +43,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer vom Flughafen Marrakesch in die Stadt?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Premium-Limousine (1 bis 4 Passagiere), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Preise gelten pro Fahrzeug inklusive Gepäcktransport, Parkgebühren und persönlichem Empfang."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Premium-Limousine (1 bis 4 Passagiere), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Preise gelten pro Fahrzeug inklusive Gepäcktransport, Parkgebühren und persönlichem Empfang."
       },
       {
         "q": "Wo genau treffe ich meinen privaten Chauffeur nach der Landung?",
@@ -115,7 +115,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch nach Essaouira?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Minivan wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Der Preis versteht sich pro Fahrzeug und umfasst alle Gebühren."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Minivan wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Der Preis versteht sich pro Fahrzeug und umfasst alle Gebühren."
       },
       {
         "q": "Gibt es eine direkte Zugverbindung zwischen Marrakesch und Essaouira?",
@@ -187,7 +187,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur vom Flughafen Casablanca nach Marrakesch?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine elegante Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren und Mautgebühren sind vollständig enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine elegante Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 12 Personen). Alle Gebühren und Mautgebühren sind vollständig enthalten."
       },
       {
         "q": "Wie viel Fahrzeit muss man vom Flughafen CMN nach Marrakesch einplanen?",
@@ -263,7 +263,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Casablanca nach Marrakesch?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Maut und Treibstoff sind voll enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Maut und Treibstoff sind voll enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen von Stadt zu Stadt?",
@@ -339,7 +339,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur von Marrakesch nach Fès?",
-        "a": "Der garantierte Komplettpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Premium-Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Mauten, Benzin und Fahrerpausen sind inklusive."
+        "a": "Der garantierte Komplettpreis beträgt {price_sedan} ({price_sedan_mad}) für eine Premium-Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Mauten, Benzin und Fahrerpausen sind inklusive."
       },
       {
         "q": "Wie viele Stunden dauert die Überlandfahrt von Marrakesch nach Fès?",
@@ -415,7 +415,7 @@
     "faqs": [
       {
         "q": "Wie hoch ist der geschätzte Preis für einen privaten Chauffeur von Fès nach Marrakesch?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Der Preis versteht sich pro Fahrzeug inklusive aller Mautgebühren und Treibstoff."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Der Preis versteht sich pro Fahrzeug inklusive aller Mautgebühren und Treibstoff."
       },
       {
         "q": "Wie viel Reisezeit muss man für die Strecke zwischen Fès und Marrakesch veranschlagen?",
@@ -491,7 +491,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur von Marrakesch nach Agadir oder Taghazout?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Autobahngebühren, Mautgebühren und Gepäcktransporte sind vollständig im Preis enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Autobahngebühren, Mautgebühren und Gepäcktransporte sind vollständig im Preis enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen?",
@@ -567,7 +567,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch nach Merzouga?",
-        "a": "Der Komplettpreis beträgt {price_sedan} ({price_sedan_mad}) für eine bequeme Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Mauten, Benzin und Fahreraufwendungen sind vollständig enthalten."
+        "a": "Der Komplettpreis beträgt {price_sedan} ({price_sedan_mad}) für eine bequeme Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Mauten, Benzin und Fahreraufwendungen sind vollständig enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Merzouga?",
@@ -643,7 +643,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur von Fès nach Merzouga?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Mauten, Benzin und Steuern sind enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Mauten, Benzin und Steuern sind enthalten."
       },
       {
         "q": "Wie viele Stunden dauert die Überlandfahrt von Fès nach Merzouga?",
@@ -719,7 +719,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch nach Chefchaouen?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren und Mauten sind enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 12 Personen). Alle Gebühren und Mauten sind enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen?",
@@ -795,7 +795,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Tanger nach Chefchaouen?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Kosten für Benzin, Maut und Fahrerbetreuung sind voll enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Kosten für Benzin, Maut und Fahrerbetreuung sind voll enthalten."
       },
       {
         "q": "Können Sie uns auch am Fährhafen Tanger Med abholen?",
@@ -871,7 +871,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Fès nach Chefchaouen?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Mauten und Treibstoffkosten sind vollumfänglich enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 12 Personen). Alle Mauten und Treibstoffkosten sind vollumfänglich enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt mit dem Privatwagen?",
@@ -947,7 +947,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer vom Flughafen Agadir nach Taghazout?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine bequeme Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren und Surfbrett-Transporte sind inklusive."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine bequeme Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Gebühren und Surfbrett-Transporte sind inklusive."
       },
       {
         "q": "Fallen zusätzliche Gebühren für den Transport von Surfbrettern an?",
@@ -1024,7 +1024,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer vom Flughafen Agadir in die Stadt?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren, Gepäcktransport und Maut sind enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Gebühren, Gepäcktransport und Maut sind enthalten."
       },
       {
         "q": "Wo genau treffe ich meinen Fahrer nach der Landung am Flughafen AGA?",
@@ -1101,7 +1101,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur vom Flughafen Marrakesch nach Essaouira?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Kosten sind vollständig abgedeckt."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 12 Personen). Alle Kosten sind vollständig abgedeckt."
       },
       {
         "q": "Wie lange dauert die Fahrt vom Flughafen RAK nach Essaouira?",
@@ -1177,7 +1177,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch in die Agafay-Wüste?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Pistenfahrten, Treibstoff und Gebühren sind vollständig enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine komfortable Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Pistenfahrten, Treibstoff und Gebühren sind vollständig enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Agafay?",
@@ -1254,7 +1254,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Chauffeur für den Tagesausflug ins Ourika-Tal?",
-        "a": "Der geschätzte Preis für den gesamten Tagesausflug beträgt {price_sedan} ({price_sedan_mad}) für eine Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Hin- und Rückfahrt sowie die Wartezeit vor Ort sind voll enthalten."
+        "a": "Der geschätzte Preis für den gesamten Tagesausflug beträgt {price_sedan} ({price_sedan_mad}) für eine Limousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 12 Personen). Hin- und Rückfahrt sowie die Wartezeit vor Ort sind voll enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch ins Ourika-Tal?",
@@ -1330,7 +1330,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer von Marrakesch nach Imlil?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 14 Personen). Alle Gebühren, Bergfahrten, Treibstoff und Gepäcktransporte sind vollumfänglich im Preis enthalten."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen privaten Minibus (8 bis 12 Personen). Alle Gebühren, Bergfahrten, Treibstoff und Gepäcktransporte sind vollumfänglich im Preis enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Imlil?",
@@ -1406,7 +1406,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Tagesausflug von Marrakesch zu den Ouzoud-Wasserfällen?",
-        "a": "Der geschätzte Preis für die gesamte Tagestour beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Hin- und Rückfahrt, alle Treibstoffkosten sowie die gesamte Wartezeit des Fahrers vor Ort sind vollständig im Preis enthalten."
+        "a": "Der geschätzte Preis für die gesamte Tagestour beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Hin- und Rückfahrt, alle Treibstoffkosten sowie die gesamte Wartezeit des Fahrers vor Ort sind vollständig im Preis enthalten."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Ouzoud?",
@@ -1482,7 +1482,7 @@
     "faqs": [
       {
         "q": "Wie viel kostet ein privater Transfer oder Ausflug von Marrakesch nach Aït-Ben-Haddou?",
-        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 14 Personen). Alle Gebühren, Bergfahrten und Wartezeiten sind inklusive."
+        "a": "Der geschätzte Preis beträgt {price_sedan} ({price_sedan_mad}) für eine Reiselimousine (1 bis 4 Personen), {price_van} ({price_van_mad}) für einen geräumigen Van wie den Mercedes-Benz Vito (5 bis 7 Personen) und {price_minibus} ({price_minibus_mad}) für einen Minibus (8 bis 12 Personen). Alle Gebühren, Bergfahrten und Wartezeiten sind inklusive."
       },
       {
         "q": "Wie lange dauert die Fahrt von Marrakesch nach Aït-Ben-Haddou?",

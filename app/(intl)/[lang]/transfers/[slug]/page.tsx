@@ -36,6 +36,7 @@ import RouteBottomCta from "@/components/RouteBottomCta";
 import { getCityRouteImage } from "@/lib/city-images";
 import StickyMobileBookingBar from "@/components/StickyMobileBookingBar";
 import { LanguageCode, getLocalizedPlace } from "@/lib/i18n";
+import { routeAnswer } from "@/lib/route-answer";
 
 export type RouteItem = {
   slug: string;
@@ -342,6 +343,9 @@ export default async function LocalizedRoutePage({ params }: Props) {
             routeEn={`${route.from} → ${route.to}`}
             prices={[route.price_sedan, route.price_van, route.price_minibus]}
           />
+          <p className="hero-sub route-answer" style={{ maxWidth: "750px", marginTop: "18px" }}>
+            {routeAnswer(intlLang as LanguageCode, { from: fromName, to: toName, duration: route.duration, distance: route.distance, sedan: route.price_sedan, van: route.price_van, minibus: route.price_minibus })}
+          </p>
           <p className="hero-sub" style={{ maxWidth: "750px", marginTop: "18px" }}>
             {heroSubText}
           </p>

@@ -42,7 +42,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado desde el aeropuerto de Marrakech hasta el centro o la medina?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) para un sedán de confort estándar (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 14 plazas). El coste es estimado por vehículo e incluye la espera en el aeropuerto, la gestión de equipajes, peajes y la asistencia de llegada."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) para un sedán de confort estándar (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 12 plazas). El coste es estimado por vehículo e incluye la espera en el aeropuerto, la gestión de equipajes, peajes y la asistencia de llegada."
       },
       {
         "q": "¿Dónde y cómo encontraré a mi chófer privado al salir del avión?",
@@ -113,7 +113,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un traslado privado de Marrakech a Esauira?",
-        "a": "La tarifa estimada es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio es íntegro por el vehículo reservado, independientemente del número de acompañantes dentro de su capacidad."
+        "a": "La tarifa estimada es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El precio es íntegro por el vehículo reservado, independientemente del número de acompañantes dentro de su capacidad."
       },
       {
         "q": "¿Se puede viajar en tren entre Marrakech y Esauira?",
@@ -184,7 +184,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta contratar un chófer privado desde el Aeropuerto de Casablanca hasta Marrakech?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán ejecutivo de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 personas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 14 plazas). El importe incluye todos los peajes de la autopista A3, el carburante y la atención personalizada."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán ejecutivo de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 personas) y de {price_minibus} ({price_minibus_mad}) para un minibús privado (de 8 a 12 plazas). El importe incluye todos los peajes de la autopista A3, el carburante y la atención personalizada."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Marrakech desde el aeropuerto de Casablanca (CMN)?",
@@ -256,7 +256,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un trayecto de ida en coche privado de Casablanca a Marrakech?",
-        "a": "El precio estimado del servicio es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste incluye la totalidad de los peajes de la autopista y el combustible."
+        "a": "El precio estimado del servicio es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El coste incluye la totalidad de los peajes de la autopista y el combustible."
       },
       {
         "q": "¿Cuánto tiempo dura el viaje de centro a centro en coche particular?",
@@ -331,7 +331,7 @@
     "faqs": [
       {
         "q": "¿Qué precio tiene el traslado con chófer privado entre Marrakech y Fez?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la totalidad de los costes de combustible, peajes y seguros de viaje."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El importe cubre la totalidad de los costes de combustible, peajes y seguros de viaje."
       },
       {
         "q": "¿Cuántas horas de trayecto se deben prever para este itinerario?",
@@ -403,7 +403,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta el traslado privado de Fez a Marrakech?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un espacioso monovolumen tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El precio es estimado por vehículo e incluye combustible, peajes e impuestos."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un espacioso monovolumen tipo Mercedes-Benz Vito (de 5 a 7 pasajeros) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 12 plazas). El precio es estimado por vehículo e incluye combustible, peajes e impuestos."
       },
       {
         "q": "¿Cuál es la duración total del trayecto entre Fez y Marrakech?",
@@ -479,7 +479,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta el traslado privado de Marrakech a Agadir?",
-        "a": "La tarifa estimada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán confortable (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). Todos los peajes de la autopista A7 y el combustible están incluidos."
+        "a": "La tarifa estimada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán confortable (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 12 plazas). Todos los peajes de la autopista A7 y el combustible están incluidos."
       },
       {
         "q": "¿Cuánto tiempo se tarda en coche privado entre Marrakech y Agadir?",
@@ -555,7 +555,7 @@
     "faqs": [
       {
         "q": "¿Cuál es la tarifa de un traslado privado de Marrakech a Merzouga?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en sedán de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) en un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio incluye combustible, peajes y seguros de transporte."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en sedán de confort (para 1 a 4 personas), de {price_van} ({price_van_mad}) en un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El precio incluye combustible, peajes y seguros de transporte."
       },
       {
         "q": "¿Es posible realizar todo el trayecto de forma directa en un solo día?",
@@ -627,7 +627,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado de Fez a Merzouga?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio incluye el coche completo, combustible, tasas y seguros."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El precio incluye el coche completo, combustible, tasas y seguros."
       },
       {
         "q": "¿Cuál es la duración del viaje de Fez a Merzouga en vehículo privado?",
@@ -699,7 +699,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta el traslado privado directo de Marrakech a Chauen?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El coste incluye todos los peajes de autopista, combustible y seguros."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen familiar tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 12 plazas). El coste incluye todos los peajes de autopista, combustible y seguros."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Chauen desde Marrakech?",
@@ -771,7 +771,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado de Tánger a Chauen?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la totalidad de tasas, combustible y asistencia."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El importe cubre la totalidad de tasas, combustible y asistencia."
       },
       {
         "q": "¿Pueden recogernos en el Puerto de Tánger Med o en el Puerto de Tánger Ville?",
@@ -847,7 +847,7 @@
     "faqs": [
       {
         "q": "¿Cuál es la tarifa de un traslado privado de Fez a Chauen?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (para 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El coste incluye el vehículo completo, el conductor, el combustible y las tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (para 1 a 4 pasajeros), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 12 plazas). El coste incluye el vehículo completo, el conductor, el combustible y las tasas."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Chauen desde Fez en coche privado?",
@@ -923,7 +923,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado del Aeropuerto de Agadir a Taghazout?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es final por vehículo e incluye esperas, equipaje y tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El coste es final por vehículo e incluye esperas, equipaje y tasas."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Taghazout desde el aeropuerto AGA?",
@@ -999,7 +999,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un traslado privado del Aeropuerto de Agadir al centro o paseo marítimo?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es estimado por vehículo e incluye maletas, bienvenida y tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El coste es estimado por vehículo e incluye maletas, bienvenida y tasas."
       },
       {
         "q": "¿Cuánto tiempo dura el trayecto en coche privado hasta el hotel?",
@@ -1075,7 +1075,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un traslado privado directo del Aeropuerto de Marrakech a Esauira?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 14 plazas). El precio es estimado por vehículo e incluye todos los peajes, gasolina y asistencia."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en un minibús privado (de 8 a 12 plazas). El precio es estimado por vehículo e incluye todos los peajes, gasolina y asistencia."
       },
       {
         "q": "¿Cuánto tiempo dura el trayecto entre el aeropuerto de Marrakech y Esauira?",
@@ -1151,7 +1151,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta un traslado privado de Marrakech al Desierto de Agafay?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre el vehículo completo, combustible y asistencia."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 personas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El importe cubre el vehículo completo, combustible y asistencia."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Agafay desde el centro de Marrakech?",
@@ -1227,7 +1227,7 @@
     "faqs": [
       {
         "q": "¿Cuál es el precio de un chófer privado para una jornada completa en el Valle de Ourika?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El importe cubre la jornada entera, traslados, combustible y la espera del conductor."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El importe cubre la jornada entera, traslados, combustible y la espera del conductor."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar al Valle de Ourika desde Marrakech?",
@@ -1303,7 +1303,7 @@
     "faqs": [
       {
         "q": "¿Cuál es la tarifa de un traslado privado de Marrakech a Imlil?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es por el vehículo entero e incluye combustible y tasas."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen amplio tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El coste es por el vehículo entero e incluye combustible y tasas."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Imlil desde Marrakech?",
@@ -1379,7 +1379,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta una excursión privada de día completo a las Cascadas de Ouzoud?",
-        "a": "La tarifa estimada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El precio es completo por el vehículo y cubre gasolina, traslados y el tiempo de espera del conductor."
+        "a": "La tarifa estimada por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El precio es completo por el vehículo y cubre gasolina, traslados y el tiempo de espera del conductor."
       },
       {
         "q": "¿Cuál es la duración de la ruta en coche entre Marrakech y Ouzoud?",
@@ -1455,7 +1455,7 @@
     "faqs": [
       {
         "q": "¿Cuánto cuesta una excursión o traslado privado de Marrakech a Ait Ben Hadu?",
-        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 14 plazas). El coste es completo por el vehículo e incluye combustible, traslados y el tiempo de espera del chófer."
+        "a": "El precio estimado por vehículo es de {price_sedan} ({price_sedan_mad}) en un sedán cómodo (de 1 a 4 plazas), de {price_van} ({price_van_mad}) para un monovolumen espacioso tipo Mercedes-Benz Vito (de 5 a 7 plazas) y de {price_minibus} ({price_minibus_mad}) en minibús privado (de 8 a 12 plazas). El coste es completo por el vehículo e incluye combustible, traslados y el tiempo de espera del chófer."
       },
       {
         "q": "¿Cuánto tiempo se tarda en llegar a Ait Ben Hadu desde Marrakech?",

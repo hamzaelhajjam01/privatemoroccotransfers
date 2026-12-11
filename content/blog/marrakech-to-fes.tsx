@@ -32,7 +32,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private driver from Marrakech to Fes?",
-    a: `A one-way private transfer costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). Prices are per vehicle and include fuel and tolls.`,
+    a: `A one-way private transfer costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle and include fuel and tolls.`,
   },
   {
     q: "Can I go from Marrakech to Fes through the Sahara?",
@@ -100,7 +100,7 @@ export default function Content() {
       <p>
         {"A fixed-price "}
         <Link href="/transfers/marrakech-to-fes">{"Marrakech to Fes private transfer"}</Link>
-        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). Prices are per vehicle, not per person, and include fuel and tolls. Travelling the other way? The `}
+        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle, not per person, and include fuel and tolls. Travelling the other way? The `}
         <Link href="/transfers/fes-to-marrakech">{"Fes to Marrakech transfer"}</Link>
         {" is the same price."}
       </p>

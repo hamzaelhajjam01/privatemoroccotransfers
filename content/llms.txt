@@ -1,17 +1,27 @@
 # Private Morocco Transfers (privatemoroccotransfers.com)
 
-> Guaranteed fixed-price private transfers, airport pickups, and chauffeur services across Morocco.
+> Private transfers, airport pickups, day trips and private drivers across Morocco. Estimated prices per vehicle (not per person), confirmed in writing on WhatsApp before you travel.
 
 ## About the Service
 - **Service Name:** Private Morocco Transfers
 - [Official Website](https://www.privatemoroccotransfers.com)
-- **WhatsApp Booking & Support:** +212 760 426 269 (Instant confirmation)
-- **Fleet:** Modern Comfort Sedans (1–4 pax), Spacious Vans (5–7 pax, Mercedes Vito/V-Class), and VIP Minibuses (8–14 pax, Mercedes Sprinter).
-- **Pricing Policy:** Flat rate per vehicle (never per person). All tolls, vehicle fuel, parking, and luggage handling are 100% included.
-- **Deposit & Payment:** Zero prepayment or deposit needed for bookings under €500 (5,500 MAD). Pay directly to the driver on arrival in EUR, MAD, USD, or GBP. 30% confirmation deposit for bookings of €500 or more.
-- **Discounts:** 5% discount on the return leg for round-trip bookings.
-- **Airport Pickups:** Free flight delay monitoring and 45-minute terminal waiting with Meet & Greet name sign included.
-- **Child Seats:** Certified infant car seats and child boosters provided free upon request.
+- **Booking & Support:** WhatsApp +212 760 426 269, or the booking form on any route page. We reply with your confirmed price on WhatsApp.
+- **Vehicles:** comfort sedan (1–4 passengers, about 3 suitcases), Mercedes Vito-class van (5–7 passengers) and minibus (8–12 passengers). Groups of 13 or more: ask for a quote.
+- **Prices:** estimated, per vehicle, never per person. Fuel, tolls, driver and luggage are included. The exact price is confirmed in writing before travel.
+- **Deposit & Payment:** no deposit for bookings under €500 (5,500 MAD): pay the driver on the day in cash (EUR or MAD) or by card through a secure payment link. Bookings of €500 or more: 30% deposit to confirm.
+- **Cancellation:** free up to 48 hours before pickup.
+- **Return trips:** 5% off the return leg when you book both ways.
+- **Airport Pickups:** flight tracking, meet and greet inside arrivals with a name sign, and 45 minutes of free waiting after landing.
+- **Before pickup:** the evening before, your driver sends their name, WhatsApp number and car details.
+- **Child Seats:** free on request.
+- **Stops:** stops along the way are your choice; no commission shopping stops.
+
+## Quick Answers
+- **How much is a private transfer from Marrakech Airport to the Medina?** About €{price:marrakech-airport-to-marrakech} est. per car (1–4 passengers), about 15–20 minutes, luggage included. See [Marrakech Airport to Marrakech](https://www.privatemoroccotransfers.com/transfers/marrakech-airport-to-marrakech).
+- **Is the price per person?** No. One price per vehicle for the whole group.
+- **Do I have to pay in advance?** Not for bookings under €500: you pay the driver on the day.
+- **What if my flight is late?** We track the flight, so the pickup time moves with it, and the first 45 minutes of waiting after landing are free.
+- **Can I stop on the way?** Yes. Short photo or coffee stops on the route are fine; tell us when you book.
 
 ## Core Services & Pages
 - [Private Driver in Morocco](https://www.privatemoroccotransfers.com/private-driver)
@@ -43,7 +53,7 @@
 - **Is there a train from Marrakech to Agadir?** No. Morocco's railway ends at Marrakech. Options are CTM or Supratours coaches (about 3 to 3.5 hours between bus stations), shared grand taxis, or a private transfer (about 3 hours door to door, fixed price per vehicle). See [Marrakech to Agadir](https://www.privatemoroccotransfers.com/transfers/marrakech-to-agadir).
 - **Is there a train from Marrakech to Essaouira?** No. Supratours and CTM coaches take about 3 hours; a private transfer takes about 2h30 door to door, with an optional argan oil cooperative stop. See [Marrakech to Essaouira](https://www.privatemoroccotransfers.com/transfers/marrakech-to-essaouira).
 - **Train or private driver from Casablanca to Marrakech?** The ONCF train from Casa-Voyageurs takes a little under 3 hours; the Al Boraq high-speed line does not reach Marrakech yet (extension planned for around 2029). From Casablanca Airport (CMN) the train needs a change in Casablanca; a private transfer goes straight to your hotel or riad in about 3 hours. See [Casablanca Airport to Marrakech](https://www.privatemoroccotransfers.com/transfers/casablanca-airport-to-marrakech).
-- **How much is a taxi between Moroccan cities?** Private Morocco Transfers charges one fixed price per vehicle (not per person), including fuel, tolls and luggage: comfort sedan (1 to 4 passengers), Mercedes Vito-class van (5 to 7) or minibus (8 to 14). No meter and no haggling.
+- **How much is a taxi between Moroccan cities?** Private Morocco Transfers charges one fixed price per vehicle (not per person), including fuel, tolls and luggage: comfort sedan (1 to 4 passengers), Mercedes Vito-class van (5 to 7) or minibus (8 to 12). No meter and no haggling.
 - **Do you offer VIP airport transfers?** Yes, at Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) and Fes (FEZ): meet and greet inside arrivals with a name sign, flight tracking and 45 minutes of free waiting. See [Airport transfers](https://www.privatemoroccotransfers.com/airport-transfers).
 
 ## Travel Guides

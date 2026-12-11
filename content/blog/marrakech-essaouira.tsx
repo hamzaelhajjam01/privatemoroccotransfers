@@ -24,7 +24,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private driver from Marrakech to Essaouira?",
-    a: `A one-way private transfer costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). A full-day return excursion with the driver waiting is €${DAY_TRIP}. Prices are per vehicle and include fuel and tolls.`,
+    a: `A one-way private transfer costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). A full-day return excursion with the driver waiting is €${DAY_TRIP}. Prices are per vehicle and include fuel and tolls.`,
   },
   {
     q: "Is there a bus from Marrakech to Essaouira?",
@@ -93,7 +93,7 @@ export default function Content() {
       <p>
         {"A fixed-price "}
         <Link href="/transfers/marrakech-to-essaouira">{"Marrakech to Essaouira private transfer"}</Link>
-        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). Prices are per vehicle, not per person, and include fuel and tolls. Arriving by plane? The `}
+        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle, not per person, and include fuel and tolls. Arriving by plane? The `}
         <Link href="/transfers/marrakech-airport-to-essaouira">{"Marrakech airport to Essaouira transfer"}</Link>
         {" is the same price."}
       </p>

@@ -62,7 +62,7 @@ export const VEHICLES = {
   sedan: { label: "Sedan", option: "Comfort Sedan (1–4 pax)" },
   suv: { label: "SUV / 4WD", option: "Executive SUV / 4WD (1–4 pax)" },
   minivan: { label: "Van", option: "Spacious Van (5–7 pax)" },
-  minibus: { label: "Minibus", option: "Private Minibus (8–14 pax)" },
+  minibus: { label: "Minibus", option: "Private Minibus (8–12 pax)" },
 } as const;
 
 export type VehicleKey = keyof typeof VEHICLES;

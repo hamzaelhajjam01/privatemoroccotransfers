@@ -44,7 +44,7 @@
     "faqs": [
       {
         "q": "Combien coûte un transfert privé entre l'aéroport de Marrakech et la ville ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un monospace familial spacieux (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Ces prix sont fixes par véhicule et incluent l'attente, les bagages et l'assistance à l'arrivée."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un monospace familial spacieux (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Ces prix sont fixes par véhicule et incluent l'attente, les bagages et l'assistance à l'arrivée."
       },
       {
         "q": "Où vais-je retrouver mon chauffeur privé à ma sortie d'avion ?",
@@ -117,7 +117,7 @@
     "faqs": [
       {
         "q": "Quel est le prix d'un transfert privé de Marrakech à Essaouira ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline tout confort (1 à 4 personnes), {price_van} ({price_van_mad}) pour un monospace type Mercedes-Benz Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Le tarif s'applique au véhicule complet et non par passager."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline tout confort (1 à 4 personnes), {price_van} ({price_van_mad}) pour un monospace type Mercedes-Benz Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Le tarif s'applique au véhicule complet et non par passager."
       },
       {
         "q": "Existe-t-il un train reliant Marrakech à Essaouira ?",
@@ -190,7 +190,7 @@
     "faqs": [
       {
         "q": "Quel est le coût d'un chauffeur privé entre l'Aéroport de Casablanca et Marrakech ?",
-        "a": "Le tarif forfaitaire garanti est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van grand confort Mercedes-Benz Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 passagers). Les frais d'autoroute et de carburant sont intégralement compris."
+        "a": "Le tarif forfaitaire garanti est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van grand confort Mercedes-Benz Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 passagers). Les frais d'autoroute et de carburant sont intégralement compris."
       },
       {
         "q": "Combien de temps faut-il pour rejoindre Marrakech depuis l'aéroport CMN ?",
@@ -264,7 +264,7 @@
     "faqs": [
       {
         "q": "Quel est le prix pour un aller simple en voiture privée de Casablanca à Marrakech ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Ce prix comprend la totalité des péages d'autoroute et l'essence."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Ce prix comprend la totalité des péages d'autoroute et l'essence."
       },
       {
         "q": "Combien de temps prend le trajet en voiture privée ?",
@@ -341,7 +341,7 @@
     "faqs": [
       {
         "q": "Quel est le tarif d'un chauffeur privé entre Marrakech et Fès ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 passagers). Tous les frais de route, carburant et péages sont compris."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 passagers). Tous les frais de route, carburant et péages sont compris."
       },
       {
         "q": "Combien d'heures faut-il prévoir pour cette liaison ?",
@@ -415,7 +415,7 @@
     "faqs": [
       {
         "q": "Combien coûte le transfert privé de Fès à Marrakech ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Tout est inclus : chauffeur, carburant et péages."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Tout est inclus : chauffeur, carburant et péages."
       },
       {
         "q": "Quelle est la durée du trajet ?",
@@ -493,7 +493,7 @@
     "faqs": [
       {
         "q": "Combien coûte le transfert privé de Marrakech à Agadir ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un van familial Mercedes Vito (5 à 7 personnes), et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Tous les péages autoroutiers sont inclus."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un van familial Mercedes Vito (5 à 7 personnes), et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Tous les péages autoroutiers sont inclus."
       },
       {
         "q": "Combien de temps dure le trajet en voiture privée ?",
@@ -571,7 +571,7 @@
     "faqs": [
       {
         "q": "Quel est le tarif d'un transfert privé de Marrakech à Merzouga ?",
-        "a": "Le tarif forfaitaire direct est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van tout confort (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 passagers). Tous les frais de carburant et de chauffeur sont inclus."
+        "a": "Le tarif forfaitaire direct est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van tout confort (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 passagers). Tous les frais de carburant et de chauffeur sont inclus."
       },
       {
         "q": "Peut-on faire le trajet d'une seule traite en une journée ?",
@@ -645,7 +645,7 @@
     "faqs": [
       {
         "q": "Combien coûte un transfert privé de Fès à Merzouga ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), {price_van} ({price_van_mad}) pour un monospace familial (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Carburant et chauffeur sont inclus."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), {price_van} ({price_van_mad}) pour un monospace familial (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Carburant et chauffeur sont inclus."
       },
       {
         "q": "Quelle est la durée du trajet ?",
@@ -717,7 +717,7 @@
     "faqs": [
       {
         "q": "Combien coûte le transfert privé direct de Marrakech à Chefchaouen ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Les péages et le carburant sont inclus."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Les péages et le carburant sont inclus."
       },
       {
         "q": "Combien de temps faut-il pour rejoindre Chefchaouen depuis Marrakech ?",
@@ -789,7 +789,7 @@
     "faqs": [
       {
         "q": "Combien coûte un transfert privé de Tanger à Chefchaouen ?",
-        "a": "Le tarif forfaitaire garanti est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Ce prix s'applique au véhicule complet sans frais cachés."
+        "a": "Le tarif forfaitaire garanti est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Ce prix s'applique au véhicule complet sans frais cachés."
       },
       {
         "q": "Pouvez-vous venir nous chercher au Port de Tanger Med ?",
@@ -865,7 +865,7 @@
     "faqs": [
       {
         "q": "Quel est le tarif d'un transfert privé de Fès à Chefchaouen ?",
-        "a": "Le tarif forfaitaire garanti est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), {price_van} ({price_van_mad}) pour un van grand confort Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Tout est compris : chauffeur, essence et péages éventuels."
+        "a": "Le tarif forfaitaire garanti est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), {price_van} ({price_van_mad}) pour un van grand confort Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Tout est compris : chauffeur, essence et péages éventuels."
       },
       {
         "q": "Combien de temps faut-il pour rejoindre Chefchaouen depuis Fès ?",
@@ -943,7 +943,7 @@
     "faqs": [
       {
         "q": "Combien coûte un transfert privé entre l'Aéroport d'Agadir et Taghazout ?",
-        "a": "Le tarif forfaitaire fixe est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van spacieux type Mercedes Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 passagers). Le transport des planches de surf est entièrement gratuit."
+        "a": "Le tarif forfaitaire fixe est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van spacieux type Mercedes Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 passagers). Le transport des planches de surf est entièrement gratuit."
       },
       {
         "q": "Combien de temps faut-il pour rejoindre Taghazout depuis l'aéroport ?",
@@ -1021,7 +1021,7 @@
     "faqs": [
       {
         "q": "Quel est le prix d'un transfert privé de l'Aéroport d'Agadir au centre-ville ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Le prix s'applique au véhicule complet sans aucun supplément."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Le prix s'applique au véhicule complet sans aucun supplément."
       },
       {
         "q": "Combien de temps prend le trajet en voiture privée ?",
@@ -1099,7 +1099,7 @@
     "faqs": [
       {
         "q": "Quel est le coût d'un transfert privé direct de l'Aéroport de Marrakech à Essaouira ?",
-        "a": "Le tarif forfaitaire fixe est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van Mercedes Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 passagers). Tous les frais de carburant et de chauffeur sont compris."
+        "a": "Le tarif forfaitaire fixe est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 passagers), de {price_van} ({price_van_mad}) pour un van Mercedes Vito (5 à 7 passagers) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 passagers). Tous les frais de carburant et de chauffeur sont compris."
       },
       {
         "q": "Combien de temps dure la route entre l'aéroport de Marrakech et Essaouira ?",
@@ -1177,7 +1177,7 @@
     "faqs": [
       {
         "q": "Combien coûte un transfert privé de Marrakech au Désert d'Agafay ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Ce prix comprend la conduite sur piste jusqu'à votre camp."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Ce prix comprend la conduite sur piste jusqu'à votre camp."
       },
       {
         "q": "Combien de temps faut-il pour rejoindre Agafay depuis Marrakech ?",
@@ -1255,7 +1255,7 @@
     "faqs": [
       {
         "q": "Quel est le prix d'un chauffeur privé pour la journée dans la Vallée de l'Ourika ?",
-        "a": "Le tarif forfaitaire à la journée (aller, attente sur place et retour) est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Tout est inclus : carburant, chauffeur et attente."
+        "a": "Le tarif forfaitaire à la journée (aller, attente sur place et retour) est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes), et {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Tout est inclus : carburant, chauffeur et attente."
       },
       {
         "q": "Combien de temps faut-il pour rejoindre l'Ourika depuis Marrakech ?",
@@ -1333,7 +1333,7 @@
     "faqs": [
       {
         "q": "Quel est le tarif d'un transfert privé de Marrakech à Imlil ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un van Mercedes Vito (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Carburant et chauffeur sont inclus."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un van Mercedes Vito (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Carburant et chauffeur sont inclus."
       },
       {
         "q": "Combien de temps faut-il pour aller à Imlil depuis Marrakech ?",
@@ -1411,7 +1411,7 @@
     "faqs": [
       {
         "q": "Combien coûte une excursion privée à la journée pour les Cascades d'Ouzoud ?",
-        "a": "Le tarif forfaitaire complet à la journée (aller, attente sur place toute la journée et retour) est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Carburant et chauffeur sont inclus."
+        "a": "Le tarif forfaitaire complet à la journée (aller, attente sur place toute la journée et retour) est de {price_sedan} ({price_sedan_mad}) pour une berline confort (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Carburant et chauffeur sont inclus."
       },
       {
         "q": "Quelle est la durée de la route entre Marrakech et Ouzoud ?",
@@ -1489,7 +1489,7 @@
     "faqs": [
       {
         "q": "Combien coûte une excursion ou transfert privé de Marrakech à Aït Ben Haddou ?",
-        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 14 personnes). Carburant, chauffeur et frais de route sont compris."
+        "a": "Le tarif forfaitaire est de {price_sedan} ({price_sedan_mad}) pour une berline confortable (1 à 4 personnes), de {price_van} ({price_van_mad}) pour un grand van Mercedes Vito (5 à 7 personnes) et de {price_minibus} ({price_minibus_mad}) pour un minibus privé (8 à 12 personnes). Carburant, chauffeur et frais de route sont compris."
       },
       {
         "q": "Combien de temps faut-il pour aller à Aït Ben Haddou depuis Marrakech ?",

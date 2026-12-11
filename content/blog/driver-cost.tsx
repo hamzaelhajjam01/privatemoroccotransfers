@@ -33,7 +33,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private transfer from Marrakech airport?",
-    a: `A fixed €${airportSedan} per sedan (1 to 4 passengers), €${airportVan} for a van (5 to 7) and €${airportMinibus} for a minibus (8 to 14) to the medina or a city hotel, including meet and greet in arrivals and 45 minutes of free waiting.`,
+    a: `A fixed €${airportSedan} per sedan (1 to 4 passengers), €${airportVan} for a van (5 to 7) and €${airportMinibus} for a minibus (8 to 12) to the medina or a city hotel, including meet and greet in arrivals and 45 minutes of free waiting.`,
   },
   {
     q: "Is a private driver priced per person or per vehicle?",
@@ -129,7 +129,7 @@ export default function Content() {
             </tr>
             <tr>
               <td style={cell}>{"Minibus (e.g. Mercedes Sprinter)"}</td>
-              <td style={cell}>{"8–14"}</td>
+              <td style={cell}>{"8–12"}</td>
               <td style={cell}>{`€${airportMinibus}`}</td>
               <td style={cell}>{"€260–300"}</td>
             </tr>

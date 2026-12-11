@@ -42,7 +42,7 @@
     "faqs": [
       {
         "q": "Quanto custa um transfer privado entre o Aeroporto de Marraquexe e o centro da cidade?",
-        "a": "O valor fixo deste serviço é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar espaçosa tipo minivan (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro privado (8 a 14 pessoas). Estes preços são estabelecidos por veículo e não por passageiro, incluindo combustível, assistência com as malas, tolerância de espera e impostos rodoviários."
+        "a": "O valor fixo deste serviço é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar espaçosa tipo minivan (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro privado (8 a 12 pessoas). Estes preços são estabelecidos por veículo e não por passageiro, incluindo combustível, assistência com as malas, tolerância de espera e impostos rodoviários."
       },
       {
         "q": "Onde irei encontrar o meu motorista privado quando desembarcar do avião?",
@@ -113,7 +113,7 @@
     "faqs": [
       {
         "q": "Qual é o preço de um transfer privado de Marraquexe para Essaouira?",
-        "a": "O tarifário fechado para a ligação é de {price_sedan} ({price_sedan_mad}) num sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) numa carrinha executiva tipo Mercedes-Benz Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) num miniautocarro particular (8 a 14 pessoas). A tarifa incide sobre o veículo no seu todo e nunca por passageiro individual."
+        "a": "O tarifário fechado para a ligação é de {price_sedan} ({price_sedan_mad}) num sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) numa carrinha executiva tipo Mercedes-Benz Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) num miniautocarro particular (8 a 12 pessoas). A tarifa incide sobre o veículo no seu todo e nunca por passageiro individual."
       },
       {
         "q": "Existe alguma ligação de comboio entre Marraquexe e Essaouira?",
@@ -184,7 +184,7 @@
     "faqs": [
       {
         "q": "Qual é o custo de um motorista privado entre o Aeroporto de Casablanca e Marraquexe?",
-        "a": "O tarifário global e sem custos ocultos é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de passageiros (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa Mercedes-Benz Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro privado (8 a 14 pessoas). O montante inclui portagens de autoestrada, combustível e o serviço completo de motorista."
+        "a": "O tarifário global e sem custos ocultos é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de passageiros (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa Mercedes-Benz Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro privado (8 a 12 pessoas). O montante inclui portagens de autoestrada, combustível e o serviço completo de motorista."
       },
       {
         "q": "Como encontro o meu motorista à saída dos voos no Aeroporto CMN?",
@@ -256,7 +256,7 @@
     "faqs": [
       {
         "q": "Qual é o preço para uma viagem só de ida de carro privado de Casablanca a Marraquexe?",
-        "a": "A tarifa fechada e garantida é de {price_sedan} ({price_sedan_mad}) para um sedan executivo confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo (8 a 14 pessoas). O valor inclui todas as portagens de autoestrada, motorista particular e combustível."
+        "a": "A tarifa fechada e garantida é de {price_sedan} ({price_sedan_mad}) para um sedan executivo confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo (8 a 12 pessoas). O valor inclui todas as portagens de autoestrada, motorista particular e combustível."
       },
       {
         "q": "Onde pode ser feita a recolha em Casablanca?",
@@ -332,7 +332,7 @@
     "faqs": [
       {
         "q": "Qual é o valor de um motorista privado entre Marraquexe e Fez?",
-        "a": "O preço estimado para esta grande rota de ligação é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de grande conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 14 pessoas). Inclui todos os custos de combustível, portagens, taxas rodoviárias e motorista profissional dedicado."
+        "a": "O preço estimado para esta grande rota de ligação é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de grande conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 12 pessoas). Inclui todos os custos de combustível, portagens, taxas rodoviárias e motorista profissional dedicado."
       },
       {
         "q": "Quantas horas dura o percurso de carro privado entre Marraquexe e Fez?",
@@ -404,7 +404,7 @@
     "faqs": [
       {
         "q": "Quanto custa o transfer privado de Fez para Marraquexe?",
-        "a": "O valor fechado deste serviço é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular de turismo (8 a 14 pessoas). A tarifa inclui todos os custos inerentes à viagem: motorista profissional, combustível e portagens."
+        "a": "O valor fechado deste serviço é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de conforto (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular de turismo (8 a 12 pessoas). A tarifa inclui todos os custos inerentes à viagem: motorista profissional, combustível e portagens."
       },
       {
         "q": "Qual é a duração prevista da viagem?",
@@ -480,7 +480,7 @@
     "faqs": [
       {
         "q": "Quanto custa o transfer privado de Marraquexe para Agadir?",
-        "a": "O tarifário fechado é de {price_sedan} ({price_sedan_mad}) para um sedan executivo confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 14 pessoas). Todas as portagens da autoestrada A7 e os custos com combustível estão totalmente incluídos."
+        "a": "O tarifário fechado é de {price_sedan} ({price_sedan_mad}) para um sedan executivo confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 12 pessoas). Todas as portagens da autoestrada A7 e os custos com combustível estão totalmente incluídos."
       },
       {
         "q": "Quantas horas dura a viagem em viatura privada?",
@@ -556,7 +556,7 @@
     "faqs": [
       {
         "q": "Qual é o valor de um transfer privado de Marraquexe para Merzouga?",
-        "a": "A tarifa direta fechada é de {price_sedan} ({price_sedan_mad}) para um sedan executivo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa e confortável (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). O valor inclui a totalidade dos custos de combustível, taxas rodoviárias e serviços de motorista dedicado."
+        "a": "A tarifa direta fechada é de {price_sedan} ({price_sedan_mad}) para um sedan executivo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa e confortável (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 pessoas). O valor inclui a totalidade dos custos de combustível, taxas rodoviárias e serviços de motorista dedicado."
       },
       {
         "q": "É possível realizar todo o trajeto de uma só vez num único dia?",
@@ -628,7 +628,7 @@
     "faqs": [
       {
         "q": "Quanto custa um transfer privado de Fez para Merzouga?",
-        "a": "O tarifário fechado é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de turismo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar espaçosa (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro privado (8 a 14 pessoas). Todos os gastos com combustível e motorista estão incluídos."
+        "a": "O tarifário fechado é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de turismo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar espaçosa (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro privado (8 a 12 pessoas). Todos os gastos com combustível e motorista estão incluídos."
       },
       {
         "q": "Qual é a duração da viagem de Fez ao deserto de Merzouga?",
@@ -700,7 +700,7 @@
     "faqs": [
       {
         "q": "Quanto custa o transfer privado direto de Marraquexe para Chefchaouen?",
-        "a": "O tarifário fechado deste transporte é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha executiva Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). Todas as portagens de autoestrada e os gastos de combustível estão plenamente incluídos."
+        "a": "O tarifário fechado deste transporte é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha executiva Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 pessoas). Todas as portagens de autoestrada e os gastos de combustível estão plenamente incluídos."
       },
       {
         "q": "Quanto tempo demora a viagem até Chefchaouen a partir de Marraquexe?",
@@ -772,7 +772,7 @@
     "faqs": [
       {
         "q": "Quanto custa um transfer privado de Tânger para Chefchaouen?",
-        "a": "O tarifário global garantido é de {price_sedan} ({price_sedan_mad}) para um sedan executivo confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). A tarifa incide sobre o veículo exclusivo e compreende combustível, portagens e o serviço de motorista."
+        "a": "O tarifário global garantido é de {price_sedan} ({price_sedan_mad}) para um sedan executivo confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 pessoas). A tarifa incide sobre o veículo exclusivo e compreende combustível, portagens e o serviço de motorista."
       },
       {
         "q": "Onde pode o motorista recolher-nos em Tânger?",
@@ -848,7 +848,7 @@
     "faqs": [
       {
         "q": "Qual é o preço de um transfer privado de Fez para Chefchaouen?",
-        "a": "O tarifário tudo incluído é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de 1 a 4 passageiros, de {price_van} ({price_van_mad}) para uma carrinha de grande capacidade Mercedes Vito (5 a 7 passageiros) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 passageiros). O valor é estabelecido pela viatura inteira e engloba combustível, seguro e motorista particular."
+        "a": "O tarifário tudo incluído é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de 1 a 4 passageiros, de {price_van} ({price_van_mad}) para uma carrinha de grande capacidade Mercedes Vito (5 a 7 passageiros) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 passageiros). O valor é estabelecido pela viatura inteira e engloba combustível, seguro e motorista particular."
       },
       {
         "q": "Quantas horas demora o percurso de carro privado entre Fez e Chefchaouen?",
@@ -924,7 +924,7 @@
     "faqs": [
       {
         "q": "Quanto custa um transfer privado entre o Aeroporto de Agadir e Taghazout?",
-        "a": "A tarifa fechada e garantida é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de passageiros (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa tipo Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). O transporte de pranchas de surf e bagagens desportivas é totalmente gratuito."
+        "a": "A tarifa fechada e garantida é de {price_sedan} ({price_sedan_mad}) para um sedan executivo de passageiros (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha espaçosa tipo Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 pessoas). O transporte de pranchas de surf e bagagens desportivas é totalmente gratuito."
       },
       {
         "q": "Quanto tempo demora a viagem do aeroporto até Taghazout?",
@@ -1000,7 +1000,7 @@
     "faqs": [
       {
         "q": "Qual é o preço de um transfer privado do Aeroporto de Agadir para o centro da cidade?",
-        "a": "O valor fixo fechado é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo (8 a 14 pessoas). A tarifa incide sobre o veículo exclusivo e inclui assistência de malas, combustível e taxas."
+        "a": "O valor fixo fechado é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo (8 a 12 pessoas). A tarifa incide sobre o veículo exclusivo e inclui assistência de malas, combustível e taxas."
       },
       {
         "q": "Onde irei encontrar o meu motorista à saída do voo no Aeroporto AGA?",
@@ -1076,7 +1076,7 @@
     "faqs": [
       {
         "q": "Qual é o valor de um transfer privado direto do Aeroporto de Marraquexe para Essaouira?",
-        "a": "O tarifário tudo incluído é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de turismo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). Todos os custos com combustível, motorista e taxas estão contemplados."
+        "a": "O tarifário tudo incluído é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de turismo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 pessoas). Todos os custos com combustível, motorista e taxas estão contemplados."
       },
       {
         "q": "Quanto tempo dura a viagem rodoviária entre o aeroporto de Marraquexe e Essaouira?",
@@ -1152,7 +1152,7 @@
     "faqs": [
       {
         "q": "Quanto custa um transfer privado entre Marraquexe e o Deserto de Agafay?",
-        "a": "O valor fixo deste serviço é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). A tarifa inclui combustível, circulação em pista, seguro de passageiros e motorista privado dedicado."
+        "a": "O valor fixo deste serviço é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha familiar Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 pessoas). A tarifa inclui combustível, circulação em pista, seguro de passageiros e motorista privado dedicado."
       },
       {
         "q": "Qual é a distância e o tempo de percurso até Agafay?",
@@ -1228,7 +1228,7 @@
     "faqs": [
       {
         "q": "Qual é o preço de um motorista privado para passar o dia no Vale do Ourika?",
-        "a": "A tarifa fechada para o dia completo (ida, espera no local durante a excursão e regresso a Marraquexe) é de {price_sedan} ({price_sedan_mad}) num sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) numa carrinha familiar Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) num miniautocarro particular (8 a 14 pessoas). O combustível, as portagens e a disponibilidade do motorista estão incluídos."
+        "a": "A tarifa fechada para o dia completo (ida, espera no local durante a excursão e regresso a Marraquexe) é de {price_sedan} ({price_sedan_mad}) num sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) numa carrinha familiar Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) num miniautocarro particular (8 a 12 pessoas). O combustível, as portagens e a disponibilidade do motorista estão incluídos."
       },
       {
         "q": "Quanto tempo demora o percurso de Marraquexe até ao Vale do Ourika?",
@@ -1304,7 +1304,7 @@
     "faqs": [
       {
         "q": "Qual é o valor de um transfer privado de Marraquexe para Imlil?",
-        "a": "O preço estimado é de {price_sedan} ({price_sedan_mad}) para um sedan executivo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 14 pessoas). A tarifa inclui combustível, custos com motorista e assistência de bagagens."
+        "a": "O preço estimado é de {price_sedan} ({price_sedan_mad}) para um sedan executivo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro particular (8 a 12 pessoas). A tarifa inclui combustível, custos com motorista e assistência de bagagens."
       },
       {
         "q": "Quantas horas dura a deslocação de carro particular até Imlil?",
@@ -1380,7 +1380,7 @@
     "faqs": [
       {
         "q": "Quanto custa uma excursão privada de dia inteiro às Cascatas de Ouzoud?",
-        "a": "O tarifário global com tudo incluído (viagem de ida, espera do motorista no local ao longo de todo o dia e regresso a Marraquexe) é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 14 pessoas). Combustível, portagens e motorista particular dedicados estão integralmente cobertos."
+        "a": "O tarifário global com tudo incluído (viagem de ida, espera do motorista no local ao longo de todo o dia e regresso a Marraquexe) é de {price_sedan} ({price_sedan_mad}) para um sedan confortável (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 12 pessoas). Combustível, portagens e motorista particular dedicados estão integralmente cobertos."
       },
       {
         "q": "Quantas horas dura a viagem de Marraquexe até Ouzoud?",
@@ -1456,7 +1456,7 @@
     "faqs": [
       {
         "q": "Quanto custa uma excursão ou transfer privado de Marraquexe para Ait Ben Haddou?",
-        "a": "O valor fechado é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de turismo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 14 pessoas). Os gastos com combustível, portagens e serviço de motorista estão plenamente incluídos."
+        "a": "O valor fechado é de {price_sedan} ({price_sedan_mad}) para um sedan confortável de turismo (1 a 4 pessoas), de {price_van} ({price_van_mad}) para uma carrinha de grande porte Mercedes Vito (5 a 7 pessoas) e de {price_minibus} ({price_minibus_mad}) para um miniautocarro de turismo exclusivo (8 a 12 pessoas). Os gastos com combustível, portagens e serviço de motorista estão plenamente incluídos."
       },
       {
         "q": "Quanto tempo demora a viagem de Marraquexe até Ait Ben Haddou?",

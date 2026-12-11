@@ -20,6 +20,7 @@ import { hasDirectRailLink } from "@/lib/rail-network";
 import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
+import { routeAnswer } from "@/lib/route-answer";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
 import RouteFaqAccordion from "@/components/RouteFaqAccordion";
 import RouteBottomCta from "@/components/RouteBottomCta";
@@ -347,6 +348,9 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
             routeEn={`${route.from} → ${route.to}`}
             prices={[route.price_sedan, route.price_van, route.price_minibus]}
           />
+          <p className="hero-sub route-answer" style={{ maxWidth: "750px", marginTop: "18px" }}>
+            {routeAnswer("fr", { from: fromFr, to: toFr, duration: route.duration, distance: route.distance, sedan: route.price_sedan, van: route.price_van, minibus: route.price_minibus })}
+          </p>
           <p className="hero-sub" style={{ maxWidth: "750px", marginTop: "18px" }}>
             {i18nContent?.heroSub ||
               `Transfert direct sans escale avec chauffeur privé certifié bilingue (français/anglais). Prise en charge à votre porte, péages autoroutiers, carburant, assistance bagages et suivi des vols inclus.`}

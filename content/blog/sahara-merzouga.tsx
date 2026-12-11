@@ -26,7 +26,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private driver from Marrakech to Merzouga?",
-    a: `A one-way private transfer costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). Prices are per vehicle and include fuel and tolls. Multi-day desert tours with the same driver are quoted on request.`,
+    a: `A one-way private transfer costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle and include fuel and tolls. Multi-day desert tours with the same driver are quoted on request.`,
   },
   {
     q: "Is it better to go to Merzouga from Marrakech or from Fes?",
@@ -119,7 +119,7 @@ export default function Content() {
       <p>
         {"A fixed-price "}
         <Link href="/transfers/marrakech-to-merzouga">{"Marrakech to Merzouga private transfer"}</Link>
-        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). Prices are per vehicle, not per person, and include the driver, fuel and tolls. Stops on the way are up to you.`}
+        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle, not per person, and include the driver, fuel and tolls. Stops on the way are up to you.`}
       </p>
       <p>
         {"For a two- or three-day trip with the same driver, including the return to Marrakech or onward to Fes, see our "}

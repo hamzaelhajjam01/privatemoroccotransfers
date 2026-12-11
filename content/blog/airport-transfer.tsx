@@ -23,7 +23,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private transfer from Marrakech airport to the medina?",
-    a: `A fixed €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). The price is per vehicle, not per person, and includes meeting you in arrivals, flight tracking and up to 45 minutes of waiting.`,
+    a: `A fixed €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). The price is per vehicle, not per person, and includes meeting you in arrivals, flight tracking and up to 45 minutes of waiting.`,
   },
   {
     q: "Is there a bus from Marrakech airport to the city?",
@@ -92,7 +92,7 @@ export default function Content() {
       <p>
         {"A fixed-price "}
         <Link href="/transfers/marrakech-airport-to-marrakech">{"Marrakech airport to medina transfer"}</Link>
-        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 14). To the Palmeraie it is from €${palmeraie}. Prices are per vehicle, not per person, and there is nothing to negotiate when you land.`}
+        {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). To the Palmeraie it is from €${palmeraie}. Prices are per vehicle, not per person, and there is nothing to negotiate when you land.`}
       </p>
       <p><strong>{"Best for: "}</strong>{"first visits, late-night arrivals, families, groups and anyone with several suitcases."}</p>
 

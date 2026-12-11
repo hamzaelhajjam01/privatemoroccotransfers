@@ -49,7 +49,7 @@ const fleetJsonLd = {
     {
       "@type": "Product",
       position: 3,
-      name: "Private Minibus (8–14 pax)",
+      name: "Private Minibus (8–12 pax)",
       description: "High-roof touring minibus equipped with dual air conditioning, reclining seats, and massive luggage trunk for group expeditions.",
       offers: {
         "@type": "AggregateOffer",

@@ -43,7 +43,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer tussen Luchthaven Marrakesh en het stadscentrum of de medina?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime gezinsmonovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Deze prijzen gelden per voertuig en zijn inclusief wachttijd, bagageafhandeling en assistentie bij aankomst."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime gezinsmonovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Deze prijzen gelden per voertuig en zijn inclusief wachttijd, bagageafhandeling en assistentie bij aankomst."
       },
       {
         "q": "Waar ontmoet ik mijn privéchauffeur na de landing op de luchthaven?",
@@ -119,7 +119,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Marrakesh naar Essaouira?",
-        "a": "Het vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een luxe Mercedes-Benz Vito monovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). De prijs geldt voor het gehele voertuig, niet per persoon."
+        "a": "Het vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een luxe Mercedes-Benz Vito monovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). De prijs geldt voor het gehele voertuig, niet per persoon."
       },
       {
         "q": "Rijdt er een rechtstreekse trein tussen Marrakesh en Essaouira?",
@@ -195,7 +195,7 @@
     "faqs": [
       {
         "q": "Wat zijn de kosten van een privéchauffeur van Luchthaven Casablanca naar Marrakesh?",
-        "a": "Het gegarandeerde all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een minibus (8 tot 14 personen). Alle tolwegen en benzine zijn inbegrepen."
+        "a": "Het gegarandeerde all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een minibus (8 tot 12 personen). Alle tolwegen en benzine zijn inbegrepen."
       },
       {
         "q": "Hoeveel reistijd moet ik rekenen tussen luchthaven CMN en Marrakesh?",
@@ -272,7 +272,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Casablanca centrum naar Marrakesh?",
-        "a": "Het all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Tolwegen en brandstof zijn volledig inbegrepen zonder enige verborgen toeslag."
+        "a": "Het all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Tolwegen en brandstof zijn volledig inbegrepen zonder enige verborgen toeslag."
       },
       {
         "q": "Hoe lang duurt de autorit tussen de twee steden?",
@@ -349,7 +349,7 @@
     "faqs": [
       {
         "q": "Wat kost een privéchauffeur tussen Marrakesh en Fez?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Brandstof en tolgelden zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Brandstof en tolgelden zijn inbegrepen."
       },
       {
         "q": "Hoeveel uur duurt deze lange tocht door Marokko?",
@@ -425,7 +425,7 @@
     "faqs": [
       {
         "q": "Wat kost de privétransfer van Fez naar Marrakesh?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito monovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief tolwegen en brandstof."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito monovolume (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen gelden per wagen inclusief tolwegen en brandstof."
       },
       {
         "q": "Hoe lang duurt de rit en hoeveel pauzes zijn inbegrepen?",
@@ -502,7 +502,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Marrakesh naar Agadir?",
-        "a": "Het all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een minibus (8 tot 14 personen). Prijzen zijn per wagen inclusief tolwegen en brandstof."
+        "a": "Het all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een minibus (8 tot 12 personen). Prijzen zijn per wagen inclusief tolwegen en brandstof."
       },
       {
         "q": "Hoeveel tijd neemt de autorit in beslag tussen de twee steden?",
@@ -579,7 +579,7 @@
     "faqs": [
       {
         "q": "Wat is het tarief voor een privétransfer van Marrakesh naar Merzouga?",
-        "a": "Het vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Brandstof en bergtoeslagen zijn volledig inbegrepen."
+        "a": "Het vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Brandstof en bergtoeslagen zijn volledig inbegrepen."
       },
       {
         "q": "Kan deze afstand van 560 km in één enkele dag worden afgelegd?",
@@ -656,7 +656,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Fez naar Merzouga?",
-        "a": "Het vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per voertuig inclusief alle brandstof."
+        "a": "Het vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen gelden per voertuig inclusief alle brandstof."
       },
       {
         "q": "Hoeveel uur duurt de autorit tussen Fez en Merzouga?",
@@ -733,7 +733,7 @@
     "faqs": [
       {
         "q": "Wat kost de rechtstreekse privétransfer van Marrakesh naar Chefchaouen?",
-        "a": "Het all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Tolwegen en brandstof zijn volledig inbegrepen."
+        "a": "Het all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Tolwegen en brandstof zijn volledig inbegrepen."
       },
       {
         "q": "Hoeveel tijd neemt deze lange rit in beslag?",
@@ -810,7 +810,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Tanger naar Chefchaouen?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief brandstof en belastingen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen gelden per wagen inclusief brandstof en belastingen."
       },
       {
         "q": "Kunt u ons ook ophalen bij de haven van Tanger Med?",
@@ -887,7 +887,7 @@
     "faqs": [
       {
         "q": "Wat is het tarief van een privétransfer van Fez naar Chefchaouen?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Alle kosten zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Alle kosten zijn inbegrepen."
       },
       {
         "q": "Hoeveel tijd neemt de autorit in beslag tussen Fez en Chefchaouen?",
@@ -964,7 +964,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer tussen Luchthaven Agadir en Taghazout?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief bagage."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen gelden per wagen inclusief bagage."
       },
       {
         "q": "Hoeveel reistijd moet ik rekenen vanaf de luchthaven naar Taghazout?",
@@ -1041,7 +1041,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Luchthaven Agadir naar het stadscentrum?",
-        "a": "Het gegarandeerde all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen zijn per wagen inclusief bagage en wachttijd."
+        "a": "Het gegarandeerde all-inclusive vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen zijn per wagen inclusief bagage en wachttijd."
       },
       {
         "q": "Hoeveel tijd duurt de transfer naar de hotelzone aan het strand?",
@@ -1118,7 +1118,7 @@
     "faqs": [
       {
         "q": "Wat kost een directe privétransfer van Luchthaven Marrakesh naar Essaouira?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief alle tolkosten en brandstof."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen gelden per wagen inclusief alle tolkosten en brandstof."
       },
       {
         "q": "Hoeveel reistijd neemt de rit in beslag vanaf de luchthaven?",
@@ -1195,7 +1195,7 @@
     "faqs": [
       {
         "q": "Wat kost een privétransfer van Marrakesh naar de Agafay-woestijn?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief brandstof."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen gelden per wagen inclusief brandstof."
       },
       {
         "q": "Hoeveel tijd duurt de autorit naar Agafay vanaf Marrakesh?",
@@ -1272,7 +1272,7 @@
     "faqs": [
       {
         "q": "Wat is de prijs van een privéchauffeur voor de dagtocht naar de Ourika-vallei?",
-        "a": "Het geschatte all-inclusive dagtarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur en volledige wachttijd zijn inbegrepen."
+        "a": "Het geschatte all-inclusive dagtarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Chauffeur en volledige wachttijd zijn inbegrepen."
       },
       {
         "q": "Hoeveel tijd duurt de rit van Marrakesh naar de Ourika-vallei?",
@@ -1349,7 +1349,7 @@
     "faqs": [
       {
         "q": "Wat is het tarief van een privétransfer van Marrakesh naar Imlil?",
-        "a": "Het gegarandeerde vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Prijzen gelden per wagen inclusief bagage en brandstof."
+        "a": "Het gegarandeerde vaste tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Prijzen gelden per wagen inclusief bagage en brandstof."
       },
       {
         "q": "Hoeveel reistijd kost het om van Marrakesh naar Imlil te rijden?",
@@ -1426,7 +1426,7 @@
     "faqs": [
       {
         "q": "Wat kost een privé dagtocht met chauffeur naar de Ouzoud-watervallen?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur, brandstof en volledige wachttijd ter plaatse zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Chauffeur, brandstof en volledige wachttijd ter plaatse zijn inbegrepen."
       },
       {
         "q": "Hoe lang duurt de autorit tussen Marrakesh en Ouzoud?",
@@ -1503,7 +1503,7 @@
     "faqs": [
       {
         "q": "Wat kost een privé dagtocht of transfer van Marrakesh naar Aït Ben Haddou?",
-        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 14 personen). Chauffeur, brandstof en wachttijd zijn inbegrepen."
+        "a": "Het geschatte all-inclusive tarief bedraagt {price_sedan} ({price_sedan_mad}) voor een comfortabele sedan (1 tot 4 personen), {price_van} ({price_van_mad}) voor een ruime Mercedes-Benz Vito (5 tot 7 personen) en {price_minibus} ({price_minibus_mad}) voor een privéminibus (8 tot 12 personen). Chauffeur, brandstof en wachttijd zijn inbegrepen."
       },
       {
         "q": "Hoeveel reistijd moet ik rekenen voor de enkele rit naar Aït Ben Haddou?",
