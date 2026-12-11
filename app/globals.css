@@ -242,7 +242,9 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: var(--track); line-height: 1;
 .logo { font-size: 28px; letter-spacing: -0.05em; line-height: 1; white-space: nowrap; }
 .logo span { color: inherit; }
 .nav-links { display: flex; align-items: center; gap: 22px; }
-.nav-links a, .nav-dd-btn { font-size: 15px; opacity: .85; }
+.nav-links a, .nav-dd-btn { font-size: 15px; opacity: .85; white-space: nowrap; }
+@media (min-width: 1025px) and (max-width: 1240px) { .nav-links { gap: 14px; } .nav-links a, .nav-dd-btn { font-size: 14px; } }
+@media (min-width: 1025px) and (max-width: 1120px) { .nav-links { gap: 10px; } .nav-links a, .nav-dd-btn { font-size: 13.5px; } }
 .nav-links a:hover, .nav-links a.active,
 .nav-dd-btn:hover, .nav-dd-btn.active { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
 

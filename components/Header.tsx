@@ -17,6 +17,17 @@ import { RENTAL_CARS } from "@/content/rental-cars";
 import { RENT_BAR, isRentalPath, rentalPath } from "@/lib/rental-i18n";
 import { offersFor, type OfferKey } from "@/lib/offer-bar";
 
+const CAR_RENTAL_LABEL: Record<LanguageCode, string> = {
+  en: "Car Rental",
+  fr: "Location de voiture",
+  es: "Alquiler de coches",
+  it: "Noleggio auto",
+  de: "Mietwagen",
+  ar: "تأجير السيارات",
+  pt: "Rent-a-car",
+  nl: "Autohuur",
+};
+
 const RENTAL_FROM_EUR = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 
 const ROUTE_SEDAN_EUR = new Map<string, number>(
@@ -165,10 +176,15 @@ export default function Header() {
   const t = TRANSLATIONS[currentLang] || TRANSLATIONS.en;
   const ddCopy = DROPDOWN_COPY[currentLang] || DROPDOWN_COPY.en;
 
-  const navLinks = [
+  // desktopHidden: only in the phone menu (keeps the top bar from overflowing on laptops).
+  const navLinks: { href: string; label: string; desktopHidden?: boolean }[] = [
     {
       href: currentLang === "en" ? "/transfers" : `/${currentLang}/transfers`,
       label: t.nav.transfers,
+    },
+    {
+      href: rentalPath(currentLang),
+      label: CAR_RENTAL_LABEL[currentLang],
     },
     {
       href: currentLang === "en" ? "/day-trips" : `/${currentLang}/day-trips`,
@@ -185,6 +201,7 @@ export default function Header() {
     {
       href: "/blog",
       label: t.nav.journal,
+      desktopHidden: true,
     },
   ];
 
@@ -341,7 +358,7 @@ export default function Header() {
             <img src="/brand/logo-white.svg" alt="Private Morocco Transfers" width={209} height={40} />
           </Link>
           <div className="nav-links">
-            {navLinks.map((n, idx) => {
+            {navLinks.filter((n) => !n.desktopHidden).map((n, idx) => {
               if (idx === 0) {
                 const cur = (currency as Currency) || "EUR";
                 const fmt = (slug: string) => convertPrice(ROUTE_SEDAN_EUR.get(slug) ?? 0, cur).formatted;
