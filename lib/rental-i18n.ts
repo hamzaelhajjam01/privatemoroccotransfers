@@ -170,3 +170,38 @@ const NEW_MODEL: Record<LanguageCode, string> = {
 export function rentalModel(model: string, lang: LanguageCode): string {
   return model.replace("(new model)", `(${NEW_MODEL[lang]})`);
 }
+
+/** Rental page conversion UI: hero buttons, rating line, colour picker, phone booking bar. */
+export type RentalConv = {
+  chooseCar: string;
+  askWa: string;
+  rating: string;
+  colour: string;
+  week: (total: string) => string;
+  sticky: string;
+};
+
+export const RENTAL_CONV: Record<LanguageCode, RentalConv> = {
+  en: { chooseCar: "Choose your car", askWa: "Ask on WhatsApp", rating: "5.0 rated on Google · 900+ transfers in 2026", colour: "Colour", week: (t) => `7 days: ${t}`, sticky: "Choose a car" },
+  fr: { chooseCar: "Choisir ma voiture", askWa: "Demander sur WhatsApp", rating: "Noté 5.0 sur Google · Plus de 900 transferts en 2026", colour: "Couleur", week: (t) => `7 jours : ${t}`, sticky: "Choisir une voiture" },
+  es: { chooseCar: "Elegir mi coche", askWa: "Preguntar por WhatsApp", rating: "Valorados con 5.0 en Google · Más de 900 traslados en 2026", colour: "Color", week: (t) => `7 días: ${t}`, sticky: "Elegir un coche" },
+  it: { chooseCar: "Scegli la tua auto", askWa: "Chiedi su WhatsApp", rating: "Valutati 5.0 su Google · Oltre 900 transfer nel 2026", colour: "Colore", week: (t) => `7 giorni: ${t}`, sticky: "Scegli un'auto" },
+  de: { chooseCar: "Auto auswählen", askWa: "Per WhatsApp fragen", rating: "5,0 bei Google bewertet · Über 900 Transfers im Jahr 2026", colour: "Farbe", week: (t) => `7 Tage: ${t}`, sticky: "Auto auswählen" },
+  ar: { chooseCar: "اختر سيارتك", askWa: "اسألنا عبر واتساب", rating: "تقييم 5.0 على Google · أكثر من 900 رحلة توصيل في 2026", colour: "اللون", week: (t) => `7 أيام: ${t}`, sticky: "اختر سيارة" },
+  pt: { chooseCar: "Escolher o meu carro", askWa: "Perguntar no WhatsApp", rating: "Avaliados com 5.0 no Google · Mais de 900 transfers em 2026", colour: "Cor", week: (t) => `7 dias: ${t}`, sticky: "Escolher um carro" },
+  nl: { chooseCar: "Kies je auto", askWa: "Vraag het via WhatsApp", rating: "Beoordeeld met 5.0 op Google · Meer dan 900 transfers in 2026", colour: "Kleur", week: (t) => `7 dagen: ${t}`, sticky: "Kies een auto" },
+};
+
+/** Swatch colours for the colour picker on rental cards. */
+export const RENTAL_SWATCH: Record<string, string> = {
+  "blue-grey": "#5b6b7a",
+  "graphite grey": "#3a3d42",
+  blue: "#1f4f8f",
+  black: "#111111",
+  "silver grey": "#b8bcc2",
+  grey: "#7d8187",
+  "slate grey": "#4f5964",
+  white: "#f4f4f2",
+  silver: "#c9ccd1",
+  green: "#3f5e45",
+};

@@ -619,7 +619,7 @@ export default function BookingModal() {
                       <span>{ru.pickupTime}</span>
                       <input type="time" step={900} value={rentalForm.time} onChange={(e) => setRentalForm({ ...rentalForm, time: e.target.value })} />
                     </label>
-                    <label className="bk-mini">
+                    <label className="bk-mini bk-mini-wide">
                       <span>{ru.pickupPlace}</span>
                       <select value={rentalForm.place} onChange={(e) => setRentalForm({ ...rentalForm, place: e.target.value as RentalPlace })}>
                         {(Object.keys(RENTAL_PLACE_LABEL) as RentalPlace[]).map((k) => (
@@ -812,6 +812,8 @@ export default function BookingModal() {
               </div>
               )}
 
+              {/* In rental mode the form above already has its own WhatsApp button. */}
+              {!req.rental && (
               <div className="bk-opt-wrap">
                 <a
                   className="bk-opt bk-opt-wa"
@@ -842,6 +844,7 @@ export default function BookingModal() {
                   </a>
                 )}
               </div>
+              )}
 
               <button type="button" className="bk-opt" onClick={openEmail}>
                 <span className="bk-ico">

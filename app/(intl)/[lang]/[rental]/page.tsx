@@ -3,7 +3,9 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import type { LanguageCode } from "@/lib/i18n";
-import { RENTAL_LANGS, RENTAL_SLUGS, rentalAlternates, rentalColour, rentalModel, rentalPath } from "@/lib/rental-i18n";
+import { RENTAL_LANGS, RENTAL_SLUGS, rentalAlternates, rentalColour, rentalModel, rentalPath, RENTAL_CONV, RENTAL_SWATCH } from "@/lib/rental-i18n";
+import RentalModelCard from "@/components/RentalModelCard";
+import RentalStickyBar from "@/components/RentalStickyBar";
 import { RENTAL_PAGE, type RentalPageText } from "@/content/rental-page-i18n";
 import {
   RENTAL_CARS,
@@ -31,6 +33,18 @@ const VALS = {
   deliveryEur: Math.round(RENTAL_DELIVERY_OUTSIDE_MAD / MAD_PER_EUR / 5) * 5,
 };
 const CATEGORY_ORDER: RentalCategory[] = ["Economy", "Compact", "SUV", "Large SUV"];
+const HERO = RENTAL_CARS.find((c) => c.id === "renault-clio-5-black") ?? RENTAL_CARS[0];
+
+/** One card per model and price; colours become swatches on the card. */
+function groupByModel(cars: typeof RENTAL_CARS) {
+  const out: { model: string; priceEur: number; seats: number; cars: typeof RENTAL_CARS }[] = [];
+  for (const c of cars) {
+    const g = out.find((x) => x.model === c.model && x.priceEur === c.priceEur);
+    if (g) g.cars.push(c);
+    else out.push({ model: c.model, priceEur: c.priceEur, seats: c.seats, cars: [c] });
+  }
+  return out;
+}
 
 function resolve(lang: string, rental: string): { lang: Lang; t: RentalPageText } | null {
   if (!(RENTAL_LANGS as readonly string[]).includes(lang)) return null;
@@ -71,6 +85,7 @@ export default async function LocalizedCarRentalPage({ params }: Props) {
   const home = `/${L}`;
   const pageUrl = `${SITE_URL}${rentalPath(L)}`;
   const fmtMad = (n: number) => n.toLocaleString(L === "ar" ? "en-US" : L);
+  const C = RENTAL_CONV[L];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -118,17 +133,29 @@ export default async function LocalizedCarRentalPage({ params }: Props) {
   return (
     <div dir={L === "ar" ? "rtl" : undefined}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className="page-hero">
-        <div className="container">
-          <div className="breadcrumb">
-            <Link href={home}>{t.home}</Link>
-            <span className="breadcrumb-sep">{"/"}</span>
-            <span>{t.crumb}</span>
+      <div className="page-hero rental-hero">
+        <div className="container rental-hero-grid">
+          <div className="rental-hero-text">
+            <div className="breadcrumb">
+              <Link href={home}>{t.home}</Link>
+              <span className="breadcrumb-sep">{"/"}</span>
+              <span>{t.crumb}</span>
+            </div>
+            <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
+            <span className="section-label" style={{ color: "var(--gold)" }}>{t.label}</span>
+            <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>{t.h1}</h1>
+            <p className="hero-sub">{t.sub}</p>
+            <div className="rental-hero-cta">
+              <a href="#cars" className="btn btn-gold btn-lg">{C.chooseCar}</a>
+              <button className="btn btn-outline-white btn-lg" data-wa={t.waGeneric}>{C.askWa}</button>
+            </div>
+            <p className="rental-hero-rating"><span aria-hidden="true">★★★★★</span> {C.rating}</p>
           </div>
-          <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
-          <span className="section-label" style={{ color: "var(--gold)" }}>{t.label}</span>
-          <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>{t.h1}</h1>
-          <p className="hero-sub">{t.sub}</p>
+          <div className="rental-hero-photo">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={HERO.img} alt={t.alt(rentalModel(HERO.model, L), rentalColour(HERO.colour, L))} width={900} height={600} fetchPriority="high" />
+            <span className="rental-hero-price">{t.fromPerDay(VALS.from)}</span>
+          </div>
         </div>
       </div>
 
@@ -143,73 +170,56 @@ export default async function LocalizedCarRentalPage({ params }: Props) {
         </div>
       </section>
 
+      <div id="cars" style={{ scrollMarginTop: "90px" }}>
       {CATEGORY_ORDER.map((key) => {
-        const cars = RENTAL_CARS.filter((c) => c.category === key);
-        if (cars.length === 0) return null;
+        const models = groupByModel(RENTAL_CARS.filter((c) => c.category === key));
+        if (models.length === 0) return null;
         const cat = t.cats[key];
         return (
           <section className="section" key={key} style={{ paddingTop: 0 }}>
             <div className="container">
               <div className="section-header">
                 <div>
-                  <span className="section-label">{t.fromPerDay(Math.min(...cars.map((c) => c.priceEur)))}</span>
+                  <span className="section-label">{t.fromPerDay(Math.min(...models.map((m) => m.priceEur)))}</span>
                   <h2 className="heading-lg">{cat.title}</h2>
                   <p style={{ color: "var(--muted)", marginTop: "8px" }}>{cat.note}</p>
                 </div>
               </div>
               <div className="listing-grid">
-                {cars.map((car) => {
-                  const model = rentalModel(car.model, L);
-                  const colour = rentalColour(car.colour, L);
+                {models.map((m) => {
+                  const model = rentalModel(m.model, L);
                   return (
-                    <div className="listing-card" key={car.id}>
-                      <div className="listing-img" style={{ aspectRatio: "3 / 2", backgroundColor: "#141414", overflow: "hidden" }}>
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
-                          src={car.img}
-                          alt={t.alt(model, colour)}
-                          width={900}
-                          height={600}
-                          loading="lazy"
-                          decoding="async"
-                          style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
-                        />
-                        <span className="listing-badge" style={{ zIndex: 1 }}>{cat.title}</span>
-                      </div>
-                      <div className="listing-body">
-                        <h3 className="listing-title">{`${model} · ${colour}`}</h3>
-                        <div className="listing-features">
-                          <span className="feature-tag">{t.seats(car.seats)}</span>
-                          <span className="feature-tag">{colour}</span>
-                          <span className="feature-tag">{t.minDaysTag}</span>
-                        </div>
-                        <ul className="listing-includes">
-                          {t.cardIncludes.map((i) => (
-                            <li key={i}>{i}</li>
-                          ))}
-                        </ul>
-                        <div className="listing-footer">
-                          <div>
-                            <div className="listing-price-from">{t.fromWord}</div>
-                            <div className="listing-price-amount">{`${t.eur(car.priceEur)} (${fmtMad(car.priceEur * MAD_PER_EUR)} MAD)`}</div>
-                            <div className="listing-price-unit">{t.perDayLine(car.priceEur, car.priceEur * RENTAL_MIN_DAYS)}</div>
-                          </div>
-                          <button
-                            className="btn btn-black"
-                            data-wa={t.waCar(model, colour, car.priceEur)}
-                            data-rental={JSON.stringify({
-                              model,
-                              colour,
-                              priceEur: car.priceEur,
-                              minDays: RENTAL_MIN_DAYS,
-                              deliveryOutsideMad: RENTAL_DELIVERY_OUTSIDE_MAD,
-                            })}
-                          >
-                            {t.book}
-                          </button>
-                        </div>
-                      </div>
-                    </div>
+                    <RentalModelCard
+                      key={m.model}
+                      title={model}
+                      badge={cat.title}
+                      tags={[t.seats(m.seats), t.minDaysTag]}
+                      includes={t.cardIncludes}
+                      fromWord={t.fromWord}
+                      price={`${t.eur(m.priceEur)} (${fmtMad(m.priceEur * MAD_PER_EUR)} MAD)`}
+                      perDayLine={t.perDayLine(m.priceEur, m.priceEur * RENTAL_MIN_DAYS)}
+                      weekLine={C.week(t.eur(m.priceEur * 7))}
+                      bookLabel={t.book}
+                      colourLabel={C.colour}
+                      variants={m.cars.map((car) => {
+                        const colour = rentalColour(car.colour, L);
+                        return {
+                          id: car.id,
+                          colourLabel: colour,
+                          swatch: RENTAL_SWATCH[car.colour] ?? "#888",
+                          img: car.img,
+                          alt: t.alt(model, colour),
+                          wa: t.waCar(model, colour, car.priceEur),
+                          rental: JSON.stringify({
+                            model,
+                            colour,
+                            priceEur: car.priceEur,
+                            minDays: RENTAL_MIN_DAYS,
+                            deliveryOutsideMad: RENTAL_DELIVERY_OUTSIDE_MAD,
+                          }),
+                        };
+                      })}
+                    />
                   );
                 })}
               </div>
@@ -217,6 +227,7 @@ export default async function LocalizedCarRentalPage({ params }: Props) {
           </section>
         );
       })}
+      </div>
 
       <section className="section" style={{ background: "var(--grey-100)" }}>
         <div className="container">
@@ -282,6 +293,7 @@ export default async function LocalizedCarRentalPage({ params }: Props) {
           </div>
         </div>
       </section>
+      <RentalStickyBar price={t.fromPerDay(VALS.from)} label={C.sticky} />
     </div>
   );
 }

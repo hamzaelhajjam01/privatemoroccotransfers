@@ -319,7 +319,7 @@ export default function Header() {
   return (
     <>
       <header className={cls}>
-        {!rentBarClosed && (
+        {!rentBarClosed && !onRentalPage && (
           <div
             className="rent-bar"
             role="region"

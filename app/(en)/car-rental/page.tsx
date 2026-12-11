@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
-import { rentalAlternates } from "@/lib/rental-i18n";
+import { rentalAlternates, RENTAL_CONV, RENTAL_SWATCH } from "@/lib/rental-i18n";
+import RentalModelCard from "@/components/RentalModelCard";
+import RentalStickyBar from "@/components/RentalStickyBar";
 import {
   RENTAL_CARS,
   RENTAL_MIN_DAYS,
@@ -107,6 +109,20 @@ const jsonLd = {
   ],
 };
 
+const CONV = RENTAL_CONV.en;
+const HERO = RENTAL_CARS.find((c) => c.id === "renault-clio-5-black") ?? RENTAL_CARS[0];
+
+/** One card per model and price; colours become swatches on the card. */
+function groupByModel(cars: typeof RENTAL_CARS) {
+  const out: { model: string; priceEur: number; seats: number; cars: typeof RENTAL_CARS }[] = [];
+  for (const c of cars) {
+    const g = out.find((x) => x.model === c.model && x.priceEur === c.priceEur);
+    if (g) g.cars.push(c);
+    else out.push({ model: c.model, priceEur: c.priceEur, seats: c.seats, cars: [c] });
+  }
+  return out;
+}
+
 const CATEGORIES: { key: RentalCategory; title: string; note: string }[] = [
   { key: "Economy", title: "Economy cars", note: "Easy to drive and park, ideal for cities and the coast." },
   { key: "Compact", title: "Compact", note: "The newest Renault Clio, comfortable on motorways." },
@@ -118,23 +134,37 @@ export default function CarRentalPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className="page-hero">
-        <div className="container">
-          <div className="breadcrumb">
-            <Link href="/">{"Home"}</Link>
-            <span className="breadcrumb-sep">{"/"}</span>
-            <span>{"Car Rental"}</span>
+      <div className="page-hero rental-hero">
+        <div className="container rental-hero-grid">
+          <div className="rental-hero-text">
+            <div className="breadcrumb">
+              <Link href="/">{"Home"}</Link>
+              <span className="breadcrumb-sep">{"/"}</span>
+              <span>{"Car Rental"}</span>
+            </div>
+            <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
+            <span className="section-label" style={{ color: "var(--gold)" }}>
+              {"Self-drive · Full insurance · Unlimited km"}
+            </span>
+            <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
+              {"Car Rental in Marrakech & Morocco"}
+            </h1>
+            <p className="hero-sub">
+              {`Rent a car from €${fromPrice} per day with full insurance and unlimited kilometres, delivered free to your hotel, riad or Marrakech airport.`}
+            </p>
+            <div className="rental-hero-cta">
+              <a href="#cars" className="btn btn-gold btn-lg">{CONV.chooseCar}</a>
+              <button className="btn btn-outline-white btn-lg" data-wa="Hello! I'd like to rent a car in Morocco. My dates are: ... Pickup place: ...">
+                {CONV.askWa}
+              </button>
+            </div>
+            <p className="rental-hero-rating"><span aria-hidden="true">★★★★★</span> {CONV.rating}</p>
           </div>
-          <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
-          <span className="section-label" style={{ color: "var(--gold)" }}>
-            {"Self-drive · Full insurance · Unlimited km"}
-          </span>
-          <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
-            {"Car Rental in Marrakech & Morocco"}
-          </h1>
-          <p className="hero-sub">
-            {`Rent a car from €${fromPrice} per day with full insurance and unlimited kilometres, delivered free to your hotel, riad or Marrakech airport.`}
-          </p>
+          <div className="rental-hero-photo">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={HERO.img} alt={`${HERO.model} rental car, from €${HERO.priceEur} per day in Marrakech`} width={900} height={600} fetchPriority="high" />
+            <span className="rental-hero-price">{`From €${fromPrice}`}<small>{"/day"}</small></span>
+          </div>
         </div>
       </div>
 
@@ -154,78 +184,57 @@ export default function CarRentalPage() {
         </div>
       </section>
 
+      <div id="cars" style={{ scrollMarginTop: "90px" }}>
       {CATEGORIES.map((cat) => {
-        const cars = RENTAL_CARS.filter((c) => c.category === cat.key);
-        if (cars.length === 0) return null;
+        const models = groupByModel(RENTAL_CARS.filter((c) => c.category === cat.key));
+        if (models.length === 0) return null;
         return (
           <section className="section" key={cat.key} style={{ paddingTop: 0 }}>
             <div className="container">
               <div className="section-header">
                 <div>
-                  <span className="section-label">{`From €${Math.min(...cars.map((c) => c.priceEur))} / day`}</span>
+                  <span className="section-label">{`From €${Math.min(...models.map((m) => m.priceEur))} / day`}</span>
                   <h2 className="heading-lg">{cat.title}</h2>
                   <p style={{ color: "var(--muted)", marginTop: "8px" }}>{cat.note}</p>
                 </div>
               </div>
               <div className="listing-grid">
-                {cars.map((car) => (
-                  <div className="listing-card" key={car.id}>
-                    <div
-                      className="listing-img"
-                      style={{ aspectRatio: "3 / 2", backgroundColor: "#141414", overflow: "hidden" }}
-                    >
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        src={car.img}
-                        alt={`${car.model} rental car in ${car.colour}, available in Marrakech`}
-                        width={900}
-                        height={600}
-                        loading="lazy"
-                        decoding="async"
-                        style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
-                      />
-                      <span className="listing-badge" style={{ zIndex: 1 }}>{cat.title}</span>
-                    </div>
-                    <div className="listing-body">
-                      <h3 className="listing-title">{`${car.model} · ${car.colour}`}</h3>
-                      <div className="listing-features">
-                        <span className="feature-tag">{`${car.seats} seats`}</span>
-                        <span className="feature-tag">{car.colour}</span>
-                        <span className="feature-tag">{`Min. ${RENTAL_MIN_DAYS} days`}</span>
-                      </div>
-                      <ul className="listing-includes">
-                        <li>{"Full insurance"}</li>
-                        <li>{"Unlimited km"}</li>
-                        <li>{"Free delivery in Marrakech"}</li>
-                      </ul>
-                      <div className="listing-footer">
-                        <div>
-                          <div className="listing-price-from">{"From"}</div>
-                          <div className="listing-price-amount">{`€${car.priceEur} (${fmtMad(car.priceEur * MAD_PER_EUR)} MAD)`}</div>
-                          <div className="listing-price-unit">{`per day · ${RENTAL_MIN_DAYS} days: €${car.priceEur * RENTAL_MIN_DAYS}`}</div>
-                        </div>
-                        <button
-                          className="btn btn-black"
-                          data-wa={`Hello! I'd like to rent the ${car.model} (${car.colour}, €${car.priceEur}/day). My dates are: ... Pickup place: ...`}
-                          data-rental={JSON.stringify({
-                            model: car.model,
-                            colour: car.colour,
-                            priceEur: car.priceEur,
-                            minDays: RENTAL_MIN_DAYS,
-                            deliveryOutsideMad: RENTAL_DELIVERY_OUTSIDE_MAD,
-                          })}
-                        >
-                          {"Book"}
-                        </button>
-                      </div>
-                    </div>
-                  </div>
+                {models.map((m) => (
+                  <RentalModelCard
+                    key={m.model}
+                    title={m.model}
+                    badge={cat.title}
+                    tags={[`${m.seats} seats`, `Min. ${RENTAL_MIN_DAYS} days`]}
+                    includes={["Full insurance", "Unlimited km", "Free delivery in Marrakech"]}
+                    fromWord="From"
+                    price={`€${m.priceEur} (${fmtMad(m.priceEur * MAD_PER_EUR)} MAD)`}
+                    perDayLine={`per day · ${RENTAL_MIN_DAYS} days: €${m.priceEur * RENTAL_MIN_DAYS}`}
+                    weekLine={CONV.week(`€${m.priceEur * 7}`)}
+                    bookLabel="Book"
+                    colourLabel={CONV.colour}
+                    variants={m.cars.map((car) => ({
+                      id: car.id,
+                      colourLabel: car.colour,
+                      swatch: RENTAL_SWATCH[car.colour] ?? "#888",
+                      img: car.img,
+                      alt: `${car.model} rental car in ${car.colour}, available in Marrakech`,
+                      wa: `Hello! I'd like to rent the ${car.model} (${car.colour}, €${car.priceEur}/day). My dates are: ... Pickup place: ...`,
+                      rental: JSON.stringify({
+                        model: car.model,
+                        colour: car.colour,
+                        priceEur: car.priceEur,
+                        minDays: RENTAL_MIN_DAYS,
+                        deliveryOutsideMad: RENTAL_DELIVERY_OUTSIDE_MAD,
+                      }),
+                    }))}
+                  />
                 ))}
               </div>
             </div>
           </section>
         );
       })}
+      </div>
 
       <section className="section" style={{ background: "var(--grey-100)" }}>
         <div className="container">
@@ -299,6 +308,7 @@ export default function CarRentalPage() {
           </div>
         </div>
       </section>
+      <RentalStickyBar price={`From €${fromPrice}/day`} label={CONV.sticky} />
     </>
   );
 }
