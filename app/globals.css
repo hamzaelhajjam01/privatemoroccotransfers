@@ -1661,3 +1661,60 @@ main section.marquee {
   .rent-sticky-price { font-size: 15px; }
   .rent-sticky .btn { padding: 12px 18px; }
 }
+
+/* Reviews section v2: rating badge, short headline quote, two more reviews, call to action */
+.rv2-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding-bottom: clamp(36px, 4vw, 64px); }
+.rv2 .label { display: block; letter-spacing: .14em; text-transform: uppercase; font-size: 14px; color: var(--gold); }
+.rv2-title { margin-top: 14px; font-size: clamp(34px, 4.2vw, 64px); line-height: 1.02; letter-spacing: -0.04em; font-weight: 500; }
+.rv2-badge { display: flex; align-items: center; gap: 18px; flex-shrink: 0; }
+.rv2-badge-txt { border-left: 1px solid var(--rule); padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+.rv2-badge-txt strong { display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 500; }
+.rv2-badge-txt > span { font-size: 15px; color: var(--muted); }
+.rv2 .rv2-badge .rev-stars { margin: 0; }
+.rv2 .rev-feature { align-items: start; }
+.rv2-quote { margin-top: 20px; font-size: clamp(26px, 2.6vw, 42px); line-height: 1.12; letter-spacing: -0.03em; max-width: 22ch; }
+.rv2-who { display: flex; align-items: center; gap: 16px; margin-top: 26px; }
+.rv2-who strong { display: block; font-weight: 500; font-size: 18px; letter-spacing: -0.02em; }
+.rv2-who div span { display: flex; align-items: center; gap: 6px; font-size: 15px; color: var(--muted); }
+.rv2-who.sm { margin-top: 0; min-width: 210px; }
+.rv2-who.sm strong { font-size: 16px; }
+.rv2-full { margin-top: 18px; }
+.rv2-full summary { display: inline-flex; gap: 8px; cursor: pointer; color: var(--gold); border-bottom: 1px solid currentColor; padding-bottom: 2px; list-style: none; }
+.rv2-full summary::-webkit-details-marker { display: none; }
+.rv2-full[open] summary span { transform: rotate(90deg); }
+.rv2-full p { margin-top: 14px; font-size: 16px; line-height: 1.5; color: var(--muted); max-width: 60ch; }
+.rv2-list { list-style: none; margin: 32px 0 0; padding: 0; }
+.rv2-list li { display: flex; align-items: center; gap: 24px; padding: 22px 0; border-top: 1px solid var(--rule); }
+.rv2-ex { border-left: 1px solid var(--rule); padding-left: 24px; }
+.rv2-ex p:first-child { font-size: 16px; line-height: 1.4; }
+.rv2-cta { display: flex; align-items: center; gap: 32px; margin-top: clamp(40px, 5vw, 72px); padding-top: clamp(28px, 3vw, 44px); border-top: 1px solid var(--rule); }
+.rv2-cta > div { flex: 1; }
+.rv2-cta-title { font-size: clamp(24px, 2.3vw, 36px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 500; }
+.rv2-cta-sub { margin-top: 8px; color: var(--muted); font-size: 16px; }
+.rv2 .rv2-btn { background: var(--gold); color: #000; border-color: var(--gold); white-space: nowrap; }
+.rv2 .rv2-btn:hover { background: #fff; border-color: #fff; color: #000; }
+.rv2-all { color: var(--gold); white-space: nowrap; }
+@media (max-width: 1000px) {
+  .rv2-head { flex-direction: column; align-items: flex-start; }
+  .rv2 .rev-feature-img { order: 0; }
+  .rv2-cta { flex-direction: column; align-items: stretch; text-align: left; }
+  .rv2 .rv2-btn { justify-content: center; }
+  .rv2-all { align-self: flex-start; }
+}
+@media (max-width: 600px) {
+  .rv2-list li { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .rv2-ex { border-left: 0; padding-left: 0; }
+}
+/* rotating headline review + photo */
+.rv2-slides { display: grid; }
+.rv2-slide { grid-area: 1 / 1; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .6s ease, transform .6s ease, visibility 0s .6s; }
+.rv2-slide.on { opacity: 1; visibility: visible; transform: none; transition: opacity .6s ease, transform .6s ease; }
+.rv2-dots { display: flex; gap: 8px; margin-top: 22px; }
+.rv2-dots button { width: 26px; height: 3px; padding: 0; border: 0; background: var(--rule); cursor: pointer; transition: background .3s, width .3s; }
+.rv2-dots button.on { background: var(--gold); width: 44px; }
+.rv2-dots button::before { content: ""; display: block; height: 24px; margin-top: -10px; }
+.rv2-media { margin: 0; display: grid; }
+.rv2-img { grid-area: 1 / 1; opacity: 0; transition: opacity .8s ease; position: relative; }
+.rv2-img.on { opacity: 1; }
+.rv2-img figcaption { position: absolute; left: 12px; bottom: 12px; font-size: 12px; padding: 4px 10px; background: rgba(0,0,0,.6); color: #fff; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { .rv2-slide, .rv2-slide.on, .rv2-img { transition: none; transform: none; } }

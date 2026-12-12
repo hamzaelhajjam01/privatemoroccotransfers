@@ -984,7 +984,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
       </section>
 
       {/* Real Google reviews (content/reviews.ts) */}
-      <Reviews items={getReviews(intlLang)} />
+      <Reviews items={getReviews(intlLang)} lang={intlLang} />
 
       {/* 9. FAQ Section (1:1 synced with FAQPage JSON-LD) */}
       {finalFaqs.length > 0 && (

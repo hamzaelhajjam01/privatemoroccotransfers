@@ -276,7 +276,7 @@ export default function FrenchHomePage() {
 
       <Fleet lang="fr" scroll />
 
-      <Reviews items={getReviews("fr")} />
+      <Reviews items={getReviews("fr")} lang="fr" />
 
       {/* Multi-Day Tours Banner */}
       <section className="section" style={{ background: "#0a0a0a", borderTop: "1px solid var(--rule-dark)", borderBottom: "1px solid var(--rule-dark)" }}>

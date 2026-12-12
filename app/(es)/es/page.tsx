@@ -253,7 +253,7 @@ export default function SpanishHomePage() {
 
       <Fleet lang="es" scroll />
 
-      <Reviews items={getReviews("es")} />
+      <Reviews items={getReviews("es")} lang="es" />
 
       <section className="cta-band">
         <div className="container">

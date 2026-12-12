@@ -247,7 +247,7 @@ export default function PortugueseHomePage() {
 
       <Fleet lang="pt" scroll />
 
-      <Reviews items={getReviews("pt")} />
+      <Reviews items={getReviews("pt")} lang="pt" />
 
       <section className="cta-band">
         <div className="container">

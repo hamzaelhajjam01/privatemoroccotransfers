@@ -956,7 +956,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
       </section>
 
       {/* Real Google reviews (content/reviews.ts) */}
-      <Reviews items={getReviews("fr")} />
+      <Reviews items={getReviews("fr")} lang="fr" />
 
       {/* FAQ Section */}
       <section id="route-faq" className="section" style={{ borderTop: "1px solid var(--rule)", scrollMarginTop: "112px" }}>

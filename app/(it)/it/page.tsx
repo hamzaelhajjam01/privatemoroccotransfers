@@ -247,7 +247,7 @@ export default function ItalianHomePage() {
 
       <Fleet lang="it" scroll />
 
-      <Reviews items={getReviews("it")} />
+      <Reviews items={getReviews("it")} lang="it" />
 
       <section className="cta-band">
         <div className="container">

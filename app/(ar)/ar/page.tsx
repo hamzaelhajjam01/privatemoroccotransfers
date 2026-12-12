@@ -210,7 +210,7 @@ export default function ArabicHomePage() {
 
       <Fleet lang="ar" scroll />
 
-      <Reviews items={getReviews("ar")} />
+      <Reviews items={getReviews("ar")} lang="ar" />
 
       <section className="cta-band">
         <div className="container">

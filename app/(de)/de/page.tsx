@@ -247,7 +247,7 @@ export default function GermanHomePage() {
 
       <Fleet lang="de" scroll />
 
-      <Reviews items={getReviews("de")} />
+      <Reviews items={getReviews("de")} lang="de" />
 
       <section className="cta-band">
         <div className="container">

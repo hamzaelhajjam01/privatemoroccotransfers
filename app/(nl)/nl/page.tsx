@@ -247,7 +247,7 @@ export default function DutchHomePage() {
 
       <Fleet lang="nl" scroll />
 
-      <Reviews items={getReviews("nl")} />
+      <Reviews items={getReviews("nl")} lang="nl" />
 
       <section className="cta-band">
         <div className="container">
