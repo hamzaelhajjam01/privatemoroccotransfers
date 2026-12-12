@@ -42,7 +42,7 @@ export type TripFinderI18n = {
     fixedPricePerVehicle: string;
     upToSeats: (max: number) => string;
     vehiclePrefix: string;
-    fromPrice: (p: number) => string;
+    fromPrice: (p: string) => string;
     min: string;
     hours: string;
   };
@@ -126,7 +126,7 @@ export type TripFinderI18n = {
     finePrint: string;
     startAgain: string;
   };
-  waMsg: (p: { typeName: string; route: string; pax: number; comfort: string; car: string; when: string; price: number }) => string;
+  waMsg: (p: { typeName: string; route: string; pax: number; comfort: string; car: string; when: string; price: string }) => string;
   back: string;
   edit: string;
   routeInfoTexts: {
@@ -141,7 +141,7 @@ export type TripFinderI18n = {
   };
   projTexts: {
     subTrip: string;
-    fromFixed: (price: number) => string;
+    fromFixed: (price: string) => string;
   };
 };
 
@@ -236,7 +236,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "estimated price per vehicle",
       upToSeats: (max) => `Up to ${max} seats`,
       vehiclePrefix: "Vehicle",
-      fromPrice: (p) => `From €${p}`,
+      fromPrice: (p) => `From ${p}`,
       min: "min",
       hours: "h",
     },
@@ -324,7 +324,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Start again",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hello Private Morocco Transfers! 👋\nI'd like an estimated price for:\n• ${typeName}: ${route}\n• Travellers: ${pax}\n• Vehicle: ${comfort} (${car})\n• When: ${when}\nTrip finder estimate: from €${price}\nIs a driver available?`,
+      `Hello Private Morocco Transfers! 👋\nI'd like an estimated price for:\n• ${typeName}: ${route}\n• Travellers: ${pax}\n• Vehicle: ${comfort} (${car})\n• When: ${when}\nTrip finder estimate: from ${price}\nIs a driver available?`,
     back: "← Back",
     edit: "← Edit",
     routeInfoTexts: {
@@ -339,7 +339,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "Estimated price · same driver · fuel & tolls included",
-      fromFixed: (price) => `From €${price} est.`,
+      fromFixed: (price) => `From ${price} est.`,
     },
   },
 
@@ -433,7 +433,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "tarif estimé par véhicule",
       upToSeats: (max) => `Jusqu'à ${max} places`,
       vehiclePrefix: "Véhicule",
-      fromPrice: (p) => `Dès ${p} €`,
+      fromPrice: (p) => `Dès ${p}`,
       min: "min",
       hours: "h",
     },
@@ -521,7 +521,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Recommencer",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Bonjour Private Morocco Transfers ! 👋\nJe souhaite réserver :\n• ${typeName} : ${route}\n• Voyageurs : ${pax}\n• Véhicule : ${comfort} (${car})\n• Date : ${when}\nEstimation Simulateur : dès ${price} €\nAvez-vous un chauffeur disponible ?`,
+      `Bonjour Private Morocco Transfers ! 👋\nJe souhaite réserver :\n• ${typeName} : ${route}\n• Voyageurs : ${pax}\n• Véhicule : ${comfort} (${car})\n• Date : ${when}\nEstimation Simulateur : dès ${price}\nAvez-vous un chauffeur disponible ?`,
     back: "← Retour",
     edit: "← Modifier",
     routeInfoTexts: {
@@ -536,7 +536,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "Tarif estimé · même chauffeur · carburant & péages inclus",
-      fromFixed: (price) => `Dès ${price} € estimé`,
+      fromFixed: (price) => `Dès ${price} estimé`,
     },
   },
 
@@ -630,7 +630,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "precio estimado por vehículo",
       upToSeats: (max) => `Hasta ${max} plazas`,
       vehiclePrefix: "Vehículo",
-      fromPrice: (p) => `Desde ${p} €`,
+      fromPrice: (p) => `Desde ${p}`,
       min: "min",
       hours: "h",
     },
@@ -718,7 +718,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Volver a empezar",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `¡Hola Private Morocco Transfers! 👋\nMe gustaría consultar el precio estimado para:\n• ${typeName}: ${route}\n• Pasajeros: ${pax}\n• Vehículo: ${comfort} (${car})\n• Fecha: ${when}\nEstimación del buscador: desde ${price} €\n¿Tienen un chófer disponible?`,
+      `¡Hola Private Morocco Transfers! 👋\nMe gustaría consultar el precio estimado para:\n• ${typeName}: ${route}\n• Pasajeros: ${pax}\n• Vehículo: ${comfort} (${car})\n• Fecha: ${when}\nEstimación del buscador: desde ${price}\n¿Tienen un chófer disponible?`,
     back: "← Atrás",
     edit: "← Modificar",
     routeInfoTexts: {
@@ -733,7 +733,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "Precio estimado · mismo chófer · combustible y peajes incluidos",
-      fromFixed: (price) => `Desde ${price} € est.`,
+      fromFixed: (price) => `Desde ${price} est.`,
     },
   },
 
@@ -827,7 +827,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "prezzo stimato per veicolo",
       upToSeats: (max) => `Fino a ${max} posti`,
       vehiclePrefix: "Veicolo",
-      fromPrice: (p) => `Da ${p} €`,
+      fromPrice: (p) => `Da ${p}`,
       min: "min",
       hours: "h",
     },
@@ -915,7 +915,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Ricomincia",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Buongiorno Private Morocco Transfers! 👋\nVorrei richiedere il prezzo stimato per:\n• ${typeName}: ${route}\n• Passeggeri: ${pax}\n• Veicolo: ${comfort} (${car})\n• Periodo: ${when}\nStima preventivo: da ${price} €\nAvete un autista disponibile?`,
+      `Buongiorno Private Morocco Transfers! 👋\nVorrei richiedere il prezzo stimato per:\n• ${typeName}: ${route}\n• Passeggeri: ${pax}\n• Veicolo: ${comfort} (${car})\n• Periodo: ${when}\nStima preventivo: da ${price}\nAvete un autista disponibile?`,
     back: "← Indietro",
     edit: "← Modifica",
     routeInfoTexts: {
@@ -930,7 +930,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "Prezzo stimato · stesso autista · carburante e pedaggi inclusi",
-      fromFixed: (price) => `Da ${price} € stimato`,
+      fromFixed: (price) => `Da ${price} stimato`,
     },
   },
 
@@ -1024,7 +1024,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "geschätzter Preis pro Fahrzeug",
       upToSeats: (max) => `Bis zu ${max} Sitze`,
       vehiclePrefix: "Fahrzeug",
-      fromPrice: (p) => `Ab ${p} €`,
+      fromPrice: (p) => `Ab ${p}`,
       min: "Min.",
       hours: "Std.",
     },
@@ -1112,7 +1112,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Neu starten",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hallo Private Morocco Transfers! 👋\nIch hätte gerne ein Preisangebot für:\n• ${typeName}: ${route}\n• Reisende: ${pax}\n• Fahrzeug: ${comfort} (${car})\n• Reisezeitraum: ${when}\nReise-Finder Schätzung: ab ${price} €\nIst ein Fahrer verfügbar?`,
+      `Hallo Private Morocco Transfers! 👋\nIch hätte gerne ein Preisangebot für:\n• ${typeName}: ${route}\n• Reisende: ${pax}\n• Fahrzeug: ${comfort} (${car})\n• Reisezeitraum: ${when}\nReise-Finder Schätzung: ab ${price}\nIst ein Fahrer verfügbar?`,
     back: "← Zurück",
     edit: "← Anpassen",
     routeInfoTexts: {
@@ -1127,7 +1127,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "Geschätzter Preis · derselbe Fahrer · Maut & Treibstoff inklusive",
-      fromFixed: (price) => `Ab ${price} € geschätzt`,
+      fromFixed: (price) => `Ab ${price} geschätzt`,
     },
   },
 
@@ -1221,7 +1221,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "سعر تقديري للسيارة بالكامل",
       upToSeats: (max) => `حتى ${max} مقاعد`,
       vehiclePrefix: "نوع السيارة",
-      fromPrice: (p) => `ابتداءً من ${p} €`,
+      fromPrice: (p) => `ابتداءً من ${p}`,
       min: "دقيقة",
       hours: "ساعة",
     },
@@ -1309,7 +1309,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "البدء من جديد",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `السلام عليكم Private Morocco Transfers! 👋\nأود الاستفسار عن السعر التقديري لخدمة:\n• ${typeName}: ${route}\n• عدد الركاب: ${pax}\n• السيارة: ${comfort} (${car})\n• الموعد: ${when}\nتقدير الحساب: ابتداءً من ${price}€\nهل يتوفر سائق لهذه الرحلة؟`,
+      `السلام عليكم Private Morocco Transfers! 👋\nأود الاستفسار عن السعر التقديري لخدمة:\n• ${typeName}: ${route}\n• عدد الركاب: ${pax}\n• السيارة: ${comfort} (${car})\n• الموعد: ${when}\nتقدير الحساب: ابتداءً من ${price}\nهل يتوفر سائق لهذه الرحلة؟`,
     back: "رجوع ←",
     edit: "تعديل ←",
     routeInfoTexts: {
@@ -1324,7 +1324,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "سعر تقديري · نفس السائق · الوقود ورسوم الطرق مشمولة",
-      fromFixed: (price) => `ابتداءً من ${price} € تقديري`,
+      fromFixed: (price) => `ابتداءً من ${price} تقديري`,
     },
   },
 
@@ -1418,7 +1418,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "preço estimado por veículo",
       upToSeats: (max) => `Até ${max} lugares`,
       vehiclePrefix: "Veículo",
-      fromPrice: (p) => `Desde ${p} €`,
+      fromPrice: (p) => `Desde ${p}`,
       min: "min",
       hours: "h",
     },
@@ -1506,7 +1506,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Começar de novo",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Olá Private Morocco Transfers! 👋\nGostaria de consultar o preço estimado para:\n• ${typeName}: ${route}\n• Passageiros: ${pax}\n• Veículo: ${comfort} (${car})\n• Data: ${when}\nEstimativa do simulador: desde ${price} €\nTêm um motorista disponível?`,
+      `Olá Private Morocco Transfers! 👋\nGostaria de consultar o preço estimado para:\n• ${typeName}: ${route}\n• Passageiros: ${pax}\n• Veículo: ${comfort} (${car})\n• Data: ${when}\nEstimativa do simulador: desde ${price}\nTêm um motorista disponível?`,
     back: "← Voltar",
     edit: "← Alterar",
     routeInfoTexts: {
@@ -1521,7 +1521,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "Preço estimado · mesmo motorista · combustível e portagens incluídos",
-      fromFixed: (price) => `Desde ${price} € estimado`,
+      fromFixed: (price) => `Desde ${price} estimado`,
     },
   },
 
@@ -1615,7 +1615,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       fixedPricePerVehicle: "geschatte prijs per voertuig",
       upToSeats: (max) => `Tot ${max} zitplaatsen`,
       vehiclePrefix: "Voertuig",
-      fromPrice: (p) => `Vanaf €${p}`,
+      fromPrice: (p) => `Vanaf ${p}`,
       min: "min",
       hours: "u",
     },
@@ -1703,7 +1703,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Opnieuw beginnen",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hallo Private Morocco Transfers! 👋\nIk wil graag een geschatte prijs opvragen voor:\n• ${typeName}: ${route}\n• Reizigers: ${pax}\n• Voertuig: ${comfort} (${car})\n• Wanneer: ${when}\nReisplanner schatting: vanaf €${price}\nIs er een chauffeur beschikbaar?`,
+      `Hallo Private Morocco Transfers! 👋\nIk wil graag een geschatte prijs opvragen voor:\n• ${typeName}: ${route}\n• Reizigers: ${pax}\n• Voertuig: ${comfort} (${car})\n• Wanneer: ${when}\nReisplanner schatting: vanaf ${price}\nIs er een chauffeur beschikbaar?`,
     back: "← Terug",
     edit: "← Wijzigen",
     routeInfoTexts: {
@@ -1718,7 +1718,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
     },
     projTexts: {
       subTrip: "Geschatte prijs · dezelfde chauffeur · brandstof & tol inbegrepen",
-      fromFixed: (price) => `Vanaf €${price} geschat`,
+      fromFixed: (price) => `Vanaf ${price} geschat`,
     },
   },
 };

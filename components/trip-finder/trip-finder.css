@@ -337,7 +337,7 @@
 .tf .shade{position:fixed;top:0;bottom:auto;height:35svh;pointer-events:none;background:linear-gradient(180deg,rgba(18,20,24,0) 0%,rgba(18,20,24,0) 78%,rgba(18,20,24,1) 100%)}
 .tf.showmode .shade{height:44svh}
 .tf .stage{position:fixed;top:35svh;bottom:0;left:0;right:0;z-index:1;padding-top:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--bg);transition:none}
-.tf.showmode .stage{top:44svh}
+.tf.showmode .stage{top:44svh;padding-top:0}
 /* content scrolling up under the frozen top half fades out instead of being cut by a hard edge */
 .tf .stage::before{content:"";position:sticky;top:0;display:block;grid-area:1/1;align-self:start;height:18px;z-index:5;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(18,20,24,0) 100%)}
 .tf .step{padding:16px 16px calc(32px + env(safe-area-inset-bottom,0px));gap:14px;background:none}
@@ -355,3 +355,36 @@
 .tf .deck.horiz .dk-back.b1{transform:translate(-10px,8px) rotate(-2.5deg) scale(.96)}
 .tf .deck.horiz .dk-back.b2{transform:translate(10px,12px) rotate(2deg) scale(.93)}
 .tf .ring span{white-space:nowrap}
+
+/* ---- return trip, luggage, dates, rental (trip finder v2) ---- */
+.tf .btn[disabled]{opacity:.45;pointer-events:none}
+.tf .tf-ret{margin-top:14px}
+.tf .tf-note{font-size:13px;line-height:1.45;color:var(--grey);margin:0}
+.tf .tf-note[hidden]{display:none}
+.tf .tf-err{color:#e07a5f}
+.tf .tf-bags{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line-2);padding-top:12px}
+.tf .tf-step{display:inline-flex;align-items:center;gap:14px}
+.tf .tf-step b{min-width:2ch;text-align:center;font-size:20px;font-weight:500;color:var(--white)}
+.tf .tf-dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:6px}
+.tf .tf-dates input{color-scheme:dark}
+.tf .tf-or{margin:22px 0 2px;color:var(--grey)}
+.tf .chips .chip{white-space:nowrap}
+.tf .tf-step .pm{width:40px;height:40px;font-size:20px}
+.tf .chip.tf-more{border-style:dashed;color:var(--copper-hi)}
+.tf .tf-cta{margin-top:18px;margin-bottom:6px}
+.tf .tf-rated{margin:10px 0 0;font-size:13px;color:#c9c6bf;text-align:center}
+.tf .tf-rated .st{color:var(--copper-hi);letter-spacing:2px}
+.tf .tf-mail{border:1px solid var(--line-2);padding:14px 16px}
+.tf .tf-mail summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.tf .tf-mail summary::-webkit-details-marker{display:none}
+.tf .tf-mail summary::after{content:"+";margin-left:auto;color:var(--copper-hi);font-size:18px}
+.tf .tf-mail[open] summary::after{content:"−"}
+.tf .tf-mail[open] .mail{margin-top:14px}
+.tf .tf-mail .mail{border:0;padding:0;background:none}
+.tf .tf-addbox{display:inline-flex;gap:6px;flex:1 1 260px;min-width:0}
+.tf .tf-addbox input{flex:1;min-width:0;font:inherit;font-size:16px;color:var(--white);background:#0e1013;border:1px solid var(--copper-hi);padding:8px 12px;outline:none}
+.tf .price .v.req{font-size:clamp(30px,6vw,44px);line-height:1.1}
+.tf .fld textarea{font:inherit;font-size:16px;color:var(--white);background:#0e1013;border:1px solid var(--line-2);padding:12px 14px;outline:none;resize:vertical;width:100%}
+.tf .fld textarea:focus{border-color:var(--copper-hi)}
+.tf .chips.tf-full .chip:not(.sel):not(.tf-more){opacity:.4;pointer-events:none}
+.tf .pm[disabled]{opacity:.3;pointer-events:none}
