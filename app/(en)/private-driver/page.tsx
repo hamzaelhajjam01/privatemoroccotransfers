@@ -137,6 +137,11 @@ export default function PrivateDriverPage() {
           <p className="statement" style={{ marginBottom: "20px" }}>
             {"Every price is per vehicle and includes the driver, fuel and all highway tolls. There is no deposit for trips under €500: you pay your driver directly on arrival in euros, dirhams, dollars or pounds. Your driver knows the roads, the viewpoints and the best stops, so you see more and worry about nothing."}
           </p>
+          <p className="statement" style={{ marginBottom: "20px" }}>
+            {"Traveling from the US? Read our "}
+            <Link href="/blog/private-driver-morocco-guide">{"guide to hiring a private driver in Morocco for American travelers"}</Link>
+            {": arriving in Casablanca, paying in dollars, tipping and more."}
+          </p>
         </div>
       </section>
 

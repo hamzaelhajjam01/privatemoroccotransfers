@@ -75,6 +75,28 @@ export default function BlogPage() {
       <section className="section">
         <div className="container">
           <div className="blog-grid">
+            <div className="blog-card" data-category="faq">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["private-driver-morocco-guide"]})` }}></div>
+              <span className="blog-tag">
+                {"Driver FAQ"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/private-driver-morocco-guide">
+                  {"Hiring a Private Driver in Morocco: A Guide for US Travelers"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"Costs, what's included, arriving in Casablanca, paying in dollars and tipping: what American travelers should know before hiring a driver."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-12"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
             <div className="blog-card" data-category="tips">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["rent-a-car-in-morocco"]})` }}></div>
               <span className="blog-tag">

@@ -17,6 +17,7 @@ import * as CasablancaToMarrakech from "@/content/blog/casablanca-to-marrakech";
 import * as MarrakechToFes from "@/content/blog/marrakech-to-fes";
 import * as HowToGetToChefchaouen from "@/content/blog/how-to-get-to-chefchaouen";
 import * as RentACarInMorocco from "@/content/blog/rent-a-car-in-morocco";
+import * as PrivateDriverMoroccoGuide from "@/content/blog/private-driver-morocco-guide";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -33,6 +34,7 @@ const PAGES = {
   "marrakech-to-fes": MarrakechToFes,
   "how-to-get-to-chefchaouen": HowToGetToChefchaouen,
   "rent-a-car-in-morocco": RentACarInMorocco,
+  "private-driver-morocco-guide": PrivateDriverMoroccoGuide,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -57,6 +59,7 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "marrakech-to-fes": { published: "2026-11-29", modified: "2026-11-29", section: "Route Guides" },
   "how-to-get-to-chefchaouen": { published: "2026-12-01", modified: "2026-12-01", section: "Route Guides" },
   "rent-a-car-in-morocco": { published: "2026-12-05", modified: "2026-12-05", section: "Morocco Tips" },
+  "private-driver-morocco-guide": { published: "2026-12-12", modified: "2026-12-12", section: "Driver FAQ" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;
