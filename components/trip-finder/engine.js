@@ -120,8 +120,11 @@ const MAX_PAX=12, MAX_BAGS=14;
 const CLASSES=[
   {max:4,bags:3,key:"sedan",name:T.classes.sedan,cars:["Škoda Octavia","Mercedes E-Class","BMW 5 Series"],hero:"Mercedes E-Class",m:1},
   {max:7,bags:6,key:"van",name:T.classes.van,cars:["Renault Trafic","Ford Tourneo","Mercedes Vito"],hero:"Mercedes Vito",m:1.4},
-  {max:12,bags:14,key:"minibus",name:T.classes.minibus,cars:["Ford Transit","Mercedes Sprinter","Mercedes Sprinter"],hero:"Mercedes Sprinter",m:1.9}
+  {max:12,bags:14,key:"minibus",name:T.classes.minibus,cars:["Mercedes Sprinter","Mercedes Sprinter","Mercedes Sprinter"],hero:"Mercedes Sprinter",m:1.9}
 ];
+/* groups of 8–12 get one vehicle (Mercedes Sprinter at the listed minibus price): no comfort step */
+const oneTier=()=>cls().key==="minibus";
+const comfortKey=()=>oneTier()?"value":S.comfort;
 const CARFILE={"Škoda Octavia":"skoda-octavia","Hyundai Tucson":"hyundai-tucson","Mercedes E-Class":"mercedes-e-class","BMW 5 Series":"bmw-5-series","Toyota Prado":"toyota-prado","Renault Trafic":"renault-trafic","Ford Tourneo":"ford-tourneo","Mercedes Vito":"mercedes-vito","Ford Transit":"ford-transit","Mercedes Sprinter":"mercedes-sprinter"};
 const COMFORT=T.comfort.map((c,i)=>({k:c.k,n:c.n,d:c.d,m:[1,1.15,1.45][i]}));
 const TYPES={...T.types,rental:{n:X.rentalType.n,d:X.rentalType.d,e:""}};
@@ -431,18 +434,18 @@ function quote(){
   if(isTransfer()){ const L=curLeg()||{km:0,dur:"",r:null}; km=L.km; dur=L.dur; listed=L.r?rowPrice(L.r,c.key):null; base=estimate(km,c.key);
     if(S.type==="city"){an=nameOf(S.from);bn=nameOf(S.to);} else {an=isCustom(S.airport)?nameOf(S.airport):nameOf(S.airport+"_ap");bn=S.dest==="local"?T.steps.s2.yourHotel:nameOf(S.dest);}
     route=`${an} → ${bn}`;
-    if(hasCustom()){ const ci0=COMFORT.findIndex(x=>x.k===S.comfort);
-      return {request:true,price:0,parts:[[0]],one:0,back:0,ret:S.ret,km:0,dur:"",route,an,bn,car:c.cars[ci0],cname:c.name,comfort:COMFORT[ci0].n,tour:false}; } }
+    if(hasCustom()){ const ci0=COMFORT.findIndex(x=>x.k===comfortKey());
+      return {request:true,price:0,parts:[[0]],one:0,back:0,ret:S.ret,km:0,dur:"",route,an,bn,car:c.cars[ci0],cname:c.name,comfort:oneTier()?c.name:COMFORT[ci0].n,tour:false}; } }
   else if(S.type==="day"){km=DAY[S.day].km;dur=hrs(km).replace("~","");base=DAY[S.day].p;an=CITIES.RAK;bn=DAY[S.day].n;route=`${an} → ${bn}`;}
   else{base=S.days*TOUR_PER_DAY;km=S.days*260;an=CITIES[S.start];
     if(S.tourCustom){ route=`${X.customTour(S.days)}: ${[S.start,...S.stops].map(nameOf).join(" → ")}`; bn=nameOf(S.stops[S.stops.length-1]); }
     else { route=`${T.tours.sameDriver(S.days)} (${CITIES[S.start]})`; bn=T.tours.loop(S.days); } }
-  const ci=COMFORT.findIndex(x=>x.k===S.comfort);
+  const ci=COMFORT.findIndex(x=>x.k===comfortKey());
   const perVehicle=listed??(isTransfer()?base:base*c.m);
   const one=ci===0&&listed!=null?listed:r5(perVehicle*COMFORT[ci].m);
   /* return trip: 5% off the return leg, as in the offer bar */
   const ret=isTransfer()&&S.ret, backLeg=ret?Math.round(one*.95):0;
-  return {price:one+backLeg,parts:ret?[[one],[backLeg]]:[[one]],one,back:backLeg,ret,km,dur,route,an,bn,car:c.cars[ci],cname:c.name,comfort:COMFORT[ci].n,tour:S.type==="tour"};
+  return {price:one+backLeg,parts:ret?[[one],[backLeg]]:[[one]],one,back:backLeg,ret,km,dur,route,an,bn,car:c.cars[ci],cname:c.name,comfort:oneTier()?c.name:COMFORT[ci].n,tour:S.type==="tour"};
 }
 function routeKeys(){
   const st=S.stops.filter(k=>!isCustom(k));
@@ -752,7 +755,7 @@ const sComfort={ ok:()=>!!S.comfort, cam:()=>{const c=cls(),car=S.comfort?c.cars
     b.onmouseenter=()=>{clearTimeout(ht);ht=later(()=>{vehicle(car,tn,false);setCap(c.name,car);},140);};
     b.onclick=()=>{S.comfort=b.dataset.c;pick(b);vehicle(car,tn,false);setCap(c.name,car);auto(1400);};});}
 };
-const sWhen={ ok:()=>!!S.when, cam:()=>{ if(W){const c=cls(),car=c.cars[COMFORT.findIndex(x=>x.k===S.comfort)],fresh=W.mode()!=="show"; W.toShow("car",()=>vehicle(car,tierName(S.comfort),fresh));} },
+const sWhen={ ok:()=>!!S.when, cam:()=>{ if(W){const c=cls(),car=c.cars[COMFORT.findIndex(x=>x.k===comfortKey())],fresh=W.mode()!=="show"; W.toShow("car",()=>vehicle(car,oneTier()?"":tierName(S.comfort),fresh));} },
   html:()=>{ const t=isoToday(), r=isTransfer()&&S.ret;
     return `${H(T.steps.s5.title)}
     <p class="sub a">${T.steps.s5.subtitle}</p>
@@ -816,7 +819,7 @@ const sRentCar={ ok:()=>!!S.rcar,
     b.onclick=()=>{S.rcar=c.id;pick(b);rentCard(c,false);setCap(X.rental.cats[c.category],c.model);auto(900,runLoading);};});}
 };
 const DRIVER_FLOW=[sType,sRoute,sPax,sComfort,sWhen], RENT_FLOW=[sType,sRentWhere,sRentCar];
-const flow=()=>S.type==="rental"?RENT_FLOW:DRIVER_FLOW;
+const flow=()=>S.type==="rental"?RENT_FLOW:oneTier()?DRIVER_FLOW.filter(s=>s!==sComfort):DRIVER_FLOW;
 
 function seats(){const c=cls();return Array.from({length:c.max},(_,i)=>`<i class="${i<S.pax?"on":""}"></i>`).join("");}
 function pick(b){b.parentElement.querySelectorAll(".row").forEach(r=>{r.classList.remove("sel");r.setAttribute("aria-pressed","false")});b.classList.add("sel");b.setAttribute("aria-pressed","true");}
