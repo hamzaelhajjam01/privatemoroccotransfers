@@ -219,7 +219,7 @@ const W = (() => {
   const vis={a:1}; const setA=()=>{};
   /* ---- vehicle deck: a stack of dark cards, the top one falls away to reveal the next ---- */
   const deckEl=$("#deck"), stackEl=deckEl.querySelector(".dk-stack"), ambEls=[...deckEl.querySelectorAll(".dk-amb")];
-  const DK={top:null,name:null,amb:0};
+  const DK={top:null,name:null,tier:"",amb:0};
   function deckLayout(){const W=deckEl.clientWidth,H=deckEl.clientHeight; if(!W||!H) return;
     const wideNow=W>1023, x0=wideNow?(isRTL?0:Math.min(580,W*.5)):0, top=wideNow?84:58, bot=wideNow?H-40:H-14;
     const panelW=wideNow?(W-Math.min(580,W*.5)):W;
@@ -246,8 +246,9 @@ const W = (() => {
   function setAmb(name,info){const n=ambEls[DK.amb^1]; n.style.backgroundImage=`url(${carSrc(name,info)})`; n.classList.add("on"); ambEls[DK.amb].classList.remove("on"); DK.amb^=1;}
   function idle(el){ /* no looping motion: the card stays still once it lands */ }
   function deckShow(name,info){ deckLayout();
-    if(DK.top&&DK.name===name){ if(info) deckInfo(info); return; }
-    const old=DK.top, el=cardEl(name,info); DK.top=el; DK.name=name; setAmb(name,info);
+    const tier=info&&info.tier||"";
+    if(DK.top&&DK.name===name&&(DK.tier===tier||!tier||!DK.tier)){ if(info) deckInfo(info); DK.tier=tier||DK.tier; return; }
+    const old=DK.top, el=cardEl(name,info); DK.top=el; DK.name=name; DK.tier=tier; setAmb(name,info);
     stackEl.appendChild(el); deckLayout(); el.querySelector("img").addEventListener("load",deckLayout,{once:true});
     if(!G||reduce){ if(old) old.remove(); return; }
     if(old){ G.killTweensOf(old); G.killTweensOf(old.querySelector("img"));
@@ -596,7 +597,7 @@ function projRental(c){ const key="r|"+c.id; if(key===pjKey) return; pjKey=key; 
     <div class="pj-sub">${X.rental.cats[c.category]||c.category} · ${X.fromPerDay(fmt(c.priceEur))}</div><div class="pj-rule"></div>
     <div class="pj-row"><span class="it">${PI.seat}<b>${X.rental.seats(c.seats)}</b></span><span class="sep"></span><span class="it">${PI.shield}<b>${X.rental.includes[0]}</b></span></div>`);
   requestAnimationFrame(()=>animate(false)); }
-const tierOf=car=>{const c=cls(),i=c.cars.indexOf(car);return i>=0?COMFORT[i].n:"";};
+const tierName=k=>(COMFORT.find(x=>x.k===k)||{}).n||"";
 function vehicle(car,tier,fresh){ if(!W) return; W.showCar(car,carInfo(car,tier)); later(()=>projVehicle(car,tier),fresh?750:350); }
 
 /* ---------- email quote + marketing consent ---------- */
@@ -742,16 +743,16 @@ const sPax={ ok:()=>true, cam:()=>{ setCap(`${cls().name} · ${T.labels.upToSeat
 };
 /* the estimate this trip would have at a given comfort level (shown on the comfort rows) */
 const priceAt=k=>{const was=S.comfort; S.comfort=k; const q=quote(); S.comfort=was; return q.price;};
-const sComfort={ ok:()=>!!S.comfort, cam:()=>{const c=cls(),car=S.comfort?c.cars[COMFORT.findIndex(x=>x.k===S.comfort)]:c.cars[2];setCap(c.name,car); if(W){const fresh=W.mode()!=="show"; W.toShow("podium",()=>vehicle(car,S.comfort?tierOf(car):"",fresh));}},
+const sComfort={ ok:()=>!!S.comfort, cam:()=>{const c=cls(),car=S.comfort?c.cars[COMFORT.findIndex(x=>x.k===S.comfort)]:c.cars[2];setCap(c.name,car); if(W){const fresh=W.mode()!=="show"; W.toShow("podium",()=>vehicle(car,tierName(S.comfort),fresh));}},
   html:()=>{const c=cls();return `${H(T.steps.s4.title)}
     <p class="sub a">${T.steps.s4.subtitle(S.pax, c.name)}</p>
     ${rowsHTML(COMFORT.map((o,i)=>({k:o.k,n:o.n,d:`${c.cars[i]} · ${o.d}`,e:hasCustom()?"":fmt(priceAt(o.k))})),S.comfort,"c")}`;},
   bind(el){const c=cls();let ht;el.querySelectorAll("[data-c]").forEach(b=>{
-    const car=c.cars[COMFORT.findIndex(x=>x.k===b.dataset.c)];
-    b.onmouseenter=()=>{clearTimeout(ht);ht=later(()=>{vehicle(car,tierOf(car),false);setCap(c.name,car);},140);};
-    b.onclick=()=>{S.comfort=b.dataset.c;pick(b);vehicle(car,tierOf(car),false);setCap(c.name,car);auto(1400);};});}
+    const car=c.cars[COMFORT.findIndex(x=>x.k===b.dataset.c)], tn=tierName(b.dataset.c);
+    b.onmouseenter=()=>{clearTimeout(ht);ht=later(()=>{vehicle(car,tn,false);setCap(c.name,car);},140);};
+    b.onclick=()=>{S.comfort=b.dataset.c;pick(b);vehicle(car,tn,false);setCap(c.name,car);auto(1400);};});}
 };
-const sWhen={ ok:()=>!!S.when, cam:()=>{ if(W){const c=cls(),car=c.cars[COMFORT.findIndex(x=>x.k===S.comfort)],fresh=W.mode()!=="show"; W.toShow("car",()=>vehicle(car,tierOf(car),fresh));} },
+const sWhen={ ok:()=>!!S.when, cam:()=>{ if(W){const c=cls(),car=c.cars[COMFORT.findIndex(x=>x.k===S.comfort)],fresh=W.mode()!=="show"; W.toShow("car",()=>vehicle(car,tierName(S.comfort),fresh));} },
   html:()=>{ const t=isoToday(), r=isTransfer()&&S.ret;
     return `${H(T.steps.s5.title)}
     <p class="sub a">${T.steps.s5.subtitle}</p>
