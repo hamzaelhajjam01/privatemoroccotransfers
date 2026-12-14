@@ -75,6 +75,28 @@ export default function BlogPage() {
       <section className="section">
         <div className="container">
           <div className="blog-grid">
+            <div className="blog-card" data-category="route">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["morocco-itinerary-private-driver"]})` }}></div>
+              <span className="blog-tag">
+                {"Route Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/morocco-itinerary-private-driver">
+                  {"7-Day & 10-Day Morocco Itinerary with a Private Driver (2026)"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"Day-by-day Marrakech, Atlas, Sahara, Fes and Chefchaouen routes plus 2026 private vehicle prices and booking tips."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-14"}
+                </span>
+                <span>
+                  {"9 min read"}
+                </span>
+              </div>
+            </div>
             <div className="blog-card" data-category="faq">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["private-driver-morocco-guide"]})` }}></div>
               <span className="blog-tag">
@@ -447,7 +469,7 @@ export default function BlogPage() {
                 {"Morocco Tips"}
               </span>
               <h2 className="blog-title">
-                <Link href="/blog">
+                <Link href="/blog/getting-around-morocco">
                   {"Getting Around Morocco: Trains, Buses, Taxis or Private Driver?"}
                 </Link>
               </h2>

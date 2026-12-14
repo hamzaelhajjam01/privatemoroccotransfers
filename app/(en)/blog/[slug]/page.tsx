@@ -18,6 +18,7 @@ import * as MarrakechToFes from "@/content/blog/marrakech-to-fes";
 import * as HowToGetToChefchaouen from "@/content/blog/how-to-get-to-chefchaouen";
 import * as RentACarInMorocco from "@/content/blog/rent-a-car-in-morocco";
 import * as PrivateDriverMoroccoGuide from "@/content/blog/private-driver-morocco-guide";
+import * as MoroccoItineraryPrivateDriver from "@/content/blog/morocco-itinerary-private-driver";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -35,6 +36,7 @@ const PAGES = {
   "how-to-get-to-chefchaouen": HowToGetToChefchaouen,
   "rent-a-car-in-morocco": RentACarInMorocco,
   "private-driver-morocco-guide": PrivateDriverMoroccoGuide,
+  "morocco-itinerary-private-driver": MoroccoItineraryPrivateDriver,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -60,6 +62,7 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "how-to-get-to-chefchaouen": { published: "2026-12-01", modified: "2026-12-01", section: "Route Guides" },
   "rent-a-car-in-morocco": { published: "2026-12-05", modified: "2026-12-05", section: "Morocco Tips" },
   "private-driver-morocco-guide": { published: "2026-12-12", modified: "2026-12-12", section: "Driver FAQ" },
+  "morocco-itinerary-private-driver": { published: "2026-12-14", modified: "2026-12-14", section: "Route Guides" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

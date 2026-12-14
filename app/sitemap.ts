@@ -65,12 +65,13 @@ const BLOG_SLUGS = [
   "how-to-get-to-chefchaouen",
   "rent-a-car-in-morocco",
   "private-driver-morocco-guide",
+  "morocco-itinerary-private-driver",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-07");
+  const TODAY = new Date("2026-12-14");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
@@ -111,9 +112,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
-    lastModified: BASE_DATE,
+    lastModified: slug === "morocco-itinerary-private-driver" ? TODAY : new Date("2026-12-12"),
     changeFrequency: "monthly",
-    priority: 0.65,
+    priority: 0.7,
   }));
 
   const LOCALIZED_HUBS = ["airport-transfers", "city-to-city", "day-trips", "multi-day-tours", "trip-finder", "fleet", "calculator", "faq", "about", "contact"];
