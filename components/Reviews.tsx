@@ -66,8 +66,9 @@ export default function Reviews({ items = REVIEWS, lang = "en" }: { items?: Revi
           </a>
         </div>
 
-        <ReviewSlides slides={slides} readFull={t.readFull} showLabels={slides.map((_, n) => t.show(n + 1))}>
-          <ul className="rv2-list">
+        <ReviewSlides slides={slides} readFull={t.readFull} showLabels={slides.map((_, n) => t.show(n + 1))} />
+
+        <ul className="rv2-list">
             {rest.map((r) => (
               <li key={r.name}>
                 <div className="rv2-who sm">
@@ -84,7 +85,6 @@ export default function Reviews({ items = REVIEWS, lang = "en" }: { items?: Revi
               </li>
             ))}
           </ul>
-        </ReviewSlides>
 
         <div className="rv2-cta">
           <div>

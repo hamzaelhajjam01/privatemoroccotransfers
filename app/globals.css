@@ -1725,3 +1725,7 @@ main section.marquee {
   .rv2-list .rv2-ex { grid-column: 2; grid-row: 1 / span 2; display: grid; grid-template-rows: subgrid; align-self: stretch; }
   .rv2-list .rv2-ex p:first-child { align-self: center; }
 }
+/* the two smaller reviews sit side by side under the slide + photo on desktop */
+@media (min-width: 1001px) {
+  .rv2-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 5vw, 96px); margin-top: clamp(40px, 4vw, 56px); }
+}
