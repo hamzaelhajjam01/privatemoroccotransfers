@@ -66,12 +66,13 @@ const BLOG_SLUGS = [
   "rent-a-car-in-morocco",
   "private-driver-morocco-guide",
   "morocco-itinerary-private-driver",
+  "ouzoud-waterfalls-day-trip",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-14");
+  const TODAY = new Date("2026-12-15");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
@@ -112,7 +113,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
-    lastModified: slug === "morocco-itinerary-private-driver" ? TODAY : new Date("2026-12-12"),
+    lastModified:
+      slug === "ouzoud-waterfalls-day-trip"
+        ? TODAY
+        : slug === "morocco-itinerary-private-driver"
+        ? new Date("2026-12-14")
+        : new Date("2026-12-12"),
     changeFrequency: "monthly",
     priority: 0.7,
   }));

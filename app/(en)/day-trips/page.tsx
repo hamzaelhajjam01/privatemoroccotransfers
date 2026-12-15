@@ -305,7 +305,7 @@ export default function DayTripsPage() {
               </div>
               <div className="listing-body">
                 <h3 className="listing-title">
-                  {"Ouzoud Waterfalls"}
+                  <Link href="/blog/ouzoud-waterfalls-day-trip">{"Ouzoud Waterfalls"}</Link>
                 </h3>
                 <div className="listing-features">
                   <span className="feature-tag">

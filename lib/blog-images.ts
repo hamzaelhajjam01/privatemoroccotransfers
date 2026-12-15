@@ -3,6 +3,7 @@
  * cards, post headers, Open Graph metadata, structured data, and route guides.
  */
 export const BLOG_IMAGES = {
+  "ouzoud-waterfalls-day-trip": "/img/cities/ouzoud.jpg",
   "morocco-itinerary-private-driver": "/img/cities/ouarzazate.jpg",
   "private-driver-morocco-guide": "/img/cities/imlil.jpg",
   "rent-a-car-in-morocco": "/img/cities/tizi-ntichka.jpg",

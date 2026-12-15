@@ -76,6 +76,28 @@ export default function BlogPage() {
         <div className="container">
           <div className="blog-grid">
             <div className="blog-card" data-category="route">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["ouzoud-waterfalls-day-trip"]})` }}></div>
+              <span className="blog-tag">
+                {"Day Trips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/ouzoud-waterfalls-day-trip">
+                  {"Marrakech to Ouzoud Waterfalls Day Trip: Private Driver Guide (2026)"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"155 km (~2h30) from Marrakech: 2026 per-vehicle return & one-way prices, wooden boat rides, Barbary macaques and timing."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-15"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="route">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["morocco-itinerary-private-driver"]})` }}></div>
               <span className="blog-tag">
                 {"Route Guides"}

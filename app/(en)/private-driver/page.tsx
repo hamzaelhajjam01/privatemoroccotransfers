@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
+import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Private Driver in Morocco — Hire a Chauffeur, Estimated Prices" },
   description:
     "Hire a private driver in Morocco for airport pickups, city-to-city trips and multi-day tours. Your own car and English-speaking driver, never shared.",
-  alternates: buildMultilingualAlternates("/private-driver", "en"),
+  alternates: {
+    canonical: `${SITE_URL}/private-driver`,
+  },
 };
 
 const FAQ = [

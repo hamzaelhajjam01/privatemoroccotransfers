@@ -24,6 +24,13 @@ const G: Record<string, RouteGuide> = {
     title: "Ourika Valley day trip: waterfalls, villages and tips",
     excerpt: "The Setti Fatma waterfall walk, stops on the way up and the best season to visit.",
   },
+  ouzoud: {
+    href: "/blog/ouzoud-waterfalls-day-trip",
+    img: BLOG_IMAGES["ouzoud-waterfalls-day-trip"],
+    tag: "Day Trips",
+    title: "Ouzoud Waterfalls day trip: route, boat rides and prices",
+    excerpt: "155 km from Marrakech: private driver cost, Barbary macaques, raft rides and timing.",
+  },
   essaouira: {
     href: "/blog/marrakech-essaouira",
     img: BLOG_IMAGES["marrakech-essaouira"],
@@ -101,9 +108,10 @@ export function guidesForRoute(slug: string): RouteGuide[] {
   const first =
     /agafay/.test(s) ? G.agafay
     : /ourika|setti-fatma/.test(s) ? G.ourika
+    : /ouzoud/.test(s) ? G.ouzoud
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara
     : /essaouira/.test(s) && /marrakech/.test(s) ? G.essaouira
-    : /imlil|ouzoud|ouarzazate|ait-ben|oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
+    : /imlil|ouarzazate|ait-ben|oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
     : /chefchaouen/.test(s) ? G.chefchaouen
     : /marrakech/.test(s) && /(^|-)fes(-|$)/.test(s) ? G.marrakechFes
     : /(^|-)fes(-|$)/.test(s) && !/airport/.test(s) ? G.fes
