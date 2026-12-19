@@ -11,7 +11,7 @@ const rakMerPrice = getRoutePriceEur("marrakech-to-merzouga", 405);
 const rakOuarPrice = getRoutePriceEur("marrakech-to-ouarzazate", 159);
 
 export const metadata: Metadata = {
-  title: { absolute: "City-to-City Transfers Morocco — Estimated Rates per Vehicle" },
+  title: { absolute: "City-to-City Transfers Morocco — Fixed Prices per Vehicle" },
   description: "Private city-to-city transfers in Morocco: Marrakech to Essaouira, Casablanca to Marrakech, Agadir, Fes and Merzouga. Price per car, fuel and tolls included.",
   alternates: buildMultilingualAlternates("/city-to-city", "en"),
 };
@@ -78,7 +78,7 @@ export default function CityToCityPage() {
             {"City-to-City Transfers"}
           </h1>
           <p className="hero-sub">
-            {"Estimated price transfers between any two cities in Morocco. Per vehicle, not per person — all tolls and fuel included."}
+            {"Fixed price transfers between any two cities in Morocco. Per vehicle, not per person — all tolls and fuel included."}
           </p>
         </div>
       </div>
@@ -109,7 +109,7 @@ export default function CityToCityPage() {
                   {"City-to-City Transfers"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -142,7 +142,7 @@ export default function CityToCityPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakEssPrice.eur} est. (${rakEssPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${rakEssPrice.eur} (${rakEssPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                   </div>
                   <Link href="/transfers/marrakech-to-essaouira" className="btn btn-black" style={{ padding: "10px 18px", fontSize: "0.72rem", minWidth: "0" }}>{"View Rates"}</Link>
@@ -155,7 +155,7 @@ export default function CityToCityPage() {
                   {"City-to-City Transfers"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -188,7 +188,7 @@ export default function CityToCityPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakAgaPrice.eur} est. (${rakAgaPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${rakAgaPrice.eur} (${rakAgaPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                   </div>
                   <Link href="/transfers/marrakech-to-agadir" className="btn btn-black" style={{ padding: "10px 18px", fontSize: "0.72rem", minWidth: "0" }}>{"View Rates"}</Link>
@@ -201,7 +201,7 @@ export default function CityToCityPage() {
                   {"City-to-City Transfers"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -234,7 +234,7 @@ export default function CityToCityPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakFesPrice.eur} est. (${rakFesPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${rakFesPrice.eur} (${rakFesPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                   </div>
                   <Link href="/transfers/marrakech-to-fes" className="btn btn-black" style={{ padding: "10px 18px", fontSize: "0.72rem", minWidth: "0" }}>{"View Rates"}</Link>
@@ -247,7 +247,7 @@ export default function CityToCityPage() {
                   {"City-to-City Transfers"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -280,7 +280,7 @@ export default function CityToCityPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakCasPrice.eur} est. (${rakCasPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${rakCasPrice.eur} (${rakCasPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                   </div>
                   <Link href="/transfers/marrakech-to-casablanca" className="btn btn-black" style={{ padding: "10px 18px", fontSize: "0.72rem", minWidth: "0" }}>{"View Rates"}</Link>
@@ -293,7 +293,7 @@ export default function CityToCityPage() {
                   {"City-to-City Transfers"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -326,7 +326,7 @@ export default function CityToCityPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakMerPrice.eur} est. (${rakMerPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${rakMerPrice.eur} (${rakMerPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                   </div>
                   <Link href="/transfers/marrakech-to-merzouga" className="btn btn-black" style={{ padding: "10px 18px", fontSize: "0.72rem", minWidth: "0" }}>{"View Rates"}</Link>
@@ -339,7 +339,7 @@ export default function CityToCityPage() {
                   {"City-to-City Transfers"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -372,7 +372,7 @@ export default function CityToCityPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakOuarPrice.eur} est. (${rakOuarPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${rakOuarPrice.eur} (${rakOuarPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                   </div>
                   <Link href="/transfers/marrakech-to-ouarzazate" className="btn btn-black" style={{ padding: "10px 18px", fontSize: "0.72rem", minWidth: "0" }}>{"View Rates"}</Link>
@@ -393,7 +393,7 @@ export default function CityToCityPage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">
-            {"Get an estimated price now"}
+            {"Get a fixed price now"}
           </h2>
           <p>
             {"No obligation, no payment needed. We reply within 2 hours."}

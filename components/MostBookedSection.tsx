@@ -30,7 +30,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "Our most booked transfers",
     sub: "Per vehicle, with fuel, highway tolls and luggage included.",
     fromWord: "from",
-    estWord: "est.",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "Marrakech to Essaouira transfer", meta: "2h30 · door to door" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "Marrakech Airport to Medina transfer", meta: "About 15 min · arrivals meet & greet" },
@@ -62,7 +62,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "Nos transferts les plus réservés",
     sub: "Par véhicule, avec carburant, péages autoroutiers et bagages inclus.",
     fromWord: "dès",
-    estWord: "est.",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "Transfert Marrakech → Essaouira", meta: "2h30 · porte à porte" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "Transfert Aéroport Marrakech → Médina", meta: "Environ 15 min · accueil pancarte" },
@@ -94,7 +94,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "Nuestros traslados más reservados",
     sub: "Por vehículo, con combustible, peajes y equipaje incluidos.",
     fromWord: "desde",
-    estWord: "est.",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "Traslado Marrakech → Esauira", meta: "2h30 · puerta a puerta" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "Aeropuerto Marrakech → Medina", meta: "Unos 15 min · cartel en llegadas" },
@@ -126,7 +126,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "I nostri transfer più richiesti",
     sub: "Per veicolo, con carburante, pedaggi autostradali e bagagli inclusi.",
     fromWord: "da",
-    estWord: "stima",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "Transfer Marrakech → Essaouira", meta: "2h30 · porta a porta" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "Aeroporto Marrakech → Medina", meta: "Circa 15 min · accoglienza arrivi" },
@@ -158,7 +158,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "Unsere meistgebuchten Transfers",
     sub: "Pro Fahrzeug, inklusive Treibstoff, Autobahnmaut und Gepäck.",
     fromWord: "ab",
-    estWord: "ca.",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "Transfer Marrakesch → Essaouira", meta: "2h30 · Tür-zu-Tür" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "Flughafen Marrakesch → Medina", meta: "Ca. 15 Min. · Empfang in Ankunftshalle" },
@@ -190,7 +190,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "المسارات والتوصيلات الأكثر طلباً",
     sub: "السعر للمركبة بالكامل، شاملاً الوقود ورسوم الطرق السريعة والأمتعة.",
     fromWord: "ابتداءً من",
-    estWord: "تقديري",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "توصيل مراكش ← الصويرة", meta: "2 س 30 د · من الباب إلى الباب" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "توصيل مطار مراكش ← المدينة", meta: "حوالي 15 دقيقة · استقبال في الصالة" },
@@ -222,7 +222,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "Os nossos transfers mais reservados",
     sub: "Por veículo, com combustível, portagens e bagagem incluídos.",
     fromWord: "desde",
-    estWord: "est.",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "Transfer Marraquexe → Essaouira", meta: "2h30 · porta a porta" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "Aeroporto Marraquexe → Medina", meta: "Cerca de 15 min · receção na chegada" },
@@ -254,7 +254,7 @@ const COPY: Record<LanguageCode, SectionCopy> = {
     heading: "Onze meest geboekte transfers",
     sub: "Per voertuig, inclusief brandstof, tolkosten en bagage.",
     fromWord: "vanaf",
-    estWord: "gesch.",
+    estWord: "",
     cards: [
       { slug: "marrakech-to-essaouira", fallback: 127, title: "Transfer Marrakech → Essaouira", meta: "2u30 · deur-tot-deur" },
       { slug: "marrakech-airport-to-marrakech", fallback: 32, title: "Luchthaven Marrakech → Medina", meta: "Ca. 15 min · ontvangst in aankomsthal" },

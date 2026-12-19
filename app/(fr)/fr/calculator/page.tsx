@@ -5,11 +5,11 @@ import { SITE_NAME, SITE_URL, buildMultilingualAlternates } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Calculateur de Prix — Chauffeur Privé au Maroc" },
-  description: "Calculez le prix estimé de votre transfert privé au Maroc : Marrakech, Casablanca, Agadir, Fès, Essaouira et aéroports. Résultat immédiat.",
+  description: "Calculez le prix fixe de votre transfert privé au Maroc : Marrakech, Casablanca, Agadir, Fès, Essaouira et aéroports. Résultat immédiat.",
   alternates: buildMultilingualAlternates("/calculator", "fr"),
   openGraph: {
-    title: "Calculateur de Tarif Chauffeur Privé Maroc | Tarifs Estimés Immédiats",
-    description: "Estimez votre tarif tout compris pour tout transfert aéroport, liaison interville ou circuit privé au Maroc.",
+    title: "Calculateur de Tarif Chauffeur Privé Maroc | Tarifs Fixes Immédiats",
+    description: "Calculez votre tarif fixe tout compris pour tout transfert aéroport, liaison interville ou circuit privé au Maroc.",
     url: `${SITE_URL}/fr/calculator`,
     siteName: SITE_NAME,
     type: "website",
@@ -23,7 +23,7 @@ const calcJsonLd = {
   applicationCategory: "TravelApplication",
   operatingSystem: "All",
   url: `${SITE_URL}/fr/calculator`,
-  description: "Outil de calcul de tarif estimé immédiat pour les transferts privés et chauffeurs au Maroc.",
+  description: "Outil de calcul de tarif fixe immédiat pour les transferts privés et chauffeurs au Maroc.",
   offers: {
     "@type": "Offer",
     price: "0",
@@ -55,7 +55,7 @@ export default function FrenchCalculatorPage() {
             Chauffeur Privé
           </h1>
           <p className="hero-sub">
-            Sélectionnez vos villes de départ et d'arrivée ainsi que votre type de véhicule pour obtenir instantanément votre tarif estimé tout compris.
+            Sélectionnez vos villes de départ et d'arrivée ainsi que votre type de véhicule pour obtenir instantanément votre tarif fixe tout compris.
           </p>
         </div>
       </div>

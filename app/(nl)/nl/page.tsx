@@ -16,8 +16,8 @@ import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
-  title: { absolute: "Privé Chauffeur & Transfers in Marokko — Geschatte Prijzen" },
-  description: "Privéchauffeur in Marokko: luchthaventransfers, ritten tussen steden en woestijntrips tegen een geschatte prijs per auto. Boeken via WhatsApp 24/7.",
+  title: { absolute: "Privé Chauffeur & Transfers in Marokko — Vaste Prijzen" },
+  description: "Privéchauffeur in Marokko: luchthaventransfers, ritten tussen steden en woestijntrips tegen een vaste prijs per auto. Boeken via WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/nl`,
     languages: {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Privé Chauffeur & Transfers in Marokko — Geschatte Tarieven",
+    title: "Privé Chauffeur & Transfers in Marokko — Vaste Tarieven",
     description: "Deur-tot-deur transfers met privéchauffeur in Marokko. Vliegvelden, stedenverbindingen en dagtochten.",
     url: `${SITE_URL}/nl`,
     siteName: SITE_NAME,
@@ -48,7 +48,7 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Hoe werken de geschatte prijzen?",
+      name: "Hoe werken de vaste prijzen?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "De getoonde prijzen zijn transparante richtprijzen per voertuig die voor vertrek via WhatsApp worden bevestigd, inclusief privéchauffeur, brandstof, alle tolwegen en airconditioning.",
@@ -79,7 +79,7 @@ const DUTCH_SERVICES = [
   {
     title: "Luchthaven Transfers",
     text: "Persoonlijk welkom met naambord in de aankomsthal op alle Marokkaanse luchthavens. Live vluchtmonitoring en 45 minuten gratis wachttijd.",
-    meta: ["Vanaf €32 gesch.", "RAK · CMN · AGA · ESU · FEZ"],
+    meta: ["Vanaf €32", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/nl/airport-transfers",
     cta: "Luchthaventransfers bekijken",
@@ -87,7 +87,7 @@ const DUTCH_SERVICES = [
   {
     title: "Stad naar Stad",
     text: "Van Marrakech naar Essaouira, Casablanca naar Fes, Agadir naar Marrakech. Deur-tot-deur in comfortabele auto's met fotostops naar keuze.",
-    meta: ["Geschatte prijs per voertuig", "Heel Marokko"],
+    meta: ["Vaste prijs per voertuig", "Heel Marokko"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/nl/city-to-city",
     cta: "Routes bekijken",
@@ -225,7 +225,7 @@ export default function DutchHomePage() {
           <div className="head">
             <h2 className="huge">{"Populaire routes"}</h2>
             <p className="statement">
-              {"Geschatte prijzen per voertuig, brandstof en tol inbegrepen. Kies enkele reis of retour en boek met één klik."}
+              {"Vaste prijzen per voertuig, brandstof en tol inbegrepen. Kies enkele reis of retour en boek met één klik."}
             </p>
           </div>
           <RoutePriceTable lang="nl" />

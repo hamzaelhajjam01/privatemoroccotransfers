@@ -63,14 +63,14 @@ function compactPlace(name: string): string {
 }
 
 const TITLE_PRICE_TAG: Record<string, (p: number) => string> = {
-  en: (p) => `€${p} est.`,
-  fr: (p) => `€${p} est.`,
-  es: (p) => `€${p} est.`,
-  it: (p) => `€${p} stima`,
-  de: (p) => `ca. €${p}`,
-  pt: (p) => `€${p} est.`,
-  nl: (p) => `€${p} gesch.`,
-  ar: (p) => `€${p} تقديري`,
+  en: (p) => `€${p}`,
+  fr: (p) => `€${p}`,
+  es: (p) => `€${p}`,
+  it: (p) => `€${p}`,
+  de: (p) => `€${p}`,
+  pt: (p) => `€${p}`,
+  nl: (p) => `€${p}`,
+  ar: (p) => `€${p}`,
 };
 
 export function formatTitlePriceTag(priceEur: number, lang: string = "en"): string {
@@ -113,14 +113,14 @@ export function buildRouteMetaTitle(from: string, to: string, priceEur: number, 
 // Per-language route meta description: a lead clause always, plus a tail clause
 // only when the whole thing still fits under Google's ~160-char display cap.
 const META_LEAD: Record<string, (f: string, t: string, p: number) => string> = {
-  en: (f, t, p) => `Private transfer or taxi from ${f} to ${t}: est. €${p} per vehicle`,
-  fr: (f, t, p) => `Taxi et transfert privé ${f} vers ${t} : est. €${p} par véhicule`,
-  es: (f, t, p) => `Traslado privado ${f} a ${t}: est. €${p} por vehículo`,
-  it: (f, t, p) => `Transfer privato ${f} a ${t}: €${p} stima a veicolo`,
-  de: (f, t, p) => `Privater Transfer ${f} nach ${t}: ca. €${p} pro Fahrzeug`,
-  ar: (f, t, p) => `توصيل خاص ${f} ← ${t}: €${p} تقديري للسيارة`,
-  pt: (f, t, p) => `Transfer privado ${f} para ${t}: est. €${p} por veículo`,
-  nl: (f, t, p) => `Privétransfer ${f} naar ${t}: €${p} gesch. per voertuig`,
+  en: (f, t, p) => `Private transfer or taxi from ${f} to ${t}: €${p} per vehicle`,
+  fr: (f, t, p) => `Taxi et transfert privé ${f} vers ${t} : €${p} par véhicule`,
+  es: (f, t, p) => `Traslado privado ${f} a ${t}: €${p} por vehículo`,
+  it: (f, t, p) => `Transfer privato ${f} a ${t}: €${p} a veicolo`,
+  de: (f, t, p) => `Privater Transfer ${f} nach ${t}: €${p} pro Fahrzeug`,
+  ar: (f, t, p) => `توصيل خاص ${f} ← ${t}: €${p} للسيارة`,
+  pt: (f, t, p) => `Transfer privado ${f} para ${t}: €${p} por veículo`,
+  nl: (f, t, p) => `Privétransfer ${f} naar ${t}: €${p} per voertuig`,
 };
 
 const META_TAIL: Record<string, string> = {

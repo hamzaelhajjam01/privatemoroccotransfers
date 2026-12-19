@@ -10,7 +10,7 @@ const agaPrice = getRoutePriceEur("agadir-airport-to-agadir", 77);
 const fezPrice = getRoutePriceEur("fes-airport-to-fes", 59);
 
 export const metadata: Metadata = {
-  title: { absolute: "Airport Transfers Morocco — Estimated Rates & Flight Tracking" },
+  title: { absolute: "Airport Transfers Morocco — Fixed Prices & Flight Tracking" },
   description: "Morocco airport transfers from RAK, CMN, AGA, ESU and FEZ with a driver holding your name. Flight tracking, 45 min free wait, pay on arrival.",
   alternates: buildMultilingualAlternates("/airport-transfers", "en"),
 };
@@ -28,7 +28,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Morocco Airport Transfers",
-      description: "Estimated-price private airport transfers across Morocco with flight tracking and 45-min free wait time included.",
+      description: "Fixed-price private airport transfers across Morocco with flight tracking and 45-min free wait time included.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/airport-transfers`,
       provider: {
@@ -50,7 +50,7 @@ const jsonLd = {
       name: "Morocco Airport Chauffeur Service",
       provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
       areaServed: "Morocco",
-      description: "Estimated-price private airport transfers with flight tracking and 45-min free wait.",
+      description: "Fixed-price private airport transfers with flight tracking and 45-min free wait.",
     },
   ],
 };
@@ -74,7 +74,7 @@ export default function AirportTransfersPage() {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label" style={{ color: "var(--gold)" }}>
-            {"Estimated Price · Meet & Greet Included"}
+            {"Fixed Price · Meet & Greet Included"}
           </span>
           <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
             {"Airport Transfers"}
@@ -125,7 +125,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -161,13 +161,13 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakPrice.eur} est. (${rakPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${rakPrice.eur} (${rakPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
                     </div>
                   </div>
-                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa="Hello, I need an airport transfer: Marrakech Airport to Medina. Can you give me an estimated price?">
+                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa="Hello, I need an airport transfer: Marrakech Airport to Medina. Can you give me a fixed price?">
                     {"Book Now"}
                   </button>
                 </div>
@@ -179,7 +179,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -217,7 +217,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${rakVanPrice} est. (${Math.round(rakVanPrice * 11).toLocaleString("en-US")} MAD)`}
+                      {`€${rakVanPrice} (${Math.round(rakVanPrice * 11).toLocaleString("en-US")} MAD)`}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -235,7 +235,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -271,7 +271,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${cmnPrice.eur} est. (${cmnPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${cmnPrice.eur} (${cmnPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -289,7 +289,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -325,7 +325,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${agaPrice.eur} est. (${agaPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${agaPrice.eur} (${agaPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -343,7 +343,7 @@ export default function AirportTransfersPage() {
                   {"Airport Transfer"}
                 </span>
                 <span className="listing-fixed-badge">
-                  {"Estimated Price"}
+                  {"Fixed Price"}
                 </span>
               </div>
               <div className="listing-body">
@@ -379,7 +379,7 @@ export default function AirportTransfersPage() {
                       {"From"}
                     </div>
                     <div className="listing-price-amount">
-                      {`€${fezPrice.eur} est. (${fezPrice.mad.toLocaleString("en-US")} MAD)`}
+                      {`€${fezPrice.eur} (${fezPrice.mad.toLocaleString("en-US")} MAD)`}
                     </div>
                     <div className="listing-price-unit">
                       {"per vehicle"}
@@ -480,7 +480,7 @@ export default function AirportTransfersPage() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"Yes. Airport transfers require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). Estimated rate per vehicle including luggage, meet & greet and flight delay monitoring."}
+                {"Yes. Airport transfers require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). Fixed price per vehicle including luggage, meet & greet and flight delay monitoring."}
               </div>
             </div>
             <div className="faq-item">
@@ -503,11 +503,11 @@ export default function AirportTransfersPage() {
             {"Book your airport transfer"}
           </h2>
           <p>
-            {"Estimated price confirmed on WhatsApp — no payment needed upfront."}
+            {"Fixed price confirmed on WhatsApp — no payment needed upfront."}
           </p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I need an airport transfer in Morocco. Can you give me an estimated price?">
-              {"Get an Estimated Price on WhatsApp"}
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I need an airport transfer in Morocco. Can you give me a fixed price?">
+              {"Get an Fixed Price on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
               {"Try the Calculator"}

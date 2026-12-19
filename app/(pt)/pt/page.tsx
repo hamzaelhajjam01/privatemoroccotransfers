@@ -16,8 +16,8 @@ import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
-  title: { absolute: "Motorista Privado e Transfers em Marrocos — Preços Estimados" },
-  description: "Motorista privado em Marrocos: transfers de aeroporto, viagens entre cidades e deserto a preço estimado por veículo. Reserva por WhatsApp 24/7.",
+  title: { absolute: "Motorista Privado e Transfers em Marrocos — Preços Fixos" },
+  description: "Motorista privado em Marrocos: transfers de aeroporto, viagens entre cidades e deserto a preço fixo por veículo. Reserva por WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/pt`,
     languages: {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Motorista Privado e Transfers em Marrocos — Preços Estimados",
+    title: "Motorista Privado e Transfers em Marrocos — Preços Fixos",
     description: "Serviço porta a porta com condutor profissional em Marrocos. Aeroportos, viagens entre cidades e passeios privados.",
     url: `${SITE_URL}/pt`,
     siteName: SITE_NAME,
@@ -48,10 +48,10 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Como funcionam os preços estimados?",
+      name: "Como funcionam os preços fixos?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Os valores apresentados são estimativas transparentes por veículo, confirmadas pelo WhatsApp antes da viagem, e incluem motorista, combustível, portagens de autoestrada e ar condicionado.",
+        text: "Os valores apresentados são fixos por veículo, confirmadas pelo WhatsApp antes da viagem, e incluem motorista, combustível, portagens de autoestrada e ar condicionado.",
       },
     },
     {
@@ -79,7 +79,7 @@ const PORTUGUESE_SERVICES = [
   {
     title: "Transfers de Aeroporto",
     text: "Receção com placa com o seu nome na área de chegadas de todos os aeroportos marroquinos. Rastreio de voos em direto e 45 minutos de espera grátis.",
-    meta: ["A partir de 32 € est.", "RAK · CMN · AGA · ESU · FEZ"],
+    meta: ["A partir de 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/pt/airport-transfers",
     cta: "Ver transfers de aeroporto",
@@ -87,7 +87,7 @@ const PORTUGUESE_SERVICES = [
   {
     title: "Viagens Entre Cidades",
     text: "De Marraquexe a Essaouira, de Casablanca a Marraquexe, de Agadir a Taghazout. Serviço porta a porta em veículos confortáveis com paragens panorâmicas à escolha.",
-    meta: ["Preço estimado por veículo", "Todo o Marrocos"],
+    meta: ["Preço fixo por veículo", "Todo o Marrocos"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/pt/city-to-city",
     cta: "Ver rotas interurbanas",
@@ -225,7 +225,7 @@ export default function PortugueseHomePage() {
           <div className="head">
             <h2 className="huge">{"Rotas populares"}</h2>
             <p className="statement">
-              {"Preços estimados por veículo, combustível e portagens incluídos. Escolha só ida ou ida e volta e reserve num clique."}
+              {"Preços fixos por veículo, combustível e portagens incluídos. Escolha só ida ou ida e volta e reserve num clique."}
             </p>
           </div>
           <RoutePriceTable lang="pt" />

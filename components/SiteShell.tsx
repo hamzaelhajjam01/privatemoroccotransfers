@@ -29,18 +29,18 @@ const plexMono = IBM_Plex_Mono({
 export const siteMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Private Morocco Transfers — Estimated Price Chauffeur Services",
+    default: "Private Morocco Transfers — Fixed Price Chauffeur Services",
     template: "%s | Private Morocco Transfers",
   },
   description:
-    "Reliable private transfers across Morocco with transparent estimated prices. Airport pickups, intercity routes, and day trips. Licensed drivers, 24/7 WhatsApp booking.",
+    "Reliable private transfers across Morocco with transparent fixed prices. Airport pickups, intercity routes, and day trips. Licensed drivers, 24/7 WhatsApp booking.",
   openGraph: {
     siteName: "Private Morocco Transfers",
     type: "website",
     url: SITE_URL,
-    title: "Private Morocco Transfers — Estimated Price Chauffeur Services",
+    title: "Private Morocco Transfers — Fixed Price Chauffeur Services",
     description:
-      "Door-to-door private transfers and chauffeur service across Morocco. Transparent estimated rates, licensed English-speaking drivers, 24/7 WhatsApp confirmation.",
+      "Door-to-door private transfers and chauffeur service across Morocco. Transparent fixed prices, licensed English-speaking drivers, 24/7 WhatsApp confirmation.",
     images: [
       {
         url: "/img/og-image.jpg",
@@ -52,7 +52,7 @@ export const siteMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Private Morocco Transfers — Estimated Price Chauffeurs",
+    title: "Private Morocco Transfers — Fixed Price Chauffeurs",
     description: "Door-to-door private transfers across Morocco. Instant WhatsApp booking.",
     images: ["/img/og-image.jpg"],
   },
@@ -187,7 +187,7 @@ const jsonLd = {
       "@id": `${SITE_URL}/#website`,
       url: SITE_URL,
       name: "Private Morocco Transfers",
-      description: "Private transfers and chauffeur service across Morocco with transparent estimated rates.",
+      description: "Private transfers and chauffeur service across Morocco with transparent fixed prices.",
       publisher: {
         "@id": `${SITE_URL}/#service`,
       },

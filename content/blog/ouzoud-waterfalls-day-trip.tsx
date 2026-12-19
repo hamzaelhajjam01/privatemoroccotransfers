@@ -23,7 +23,7 @@ const fullDayReturnMad = mad(fullDayReturnEur);
 const cell = { padding: "12px 8px" } as const;
 
 export const title = "Marrakech to Ouzoud Waterfalls Day Trip: Private Driver Guide & 2026 Prices | Private Morocco Transfers";
-export const description = `Plan a Marrakech to Ouzoud Waterfalls day trip with a private driver: 155 km (~2h30), €${fullDayReturnEur} est. (${fullDayReturnMad} MAD) return per vehicle, boat rides, macaques and tips.`;
+export const description = `Plan a Marrakech to Ouzoud Waterfalls day trip with a private driver: 155 km (~2h30), €${fullDayReturnEur} (${fullDayReturnMad} MAD) return per vehicle, boat rides, macaques and tips.`;
 
 export const faqs: GuideFaq[] = [
   {
@@ -32,7 +32,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much does a private driver from Marrakech to Ouzoud Waterfalls cost?",
-    a: `A full-day return excursion with a private driver waiting all day starts at €${fullDayReturnEur} est. (approx. ${fullDayReturnMad} MAD) per vehicle (1–4 passengers in a comfort sedan). A one-way private transfer is €${oneWaySedan} est. (${mad(oneWaySedan)} MAD) for a sedan, €${oneWayVan} est. (${mad(oneWayVan)} MAD) for a van (5–7 passengers), and €${oneWayMinibus} est. (${mad(oneWayMinibus)} MAD) for a minibus (8–12 passengers), fuel included.`,
+    a: `A full-day return excursion with a private driver waiting all day starts at €${fullDayReturnEur} (approx. ${fullDayReturnMad} MAD) per vehicle (1–4 passengers in a comfort sedan). A one-way private transfer is €${oneWaySedan} (${mad(oneWaySedan)} MAD) for a sedan, €${oneWayVan} (${mad(oneWayVan)} MAD) for a van (5–7 passengers), and €${oneWayMinibus} (${mad(oneWayMinibus)} MAD) for a minibus (8–12 passengers), fuel included.`,
   },
   {
     q: "Is a private driver better than a group tour to Ouzoud Waterfalls?",
@@ -64,10 +64,10 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Book a private day trip to Ouzoud Waterfalls",
-        sub: `Full-day return from €${fullDayReturnEur} est. (~${fullDayReturnMad} MAD) per vehicle, or one-way transfers from €${oneWaySedan} est. — 0% deposit under €500.`,
+        sub: `Full-day return from €${fullDayReturnEur} (~${fullDayReturnMad} MAD) per vehicle, or one-way transfers from €${oneWaySedan} — 0% deposit under €500.`,
         routeHref: "/transfers/marrakech-to-ouzoud-waterfalls",
         routeLabel: "View Ouzoud Route",
-        wa: "Hello! I'd like an estimated quote for a private day trip from Marrakech to Ouzoud Waterfalls.",
+        wa: "Hello! I'd like a fixed quote for a private day trip from Marrakech to Ouzoud Waterfalls.",
       }}
       related={[
         { href: "/blog/day-trips", img: "/img/cities/ouarzazate.jpg", tag: "Day Trips", title: "7 Best Day Trips from Marrakech with a Private Driver", excerpt: "Essaouira, Ourika, Imlil, Aït Benhaddou, Ouzoud and Agafay compared.", date: "2026-10-20" },
@@ -81,9 +81,9 @@ export default function Content() {
       <p>
         <strong>{"In short: "}</strong>
         {`Ouzoud Waterfalls are 155 km (~2h30 each way) north-east of Marrakech. A full-day return trip with a private driver waiting while you hike and eat starts at `}
-        <strong>{`€${fullDayReturnEur} est. (~${fullDayReturnMad} MAD) per vehicle`}</strong>
+        <strong>{`€${fullDayReturnEur} (~${fullDayReturnMad} MAD) per vehicle`}</strong>
         {` (1–4 passengers), and a one-way private transfer starts at `}
-        <strong>{`€${oneWaySedan} est. (~${mad(oneWaySedan)} MAD)`}</strong>
+        <strong>{`€${oneWaySedan} (~${mad(oneWaySedan)} MAD)`}</strong>
         {". Fuel, licensed chauffeur and door-to-door pickup are included, with zero deposit required under €500."}
       </p>
 
@@ -97,7 +97,7 @@ export default function Content() {
             <tr style={{ borderBottom: "2px solid var(--gold)", textAlign: "left" }}>
               <th style={cell}>{"Option"}</th>
               <th style={cell}>{"Capacity"}</th>
-              <th style={cell}>{"Estimated Cost"}</th>
+              <th style={cell}>{"Cost"}</th>
               <th style={cell}>{"Wait Time & Flexibility"}</th>
             </tr>
           </thead>
@@ -107,7 +107,7 @@ export default function Content() {
                 <Link href="/day-trips">{"Private Driver (Full-Day Return)"}</Link>
               </td>
               <td style={cell}>{"1–4 pax (Sedan)"}</td>
-              <td style={cell}>{`€${fullDayReturnEur} est. (~${fullDayReturnMad} MAD) / vehicle`}</td>
+              <td style={cell}>{`€${fullDayReturnEur} (~${fullDayReturnMad} MAD) / vehicle`}</td>
               <td style={cell}>{"Driver waits all day; custom departure & stops"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
@@ -115,13 +115,13 @@ export default function Content() {
                 <Link href="/transfers/marrakech-to-ouzoud-waterfalls">{"Private Transfer (One-Way)"}</Link>
               </td>
               <td style={cell}>{"1–4 / 5–7 / 8–12 pax"}</td>
-              <td style={cell}>{`€${oneWaySedan} / €${oneWayVan} / €${oneWayMinibus} est.`}</td>
+              <td style={cell}>{`€${oneWaySedan} / €${oneWayVan} / €${oneWayMinibus}`}</td>
               <td style={cell}>{"Ideal if staying overnight near Ouzoud or Azilal"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
               <td style={cell}>{"Shared Minibus Tour"}</td>
               <td style={cell}>{"Per seat (15–18 pax)"}</td>
-              <td style={cell}>{"~€20–€35 / person"}</td>
+              <td style={cell}>{"€20–€35 / person"}</td>
               <td style={cell}>{"Fixed pickup times; busy arrival window"}</td>
             </tr>
             <tr>

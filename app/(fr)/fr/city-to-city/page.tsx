@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 import { getRoutePriceEur } from "@/lib/pricing";
 
 export const metadata: Metadata = {
-  title: { absolute: "Transferts Intervilles Maroc — Tarifs Estimés" },
+  title: { absolute: "Transferts Intervilles Maroc — Tarifs Fixes" },
   description: "Transferts privés entre villes du Maroc : Marrakech Essaouira, Casablanca Marrakech, Agadir, Fès, Sahara. Prix par véhicule, péages et arrêts photos inclus.",
   alternates: buildMultilingualAlternates("/city-to-city", "fr"),
 };
@@ -161,7 +161,7 @@ export default function FrenchCityToCityPage() {
             au Maroc
           </h1>
           <p className="hero-sub">
-            Voyagez entre toutes les villes du Maroc en toute quiétude. Véhicules confortables et climatisés, chauffeurs expérimentés, arrêts panoramiques flexibles et tarifs estimés par véhicule.
+            Voyagez entre toutes les villes du Maroc en toute quiétude. Véhicules confortables et climatisés, chauffeurs expérimentés, arrêts panoramiques flexibles et tarifs fixes par véhicule.
           </p>
         </div>
       </div>
@@ -196,7 +196,7 @@ export default function FrenchCityToCityPage() {
               <div key={item.slug} className="listing-card" data-category={item.category}>
                 <div className="listing-img" style={{ backgroundImage: `url(${item.bg})` }}>
                   <span className="listing-badge">Interville</span>
-                  <span className="listing-fixed-badge">Tarif Estimé</span>
+                  <span className="listing-fixed-badge">Tarif Fixe</span>
                 </div>
                 <div className="listing-body">
                   <h3 className="listing-title">
@@ -219,7 +219,7 @@ export default function FrenchCityToCityPage() {
                     <div>
                       <div className="listing-price-from">Dès</div>
                       <div className="listing-price-amount">
-                        €{live.eur} est. ({live.mad} MAD)
+                        €{live.eur} ({live.mad} MAD)
                       </div>
                       <div className="listing-price-unit">par voiture</div>
                     </div>
@@ -239,7 +239,7 @@ export default function FrenchCityToCityPage() {
         <div className="container">
           <h2 className="heading-xl">Votre trajet n'est pas dans la liste ?</h2>
           <p>
-            Nous couvrons l'intégralité du réseau routier marocain. Envoyez-nous simplement vos villes de départ et d'arrivée sur WhatsApp pour un devis estimé immédiat.
+            Nous couvrons l'intégralité du réseau routier marocain. Envoyez-nous simplement vos villes de départ et d'arrivée sur WhatsApp pour un devis à prix fixe immédiat.
           </p>
           <div className="cta-buttons">
             <a

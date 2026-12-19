@@ -16,8 +16,8 @@ import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
-  title: { absolute: "Autista Privato e Trasferimenti in Marocco — Prezzi Stimati" },
-  description: "Autista privato in Marocco: transfer aeroporto, tratte tra città ed escursioni a prezzo stimato per veicolo. Prenotazione WhatsApp 24/7.",
+  title: { absolute: "Autista Privato e Trasferimenti in Marocco — Prezzi Fissi" },
+  description: "Autista privato in Marocco: transfer aeroporto, tratte tra città ed escursioni a prezzo fisso per veicolo. Prenotazione WhatsApp 24/7.",
   alternates: {
     canonical: `${SITE_URL}/it`,
     languages: {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Autista Privato e Trasferimenti in Marocco — Tariffe Stimate",
+    title: "Autista Privato e Trasferimenti in Marocco — Tariffe Fisse",
     description: "Servizio di noleggio con conducente privato in Marocco. Pick-up aeroporti, collegamenti interurbani e tour nel deserto.",
     url: `${SITE_URL}/it`,
     siteName: SITE_NAME,
@@ -48,7 +48,7 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Come funzionano i prezzi stimati all-inclusive?",
+      name: "Come funzionano i prezzi fissi all-inclusive?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "Le tariffe mostrate sono stime trasparenti per veicolo, confermate su WhatsApp prima del viaggio e comprensive di autista dedicato, carburante, pedaggi autostradali e aria condizionata.",
@@ -79,7 +79,7 @@ const ITALIAN_SERVICES = [
   {
     title: "Transfer Aeroporto",
     text: "Accoglienza con cartello personalizzato nella hall arrivi di tutti gli aeroporti marocchini. Monitoraggio voli in tempo reale e 45 minuti di attesa inclusi.",
-    meta: ["Da 32 € stima", "RAK · CMN · AGA · ESU · FEZ"],
+    meta: ["Da 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/it/airport-transfers",
     cta: "Scopri i transfer aeroporto",
@@ -87,7 +87,7 @@ const ITALIAN_SERVICES = [
   {
     title: "Collegamenti Tra Città",
     text: "Da Marrakech a Essaouira, da Casablanca a Fes, da Agadir a Marrakech. Servizio porta a porta su veicoli moderni con soste panoramiche incluse.",
-    meta: ["Prezzo stimato per auto", "In tutto il Marocco"],
+    meta: ["Prezzo fisso per auto", "In tutto il Marocco"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/it/city-to-city",
     cta: "Visualizza i tragitti",
@@ -225,7 +225,7 @@ export default function ItalianHomePage() {
           <div className="head">
             <h2 className="huge">{"Tratte popolari"}</h2>
             <p className="statement">
-              {"Tariffe stimate per veicolo, carburante e pedaggi inclusi. Scegliete solo andata o andata e ritorno e prenotate con un clic."}
+              {"Tariffe fisse per veicolo, carburante e pedaggi inclusi. Scegliete solo andata o andata e ritorno e prenotate con un clic."}
             </p>
           </div>
           <RoutePriceTable lang="it" />

@@ -179,7 +179,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
         <strong>{x.total}</strong>
         <small>{ret && canReturn ? `${x.returnTrip} · ${x.returnOff}` : x.perVehicle}</small>
       </span>
-      <b>€<CountUp value={total} /> <em>est.</em></b>
+      <b>€<CountUp value={total} /></b>
     </div>
   ) : null;
 

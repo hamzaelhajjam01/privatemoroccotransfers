@@ -28,7 +28,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much does it cost to rent a car in Morocco?",
-    a: `Small cars start at around €${rentFrom} per day with full insurance and unlimited kilometres in our fleet, and SUVs such as the Dacia Duster from €${suvFrom}. On top of that you pay fuel, motorway tolls and parking. Our minimum rental is ${RENTAL_MIN_DAYS} days.`,
+    a: `Small cars start at €${rentFrom} per day with full insurance and unlimited kilometres in our fleet, and SUVs such as the Dacia Duster from €${suvFrom}. On top of that you pay fuel, motorway tolls and parking. Our minimum rental is ${RENTAL_MIN_DAYS} days.`,
   },
   {
     q: "Which side of the road do they drive on in Morocco?",
@@ -76,7 +76,7 @@ export default function Content() {
       </p>
       <p>
         <strong>{"In short: "}</strong>
-        {`rent a car if you're a confident driver who wants freedom and the lowest daily cost, from about €${rentFrom} per day with full insurance in our fleet. Hire a private driver if you're arriving at an airport, travelling as a family or group, heading over mountain roads or into big cities, or simply don't want to drive. Many travellers mix both.`}
+        {`rent a car if you're a confident driver who wants freedom and the lowest daily cost, from €${rentFrom} per day with full insurance in our fleet. Hire a private driver if you're arriving at an airport, travelling as a family or group, heading over mountain roads or into big cities, or simply don't want to drive. Many travellers mix both.`}
       </p>
 
       <h2>{"Renting a car vs hiring a driver at a glance"}</h2>
@@ -162,7 +162,7 @@ export default function Content() {
 
       <h2>{"What a private driver costs"}</h2>
       <p>
-        {"A driver for a full day usually costs about €150 to €220 in a sedan, with the driver, fuel and tolls included. Single transfers have fixed estimated prices per vehicle, for example "}
+        {"A driver for a full day costs €150 to €220 in a sedan, with the driver, fuel and tolls included. Single transfers have fixed prices per vehicle, for example "}
         <Link href="/transfers/marrakech-to-essaouira">{`Marrakech to Essaouira from €${essaouira}`}</Link>
         {". Prices are per vehicle, so they become good value for families and groups. Our "}
         <Link href="/blog/driver-cost">{"private driver price guide"}</Link>

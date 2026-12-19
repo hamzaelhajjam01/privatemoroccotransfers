@@ -54,7 +54,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "Popular routes",
     airportHeading: "Airport transfers",
     allFooter: "All 119 routes · custom quote",
-    est: "est.",
+    est: "",
     routes: {
       essaouira: "Marrakech → Essaouira",
       casablanca: "Marrakech → Casablanca",
@@ -67,7 +67,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "Trajets populaires",
     airportHeading: "Transferts aéroport",
     allFooter: "Les 119 trajets · devis sur mesure",
-    est: "est.",
+    est: "",
     routes: {
       essaouira: "Marrakech → Essaouira",
       casablanca: "Marrakech → Casablanca",
@@ -80,7 +80,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "Rutas populares",
     airportHeading: "Traslados aeropuerto",
     allFooter: "Las 119 rutas · presupuesto a medida",
-    est: "est.",
+    est: "",
     routes: {
       essaouira: "Marrakech → Essaouira",
       casablanca: "Marrakech → Casablanca",
@@ -93,7 +93,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "Tratte popolari",
     airportHeading: "Transfer aeroporto",
     allFooter: "Tutte le 119 tratte · preventivo",
-    est: "stima",
+    est: "",
     routes: {
       essaouira: "Marrakech → Essaouira",
       casablanca: "Marrakech → Casablanca",
@@ -106,7 +106,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "Beliebte Strecken",
     airportHeading: "Flughafentransfers",
     allFooter: "Alle 119 Strecken · Wunschquote",
-    est: "ca.",
+    est: "",
     routes: {
       essaouira: "Marrakesch → Essaouira",
       casablanca: "Marrakesch → Casablanca",
@@ -119,7 +119,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "المسارات الأكثر طلباً",
     airportHeading: "توصيلات المطار",
     allFooter: "جميع الـ 119 مساراً · عرض مخصص",
-    est: "تقديري",
+    est: "",
     routes: {
       essaouira: "مراكش ← الصويرة",
       casablanca: "مراكش ← الدار البيضاء",
@@ -132,7 +132,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "Rotas populares",
     airportHeading: "Transferes aeroporto",
     allFooter: "Todas as 119 rotas · orçamento",
-    est: "est.",
+    est: "",
     routes: {
       essaouira: "Marraquexe → Essaouira",
       casablanca: "Marraquexe → Casablanca",
@@ -145,7 +145,7 @@ const DROPDOWN_COPY: Record<
     popularHeading: "Populaire routes",
     airportHeading: "Luchthaventransfers",
     allFooter: "Alle 119 routes · offerte op maat",
-    est: "gesch.",
+    est: "",
     routes: {
       essaouira: "Marrakech → Essaouira",
       casablanca: "Marrakech → Casablanca",

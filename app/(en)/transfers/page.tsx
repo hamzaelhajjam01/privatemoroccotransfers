@@ -16,15 +16,15 @@ const ALL_ROUTES = routesData as RouteItem[];
 
 export const metadata: Metadata = {
   title: {
-    absolute: `Private Transfers in Morocco — 119 Routes & Estimated Prices`,
+    absolute: `Private Transfers in Morocco — 119 Routes & Fixed Prices`,
   },
   description:
-    "119 private transfer routes across Morocco with estimated prices per car: Marrakech, Casablanca, Essaouira, Agadir, Fes and every airport. Book on WhatsApp.",
+    "119 private transfer routes across Morocco with fixed prices per car: Marrakech, Casablanca, Essaouira, Agadir, Fes and every airport. Book on WhatsApp.",
   alternates: buildMultilingualAlternates("/transfers", "en"),
   openGraph: {
-    title: "Private Transfers & Private Drivers in Morocco — 119 Estimated Routes",
+    title: "Private Transfers & Private Drivers in Morocco — 119 Fixed-Price Routes",
     description:
-      "Door-to-door private chauffeur transfers across Morocco. Estimated rates per car, licensed drivers, zero upfront deposit under €500.",
+      "Door-to-door private chauffeur transfers across Morocco. Fixed prices per car, licensed drivers, zero upfront deposit under €500.",
     url: `${SITE_URL}/transfers`,
     siteName: SITE_NAME,
     type: "website",
@@ -42,11 +42,11 @@ export const metadata: Metadata = {
 const DIRECTORY_FAQS = [
   {
     q: "How does booking a private transfer with Private Morocco Transfers work?",
-    a: "Booking is frictionless via WhatsApp. Simply pick your route or tell us your departure and destination. We confirm your driver and estimated all-inclusive price within minutes. There are no registration forms and no upfront deposit required for bookings under €500 (5,500 MAD).",
+    a: "Booking is frictionless via WhatsApp. Simply pick your route or tell us your departure and destination. We confirm your driver and fixed all-inclusive price within minutes. There are no registration forms and no upfront deposit required for bookings under €500 (5,500 MAD).",
   },
   {
     q: "Is the price per person or per vehicle?",
-    a: "All prices are estimated rates per vehicle, not per person. Whether you travel solo, as a couple, or with family up to the vehicle's capacity, the price remains the same.",
+    a: "All prices are fixed prices per vehicle, not per person. Whether you travel solo, as a couple, or with family up to the vehicle's capacity, the price remains the same.",
   },
   {
     q: "What is included in the quoted transfer rate?",
@@ -58,7 +58,7 @@ const DIRECTORY_FAQS = [
   },
   {
     q: "Can I book a transfer that is not listed in the directory?",
-    a: "Yes! We operate nationwide throughout Morocco. If you need a custom route to remote desert villages, boutique Kasbahs, or golf resorts, message us on WhatsApp with your itinerary and we will provide an instant estimated quote.",
+    a: "Yes! We operate nationwide throughout Morocco. If you need a custom route to remote desert villages, boutique Kasbahs, or golf resorts, message us on WhatsApp with your itinerary and we will provide an instant fixed-price quote.",
   },
 ];
 
@@ -113,10 +113,10 @@ export default function TransfersDirectoryPage() {
             119 Intercity &amp; Airport Routes · Door-to-Door Across Morocco
           </span>
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
-            Private Transfers in Morocco: Estimated Prices Directory
+            Private Transfers in Morocco: Fixed Prices Directory
           </h1>
           <p className="hero-sub" style={{ maxWidth: "750px", marginTop: "18px" }}>
-            Browse estimated rates for private transfers with your own private driver across Morocco. Comfort sedans, spacious vans,
+            Browse fixed prices for private transfers with your own private driver across Morocco. Comfort sedans, spacious vans,
             and private minibuses driven by licensed English and French-speaking professionals.
           </p>
 
@@ -133,7 +133,7 @@ export default function TransfersDirectoryPage() {
           >
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <Icon name="check" size={16} />
-              <span style={{ fontSize: "15px", color: "var(--white)" }}>Estimated Rate per Vehicle</span>
+              <span style={{ fontSize: "15px", color: "var(--white)" }}>Fixed Price per Vehicle</span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
               <Icon name="shield-check" size={16} />
@@ -215,7 +215,7 @@ export default function TransfersDirectoryPage() {
         <div className="container">
           <h2 className="heading-xl">Have a special transfer route in mind?</h2>
           <p>
-            Message us anytime on WhatsApp for a custom estimated price. We reply in under 2 hours.
+            Message us anytime on WhatsApp for a custom fixed price. We reply in under 2 hours.
           </p>
           <div className="cta-buttons">
             <a

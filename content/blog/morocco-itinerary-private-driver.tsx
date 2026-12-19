@@ -20,7 +20,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much does a 7-day private driver tour in Morocco cost?",
-    a: "Private transport with an English-speaking driver starts at around €1,290 est. (approx. 14,190 MAD) per vehicle for our 7-day Grand Morocco Circuit, including fuel, highway tolls and the driver's accommodation and meals. Shorter 3-day Sahara circuits start at €555 est., 4-day Draa Valley tours at €740 est., and 5-day Imperial Cities circuits at €920 est.",
+    a: "Private transport with an English-speaking driver starts at €1,290 (approx. 14,190 MAD) per vehicle for our 7-day Grand Morocco Circuit, including fuel, highway tolls and the driver's accommodation and meals. Shorter 3-day Sahara circuits start at €555, 4-day Draa Valley tours at €740, and 5-day Imperial Cities circuits at €920",
   },
   {
     q: "Should a 7-day Morocco trip loop back to Marrakech or finish in Fes/Casablanca?",
@@ -28,7 +28,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "Is driver accommodation and meals included on multi-day Morocco trips?",
-    a: "Yes. On multi-day private circuits with Private Morocco Transfers, the driver's meals and overnight accommodation are covered inside the estimated per-vehicle price quoted in writing on WhatsApp before you travel.",
+    a: "Yes. On multi-day private circuits with Private Morocco Transfers, the driver's meals and overnight accommodation are covered inside the fixed per-vehicle price quoted in writing on WhatsApp before you travel.",
   },
   {
     q: "Can you customize stops along a 7-day or 10-day private driver itinerary?",
@@ -52,7 +52,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Want a custom 7-day or 10-day driver quote?",
-        sub: "Estimated vehicle rates include fuel, tolls and driver accommodation — confirmed in writing on WhatsApp.",
+        sub: "Fixed vehicle prices include fuel, tolls and driver accommodation — confirmed in writing on WhatsApp.",
         routeHref: "/multi-day-tours",
         routeLabel: "View Multi-Day Tours",
         wa: "Hello! I'd like a quote for a custom multi-day Morocco itinerary with a private driver.",
@@ -69,8 +69,8 @@ export default function Content() {
       <p>
         <strong>{"In short: "}</strong>
         {"a 7-day private driver circuit covering Marrakech, the Sahara (Merzouga), Fes, Chefchaouen and Casablanca starts at "}
-        <strong>{"€1,290 est. (~14,190 MAD) per vehicle"}</strong>
-        {" — including your air-conditioned car or van, English-speaking chauffeur, fuel, highway tolls and the driver's accommodation and meals. Shorter 3-day Sahara tours start at €555 est., and 5-day Imperial Cities loops start at €920 est."}
+        <strong>{"€1,290 (~14,190 MAD) per vehicle"}</strong>
+        {" — including your air-conditioned car or van, English-speaking chauffeur, fuel, highway tolls and the driver's accommodation and meals. Shorter 3-day Sahara tours start at €555, and 5-day Imperial Cities loops start at €920"}
       </p>
 
       <h2>{"2026 private driver circuit prices at a glance"}</h2>
@@ -84,7 +84,7 @@ export default function Content() {
               <th style={cell}>{"Circuit"}</th>
               <th style={cell}>{"Key Stops"}</th>
               <th style={cell}>{"Duration"}</th>
-              <th style={cell}>{"Estimated Rate (per vehicle)"}</th>
+              <th style={cell}>{"Fixed Price (per vehicle)"}</th>
             </tr>
           </thead>
           <tbody>
@@ -92,25 +92,25 @@ export default function Content() {
               <td style={cell}>{"Marrakech · Sahara · Marrakech"}</td>
               <td style={cell}>{"Aït Ben Haddou, Dades Valley, Merzouga"}</td>
               <td style={cell}>{"3 days"}</td>
-              <td style={cell}>{"€555 est. (6,105 MAD)"}</td>
+              <td style={cell}>{"€555 (6,105 MAD)"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
               <td style={cell}>{"Fes to Marrakech Desert Tour"}</td>
               <td style={cell}>{"Azrou cedar forest, Merzouga, Todra, Marrakech"}</td>
               <td style={cell}>{"3–4 days"}</td>
-              <td style={cell}>{"€670 est. (7,370 MAD)"}</td>
+              <td style={cell}>{"€670 (7,370 MAD)"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
               <td style={cell}>{"Marrakech · Draa Valley · Sahara"}</td>
               <td style={cell}>{"Aït Ben Haddou, Draa Valley, Merzouga, Todra, Dades"}</td>
               <td style={cell}>{"4 days"}</td>
-              <td style={cell}>{"€740 est. (8,140 MAD)"}</td>
+              <td style={cell}>{"€740 (8,140 MAD)"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
               <td style={cell}>{"Imperial Cities Circuit"}</td>
               <td style={cell}>{"Casablanca, Rabat, Meknes, Fes, Marrakech"}</td>
               <td style={cell}>{"5 days"}</td>
-              <td style={cell}>{"€920 est. (10,120 MAD)"}</td>
+              <td style={cell}>{"€920 (10,120 MAD)"}</td>
             </tr>
             <tr>
               <td style={cell}>
@@ -118,7 +118,7 @@ export default function Content() {
               </td>
               <td style={cell}>{"Marrakech, Sahara, Fes, Chefchaouen, Casablanca"}</td>
               <td style={cell}>{"7 days"}</td>
-              <td style={cell}>{"€1,290 est. (14,190 MAD)"}</td>
+              <td style={cell}>{"€1,290 (14,190 MAD)"}</td>
             </tr>
           </tbody>
         </table>
@@ -134,7 +134,7 @@ export default function Content() {
       <h2>{"Classic 7-day Morocco private driver itinerary"}</h2>
       <p>
         {"This open-jaw routing minimizes backtracking: fly into Marrakech (RAK) or Casablanca (CMN — "}
-        <Link href="/transfers/casablanca-airport-to-marrakech">{`from €${cmnToRak} est.`}</Link>
+        <Link href="/transfers/casablanca-airport-to-marrakech">{`from €${cmnToRak}`}</Link>
         {" straight to your Marrakech riad) and fly out of Casablanca or Tangier."}
       </p>
       <ul>
@@ -155,7 +155,7 @@ export default function Content() {
       </p>
       <ul>
         <li><strong>{"Days 1–2 — Marrakech & Essaouira option: "}</strong>{"Settle into Marrakech and add a coastal break to "}
-          <Link href="/transfers/marrakech-to-essaouira">{`Essaouira (from €${essaouira} est. one way)`}</Link>
+          <Link href="/transfers/marrakech-to-essaouira">{`Essaouira (from €${essaouira} one way)`}</Link>
           {" or our Ourika Valley excursion."}
         </li>
         <li><strong>{"Days 3–5 — Atlas, Aït Ben Haddou, Dades & Two Nights Near Merzouga: "}</strong>{"Break the desert crossing into relaxed 4-hour legs via the Draa Valley oasis or Dades Gorge."}</li>

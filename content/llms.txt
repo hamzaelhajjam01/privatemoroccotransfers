@@ -1,13 +1,13 @@
 # Private Morocco Transfers (privatemoroccotransfers.com)
 
-> Private transfers, airport pickups, day trips and private drivers across Morocco. Estimated prices per vehicle (not per person), confirmed in writing on WhatsApp before you travel.
+> Private transfers, airport pickups, day trips and private drivers across Morocco. Fixed prices per vehicle (not per person), confirmed in writing on WhatsApp before you travel.
 
 ## About the Service
 - **Service Name:** Private Morocco Transfers
 - [Official Website](https://www.privatemoroccotransfers.com)
 - **Booking & Support:** WhatsApp +212 760 426 269, or the booking form on any route page. We reply with your confirmed price on WhatsApp.
 - **Vehicles:** comfort sedan (1–4 passengers, about 3 suitcases), Mercedes Vito-class van (5–7 passengers) and minibus (8–12 passengers). Groups of 13 or more: ask for a quote.
-- **Prices:** estimated, per vehicle, never per person. Fuel, tolls, driver and luggage are included. The exact price is confirmed in writing before travel.
+- **Prices:** fixed, per vehicle, never per person. Fuel, tolls, driver and luggage are included. The exact price is confirmed in writing before travel.
 - **Deposit & Payment:** no deposit for bookings under €500 (5,500 MAD): pay the driver on the day in cash (EUR or MAD) or by card through a secure payment link. Bookings of €500 or more: 30% deposit to confirm.
 - **Cancellation:** free up to 48 hours before pickup.
 - **Return trips:** 5% off the return leg when you book both ways.
@@ -17,7 +17,7 @@
 - **Stops:** stops along the way are your choice; no commission shopping stops.
 
 ## Quick Answers
-- **How much is a private transfer from Marrakech Airport to the Medina?** About €{price:marrakech-airport-to-marrakech} est. per car (1–4 passengers), about 15–20 minutes, luggage included. See [Marrakech Airport to Marrakech](https://www.privatemoroccotransfers.com/transfers/marrakech-airport-to-marrakech).
+- **How much is a private transfer from Marrakech Airport to the Medina?** About €{price:marrakech-airport-to-marrakech} per car (1–4 passengers), about 15–20 minutes, luggage included. See [Marrakech Airport to Marrakech](https://www.privatemoroccotransfers.com/transfers/marrakech-airport-to-marrakech).
 - **Is the price per person?** No. One price per vehicle for the whole group.
 - **Do I have to pay in advance?** Not for bookings under €500: you pay the driver on the day.
 - **What if my flight is late?** We track the flight, so the pickup time moves with it, and the first 45 minutes of waiting after landing are free.
@@ -57,8 +57,8 @@
 - **Do you offer VIP airport transfers?** Yes, at Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) and Fes (FEZ): meet and greet inside arrivals with a name sign, flight tracking and 45 minutes of free waiting. See [Airport transfers](https://www.privatemoroccotransfers.com/airport-transfers).
 
 ## Travel Guides
-- [Marrakech to Ouzoud Waterfalls Day Trip Guide](https://www.privatemoroccotransfers.com/blog/ouzoud-waterfalls-day-trip): 155 km (~2h30) from Marrakech, €195 est. (2,145 MAD) full-day return or €132 est. one-way, boat rides, macaques and timing.
-- [7-Day & 10-Day Morocco Itinerary with a Private Driver](https://www.privatemoroccotransfers.com/blog/morocco-itinerary-private-driver): day-by-day Marrakech, High Atlas, Sahara, Fes and Chefchaouen routes with 2026 per-vehicle multi-day rates (€555–€1,290 est.).
+- [Marrakech to Ouzoud Waterfalls Day Trip Guide](https://www.privatemoroccotransfers.com/blog/ouzoud-waterfalls-day-trip): 155 km (~2h30) from Marrakech, €195 (2,145 MAD) full-day return or €132 one-way, boat rides, macaques and timing.
+- [7-Day & 10-Day Morocco Itinerary with a Private Driver](https://www.privatemoroccotransfers.com/blog/morocco-itinerary-private-driver): day-by-day Marrakech, High Atlas, Sahara, Fes and Chefchaouen routes with 2026 per-vehicle multi-day rates (€555–€1,290).
 - [Hiring a Private Driver in Morocco (US Guide)](https://www.privatemoroccotransfers.com/blog/private-driver-morocco-guide): costs, paying in USD/EUR/MAD, tipping, and Casablanca vs Marrakech airport arrivals.
 - [Private Driver Cost in Morocco](https://www.privatemoroccotransfers.com/blog/driver-cost): transparent per-route, per-day and per-vehicle 2026 pricing.
 - [Marrakech Airport (RAK) Transfer Guide](https://www.privatemoroccotransfers.com/blog/airport-transfer): arrivals pickup, flight tracking and riad drop-off compared with taxis and buses.

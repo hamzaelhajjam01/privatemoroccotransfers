@@ -29,7 +29,7 @@ export default function StickyMobileBookingBar({
   waUrl,
   isFr = false,
   fromLabel,
-  estLabel = "est.",
+  estLabel = "",
   bookLabel,
   ariaLabel,
 }: Props) {

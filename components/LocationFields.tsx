@@ -239,8 +239,8 @@ function Combo({ id, name, placeholder, lang, exclude, priceFor, groups, onPick,
                   const pi = priceFor?.(it.loc);
                   if (!pi) return null;
                   return pi.fixed
-                    ? <span className="lc-price-tag">{c.from} €{pi.price} {c.estShort}</span>
-                    : <span className="lc-price-tag est" title={c.est}>≈ €{pi.price} {c.estShort}</span>;
+                    ? <span className="lc-price-tag">{c.from} €{pi.price}</span>
+                    : <span className="lc-price-tag est" title={c.est}>€{pi.price}</span>;
                 })()}
               </li>
             ) : (
@@ -316,7 +316,7 @@ export default function LocationFields({
     if (!form) return;
     if (info) {
       form.dataset.price = String(info.price);
-      form.dataset.priceLine = `${c.est}: ${info.fixed ? "" : "≈"}€${info.price} ${c.estShort} (${c.vehicles[Math.min(tier, 3)]})`;
+      form.dataset.priceLine = `${c.est}: €${info.price} (${c.vehicles[Math.min(tier, 3)]})`;
     } else {
       delete form.dataset.price;
       delete form.dataset.priceLine;
@@ -335,7 +335,7 @@ export default function LocationFields({
         {info ? (
           <>
             <span className="lc-quote-label">{c.est}</span>
-            <strong>{info.fixed ? "" : "≈ "}€<CountUp value={price ?? 0} /> {c.estShort}</strong>
+            <strong>€<CountUp value={price ?? 0} /></strong>
             <span className="lc-quote-sub">
               {c.perVehicle} · {c.vehicles[Math.min(tier, 3)]} · {c.estNote}
             </span>

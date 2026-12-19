@@ -42,7 +42,7 @@ export default function BecomeADriverPage() {
                     {"International Clients"}
                   </h2>
                   <p className="step-body">
-                    {"We handle marketing to international travelers so you can focus on driving. English-speaking clients, clear expectations, transparent estimated prices confirmed in advance."}
+                    {"We handle marketing to international travelers so you can focus on driving. English-speaking clients, clear expectations, transparent fixed prices confirmed in advance."}
                   </p>
                 </div>
                 <div className="step-item">

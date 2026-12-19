@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } fro
 import { getRoutePriceEur } from "@/lib/pricing";
 
 export const metadata: Metadata = {
-  title: { absolute: "Transferts Aéroport Maroc — Tarifs Estimés & Suivi de Vol" },
+  title: { absolute: "Transferts Aéroport Maroc — Tarifs Fixes & Suivi de Vol" },
   description: "Transfert aéroport au Maroc (RAK, CMN, AGA, ESU, FEZ) avec accueil pancarte. Suivi de vol, 45 min d'attente offerte, paiement au chauffeur.",
   alternates: buildMultilingualAlternates("/airport-transfers", "fr"),
 };
@@ -22,7 +22,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Transferts Aéroport au Maroc",
-      description: "Transferts privés aéroport au Maroc à tarifs estimés avec suivi de vol et 45 min d'attente gratuite.",
+      description: "Transferts privés aéroport au Maroc à tarifs fixes avec suivi de vol et 45 min d'attente gratuite.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/fr/airport-transfers`,
       provider: {
@@ -44,7 +44,7 @@ const jsonLd = {
       name: "Service de Chauffeur Aéroport au Maroc",
       provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
       areaServed: "Morocco",
-      description: "Transferts privés aéroport à tarifs estimés avec suivi de vol et 45 min d'attente gratuite.",
+      description: "Transferts privés aéroport à tarifs fixes avec suivi de vol et 45 min d'attente gratuite.",
     },
   ],
 };
@@ -131,7 +131,7 @@ export default function FrenchAirportTransfersPage() {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label" style={{ color: "var(--gold)" }}>
-            Tarifs Estimés · Accueil Personnalisé Inclus
+            Tarifs Fixes · Accueil Personnalisé Inclus
           </span>
           <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
             Transferts Aéroport
@@ -175,7 +175,7 @@ export default function FrenchAirportTransfersPage() {
               <div key={item.slug} className="listing-card" data-category={item.category}>
                 <div className="listing-card-head">
                   <span className="listing-badge">Transfert Aéroport</span>
-                  <span className="listing-fixed-badge">Tarif Estimé</span>
+                  <span className="listing-fixed-badge">Tarif Fixe</span>
                 </div>
                 <div className="listing-body">
                   <h3 className="listing-title">
@@ -194,9 +194,9 @@ export default function FrenchAirportTransfersPage() {
                   </ul>
                   <div className="listing-footer">
                     <div>
-                      <div className="listing-price-from">Est. dès</div>
+                      <div className="listing-price-from">Dès</div>
                       <div className="listing-price-amount">
-                        €{live.eur} est. ({live.mad} MAD)
+                        €{live.eur} ({live.mad} MAD)
                       </div>
                       <div className="listing-price-unit">par véhicule</div>
                     </div>

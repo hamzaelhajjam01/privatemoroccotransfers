@@ -2,7 +2,7 @@
 
 /**
  * A number that counts to its new value (≈350 ms) and gives a short gold flash when it changes.
- * Used for the estimated price and the total in the hero booking card.
+ * Used for the fixed price and the total in the hero booking card.
  * Visitors with "reduce motion" on get the new number at once, with no flash.
  */
 import { useEffect, useRef, useState } from "react";

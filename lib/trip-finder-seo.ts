@@ -51,7 +51,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "en_US",
     metaTitle: `Morocco Private Driver Quote | ${SITE_NAME}`,
     metaDesc:
-      "Instant estimated price for a private driver in Morocco: airport transfers, city-to-city rides, Atlas and Sahara trips. Fuel and tolls included.",
+      "Instant fixed price for a private driver in Morocco: airport transfers, city-to-city rides, Atlas and Sahara trips. Fuel and tolls included.",
     keywords: [
       "private driver Morocco",
       "Morocco private transfers",
@@ -65,19 +65,19 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       "Morocco private desert tour",
     ],
     h1: "Morocco Private Driver, Airport Transfer & Chauffeur Quote Finder",
-    desc: "Plan your custom route across Morocco, match the ideal sedan, SUV, Mercedes Vito van or minibus, and get an estimated price quote for airport transfers, city-to-city routes, Atlas Mountains day trips and Sahara desert tours.",
+    desc: "Plan your custom route across Morocco, match the ideal sedan, SUV, Mercedes Vito van or minibus, and get a fixed price quote for airport transfers, city-to-city routes, Atlas Mountains day trips and Sahara desert tours.",
     appTitle: "Morocco Private Transfer Quote & Route Calculator",
-    appDesc: "Calculate estimated rates for door-to-door private airport transfers, intercity rides, and custom desert tours across Morocco with instant WhatsApp and email delivery.",
+    appDesc: "Calculate fixed prices for door-to-door private airport transfers, intercity rides, and custom desert tours across Morocco with instant WhatsApp and email delivery.",
     noscriptPrompt:
-      "Please enable JavaScript to use the Morocco Private Transfer Quote Finder, or message us directly on WhatsApp at +212 760-426269 for an instant estimated price quote.",
+      "Please enable JavaScript to use the Morocco Private Transfer Quote Finder, or message us directly on WhatsApp at +212 760-426269 for an instant fixed price quote.",
     faqs: [
       {
         q: "How does the Morocco Trip Finder calculate transfer prices?",
-        a: "Prices are estimated based on our published rates per vehicle (sedan, SUV, van, minibus). All quotes include fuel, highway tolls, vehicle A/C, and a professional licensed chauffeur with zero hidden fees.",
+        a: "Prices are fixed, based on our published rates per vehicle (sedan, SUV, van, minibus). All quotes include fuel, highway tolls, vehicle A/C, and a professional licensed chauffeur with zero hidden fees.",
       },
       {
         q: "Can I book an airport transfer or city-to-city trip in Morocco directly on WhatsApp?",
-        a: "Yes. Once you select your route and vehicle, your customized itinerary and estimated price are pre-written into a WhatsApp message for instant 24/7 confirmation with our team.",
+        a: "Yes. Once you select your route and vehicle, your customized itinerary and fixed price are pre-written into a WhatsApp message for instant 24/7 confirmation with our team.",
       },
       {
         q: "Which destinations in Morocco are covered?",
@@ -87,29 +87,29 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
   },
   fr: {
     ogLocale: "fr_FR",
-    metaTitle: "Chauffeur Privé Maroc : Devis Instantané & Prix Estimé",
+    metaTitle: "Chauffeur Privé Maroc : Devis Instantané & Prix Fixe",
     metaDesc:
-      "Prix estimé immédiat pour votre chauffeur privé au Maroc : transferts aéroport, trajets entre villes, Atlas et Sahara. Carburant et péages inclus.",
+      "Prix fixe immédiat pour votre chauffeur privé au Maroc : transferts aéroport, trajets entre villes, Atlas et Sahara. Carburant et péages inclus.",
     keywords: [
       "chauffeur privé Maroc",
       "transfert privé Maroc",
       "devis transfert Maroc",
       "transfert aéroport Marrakech",
       "transfert Casablanca Marrakech",
-      "VTC Maroc tarif estimé",
+      "VTC Maroc tarif fixe",
       "location voiture avec chauffeur Maroc",
       "circuit désert Merzouga chauffeur privé",
     ],
     h1: "Planificateur de Trajet & Devis Chauffeur Privé au Maroc",
-    desc: "Sélectionnez votre itinéraire au Maroc, choisissez votre véhicule (berline, SUV 4x4, van Mercedes Vito ou minibus) et obtenez un tarif estimé transparent pour vos transferts aéroport, liaisons intervilles et circuits privés.",
+    desc: "Sélectionnez votre itinéraire au Maroc, choisissez votre véhicule (berline, SUV 4x4, van Mercedes Vito ou minibus) et obtenez un tarif fixe transparent pour vos transferts aéroport, liaisons intervilles et circuits privés.",
     appTitle: "Calculateur de Devis & Planificateur de Transfert Privé au Maroc",
-    appDesc: "Estimez instantanément le tarif tout compris de votre transfert aéroport, trajet intervilles ou circuit privé au Maroc avec confirmation directe sur WhatsApp ou par e-mail.",
+    appDesc: "Calculez instantanément le tarif fixe tout compris de votre transfert aéroport, trajet intervilles ou circuit privé au Maroc avec confirmation directe sur WhatsApp ou par e-mail.",
     noscriptPrompt:
-      "Veuillez activer JavaScript pour utiliser le planificateur de transfert au Maroc, ou contactez-nous sur WhatsApp au +212 760-426269 pour recevoir un devis estimatif.",
+      "Veuillez activer JavaScript pour utiliser le planificateur de transfert au Maroc, ou contactez-nous sur WhatsApp au +212 760-426269 pour recevoir un devis.",
     faqs: [
       {
         q: "Comment le simulateur de trajet calcule-t-il les tarifs au Maroc ?",
-        a: "Les prix sont estimés selon nos tarifs indicatifs par véhicule (berline, SUV 4x4, minivan, minibus). Tous les tarifs incluent le carburant, les péages d'autoroute, la climatisation et un chauffeur professionnel sans frais cachés.",
+        a: "Les prix sont fixés selon nos tarifs par véhicule (berline, SUV 4x4, minivan, minibus). Tous les tarifs incluent le carburant, les péages d'autoroute, la climatisation et un chauffeur professionnel sans frais cachés.",
       },
       {
         q: "Puis-je réserver mon transfert directement sur WhatsApp ?",
@@ -125,7 +125,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "es_ES",
     metaTitle: "Chófer Privado en Marruecos: Presupuesto al Instante",
     metaDesc:
-      "Precio estimado al instante para tu chófer privado en Marruecos: traslados de aeropuerto, entre ciudades, Atlas y Sáhara. Combustible y peajes incluidos.",
+      "Precio fijo al instante para tu chófer privado en Marruecos: traslados de aeropuerto, entre ciudades, Atlas y Sáhara. Combustible y peajes incluidos.",
     keywords: [
       "chófer privado Marruecos",
       "traslados privados Marruecos",
@@ -136,19 +136,19 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       "tour desierto Merzouga privado",
     ],
     h1: "Planificador de Rutas y Presupuesto de Chófer Privado en Marruecos",
-    desc: "Planifica tu ruta por Marruecos, elige sedán, SUV, van Mercedes Vito o minibús y obtén un precio estimado todo incluido para aeropuertos, viajes entre ciudades, excursiones y circuitos privados.",
+    desc: "Planifica tu ruta por Marruecos, elige sedán, SUV, van Mercedes Vito o minibús y obtén un precio fijo todo incluido para aeropuertos, viajes entre ciudades, excursiones y circuitos privados.",
     appTitle: "Calculadora de Presupuestos y Rutas de Traslados en Marruecos",
-    appDesc: "Calcula traslados puerta a puerta, recogidas en aeropuertos y excursiones por Marruecos con precios estimados todo incluido y confirmación rápida por WhatsApp o correo.",
+    appDesc: "Calcula traslados puerta a puerta, recogidas en aeropuertos y excursiones por Marruecos con precios fijos todo incluido y confirmación rápida por WhatsApp o correo.",
     noscriptPrompt:
-      "Activa JavaScript para utilizar el calculador de rutas y traslados en Marruecos, o escríbenos por WhatsApp al +212 760-426269 para obtener un precio estimado al instante.",
+      "Activa JavaScript para utilizar el calculador de rutas y traslados en Marruecos, o escríbenos por WhatsApp al +212 760-426269 para obtener un precio fijo al instante.",
     faqs: [
       {
         q: "¿Cómo calcula las tarifas el buscador de traslados en Marruecos?",
-        a: "Los precios se estiman según nuestras tarifas oficiales por vehículo (sedán, SUV 4x4, van, minibús). Incluyen combustible, peajes, aire acondicionado y chófer profesional sin costes ocultos.",
+        a: "Los precios son fijos según nuestras tarifas oficiales por vehículo (sedán, SUV 4x4, van, minibús). Incluyen combustible, peajes, aire acondicionado y chófer profesional sin costes ocultos.",
       },
       {
         q: "¿Puedo reservar directamente por WhatsApp?",
-        a: "Sí. Al completar la selección de ruta y vehículo, su mensaje se genera automáticamente con el precio estimado para confirmación inmediata por WhatsApp las 24 horas.",
+        a: "Sí. Al completar la selección de ruta y vehículo, su mensaje se genera automáticamente con el precio fijo para confirmación inmediata por WhatsApp las 24 horas.",
       },
       {
         q: "¿Qué ciudades y aeropuertos cubre el servicio?",
@@ -160,7 +160,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "it_IT",
     metaTitle: "Autista Privato in Marocco: Preventivo Immediato",
     metaDesc:
-      "Prezzo stimato immediato per il tuo autista privato in Marocco: transfer aeroporto, tra città, Atlante e Sahara. Carburante e pedaggi inclusi.",
+      "Prezzo fisso immediato per il tuo autista privato in Marocco: transfer aeroporto, tra città, Atlante e Sahara. Carburante e pedaggi inclusi.",
     keywords: [
       "autista privato Marocco",
       "transfer privati Marocco",
@@ -171,19 +171,19 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       "tour deserto Merzouga privato",
     ],
     h1: "Pianificatore Itinerari e Preventivo Autista Privato in Marocco",
-    desc: "Pianifica il tuo itinerario in Marocco, scegli berlina, SUV, van Mercedes Vito o minibus e ottieni un preventivo a prezzo stimato per transfer aeroportuali, tratte interurbane e tour privati.",
+    desc: "Pianifica il tuo itinerario in Marocco, scegli berlina, SUV, van Mercedes Vito o minibus e ottieni un preventivo a prezzo fisso per transfer aeroportuali, tratte interurbane e tour privati.",
     appTitle: "Calcolatore Preventivi e Itinerari Transfer Privati Marocco",
-    appDesc: "Calcolate transfer aeroportuali, tratte tra città e tour su misura in Marocco a prezzo stimato tutto incluso con conferma su WhatsApp o email.",
+    appDesc: "Calcolate transfer aeroportuali, tratte tra città e tour su misura in Marocco a prezzo fisso tutto incluso con conferma su WhatsApp o email.",
     noscriptPrompt:
-      "Abilita JavaScript per utilizzare il calcolatore transfer in Marocco oppure contattaci su WhatsApp al +212 760-426269 per un preventivo a prezzo stimato.",
+      "Abilita JavaScript per utilizzare il calcolatore transfer in Marocco oppure contattaci su WhatsApp al +212 760-426269 per un preventivo a prezzo fisso.",
     faqs: [
       {
         q: "Come vengono calcolati i prezzi dei transfer in Marocco?",
-        a: "Le tariffe sono stimate per veicolo (berlina, SUV, van, minibus) e includono carburante, pedaggi autostradali, climatizzazione e autista professionale senza supplementi.",
+        a: "Le tariffe sono fisse per veicolo (berlina, SUV, van, minibus) e includono carburante, pedaggi autostradali, climatizzazione e autista professionale senza supplementi.",
       },
       {
         q: "È possibile confermare la prenotazione direttamente su WhatsApp?",
-        a: "Sì. Al termine del quiz il messaggio è già compilato con i dettagli e il prezzo stimato per una conferma immediata su WhatsApp.",
+        a: "Sì. Al termine del quiz il messaggio è già compilato con i dettagli e il prezzo fisso per una conferma immediata su WhatsApp.",
       },
       {
         q: "Quali città e aeroporti sono coperti?",
@@ -195,30 +195,30 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "de_DE",
     metaTitle: "Privatchauffeur Marokko: Preis sofort berechnen",
     metaDesc:
-      "Sofort den Richtpreis für Ihren Privatchauffeur in Marokko: Flughafentransfers, Überlandfahrten, Atlas und Sahara. Kraftstoff und Maut inklusive.",
+      "Sofort den Festpreis für Ihren Privatchauffeur in Marokko: Flughafentransfers, Überlandfahrten, Atlas und Sahara. Kraftstoff und Maut inklusive.",
     keywords: [
       "Privatchauffeur Marokko",
       "Flughafentransfer Marrakesch",
-      "Privattransfer Marokko Richtpreis",
+      "Privattransfer Marokko Festpreis",
       "Casablanca nach Marrakesch Transfer",
       "Privater Fahrer Marokko",
       "Marokko Rundreise mit Fahrer",
       "Wüstentour Merzouga Privattransfer",
     ],
     h1: "Reiseplaner & Preisrechner für Privatchauffeur in Marokko",
-    desc: "Planen Sie Ihre Wunschroute durch Marokko, wählen Sie Limousine, SUV, Mercedes Vito Van oder Minibus und erhalten Sie sofort ein Richtpreisangebot für Flughafentransfers, Fernstrecken und Wüstentouren.",
+    desc: "Planen Sie Ihre Wunschroute durch Marokko, wählen Sie Limousine, SUV, Mercedes Vito Van oder Minibus und erhalten Sie sofort ein Festpreisangebot für Flughafentransfers, Fernstrecken und Wüstentouren.",
     appTitle: "Marokko Transfer-Preisrechner & Privatchauffeur-Planer",
-    appDesc: "Berechnen Sie private Flughafentransfers, Städteverbindungen und Wüstentouren in Marokko zu transparenten geschätzten All-inclusive-Preisen per WhatsApp oder E-Mail.",
+    appDesc: "Berechnen Sie private Flughafentransfers, Städteverbindungen und Wüstentouren in Marokko zu transparenten All-inclusive-Festpreisen per WhatsApp oder E-Mail.",
     noscriptPrompt:
       "Bitte aktivieren Sie JavaScript für den Marokko Transfer-Planer oder schreiben Sie uns direkt per WhatsApp an +212 760-426269 für ein sofortiges Preisangebot.",
     faqs: [
       {
         q: "Wie berechnet der Reise-Finder die Transferpreise?",
-        a: "Die Preise basieren auf Richtpreisen pro Fahrzeug (Limousine, SUV, Van, Minibus) inklusive Treibstoff, Maut, Klimaanlage und Privatchauffeur ohne versteckte Kosten.",
+        a: "Die Preise basieren auf Festpreisen pro Fahrzeug (Limousine, SUV, Van, Minibus) inklusive Treibstoff, Maut, Klimaanlage und Privatchauffeur ohne versteckte Kosten.",
       },
       {
         q: "Kann ich die Fahrt direkt über WhatsApp buchen?",
-        a: "Ja. Nach der Auswahl von Route und Fahrzeug wird Ihre Anfrage mit dem geschätzten Preis vorformuliert und kann mit einem Klick auf WhatsApp bestätigt werden.",
+        a: "Ja. Nach der Auswahl von Route und Fahrzeug wird Ihre Anfrage mit dem Festpreis vorformuliert und kann mit einem Klick auf WhatsApp bestätigt werden.",
       },
       {
         q: "Welche Regionen und Flughäfen in Marokko werden bedient?",
@@ -230,7 +230,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "ar_MA",
     metaTitle: "سائق خاص في المغرب · احسب السعر فوراً",
     metaDesc:
-      "احسب فوراً السعر التقديري لسائق خاص في المغرب: توصيل المطارات، التنقل بين المدن، رحلات الأطلس والصحراء. الوقود ورسوم الطرق مشمولة.",
+      "احسب فوراً السعر الثابت لسائق خاص في المغرب: توصيل المطارات، التنقل بين المدن، رحلات الأطلس والصحراء. الوقود ورسوم الطرق مشمولة.",
     keywords: [
       "سائق خاص في المغرب",
       "توصيل مطار مراكش",
@@ -241,15 +241,15 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       "جولات الصحراء مرزوكة سائق خاص",
     ],
     h1: "مخطط الرحلات وحاسبة أسعار السائق الخاص والتوصيل في المغرب",
-    desc: "خطط لمسارك في المغرب، اختر السيارة المناسبة (سيدان، دفع رباعي، فان مرسيدس فيتو أو ميني باص) واحصل فوراً على سعر تقديري لتوصيل المطارات والتنقل بين المدن والجولات السياحية الخاصة.",
+    desc: "خطط لمسارك في المغرب، اختر السيارة المناسبة (سيدان، دفع رباعي، فان مرسيدس فيتو أو ميني باص) واحصل فوراً على سعر ثابت لتوصيل المطارات والتنقل بين المدن والجولات السياحية الخاصة.",
     appTitle: "حاسبة أسعار السائق الخاص ومخطط الرحلات في المغرب",
-    appDesc: "خطط لرحلاتك وتوصيل المطارات والتنقل بين المدن المغربية بأسعار تقديرية شاملة للوقود والرسوم مع تأكيد فوري عبر واتساب أو البريد الإلكتروني.",
+    appDesc: "خطط لرحلاتك وتوصيل المطارات والتنقل بين المدن المغربية بأسعار ثابتة شاملة للوقود والرسوم مع تأكيد فوري عبر واتساب أو البريد الإلكتروني.",
     noscriptPrompt:
-      "يرجى تفعيل جافاسكربت لاستخدام حاسبة رحلات المغرب، أو تواصل معنا مباشرة عبر واتساب على +212 760-426269 للحصول على سعر تقديري فوري.",
+      "يرجى تفعيل جافاسكربت لاستخدام حاسبة رحلات المغرب، أو تواصل معنا مباشرة عبر واتساب على +212 760-426269 للحصول على سعر ثابت فوري.",
     faqs: [
       {
         q: "كيف تحسب أسعار الرحلات والتوصيل الخاص في المغرب؟",
-        a: "تحسب الأسعار بناءً على تعرفة تقديرية شاملة لكل سيارة (سيدان، دفع رباعي، فان عائلي، ميني باص)، وتشمل الوقود، رسوم الطرق السريعة، والتكييف بدون أي مصاريف خفية.",
+        a: "تحسب الأسعار بناءً على تعرفة ثابتة شاملة لكل سيارة (سيدان، دفع رباعي، فان عائلي، ميني باص)، وتشمل الوقود، رسوم الطرق السريعة، والتكييف بدون أي مصاريف خفية.",
       },
       {
         q: "هل يمكنني تأكيد الحجز فوراً عبر واتساب؟",
@@ -265,7 +265,7 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "pt_PT",
     metaTitle: "Motorista Privado em Marrocos: Orçamento Imediato",
     metaDesc:
-      "Preço estimado imediato para o seu motorista privado em Marrocos: transfers de aeroporto, entre cidades, Atlas e Sahara. Combustível e portagens incluídos.",
+      "Preço fixo imediato para o seu motorista privado em Marrocos: transfers de aeroporto, entre cidades, Atlas e Sahara. Combustível e portagens incluídos.",
     keywords: [
       "motorista privado Marrocos",
       "transfer privado Marrocos",
@@ -276,19 +276,19 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
       "passeio deserto Merzouga privado",
     ],
     h1: "Planeador de Viagens e Orçamento de Motorista Privado em Marrocos",
-    desc: "Planeie o seu itinerário em Marrocos, escolha sedan, SUV, carrinha Mercedes Vito ou miniautocarro e obtenha um preço estimado tudo incluído para transfers de aeroporto, ligações entre cidades e tours privados.",
+    desc: "Planeie o seu itinerário em Marrocos, escolha sedan, SUV, carrinha Mercedes Vito ou miniautocarro e obtenha um preço fixo tudo incluído para transfers de aeroporto, ligações entre cidades e tours privados.",
     appTitle: "Simulador de Preços e Rotas para Transfers Privados em Marrocos",
-    appDesc: "Calcule transfers de aeroporto, viagens interurbanas e circuitos no deserto em Marrocos com preço estimado via WhatsApp ou email.",
+    appDesc: "Calcule transfers de aeroporto, viagens interurbanas e circuitos no deserto em Marrocos com preço fixo via WhatsApp ou email.",
     noscriptPrompt:
       "Ative o JavaScript para utilizar o calculador de transfers em Marrocos ou contacte-nos diretamente no WhatsApp +212 760-426269 para orçamento imediato.",
     faqs: [
       {
         q: "Como são calculados os preços dos transfers em Marrocos?",
-        a: "Os valores são estimados por veículo (sedan, SUV, monovolume, miniautocarro) e incluem combustível, portagens, ar condicionado e motorista profissional.",
+        a: "Os valores são fixos por veículo (sedan, SUV, monovolume, miniautocarro) e incluem combustível, portagens, ar condicionado e motorista profissional.",
       },
       {
         q: "Posso reservar diretamente pelo WhatsApp?",
-        a: "Sim. Ao concluir a escolha do itinerário e veículo, a mensagem fica pré-preenchida com o preço estimado para confirmação no WhatsApp.",
+        a: "Sim. Ao concluir a escolha do itinerário e veículo, a mensagem fica pré-preenchida com o preço fixo para confirmação no WhatsApp.",
       },
       {
         q: "Quais são as cidades e aeroportos abrangidos?",
@@ -300,30 +300,30 @@ export const TRIP_FINDER_SEO_DATA: Record<LanguageCode, SeoContent> = {
     ogLocale: "nl_NL",
     metaTitle: "Privéchauffeur Marokko: Direct Uw Prijs Berekenen",
     metaDesc:
-      "Direct een geschatte prijs voor uw privéchauffeur in Marokko: luchthaventransfers, ritten tussen steden, Atlas en Sahara. Brandstof en tol inbegrepen.",
+      "Direct een vaste prijs voor uw privéchauffeur in Marokko: luchthaventransfers, ritten tussen steden, Atlas en Sahara. Brandstof en tol inbegrepen.",
     keywords: [
       "privéchauffeur Marokko",
       "luchthaventransfer Marrakech",
-      "privé transfer Marokko geschatte prijs",
+      "privé transfer Marokko vaste prijs",
       "Casablanca naar Marrakech transfer",
       "auto met chauffeur Marokko",
       "dagtrip Atlasgebergte chauffeur",
       "woestijntour Merzouga privé",
     ],
     h1: "Reisplanner & Prijs Calculator voor Privéchauffeur Marokko",
-    desc: "Plan uw route door Marokko, kies een sedan, SUV, Mercedes Vito minibus of touringcar en ontvang direct een geschatte all-in offerte voor luchthaventransfers, intercity ritten en woestijntours.",
+    desc: "Plan uw route door Marokko, kies een sedan, SUV, Mercedes Vito minibus of touringcar en ontvang direct een vaste all-in offerte voor luchthaventransfers, intercity ritten en woestijntours.",
     appTitle: "Marokko Transfer Prijscalculator & Privéchauffeur Reisplanner",
-    appDesc: "Plan luchthaventransfers, intercity ritten en woestijntours in Marokko tegen transparante geschatte tarieven met snelle WhatsApp- of e-mailofferte.",
+    appDesc: "Plan luchthaventransfers, intercity ritten en woestijntours in Marokko tegen transparante vaste tarieven met snelle WhatsApp- of e-mailofferte.",
     noscriptPrompt:
-      "Schakel JavaScript in om de Marokko Transfer Calculator te gebruiken of stuur ons direct een WhatsApp-bericht op +212 760-426269 voor een geschatte prijsopgave.",
+      "Schakel JavaScript in om de Marokko Transfer Calculator te gebruiken of stuur ons direct een WhatsApp-bericht op +212 760-426269 voor een vaste prijsopgave.",
     faqs: [
       {
         q: "Hoe worden de ritprijzen berekend?",
-        a: "Prijzen zijn gebaseerd op geschatte tarieven per voertuig (sedan, SUV, minivan, minibus) inclusief brandstof, tolwegen, airco en een gecertificeerde privéchauffeur zonder verborgen kosten.",
+        a: "Prijzen zijn gebaseerd op vaste tarieven per voertuig (sedan, SUV, minivan, minibus) inclusief brandstof, tolwegen, airco en een gecertificeerde privéchauffeur zonder verborgen kosten.",
       },
       {
         q: "Kan ik direct via WhatsApp boeken?",
-        a: "Ja. Na het kiezen van uw route en gewenste voertuig staat uw WhatsApp-bericht met geschatte prijs klaar voor directe 24/7 bevestiging.",
+        a: "Ja. Na het kiezen van uw route en gewenste voertuig staat uw WhatsApp-bericht met vaste prijs klaar voor directe 24/7 bevestiging.",
       },
       {
         q: "Welke steden en vliegvelden in Marokko worden gedekt?",

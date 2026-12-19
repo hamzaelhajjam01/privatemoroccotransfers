@@ -16,15 +16,15 @@ const ALL_ROUTES = routesData as RouteItem[];
 
 export const metadata: Metadata = {
   title: {
-    absolute: `Catalogue Transferts Privés Maroc — 119 Tarifs Estimés 2026`,
+    absolute: `Catalogue Transferts Privés Maroc — 119 Tarifs Fixes 2026`,
   },
   description:
-    "119 transferts privés au Maroc à prix estimé par véhicule : Marrakech, Casablanca, Essaouira, Agadir, Fès, Merzouga et aéroports. Réservation WhatsApp.",
+    "119 transferts privés au Maroc à prix fixe par véhicule : Marrakech, Casablanca, Essaouira, Agadir, Fès, Merzouga et aéroports. Réservation WhatsApp.",
   alternates: buildMultilingualAlternates("/transfers", "fr"),
   openGraph: {
-    title: "Catalogue des Transferts Privés au Maroc — 119 Liaisons & Tarifs Estimés",
+    title: "Catalogue des Transferts Privés au Maroc — 119 Liaisons & Tarifs Fixes",
     description:
-      "Chauffeurs privés porte-à-porte dans tout le Maroc. Tarifs estimés par voiture, chauffeurs professionnels agréés, 0% d'acompte sous 500 €.",
+      "Chauffeurs privés porte-à-porte dans tout le Maroc. Tarifs fixes par voiture, chauffeurs professionnels agréés, 0% d'acompte sous 500 €.",
     url: `${SITE_URL}/fr/transfers`,
     siteName: SITE_NAME,
     locale: "fr_FR",
@@ -43,11 +43,11 @@ export const metadata: Metadata = {
 const DIRECTORY_FAQS = [
   {
     q: "Comment fonctionne la réservation d'un transfert avec Private Morocco Transfers ?",
-    a: "La réservation s'effectue directement et simplement via WhatsApp. Choisissez votre trajet ou indiquez-nous votre point de départ et votre destination. Nous vous confirmons votre chauffeur et votre tarif estimé rapidement. Aucun formulaire complexe ni paiement préalable n'est requis pour les réservations de moins de 500 € (5 500 MAD).",
+    a: "La réservation s'effectue directement et simplement via WhatsApp. Choisissez votre trajet ou indiquez-nous votre point de départ et votre destination. Nous vous confirmons votre chauffeur et votre tarif fixe rapidement. Aucun formulaire complexe ni paiement préalable n'est requis pour les réservations de moins de 500 € (5 500 MAD).",
   },
   {
     q: "Le tarif est-il par personne ou par véhicule ?",
-    a: "Tous nos tarifs sont des estimations par véhicule privé, et non par personne. Que vous voyagiez seul, en couple ou en famille dans la limite de capacité du véhicule, le tarif s'applique au véhicule.",
+    a: "Tous nos tarifs sont fixes par véhicule privé, et non par personne. Que vous voyagiez seul, en couple ou en famille dans la limite de capacité du véhicule, le tarif s'applique au véhicule.",
   },
   {
     q: "Qu'est-ce qui est inclus dans le tarif du transfert ?",
@@ -59,7 +59,7 @@ const DIRECTORY_FAQS = [
   },
   {
     q: "Puis-je réserver un itinéraire personnalisé non listé dans l'annuaire ?",
-    a: "Absolument ! Nous couvrons l'ensemble du territoire marocain. Pour un trajet sur mesure vers un village de montagne, un riad isolé ou un parcours de golf, contactez-nous sur WhatsApp pour un devis estimé immédiat.",
+    a: "Absolument ! Nous couvrons l'ensemble du territoire marocain. Pour un trajet sur mesure vers un village de montagne, un riad isolé ou un parcours de golf, contactez-nous sur WhatsApp pour un devis à prix fixe immédiat.",
   },
 ];
 
@@ -120,13 +120,13 @@ export default function FrenchTransfersDirectoryPage() {
             className="section-label label-gold"
             style={{ marginBottom: "16px", display: "inline-block" }}
           >
-            Catalogue Complet · 119 Liaisons à Tarifs Estimés
+            Catalogue Complet · 119 Liaisons à Tarifs Fixes
           </span>
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             Transferts Privés au Maroc
           </h1>
           <p className="hero-sub" style={{ maxWidth: "780px", marginTop: "18px" }}>
-            Voyagez en toute sérénité entre toutes les villes, aéroports et sites remarquables du Maroc. Chauffeurs professionnels bilingues, berlines et monospaces haut de gamme, tarifs estimés transparents.
+            Voyagez en toute sérénité entre toutes les villes, aéroports et sites remarquables du Maroc. Chauffeurs professionnels bilingues, berlines et monospaces haut de gamme, tarifs fixes transparents.
           </p>
 
           {/* Quick Pillars */}
@@ -145,7 +145,7 @@ export default function FrenchTransfersDirectoryPage() {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="check" size={16} />
               <span style={{ fontSize: "14px", color: "var(--white)" }}>
-                Tarif estimé par véhicule (pas par personne)
+                Tarif fixe par véhicule (pas par personne)
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
@@ -240,7 +240,7 @@ export default function FrenchTransfersDirectoryPage() {
         <div className="container">
           <h2 className="heading-xl">Besoin d'un transfert sur mesure ?</h2>
           <p>
-            Notre équipe vous répond sur WhatsApp en moins de 15 minutes avec votre tarif estimé.
+            Notre équipe vous répond sur WhatsApp en moins de 15 minutes avec votre tarif fixe.
           </p>
           <div className="cta-buttons">
             <a

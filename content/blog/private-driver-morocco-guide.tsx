@@ -35,7 +35,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much does a private driver cost in Morocco?",
-    a: `Prices are estimated per vehicle, not per person. A Marrakech airport pickup starts at €${rak}, Casablanca airport to Marrakech at €${cmnToRak}, and a full day with a driver from around €150. Fuel, tolls and the driver are included.`,
+    a: `Prices are fixed per vehicle, not per person. A Marrakech airport pickup starts at €${rak}, Casablanca airport to Marrakech at €${cmnToRak}, and a full day with a driver from €150. Fuel, tolls and the driver are included.`,
   },
   {
     q: "Can I pay my driver in US dollars?",
@@ -87,7 +87,7 @@ export default function Content() {
       </p>
       <p>
         <strong>{"In short: "}</strong>
-        {`a private driver in Morocco means your own car and driver, priced per vehicle with fuel and tolls included. Expect from €${rak} for a Marrakech airport pickup, from €${cmnToRak} from Casablanca airport to Marrakech, and around €150 for a full day. You can pay on arrival in US dollars for trips under €500.`}
+        {`a private driver in Morocco means your own car and driver, priced per vehicle with fuel and tolls included. Expect from €${rak} for a Marrakech airport pickup, from €${cmnToRak} from Casablanca airport to Marrakech, and €150 for a full day. You can pay on arrival in US dollars for trips under €500.`}
       </p>
 
       <h2>{"Why Americans hire a driver in Morocco"}</h2>
@@ -123,7 +123,7 @@ export default function Content() {
 
       <h2>{"What a private driver costs"}</h2>
       <p>
-        {"Prices are estimates per vehicle, for the whole car, not per person. A sedan takes 1 to 4 people, a van 5 to 7 and a minibus 8 to 12. The driver, fuel and highway tolls are included. Examples from our current rates:"}
+        {"Prices are fixed per vehicle, for the whole car, not per person. A sedan takes 1 to 4 people, a van 5 to 7 and a minibus 8 to 12. The driver, fuel and highway tolls are included. Examples from our current rates:"}
       </p>
       <div style={{ overflowX: "auto", margin: "24px 0" }}>
         <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px" }}>
@@ -143,20 +143,20 @@ export default function Content() {
                   <Link href={`/transfers/${e.slug}`}>{e.label}</Link>
                 </td>
                 <td style={cell}>{`${e.km} · ${e.time}`}</td>
-                <td style={cell}>{`€${e.sedan} est.`}</td>
-                <td style={cell}>{`€${e.van} est.`}</td>
-                <td style={cell}>{`€${e.minibus} est.`}</td>
+                <td style={cell}>{`€${e.sedan}`}</td>
+                <td style={cell}>{`€${e.van}`}</td>
+                <td style={cell}>{`€${e.minibus}`}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </div>
       <p>
-        {"A full day with a driver, for example a day trip into the Atlas, starts at around €150 in a sedan. Multi-day private tours with the same driver start at around €555 for a 3-day Sahara trip. Our "}
+        {"A full day with a driver, for example a day trip into the Atlas, starts at €150 in a sedan. Multi-day private tours with the same driver start at €555 for a 3-day Sahara trip. Our "}
         <Link href="/blog/driver-cost">{"private driver price guide"}</Link>
         {" breaks this down further, and the "}
         <Link href="/calculator">{"price calculator"}</Link>
-        {" gives you an estimate for any route in seconds."}
+        {" gives you a fixed price for any route in seconds."}
       </p>
 
       <h2>{"Paying, tipping and money"}</h2>
@@ -187,7 +187,7 @@ export default function Content() {
       <h2>{"How to book a private driver"}</h2>
       <ol>
         <li>{"Send us your route, dates, number of travelers and luggage on WhatsApp, or use the price calculator."}</li>
-        <li>{"We reply, usually within about 2 hours, with an estimated price per vehicle."}</li>
+        <li>{"We reply, usually within about 2 hours, with a fixed price per vehicle."}</li>
         <li>{"Confirm on WhatsApp, and we agree the pickup time and place with you."}</li>
         <li>{"Your driver meets you at the airport, hotel or riad, and you pay on arrival (or the balance, for multi-day trips)."}</li>
       </ol>

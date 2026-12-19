@@ -110,7 +110,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const i18nContent = getLocalizedRouteContent("fr", route.slug, route);
 
   const title = i18nContent
-    ? `${i18nContent.metaTitle ?? i18nContent.h1} | €${route.price_sedan} est.`
+    ? `${i18nContent.metaTitle ?? i18nContent.h1} | €${route.price_sedan}`
     : buildRouteMetaTitle(fromFr, toFr, route.price_sedan, "fr");
   const description = i18nContent
     ? i18nContent.metaDesc ?? i18nContent.heroSub
@@ -287,8 +287,8 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
       a: `Nous suivons votre vol en temps réel à l'aide de votre numéro de vol. L'heure de prise en charge est ajustée automatiquement sans surcoût, incluant 45 minutes d'attente gratuite après l'atterrissage.`
     },
     {
-      q: `Le tarif de €${route.price_sedan} est. est-il par personne ou par véhicule ?`,
-      a: `Tous nos tarifs sont des tarifs estimés par véhicule privé, et non par personne. Une berline confort accueille jusqu'à 4 passagers et leurs bagages pour ce tarif.`
+      q: `Le tarif de €${route.price_sedan} est-il par personne ou par véhicule ?`,
+      a: `Tous nos tarifs sont des tarifs fixes par véhicule privé, et non par personne. Une berline confort accueille jusqu'à 4 passagers et leurs bagages pour ce tarif.`
     },
     {
       q: `Comment et quand s'effectue le paiement ?`,
@@ -336,7 +336,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label label-gold" style={{ marginBottom: "16px", display: "inline-block" }}>
-            Tarif Estimé · 100% Chauffeur Privé Porte-à-Porte
+            Tarif Fixe · 100% Chauffeur Privé Porte-à-Porte
           </span>
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
             {i18nContent?.h1 || `Transfert Privé de ${fromFr} à ${toFr}`}
@@ -409,10 +409,10 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
           <div className="section-header">
             <div>
               <span className="section-label">Sélectionnez Votre Véhicule</span>
-              <h2 className="heading-lg">Tarifs estimés pour {fromFr} → {toFr}</h2>
+              <h2 className="heading-lg">Tarifs fixes pour {fromFr} → {toFr}</h2>
             </div>
             <div style={{ textAlign: "right" }}>
-              <span className="mono muted">Tarif estimé par véhicule (pas par personne)</span>
+              <span className="mono muted">Tarif fixe par véhicule (pas par personne)</span>
               <br />
               <span className="mono" style={{ color: "var(--ink)" }}>-5% sur le trajet retour</span>
             </div>
@@ -434,7 +434,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 style={{ backgroundImage: "url(/img/fleet-scenes/skoda-octavia.webp)", minHeight: "200px" }}
               >
                 <span className="vehicle-cat">Berline</span>
-                <span className="vehicle-fixed">Tarif estimé</span>
+                <span className="vehicle-fixed">Tarif fixe</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
                 <p className="vehicle-kicker">1–4 Passagers</p>
@@ -449,7 +449,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 </ul>
                 <div className="vehicle-foot" style={{ marginTop: "auto" }}>
                   <div>
-                    <span className="vehicle-from">Tarif estimé</span>
+                    <span className="vehicle-from">Tarif fixe</span>
                     <VehiclePriceTag priceEur={route.price_sedan} />
                   </div>
                   <a
@@ -499,7 +499,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 style={{ backgroundImage: "url(/img/fleet-scenes/mercedes-vito.webp)", minHeight: "200px" }}
               >
                 <span className="vehicle-cat">Monospace</span>
-                <span className="vehicle-fixed">Tarif estimé</span>
+                <span className="vehicle-fixed">Tarif fixe</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
                 <p className="vehicle-kicker">5–7 Passagers</p>
@@ -514,7 +514,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 </ul>
                 <div className="vehicle-foot" style={{ marginTop: "auto" }}>
                   <div>
-                    <span className="vehicle-from">Tarif estimé</span>
+                    <span className="vehicle-from">Tarif fixe</span>
                     <VehiclePriceTag priceEur={route.price_van} />
                   </div>
                   <a
@@ -538,7 +538,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 style={{ backgroundImage: "url(/img/fleet-scenes/mercedes-sprinter.webp)", minHeight: "200px" }}
               >
                 <span className="vehicle-cat">Minibus</span>
-                <span className="vehicle-fixed">Tarif estimé</span>
+                <span className="vehicle-fixed">Tarif fixe</span>
               </div>
               <div className="vehicle-body" style={{ flex: 1, display: "flex", flexDirection: "column" }}>
                 <p className="vehicle-kicker">8–12 Passagers</p>
@@ -553,7 +553,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 </ul>
                 <div className="vehicle-foot" style={{ marginTop: "auto" }}>
                   <div>
-                    <span className="vehicle-from">Tarif estimé</span>
+                    <span className="vehicle-from">Tarif fixe</span>
                     <VehiclePriceTag priceEur={route.price_minibus} />
                   </div>
                   <a
@@ -586,7 +586,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
               <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
                 <Icon name="check" size={16} />
                 <h4 style={{ fontSize: "13px", textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 500, color: "var(--ink)", margin: 0 }}>
-                  Tarif Estimé Tout Compris
+                  Tarif Fixe Tout Compris
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
@@ -903,7 +903,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 </tr>
                 <tr style={{ borderBottom: "1px solid var(--rule)" }}>
                   <td style={{ padding: "16px 20px", fontWeight: 500 }}>Structure Tarifaire</td>
-                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Tarif estimé tout compris par véhicule</td>
+                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Tarif fixe tout compris par véhicule</td>
                   {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Billet par personne : le moins cher pour 1 à 2 voyageurs</td>}
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Ticket par personne + taxis gare</td>
                   <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Négociation en espèces par place</td>
@@ -1005,7 +1005,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                       }}
                     >
                       <span className="listing-badge">Transfert Privé</span>
-                      <span className="listing-fixed-badge">Tarif Estimé</span>
+                      <span className="listing-fixed-badge">Tarif Fixe</span>
                     </div>
                     <div className="listing-body">
                       <h3 className="listing-title">
@@ -1025,9 +1025,9 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                       </ul>
                       <div className="listing-footer">
                         <div>
-                          <div className="listing-price-from">Est. dès</div>
+                          <div className="listing-price-from">Dès</div>
                           <div className="listing-price-amount">
-                            €{rel.price_sedan} est. ({Math.round(rel.price_sedan * EUR_RATE)} MAD)
+                            €{rel.price_sedan} ({Math.round(rel.price_sedan * EUR_RATE)} MAD)
                           </div>
                         </div>
                         <Link

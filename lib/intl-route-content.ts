@@ -340,12 +340,12 @@ export function translateHighlight(
     });
   }
 
-  // Pattern 4: Guaranteed fixed rate / Estimated price €X per vehicle with 0% deposit under €500
+  // Pattern 4: Guaranteed fixed rate / Fixed price €X per vehicle with 0% deposit under €500
   const mRate =
     rawHighlight.match(/^Guaranteed fixed rate of €(\d+) per vehicle/) ||
-    rawHighlight.match(/^Estimated rate of €(\d+) per vehicle/) ||
+    rawHighlight.match(/^Fixed price of €(\d+) per vehicle/) ||
     rawHighlight.match(/^Fixed price €(\d+) per vehicle with 0% deposit/) ||
-    rawHighlight.match(/^Estimated price €(\d+) per vehicle with 0% deposit/);
+    rawHighlight.match(/^Fixed price €(\d+) per vehicle with 0% deposit/);
   if (mRate) {
     return interpolateTemplate(dict.highlightPatterns.fixedRateVehicle, {
       price: mRate[1],
@@ -355,7 +355,7 @@ export function translateHighlight(
   // Pattern 5: Estimated/Fixed price €X per vehicle — all taxes, airport parking fees and luggage included
   const mTax =
     rawHighlight.match(/^Fixed price €(\d+) per vehicle — all taxes/) ||
-    rawHighlight.match(/^Estimated price €(\d+) per vehicle — all taxes/);
+    rawHighlight.match(/^Fixed price €(\d+) per vehicle — all taxes/);
   if (mTax) {
     return interpolateTemplate(dict.highlightPatterns.fixedRateAllTaxes, {
       price: mTax[1],
@@ -370,12 +370,12 @@ function compactPlace(name: string): string {
 }
 
 const INTL_TITLE_PRICE_TAG: Record<IntlLang, (p: number) => string> = {
-  es: (p) => `€${p} est.`,
-  it: (p) => `€${p} stima`,
-  de: (p) => `ca. €${p}`,
-  ar: (p) => `€${p} تقديري`,
-  pt: (p) => `€${p} est.`,
-  nl: (p) => `€${p} gesch.`,
+  es: (p) => `€${p}`,
+  it: (p) => `€${p}`,
+  de: (p) => `€${p}`,
+  ar: (p) => `€${p}`,
+  pt: (p) => `€${p}`,
+  nl: (p) => `€${p}`,
 };
 
 export function formatIntlTitlePriceTag(price: number, lang: IntlLang): string {
@@ -383,7 +383,7 @@ export function formatIntlTitlePriceTag(price: number, lang: IntlLang): string {
 }
 
 /**
- * Formats <title> as "{H1} | {estimated price}" while keeping total character length <= 60.
+ * Formats <title> as "{H1} | {fixed price}" while keeping total character length <= 60.
  */
 export function buildIntlMetaTitle(params: {
   fromLocal: string;

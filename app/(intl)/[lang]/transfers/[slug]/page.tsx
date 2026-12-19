@@ -181,16 +181,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
 
   const originCity = getCityDescription(route.from, intlLang);
   const destCity = getCityDescription(route.to, intlLang);
-  const estLabel =
-    intlLang === "ar"
-      ? "تقديري"
-      : intlLang === "de"
-      ? "ca."
-      : intlLang === "it"
-      ? "stima"
-      : intlLang === "nl"
-      ? "gesch."
-      : "est.";
+  const estLabel = "";
   const hasRail = hasDirectRailLink(route.from, route.to);
   const trainRowData = hasRail
     ? u.comparison.rows.train.railAvailable
@@ -1057,7 +1048,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
                         <div>
                           <div className="listing-price-from">{u.related.fromLabel}</div>
                           <div className="listing-price-amount">
-                            €{rel.price_sedan} {estLabel} ({Math.round(rel.price_sedan * EUR_RATE)} MAD)
+                            €{rel.price_sedan} ({Math.round(rel.price_sedan * EUR_RATE)} MAD)
                           </div>
                         </div>
                         <Link

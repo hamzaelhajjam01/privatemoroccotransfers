@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Private Morocco Transfers | Private Driver & Airport Transfers",
-    description: "Reliable private driver and transfers across Morocco with transparent estimated prices. Airport pickups, intercity routes, and day trips. Licensed English-speaking drivers, 24/7 WhatsApp booking.",
+    description: "Reliable private driver and transfers across Morocco with transparent fixed prices. Airport pickups, intercity routes, and day trips. Licensed English-speaking drivers, 24/7 WhatsApp booking.",
     url: SITE_URL,
     siteName: SITE_NAME,
     type: "website",
@@ -63,7 +63,7 @@ const homeFaqLd = {
       name: "How do transfer prices work?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "All prices shown are transparent estimates per vehicle and are confirmed on WhatsApp before your trip, covering the driver, fuel, tolls and air conditioning.",
+        text: "All prices shown are fixed prices per vehicle and are confirmed on WhatsApp before your trip, covering the driver, fuel, tolls and air conditioning.",
       },
     },
     {
@@ -246,7 +246,7 @@ export default function Home() {
           </span>
           <div>
             <p className="statement">
-              {"We believe travel in Morocco should feel calm and certain. One driver, one vehicle, and transparent upfront price estimates confirmed on WhatsApp before you leave."}
+              {"We believe travel in Morocco should feel calm and certain. One driver, one vehicle, and fixed upfront prices confirmed on WhatsApp before you leave."}
             </p>
             <p className="statement muted">
               {"Every journey is planned around your flight, your hotel and your pace. Our drivers know the medinas, the mountain passes and the desert tracks, so you can simply look out of the window."}
@@ -266,7 +266,7 @@ export default function Home() {
               {"Popular routes"}
             </h2>
             <p className="statement">
-              {"Estimated prices per vehicle, fuel and tolls included. Pick one way or round trip and book in one tap."}
+              {"Fixed prices per vehicle, fuel and tolls included. Pick one way or round trip and book in one tap."}
             </p>
           </div>
           <RoutePriceTable lang="en" />
@@ -294,7 +294,7 @@ export default function Home() {
               {"Our services"}
             </h2>
             <p className="statement">
-              {"Four ways to travel with us — every one with an estimated price per vehicle, fuel, tolls and air conditioning included."}
+              {"Four ways to travel with us — every one with a fixed price per vehicle, fuel, tolls and air conditioning included."}
             </p>
           </div>
           <ServicesCarousel />
@@ -429,7 +429,7 @@ export default function Home() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"All prices shown are transparent estimates per vehicle and are confirmed on WhatsApp before your trip, covering the driver, fuel, tolls and air conditioning."}
+                {"All prices shown are fixed prices per vehicle and are confirmed on WhatsApp before your trip, covering the driver, fuel, tolls and air conditioning."}
               </div>
             </div>
             <div className="faq-item">

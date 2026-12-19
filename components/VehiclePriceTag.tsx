@@ -8,7 +8,7 @@ type Props = {
   estLabel?: string;
 };
 
-export default function VehiclePriceTag({ priceEur, estLabel = "est." }: Props) {
+export default function VehiclePriceTag({ priceEur, estLabel = "" }: Props) {
   const [currency, setCurrency] = useState<Currency>("EUR");
 
   useEffect(() => {

@@ -16,8 +16,8 @@ import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
 
 export const metadata: Metadata = {
-  title: { absolute: "Privatchauffeur & Transfers in Marokko — Richtpreise" },
-  description: "Privatchauffeur in Marokko: Flughafentransfers, Überlandfahrten und Wüstentouren zum Richtpreis pro Fahrzeug. Buchung per WhatsApp rund um die Uhr.",
+  title: { absolute: "Privatchauffeur & Transfers in Marokko — Festpreise" },
+  description: "Privatchauffeur in Marokko: Flughafentransfers, Überlandfahrten und Wüstentouren zum Festpreis pro Fahrzeug. Buchung per WhatsApp rund um die Uhr.",
   alternates: {
     canonical: `${SITE_URL}/de`,
     languages: {
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Privatchauffeur & Transfers in Marokko — Transparente Richtpreise",
+    title: "Privatchauffeur & Transfers in Marokko — Transparente Festpreise",
     description: "Premium Tür-zu-Tür Transfers in ganz Marokko. Flughäfen, Fernstrecken und Atlas-Touren.",
     url: `${SITE_URL}/de`,
     siteName: SITE_NAME,
@@ -48,7 +48,7 @@ const homeFaqLd = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Wie funktionieren die geschätzten Preise?",
+      name: "Wie funktionieren die Festpreise?",
       acceptedAnswer: {
         "@type": "Answer",
         text: "Die gezeigten Preise sind transparente Richtwerte pro Fahrzeug, die vor Fahrtantritt über WhatsApp bestätigt werden und Chauffeur, Kraftstoff, alle Autobahngebühren und Klimaanlage beinhalten.",
@@ -87,7 +87,7 @@ const GERMAN_SERVICES = [
   {
     title: "Fernstrecken & Stadt-zu-Stadt",
     text: "Marrakesch nach Essaouira, Casablanca nach Fès, Agadir nach Marrakesch. Tür-zu-Tür-Service in modernen Fahrzeugen mit Fotostopps nach Wunsch.",
-    meta: ["Richtpreis pro Auto", "Ganz Marokko"],
+    meta: ["Festpreis pro Auto", "Ganz Marokko"],
     image: "/img/routes/marrakech-merzouga.webp",
     href: "/de/city-to-city",
     cta: "Strecken ansehen",
@@ -225,7 +225,7 @@ export default function GermanHomePage() {
           <div className="head">
             <h2 className="huge">{"Beliebte Routen"}</h2>
             <p className="statement">
-              {"Geschätzte Preise pro Fahrzeug, Treibstoff und Maut inklusive. Einfach oder Hin- und Rückfahrt wählen und mit einem Klick buchen."}
+              {"Festpreise pro Fahrzeug, Treibstoff und Maut inklusive. Einfach oder Hin- und Rückfahrt wählen und mit einem Klick buchen."}
             </p>
           </div>
           <RoutePriceTable lang="de" />
