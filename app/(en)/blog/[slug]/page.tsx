@@ -20,6 +20,7 @@ import * as RentACarInMorocco from "@/content/blog/rent-a-car-in-morocco";
 import * as PrivateDriverMoroccoGuide from "@/content/blog/private-driver-morocco-guide";
 import * as MoroccoItineraryPrivateDriver from "@/content/blog/morocco-itinerary-private-driver";
 import * as OuzoudWaterfallsDayTrip from "@/content/blog/ouzoud-waterfalls-day-trip";
+import * as AgadirToTaghazoutTransfer from "@/content/blog/agadir-to-taghazout-transfer";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -39,6 +40,7 @@ const PAGES = {
   "private-driver-morocco-guide": PrivateDriverMoroccoGuide,
   "morocco-itinerary-private-driver": MoroccoItineraryPrivateDriver,
   "ouzoud-waterfalls-day-trip": OuzoudWaterfallsDayTrip,
+  "agadir-to-taghazout-transfer": AgadirToTaghazoutTransfer,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -66,6 +68,7 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "private-driver-morocco-guide": { published: "2026-12-12", modified: "2026-12-12", section: "Driver FAQ" },
   "morocco-itinerary-private-driver": { published: "2026-12-14", modified: "2026-12-14", section: "Route Guides" },
   "ouzoud-waterfalls-day-trip": { published: "2026-12-15", modified: "2026-12-15", section: "Day Trips" },
+  "agadir-to-taghazout-transfer": { published: "2026-12-20", modified: "2026-12-20", section: "Airport Guides" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

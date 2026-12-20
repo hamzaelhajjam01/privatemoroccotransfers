@@ -120,7 +120,7 @@ export default function PrivateDriverPage() {
           </p>
           <div className="cta-buttons" style={{ marginTop: "24px" }}>
             <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me a fixed price?">
-              {"Get an Fixed Price on WhatsApp"}
+              {"Get a Fixed Price on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
               {"Price Calculator"}

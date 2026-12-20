@@ -67,17 +67,18 @@ const BLOG_SLUGS = [
   "private-driver-morocco-guide",
   "morocco-itinerary-private-driver",
   "ouzoud-waterfalls-day-trip",
+  "agadir-to-taghazout-transfer",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-15");
+  const TODAY = new Date("2026-12-20");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
     url: `${SITE_URL}${h.path}`,
-    lastModified: /transfers|day-trips|city-to-city|multi-day-tours|calculator|private-driver|faq/.test(h.path) || h.path === "" ? TODAY : BASE_DATE,
+    lastModified: /transfers|day-trips|city-to-city|multi-day-tours|calculator|private-driver|faq|blog/.test(h.path) || h.path === "" ? TODAY : BASE_DATE,
     changeFrequency: h.changeFrequency,
     priority: h.priority,
   }));
@@ -106,7 +107,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const cities: MetadataRoute.Sitemap = CITIES.map((c) => ({
     url: `${SITE_URL}/cities/${c}`,
-    lastModified: BASE_DATE,
+    lastModified: c === "agadir" ? TODAY : BASE_DATE,
     changeFrequency: "monthly",
     priority: 0.75,
   }));
@@ -114,8 +115,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
     lastModified:
-      slug === "ouzoud-waterfalls-day-trip"
+      slug === "agadir-to-taghazout-transfer"
         ? TODAY
+        : slug === "ouzoud-waterfalls-day-trip"
+        ? new Date("2026-12-15")
         : slug === "morocco-itinerary-private-driver"
         ? new Date("2026-12-14")
         : new Date("2026-12-12"),

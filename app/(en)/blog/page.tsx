@@ -75,6 +75,28 @@ export default function BlogPage() {
       <section className="section">
         <div className="container">
           <div className="blog-grid">
+            <div className="blog-card" data-category="airport">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["agadir-to-taghazout-transfer"]})` }}></div>
+              <span className="blog-tag">
+                {"Airport Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/agadir-to-taghazout-transfer">
+                  {"Agadir Airport to Taghazout Transfer: Surf, Taxi & Private Driver Guide (2026)"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"45 km (~45 min) from AGA Airport: fixed sedan & surf-van prices in EUR & MAD, surfboard logistics, Tamraght and Imsouane transfers."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-20"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
             <div className="blog-card" data-category="route">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["ouzoud-waterfalls-day-trip"]})` }}></div>
               <span className="blog-tag">

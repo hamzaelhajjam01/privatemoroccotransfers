@@ -1,5 +1,11 @@
 import Fleet from "@/components/Fleet";
 import Link from "next/link";
+import { getRoutePriceEur } from "@/lib/pricing";
+
+const agaRak = getRoutePriceEur("agadir-to-marrakech", 168);
+const agaEsu = getRoutePriceEur("agadir-to-essaouira", 136);
+const agaCity = getRoutePriceEur("agadir-airport-to-agadir", 77);
+const agaTag = getRoutePriceEur("agadir-to-taghazout", 77);
 
 export const title = "Private Driver in Agadir, Morocco | Private Morocco Transfers";
 export const description = "Professional private driver in Agadir, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Atlantic Coast.";
@@ -100,25 +106,25 @@ export default function Content() {
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Agadir → Marrakech"}</h3>
               <div className="route-meta"><span>{"240 km"}</span></div>
-              <div className="route-price">{"€170 (1,870 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${agaRak.eur} (${agaRak.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/agadir-to-essaouira" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Agadir → Essaouira"}</h3>
               <div className="route-meta"><span>{"175 km"}</span></div>
-              <div className="route-price">{"€130 (1,430 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${agaEsu.eur} (${agaEsu.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/agadir-airport-to-agadir" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Agadir Airport → City Center"}</h3>
               <div className="route-meta"><span>{"25 km"}</span></div>
-              <div className="route-price">{"€40 (440 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${agaCity.eur} (${agaCity.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/agadir-to-taghazout" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Agadir → Taghazout"}</h3>
-              <div className="route-meta"><span>{"25 km"}</span></div>
-              <div className="route-price">{"€50 (550 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-meta"><span>{"20 km"}</span></div>
+              <div className="route-price">{`€${agaTag.eur} (${agaTag.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
           </div>
         </div>
@@ -147,6 +153,9 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Agadir.">
                   {"Book in Agadir"}
                 </button>
+                <Link href="/blog/agadir-to-taghazout-transfer" className="btn btn-outline">
+                  {"Agadir & Taghazout Transfer Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>
@@ -162,7 +171,7 @@ export default function Content() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Airport transfers in Agadir start from €40 (440 MAD) for a comfort sedan. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp."}
+                    {`Airport transfers in Agadir start from €${agaCity.eur} (${agaCity.mad.toLocaleString("en-US")} MAD) for a comfort sedan, including Agadir Airport (AGA) to Agadir city or Taghazout. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp.`}
                   </div>
                 </div>
                 <div className="faq-item">

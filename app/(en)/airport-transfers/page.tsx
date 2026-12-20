@@ -507,7 +507,7 @@ export default function AirportTransfersPage() {
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I need an airport transfer in Morocco. Can you give me a fixed price?">
-              {"Get an Fixed Price on WhatsApp"}
+              {"Get a Fixed Price on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
               {"Try the Calculator"}

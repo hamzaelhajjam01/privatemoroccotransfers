@@ -31,6 +31,13 @@ const G: Record<string, RouteGuide> = {
     title: "Ouzoud Waterfalls day trip: route, boat rides and prices",
     excerpt: "155 km from Marrakech: private driver cost, Barbary macaques, raft rides and timing.",
   },
+  taghazout: {
+    href: "/blog/agadir-to-taghazout-transfer",
+    img: BLOG_IMAGES["agadir-to-taghazout-transfer"],
+    tag: "Airport Guides",
+    title: "Agadir Airport to Taghazout transfer: surf, taxi & prices",
+    excerpt: "45 km from AGA: fixed sedan & van rates, surfboard space and coastal drop-offs.",
+  },
   essaouira: {
     href: "/blog/marrakech-essaouira",
     img: BLOG_IMAGES["marrakech-essaouira"],
@@ -109,6 +116,7 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     /agafay/.test(s) ? G.agafay
     : /ourika|setti-fatma/.test(s) ? G.ourika
     : /ouzoud/.test(s) ? G.ouzoud
+    : /taghazout|agadir|imsouane|paradise-valley/.test(s) ? G.taghazout
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara
     : /essaouira/.test(s) && /marrakech/.test(s) ? G.essaouira
     : /imlil|ouarzazate|ait-ben|oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
