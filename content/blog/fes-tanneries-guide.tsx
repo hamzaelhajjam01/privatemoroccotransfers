@@ -54,8 +54,8 @@ export default function Content() {
       cta={{
         title: "Travelling to or from Fes?",
         sub: `Fes airport pickups from €${fesAirport}, day trips and transfers across Morocco with transparent fixed prices.`,
-        routeHref: "/transfers/fes-to-chefchaouen",
-        routeLabel: "Fes to Chefchaouen Transfer",
+        routeHref: "/transfers/fes-airport-to-fes",
+        routeLabel: "Fes Airport & City Transfers",
         wa: "Hello! I read your Fes tanneries guide and would like a price for a transfer from Fes.",
       }}
       related={[
@@ -142,7 +142,7 @@ export default function Content() {
       <h3>{"Volubilis and Meknes"}</h3>
       <p>
         {"The best-preserved Roman ruins in Morocco, with beautiful mosaics, plus the holy town of Moulay Idriss and the imperial city of Meknes with its monumental Bab Mansour gate. About 80 km from Fes. A "}
-        <Link href="/transfers/fes-to-meknes-volubilis">{"private transfer to Meknes and Volubilis"}</Link>
+        <Link href="/calculator">{"private transfer to Meknes and Volubilis"}</Link>
         {` costs from €${volubilis} one way; ask us for a full-day return price.`}
       </p>
       <h3>{"Ifrane and the Azrou cedar forest"}</h3>
@@ -151,9 +151,9 @@ export default function Content() {
       </p>
       <h3>{"Chefchaouen, the blue city"}</h3>
       <p>
-        {"About 200 km and 3.5 hours north through the Rif mountains. It's possible as a long day trip, but most travellers stay a night or two. A "}
-        <Link href="/transfers/fes-to-chefchaouen">{"Fes to Chefchaouen transfer"}</Link>
-        {` costs from €${chefchaouen} per vehicle.`}
+        {"About 200 km and 3.5 hours north through the Rif mountains. It's possible as a long day trip, but most travellers stay a night or two. See our "}
+        <Link href="/blog/how-to-get-to-chefchaouen">{"Fes to Chefchaouen transfer guide"}</Link>
+        {` (from €${chefchaouen} per vehicle).`}
       </p>
       <h3>{"The Sahara"}</h3>
       <p>

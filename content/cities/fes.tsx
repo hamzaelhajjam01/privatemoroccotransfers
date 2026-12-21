@@ -1,8 +1,29 @@
 import Fleet from "@/components/Fleet";
 import Link from "next/link";
+import { getRoutePriceEur } from "@/lib/pricing";
+
+const fesMerz = getRoutePriceEur("fes-to-merzouga", 336);
+const fesCmn = getRoutePriceEur("fes-to-casablanca-airport", 227);
+const fesRak = getRoutePriceEur("fes-to-marrakech", 359);
+const fesCity = getRoutePriceEur("fes-airport-to-fes", 59);
 
 export const title = "Private Driver in Fes, Morocco | Private Morocco Transfers";
 export const description = "Professional private driver in Fes, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Ancient Medina.";
+
+export const faqs = [
+  {
+    q: "How much does a private driver cost in Fes?",
+    a: `Airport transfers from Fes-Saiss Airport (FEZ) to the medina start from €${fesCity.eur} (${fesCity.mad.toLocaleString("en-US")} MAD) for a comfort sedan, and Fes to Casablanca Airport (CMN) starts from €${fesCmn.eur} (${fesCmn.mad.toLocaleString("en-US")} MAD). Use our calculator or ask us on WhatsApp.`,
+  },
+  {
+    q: "Do you cover Fes Airport (FEZ)?",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Fes-Saiss Airport (FEZ) with flight tracking and 45 minutes of free waiting time to the closest gate to your riad or hotel.",
+  },
+  {
+    q: "Can I book a day trip from Fes?",
+    a: "Yes. We offer private day trips and transfers from Fes to Meknes & Volubilis, Ifrane & Azrou, Chefchaouen and the Sahara Desert in Merzouga. Contact us on WhatsApp for availability and pricing.",
+  },
+];
 
 export default function Content() {
   return (
@@ -96,29 +117,29 @@ export default function Content() {
             </div>
           </div>
           <div className="routes-grid">
-            <Link href="/transfers/fes-to-chefchaouen" className="route-card" style={{ display: "block", textDecoration: "none" }}>
+            <Link href="/transfers/fes-to-merzouga" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
-              <h3 className="route-name">{"Fes → Chefchaouen"}</h3>
-              <div className="route-meta"><span>{"200 km"}</span></div>
-              <div className="route-price">{"€202 (2,220 MAD) "}<span>{"/ vehicle"}</span></div>
+              <h3 className="route-name">{"Fes → Merzouga (Sahara)"}</h3>
+              <div className="route-meta"><span>{"460 km"}</span></div>
+              <div className="route-price">{`€${fesMerz.eur} (${fesMerz.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/fes-to-casablanca-airport" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Fes → Casablanca Airport"}</h3>
               <div className="route-meta"><span>{"290 km"}</span></div>
-              <div className="route-price">{"€210 (2,310 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${fesCmn.eur} (${fesCmn.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/fes-to-marrakech" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Fes → Marrakech"}</h3>
               <div className="route-meta"><span>{"530 km"}</span></div>
-              <div className="route-price">{"€300 (3,300 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${fesRak.eur} (${fesRak.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/fes-airport-to-fes" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Fes Airport → Medina"}</h3>
               <div className="route-meta"><span>{"15 km"}</span></div>
-              <div className="route-price">{"€40 (440 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${fesCity.eur} (${fesCity.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
           </div>
         </div>
@@ -147,6 +168,12 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Fes.">
                   {"Book in Fes"}
                 </button>
+                <Link href="/blog/fes-tanneries-guide" className="btn btn-outline">
+                  {"Fes Tanneries & Day Trips"}
+                </Link>
+                <Link href="/blog/how-to-get-to-chefchaouen" className="btn btn-outline">
+                  {"Fes to Chefchaouen Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>
@@ -154,39 +181,15 @@ export default function Content() {
             </div>
             <div style={{ borderTop: "1px solid var(--rule)", paddingTop: "24px" }}>
               <div className="faq-list">
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"How much does a private driver cost in Fes?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
+                {faqs.map((f) => (
+                  <div className="faq-item" key={f.q}>
+                    <div className="faq-question">
+                      {f.q}
+                      <span className="faq-icon">{"+"}</span>
+                    </div>
+                    <div className="faq-answer">{f.a}</div>
                   </div>
-                  <div className="faq-answer">
-                    {"Airport transfers in Fes start from €40 (440 MAD) for a comfort sedan. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Do you cover Fes Airport (FEZ)?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We provide professional meet-and-greet airport transfers from Fes Airport (FEZ) to any hotel, riad or address in the city and surrounding region."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Can I book a day trip from Fes?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We offer day trips and excursions from Fes to surrounding destinations. Contact us on WhatsApp for availability and pricing."}
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
           </div>

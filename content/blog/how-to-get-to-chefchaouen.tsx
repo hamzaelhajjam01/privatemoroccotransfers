@@ -65,8 +65,8 @@ export default function Content() {
       cta={{
         title: "Travelling to Chefchaouen?",
         sub: `Fixed prices from €${tangier} per vehicle from Tangier, door to door to the nearest gate to your guesthouse.`,
-        routeHref: "/transfers/tangier-to-chefchaouen",
-        routeLabel: "Tangier to Chefchaouen Transfer",
+        routeHref: "/calculator",
+        routeLabel: "Calculate Chefchaouen Price",
         wa: "Hello! I read your Chefchaouen guide and would like a private transfer to Chefchaouen.",
       }}
       related={[
@@ -103,7 +103,7 @@ export default function Content() {
                   <td style={cell}>{f.label}</td>
                   <td style={cell}>{r?.distance ?? ""}</td>
                   <td style={cell}>{r?.duration ?? ""}</td>
-                  <td style={cell}><Link href={`/transfers/${f.slug}`}>{`€${r?.price_sedan ?? f.fallback}`}</Link></td>
+                  <td style={cell}><Link href="/calculator">{`€${r?.price_sedan ?? f.fallback}`}</Link></td>
                   <td style={cell}>{f.best}</td>
                 </tr>
               );
@@ -119,14 +119,14 @@ export default function Content() {
       </p>
       <p>
         {"A "}
-        <Link href="/transfers/tangier-to-chefchaouen">{"Tangier to Chefchaouen private transfer"}</Link>
+        <Link href="/cities/tangier">{"Tangier to Chefchaouen private transfer"}</Link>
         {` costs €${tangier} per sedan or €${tangierVan} for a van, from your hotel or the airport. CTM coaches also run the route from Tangier's bus station. Arriving by train? Your driver can meet you at Tanger Ville station.`}
       </p>
 
       <h2>{"From Fes"}</h2>
       <p>
         {"Fes to Chefchaouen is a classic leg of a Morocco trip. The drive takes about 3.5 hours through olive groves and the Rif foothills, passing the market town of Ouazzane. A "}
-        <Link href="/transfers/fes-to-chefchaouen">{"Fes to Chefchaouen transfer"}</Link>
+        <Link href="/cities/fes">{"Fes to Chefchaouen transfer"}</Link>
         {` costs from €${fes} per vehicle. Coaches are cheaper but slower and leave from the bus station. Our `}
         <Link href="/blog/fes-tanneries-guide">{"Fes guide"}</Link>
         {" covers what to see before you go."}
@@ -135,14 +135,14 @@ export default function Content() {
       <h2>{"From Casablanca or Rabat"}</h2>
       <p>
         {`Casablanca is about 340 km and 5 hours by road. A `}
-        <Link href="/transfers/casablanca-to-chefchaouen">{"Casablanca to Chefchaouen transfer"}</Link>
+        <Link href="/cities/casablanca">{"Casablanca to Chefchaouen transfer"}</Link>
         {` costs from €${casablanca}. Alternatively, take the Al Boraq high-speed train north to Tangier and continue by road, which works well if you're travelling light.`}
       </p>
 
       <h2>{"From Marrakech"}</h2>
       <p>
         {`Marrakech is the furthest, about 580 km and 6.5 hours of driving. A direct `}
-        <Link href="/transfers/marrakech-to-chefchaouen">{"Marrakech to Chefchaouen transfer"}</Link>
+        <Link href="/cities/marrakech">{"Marrakech to Chefchaouen transfer"}</Link>
         {` costs from €${marrakech}, but most travellers break the journey: Marrakech to Fes first (see our `}
         <Link href="/blog/marrakech-to-fes">{"Marrakech to Fes guide"}</Link>
         {"), then Fes to Chefchaouen a few days later."}

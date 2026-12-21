@@ -1,8 +1,32 @@
 import Fleet from "@/components/Fleet";
 import Link from "next/link";
+import { EUR_RATE, quote } from "@/lib/pricing";
+
+const q = (from: string, to: string, fallbackEur: number) =>
+  quote(from, to, "sedan") ?? { eur: fallbackEur, mad: Math.round(fallbackEur * EUR_RATE) };
+
+const rabCas = q("Rabat", "Casablanca", 65);
+const rabFes = q("Rabat", "Fes", 144);
+const rabTng = q("Rabat", "Tangier", 180);
+const rabRak = q("Rabat", "Marrakech", 230);
 
 export const title = "Private Driver in Rabat, Morocco | Private Morocco Transfers";
 export const description = "Professional private driver in Rabat, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Capital.";
+
+export const faqs = [
+  {
+    q: "How much does a private driver cost in Rabat?",
+    a: `Intercity transfers from Rabat start from €${rabCas.eur} (${rabCas.mad.toLocaleString("en-US")} MAD) to Casablanca and €${rabFes.eur} (${rabFes.mad.toLocaleString("en-US")} MAD) to Fes per comfort sedan. Local Rabat-Sale Airport (RBA) transfers are confirmed in writing via our calculator or WhatsApp.`,
+  },
+  {
+    q: "Do you cover Rabat Airport (RBA)?",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Rabat-Sale Airport (RBA) and Casablanca Mohammed V Airport (CMN) to any hotel, embassy, riad or address in Rabat and the surrounding region.",
+  },
+  {
+    q: "Can I book a day trip from Rabat?",
+    a: "Yes. We offer private day trips and intercity transfers from Rabat to Casablanca, Meknes & Volubilis, Fes, Tangier and Chefchaouen. Contact us on WhatsApp for availability and pricing.",
+  },
+];
 
 export default function Content() {
   return (
@@ -96,29 +120,29 @@ export default function Content() {
             </div>
           </div>
           <div className="routes-grid">
-            <Link href="/transfers/rabat-to-casablanca" className="route-card" style={{ display: "block", textDecoration: "none" }}>
+            <Link href="/calculator" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Rabat → Casablanca"}</h3>
               <div className="route-meta"><span>{"90 km"}</span></div>
-              <div className="route-price">{"€85 (940 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${rabCas.eur} (${rabCas.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
-            <Link href="/transfers/rabat-to-casablanca-airport" className="route-card" style={{ display: "block", textDecoration: "none" }}>
+            <Link href="/calculator" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
-              <h3 className="route-name">{"Rabat → Casablanca Airport"}</h3>
-              <div className="route-meta"><span>{"90 km"}</span></div>
-              <div className="route-price">{"€95 (1,040 MAD) "}<span>{"/ vehicle"}</span></div>
+              <h3 className="route-name">{"Rabat → Fes"}</h3>
+              <div className="route-meta"><span>{"200 km"}</span></div>
+              <div className="route-price">{`€${rabFes.eur} (${rabFes.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
-            <Link href="/transfers/rabat-to-marrakech" className="route-card" style={{ display: "block", textDecoration: "none" }}>
+            <Link href="/calculator" className="route-card" style={{ display: "block", textDecoration: "none" }}>
+              <p className="route-from-to">{"Direct Private Transfer"}</p>
+              <h3 className="route-name">{"Rabat → Tangier"}</h3>
+              <div className="route-meta"><span>{"250 km"}</span></div>
+              <div className="route-price">{`€${rabTng.eur} (${rabTng.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
+            </Link>
+            <Link href="/calculator" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Rabat → Marrakech"}</h3>
               <div className="route-meta"><span>{"320 km"}</span></div>
-              <div className="route-price">{"€225 (2,480 MAD) "}<span>{"/ vehicle"}</span></div>
-            </Link>
-            <Link href="/transfers/rabat-airport-to-rabat" className="route-card" style={{ display: "block", textDecoration: "none" }}>
-              <p className="route-from-to">{"Direct Private Transfer"}</p>
-              <h3 className="route-name">{"Rabat Airport → City Center"}</h3>
-              <div className="route-meta"><span>{"12 km"}</span></div>
-              <div className="route-price">{"€40 (440 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${rabRak.eur} (${rabRak.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
           </div>
         </div>
@@ -147,6 +171,9 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Rabat.">
                   {"Book in Rabat"}
                 </button>
+                <Link href="/blog/getting-around-morocco" className="btn btn-outline">
+                  {"Getting Around Morocco Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>
@@ -154,39 +181,15 @@ export default function Content() {
             </div>
             <div style={{ borderTop: "1px solid var(--rule)", paddingTop: "24px" }}>
               <div className="faq-list">
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"How much does a private driver cost in Rabat?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
+                {faqs.map((f) => (
+                  <div className="faq-item" key={f.q}>
+                    <div className="faq-question">
+                      {f.q}
+                      <span className="faq-icon">{"+"}</span>
+                    </div>
+                    <div className="faq-answer">{f.a}</div>
                   </div>
-                  <div className="faq-answer">
-                    {"Airport transfers in Rabat start from €40 (440 MAD) for a comfort sedan. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Do you cover Rabat Airport (RBA)?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We provide professional meet-and-greet airport transfers from Rabat Airport (RBA) to any hotel, riad or address in the city and surrounding region."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Can I book a day trip from Rabat?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We offer day trips and excursions from Rabat to surrounding destinations. Contact us on WhatsApp for availability and pricing."}
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
           </div>

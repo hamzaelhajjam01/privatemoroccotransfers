@@ -257,9 +257,9 @@ export default function Content() {
         {". Narrow hillside lanes in upper Taghazout can be steep for large minibuses, so your driver drops you at your surf house door wherever vehicles fit—or coordinates directly with your host on WhatsApp for the final 50 metres."}
       </p>
       <p>
-        {"Planning an inland canyon swim during your stay? We also run direct "}
-        <Link href="/transfers/agadir-to-paradise-valley">{"Agadir to Paradise Valley transfers"}</Link>
-        {" through the High Atlas foothills—ideal for a morning palm-oasis hike without navigating mountain hairpins yourself."}
+        {"Planning an inland canyon swim during your stay? You can also quote "}
+        <Link href="/calculator">{"Agadir to Paradise Valley transfers"}</Link>
+        {" in our price calculator—ideal for a morning palm-oasis hike without navigating mountain hairpins yourself."}
       </p>
 
       <h2>{"Marrakech or Essaouira to Taghazout: connecting by road"}</h2>

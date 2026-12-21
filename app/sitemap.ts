@@ -73,7 +73,7 @@ const BLOG_SLUGS = [
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-20");
+  const TODAY = new Date("2026-12-21");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
@@ -107,7 +107,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const cities: MetadataRoute.Sitemap = CITIES.map((c) => ({
     url: `${SITE_URL}/cities/${c}`,
-    lastModified: c === "agadir" ? TODAY : BASE_DATE,
+    lastModified: TODAY,
     changeFrequency: "monthly",
     priority: 0.75,
   }));
@@ -115,7 +115,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
     lastModified:
-      slug === "agadir-to-taghazout-transfer"
+      slug === "agadir-to-taghazout-transfer" ||
+      slug === "fes-tanneries-guide" ||
+      slug === "getting-around-morocco" ||
+      slug === "how-to-get-to-chefchaouen" ||
+      slug === "marrakech-to-fes"
         ? TODAY
         : slug === "ouzoud-waterfalls-day-trip"
         ? new Date("2026-12-15")

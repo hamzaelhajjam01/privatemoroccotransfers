@@ -1,8 +1,29 @@
 import Fleet from "@/components/Fleet";
 import Link from "next/link";
+import { getRoutePriceEur } from "@/lib/pricing";
+
+const esuRak = getRoutePriceEur("essaouira-to-marrakech", 127);
+const esuAga = getRoutePriceEur("essaouira-to-agadir", 136);
+const esuCas = getRoutePriceEur("essaouira-to-casablanca", 291);
+const esuCity = getRoutePriceEur("essaouira-airport-esu-to-essaouira", 50);
 
 export const title = "Private Driver in Essaouira, Morocco | Private Morocco Transfers";
 export const description = "Professional private driver in Essaouira, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Blue City.";
+
+export const faqs = [
+  {
+    q: "How much does a private driver cost in Essaouira?",
+    a: `Airport transfers from Essaouira Airport (ESU) start from €${esuCity.eur} (${esuCity.mad.toLocaleString("en-US")} MAD) for a comfort sedan, and Essaouira to Marrakech transfers start from €${esuRak.eur} (${esuRak.mad.toLocaleString("en-US")} MAD). Use our calculator or ask us on WhatsApp.`,
+  },
+  {
+    q: "Do you cover Essaouira Airport (ESU)?",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Essaouira Mogador Airport (ESU) to any hotel, riad or address in the city, Sidi Kaouki and surrounding region.",
+  },
+  {
+    q: "Can I book a day trip from Essaouira?",
+    a: "Yes. We offer day trips and coastal transfers from Essaouira to Sidi Kaouki, Imsouane, Taghazout, Agadir and Marrakech. Contact us on WhatsApp for availability and pricing.",
+  },
+];
 
 export default function Content() {
   return (
@@ -100,25 +121,25 @@ export default function Content() {
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Essaouira → Marrakech"}</h3>
               <div className="route-meta"><span>{"180 km"}</span></div>
-              <div className="route-price">{"€170 (1,870 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${esuRak.eur} (${esuRak.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/essaouira-to-agadir" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Essaouira → Agadir"}</h3>
               <div className="route-meta"><span>{"175 km"}</span></div>
-              <div className="route-price">{"€130 (1,430 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${esuAga.eur} (${esuAga.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/essaouira-to-casablanca" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Essaouira → Casablanca"}</h3>
-              <div className="route-meta"><span>{"360 km"}</span></div>
-              <div className="route-price">{"€225 (2,480 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-meta"><span>{"380 km"}</span></div>
+              <div className="route-price">{`€${esuCas.eur} (${esuCas.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/essaouira-airport-esu-to-essaouira" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Essaouira Airport → Medina"}</h3>
-              <div className="route-meta"><span>{"18 km"}</span></div>
-              <div className="route-price">{"€30 (330 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-meta"><span>{"15 km"}</span></div>
+              <div className="route-price">{`€${esuCity.eur} (${esuCity.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
           </div>
         </div>
@@ -147,6 +168,9 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Essaouira.">
                   {"Book in Essaouira"}
                 </button>
+                <Link href="/blog/marrakech-essaouira" className="btn btn-outline">
+                  {"Marrakech & Essaouira Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>
@@ -154,39 +178,15 @@ export default function Content() {
             </div>
             <div style={{ borderTop: "1px solid var(--rule)", paddingTop: "24px" }}>
               <div className="faq-list">
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"How much does a private driver cost in Essaouira?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
+                {faqs.map((f) => (
+                  <div className="faq-item" key={f.q}>
+                    <div className="faq-question">
+                      {f.q}
+                      <span className="faq-icon">{"+"}</span>
+                    </div>
+                    <div className="faq-answer">{f.a}</div>
                   </div>
-                  <div className="faq-answer">
-                    {"Airport transfers in Essaouira start from €30 (330 MAD) for a comfort sedan. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Do you cover Essaouira Airport (ESU)?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We provide professional meet-and-greet airport transfers from Essaouira Airport (ESU) to any hotel, riad or address in the city and surrounding region."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Can I book a day trip from Essaouira?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We offer day trips and excursions from Essaouira to surrounding destinations. Contact us on WhatsApp for availability and pricing."}
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
           </div>

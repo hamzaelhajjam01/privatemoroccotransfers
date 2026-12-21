@@ -14,14 +14,14 @@ const fesChef = eur("fes-to-chefchaouen", 220);
 const marrakechFes = eur("marrakech-to-fes", 300);
 const merzouga = eur("marrakech-to-merzouga", 405);
 
-/** Which transport works for each popular trip: [trip, train?, best option, private driver slug, fallback price]. */
-const TRIPS: { trip: string; train: string; best: string; slug: string; fallback: number }[] = [
+/** Which transport works for each popular trip: [trip, train?, best option, private driver slug or path, fallback price]. */
+const TRIPS: { trip: string; train: string; best: string; slug: string; href?: string; fallback: number }[] = [
   { trip: "Casablanca to Marrakech", train: "Yes, about 2h40", best: "Train, or a private driver from the airport", slug: "casablanca-airport-to-marrakech", fallback: 175 },
-  { trip: "Tangier to Casablanca", train: "Yes, Al Boraq high-speed", best: "Train", slug: "tangier-to-casablanca", fallback: 280 },
+  { trip: "Tangier to Casablanca", train: "Yes, Al Boraq high-speed", best: "Train", slug: "tangier-to-casablanca", href: "/cities/tangier", fallback: 280 },
   { trip: "Marrakech to Fes", train: "Yes, about 7h", best: "Train, or a driver via the Middle Atlas", slug: "marrakech-to-fes", fallback: 300 },
   { trip: "Marrakech to Essaouira", train: "No", best: "Coach or private driver", slug: "marrakech-to-essaouira", fallback: 170 },
   { trip: "Marrakech to Agadir", train: "No", best: "Coach or private driver", slug: "marrakech-to-agadir", fallback: 170 },
-  { trip: "Fes to Chefchaouen", train: "No", best: "Coach or private driver", slug: "fes-to-chefchaouen", fallback: 220 },
+  { trip: "Fes to Chefchaouen", train: "No", best: "Coach or private driver", slug: "fes-to-chefchaouen", href: "/blog/how-to-get-to-chefchaouen", fallback: 220 },
   { trip: "Marrakech to the Sahara (Merzouga)", train: "No", best: "Private driver or a desert tour", slug: "marrakech-to-merzouga", fallback: 405 },
 ];
 
@@ -166,7 +166,7 @@ export default function Content() {
                   <td style={cell}>{t.trip}</td>
                   <td style={cell}>{t.train}</td>
                   <td style={cell}>{t.best}</td>
-                  <td style={cell}><Link href={`/transfers/${t.slug}`}>{`€${r?.price_sedan ?? t.fallback}${r ? ` · ${r.duration}` : ""}`}</Link></td>
+                  <td style={cell}><Link href={t.href ?? `/transfers/${t.slug}`}>{`€${r?.price_sedan ?? t.fallback}${r ? ` · ${r.duration}` : ""}`}</Link></td>
                 </tr>
               );
             })}
@@ -225,7 +225,7 @@ export default function Content() {
           {"Routes the train doesn't reach, like "}
           <Link href="/transfers/marrakech-to-essaouira">{`Marrakech to Essaouira (€${essaouira})`}</Link>
           {" or "}
-          <Link href="/transfers/fes-to-chefchaouen">{`Fes to Chefchaouen (€${fesChef})`}</Link>
+          <Link href="/blog/how-to-get-to-chefchaouen">{`Fes to Chefchaouen (€${fesChef})`}</Link>
           {"."}
         </li>
         <li>

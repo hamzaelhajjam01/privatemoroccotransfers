@@ -1,8 +1,29 @@
 import Fleet from "@/components/Fleet";
 import Link from "next/link";
+import { getRoutePriceEur } from "@/lib/pricing";
+
+const rakAirport = getRoutePriceEur("marrakech-airport-to-marrakech", 32);
+const rakEss = getRoutePriceEur("marrakech-to-essaouira", 127);
+const rakCas = getRoutePriceEur("marrakech-to-casablanca", 177);
+const rakAgafay = getRoutePriceEur("marrakech-to-agafay-desert", 77);
 
 export const title = "Private Driver in Marrakech, Morocco | Private Morocco Transfers";
 export const description = "Professional private driver in Marrakech, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Red City.";
+
+export const faqs = [
+  {
+    q: "How much does a private driver cost in Marrakech?",
+    a: `Airport transfers in Marrakech start from €${rakAirport.eur} (${rakAirport.mad.toLocaleString("en-US")} MAD) for a comfort sedan (RAK to Medina/Gueliz). City-to-city transfers start from €${rakAgafay.eur} to Agafay and €${rakEss.eur} to Essaouira — use our calculator or ask us on WhatsApp.`,
+  },
+  {
+    q: "Do you cover Marrakech Airport (RAK)?",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Marrakech Menara Airport (RAK) with flight tracking and 45 minutes of free waiting time to any hotel, riad or address in the city and surrounding region.",
+  },
+  {
+    q: "Can I book a day trip from Marrakech?",
+    a: "Yes. We offer private day trips from Marrakech to Essaouira, Ourika Valley, Ouzoud Waterfalls, Imlil, Agafay Desert and Ait Benhaddou. Contact us on WhatsApp for availability and fixed per-vehicle pricing.",
+  },
+];
 
 export default function Content() {
   return (
@@ -100,25 +121,25 @@ export default function Content() {
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Marrakech Airport → Medina"}</h3>
               <div className="route-meta"><span>{"6 km"}</span></div>
-              <div className="route-price">{"€40 (440 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${rakAirport.eur} (${rakAirport.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/marrakech-to-essaouira" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Marrakech → Essaouira"}</h3>
               <div className="route-meta"><span>{"180 km"}</span></div>
-              <div className="route-price">{"€170 (1,870 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${rakEss.eur} (${rakEss.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/marrakech-to-casablanca" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Marrakech → Casablanca"}</h3>
               <div className="route-meta"><span>{"240 km"}</span></div>
-              <div className="route-price">{"€175 (1,920 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${rakCas.eur} (${rakCas.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/marrakech-to-agafay-desert" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Marrakech → Agafay Desert"}</h3>
-              <div className="route-meta"><span>{"35 km"}</span></div>
-              <div className="route-price">{"€95 (1,040 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-meta"><span>{"30 km"}</span></div>
+              <div className="route-price">{`€${rakAgafay.eur} (${rakAgafay.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
           </div>
         </div>
@@ -147,6 +168,12 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Marrakech.">
                   {"Book in Marrakech"}
                 </button>
+                <Link href="/blog/airport-transfer" className="btn btn-outline">
+                  {"RAK Airport Guide"}
+                </Link>
+                <Link href="/blog/day-trips" className="btn btn-outline">
+                  {"Marrakech Day Trips Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>
@@ -154,39 +181,15 @@ export default function Content() {
             </div>
             <div style={{ borderTop: "1px solid var(--rule)", paddingTop: "24px" }}>
               <div className="faq-list">
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"How much does a private driver cost in Marrakech?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
+                {faqs.map((f) => (
+                  <div className="faq-item" key={f.q}>
+                    <div className="faq-question">
+                      {f.q}
+                      <span className="faq-icon">{"+"}</span>
+                    </div>
+                    <div className="faq-answer">{f.a}</div>
                   </div>
-                  <div className="faq-answer">
-                    {"Airport transfers in Marrakech start from €40 (440 MAD) for a comfort sedan. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Do you cover Marrakech Airport (RAK)?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We provide professional meet-and-greet airport transfers from Marrakech Airport (RAK) to any hotel, riad or address in the city and surrounding region."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Can I book a day trip from Marrakech?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We offer day trips and excursions from Marrakech to surrounding destinations. Contact us on WhatsApp for availability and pricing."}
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
           </div>

@@ -1,8 +1,29 @@
 import Fleet from "@/components/Fleet";
 import Link from "next/link";
+import { getRoutePriceEur } from "@/lib/pricing";
+
+const cmnRak = getRoutePriceEur("casablanca-airport-to-marrakech", 159);
+const casRak = getRoutePriceEur("casablanca-to-marrakech", 177);
+const cmnCity = getRoutePriceEur("casablanca-airport-to-casablanca", 59);
+const casFes = getRoutePriceEur("casablanca-to-fes", 223);
 
 export const title = "Private Driver in Casablanca, Morocco | Private Morocco Transfers";
 export const description = "Professional private driver in Casablanca, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Economic Capital.";
+
+export const faqs = [
+  {
+    q: "How much does a private driver cost in Casablanca?",
+    a: `Airport transfers from Casablanca Airport (CMN) to Casablanca city start from €${cmnCity.eur} (${cmnCity.mad.toLocaleString("en-US")} MAD) for a comfort sedan, and direct CMN to Marrakech transfers start from €${cmnRak.eur} (${cmnRak.mad.toLocaleString("en-US")} MAD). Use our calculator or ask us on WhatsApp.`,
+  },
+  {
+    q: "Do you cover Casablanca Airport (CMN)?",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Casablanca Mohammed V Airport (CMN) with flight tracking and 45 minutes of free waiting time to any hotel, riad or address in Casablanca, Rabat, Marrakech and Fes.",
+  },
+  {
+    q: "Can I book a day trip from Casablanca?",
+    a: "Yes. We offer day trips and excursions from Casablanca to Rabat, El Jadida, Marrakech and surrounding destinations. Contact us on WhatsApp for availability and pricing.",
+  },
+];
 
 export default function Content() {
   return (
@@ -100,25 +121,25 @@ export default function Content() {
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Casablanca Airport → Marrakech"}</h3>
               <div className="route-meta"><span>{"220 km"}</span></div>
-              <div className="route-price">{"€175 (1,920 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${cmnRak.eur} (${cmnRak.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/casablanca-to-marrakech" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Casablanca → Marrakech"}</h3>
               <div className="route-meta"><span>{"240 km"}</span></div>
-              <div className="route-price">{"€175 (1,920 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-price">{`€${casRak.eur} (${casRak.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
             <Link href="/transfers/casablanca-airport-to-casablanca" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
               <h3 className="route-name">{"Casablanca Airport → City Center"}</h3>
-              <div className="route-meta"><span>{"35 km"}</span></div>
-              <div className="route-price">{"€45 (500 MAD) "}<span>{"/ vehicle"}</span></div>
+              <div className="route-meta"><span>{"32 km"}</span></div>
+              <div className="route-price">{`€${cmnCity.eur} (${cmnCity.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
-            <Link href="/transfers/casablanca-to-rabat" className="route-card" style={{ display: "block", textDecoration: "none" }}>
+            <Link href="/transfers/casablanca-to-fes" className="route-card" style={{ display: "block", textDecoration: "none" }}>
               <p className="route-from-to">{"Direct Private Transfer"}</p>
-              <h3 className="route-name">{"Casablanca → Rabat"}</h3>
-              <div className="route-meta"><span>{"90 km"}</span></div>
-              <div className="route-price">{"€85 (940 MAD) "}<span>{"/ vehicle"}</span></div>
+              <h3 className="route-name">{"Casablanca → Fes"}</h3>
+              <div className="route-meta"><span>{"290 km"}</span></div>
+              <div className="route-price">{`€${casFes.eur} (${casFes.mad.toLocaleString("en-US")} MAD) `}<span>{"/ vehicle"}</span></div>
             </Link>
           </div>
         </div>
@@ -147,6 +168,9 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Casablanca.">
                   {"Book in Casablanca"}
                 </button>
+                <Link href="/blog/casablanca-to-marrakech" className="btn btn-outline">
+                  {"Casablanca to Marrakech Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>
@@ -154,39 +178,15 @@ export default function Content() {
             </div>
             <div style={{ borderTop: "1px solid var(--rule)", paddingTop: "24px" }}>
               <div className="faq-list">
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"How much does a private driver cost in Casablanca?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
+                {faqs.map((f) => (
+                  <div className="faq-item" key={f.q}>
+                    <div className="faq-question">
+                      {f.q}
+                      <span className="faq-icon">{"+"}</span>
+                    </div>
+                    <div className="faq-answer">{f.a}</div>
                   </div>
-                  <div className="faq-answer">
-                    {"Airport transfers in Casablanca start from €45 (500 MAD) for a comfort sedan. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Do you cover Casablanca Airport (CMN)?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We provide professional meet-and-greet airport transfers from Casablanca Airport (CMN) to any hotel, riad or address in the city and surrounding region."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Can I book a day trip from Casablanca?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We offer day trips and excursions from Casablanca to surrounding destinations. Contact us on WhatsApp for availability and pricing."}
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
           </div>

@@ -10,6 +10,21 @@ const agaTag = getRoutePriceEur("agadir-to-taghazout", 77);
 export const title = "Private Driver in Agadir, Morocco | Private Morocco Transfers";
 export const description = "Professional private driver in Agadir, Morocco. Fixed prices for airport transfers, city-to-city and day trips. The Atlantic Coast.";
 
+export const faqs = [
+  {
+    q: "How much does a private driver cost in Agadir?",
+    a: `Airport transfers in Agadir start from €${agaCity.eur} (${agaCity.mad.toLocaleString("en-US")} MAD) for a comfort sedan, including Agadir Airport (AGA) to Agadir city or Taghazout. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp.`,
+  },
+  {
+    q: "Do you cover Agadir Airport (AGA)?",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Agadir Airport (AGA) to any hotel, riad or address in the city and surrounding region.",
+  },
+  {
+    q: "Can I book a day trip from Agadir?",
+    a: "Yes. We offer day trips and excursions from Agadir to surrounding destinations. Contact us on WhatsApp for availability and pricing.",
+  },
+];
+
 export default function Content() {
   return (
     <>
@@ -163,39 +178,15 @@ export default function Content() {
             </div>
             <div style={{ borderTop: "1px solid var(--rule)", paddingTop: "24px" }}>
               <div className="faq-list">
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"How much does a private driver cost in Agadir?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
+                {faqs.map((f) => (
+                  <div className="faq-item" key={f.q}>
+                    <div className="faq-question">
+                      {f.q}
+                      <span className="faq-icon">{"+"}</span>
+                    </div>
+                    <div className="faq-answer">{f.a}</div>
                   </div>
-                  <div className="faq-answer">
-                    {`Airport transfers in Agadir start from €${agaCity.eur} (${agaCity.mad.toLocaleString("en-US")} MAD) for a comfort sedan, including Agadir Airport (AGA) to Agadir city or Taghazout. City-to-city transfers are priced by route — use our calculator or ask us on WhatsApp.`}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Do you cover Agadir Airport (AGA)?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We provide professional meet-and-greet airport transfers from Agadir Airport (AGA) to any hotel, riad or address in the city and surrounding region."}
-                  </div>
-                </div>
-                <div className="faq-item">
-                  <div className="faq-question">
-                    {"Can I book a day trip from Agadir?"}
-                    <span className="faq-icon">
-                      {"+"}
-                    </span>
-                  </div>
-                  <div className="faq-answer">
-                    {"Yes. We offer day trips and excursions from Agadir to surrounding destinations. Contact us on WhatsApp for availability and pricing."}
-                  </div>
-                </div>
+                ))}
               </div>
             </div>
           </div>

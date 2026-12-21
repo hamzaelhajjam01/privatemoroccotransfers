@@ -56,6 +56,8 @@ export default async function Page({ params }: Props) {
 
   const cityName = slug.charAt(0).toUpperCase() + slug.slice(1);
 
+  const cityFaqs = "faqs" in page ? page.faqs : [];
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -69,10 +71,26 @@ export default async function Page({ params }: Props) {
       {
         "@type": "TaxiService",
         name: `Private Driver & Transfers in ${cityName}`,
+        url: `${SITE_URL}/cities/${slug}`,
         provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
-        areaServed: cityName,
+        areaServed: { "@type": "City", name: cityName },
         description: page.description,
       },
+      ...(cityFaqs.length > 0
+        ? [
+            {
+              "@type": "FAQPage",
+              mainEntity: cityFaqs.map((f) => ({
+                "@type": "Question",
+                name: f.q,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: f.a,
+                },
+              })),
+            },
+          ]
+        : []),
     ],
   };
 

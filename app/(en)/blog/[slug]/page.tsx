@@ -57,18 +57,18 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "grand-taxi-vs-private-driver": { published: "2026-11-06", modified: "2026-12-01", section: "Morocco Tips" },
   "marrakech-essaouira": { published: "2026-11-01", modified: "2026-11-26", section: "Route Guides" },
   "sahara-merzouga": { published: "2026-10-15", modified: "2026-11-26", section: "Route Guides" },
-  "getting-around-morocco": { published: "2026-11-06", modified: "2026-11-29", section: "Morocco Tips" },
-  "fes-tanneries-guide": { published: "2026-11-06", modified: "2026-12-01", section: "Morocco Tips" },
+  "getting-around-morocco": { published: "2026-11-06", modified: "2026-12-21", section: "Morocco Tips" },
+  "fes-tanneries-guide": { published: "2026-11-06", modified: "2026-12-21", section: "Morocco Tips" },
   "agafay-desert": { published: "2026-11-14", modified: "2026-11-14", section: "Day Trips" },
   "ourika-valley": { published: "2026-11-14", modified: "2026-11-14", section: "Day Trips" },
   "casablanca-to-marrakech": { published: "2026-11-26", modified: "2026-11-26", section: "Route Guides" },
-  "marrakech-to-fes": { published: "2026-11-29", modified: "2026-11-29", section: "Route Guides" },
-  "how-to-get-to-chefchaouen": { published: "2026-12-01", modified: "2026-12-01", section: "Route Guides" },
+  "marrakech-to-fes": { published: "2026-11-29", modified: "2026-12-21", section: "Route Guides" },
+  "how-to-get-to-chefchaouen": { published: "2026-12-01", modified: "2026-12-21", section: "Route Guides" },
   "rent-a-car-in-morocco": { published: "2026-12-05", modified: "2026-12-05", section: "Morocco Tips" },
   "private-driver-morocco-guide": { published: "2026-12-12", modified: "2026-12-12", section: "Driver FAQ" },
   "morocco-itinerary-private-driver": { published: "2026-12-14", modified: "2026-12-14", section: "Route Guides" },
   "ouzoud-waterfalls-day-trip": { published: "2026-12-15", modified: "2026-12-15", section: "Day Trips" },
-  "agadir-to-taghazout-transfer": { published: "2026-12-20", modified: "2026-12-20", section: "Airport Guides" },
+  "agadir-to-taghazout-transfer": { published: "2026-12-20", modified: "2026-12-21", section: "Airport Guides" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

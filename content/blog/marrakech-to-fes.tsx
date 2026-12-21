@@ -120,7 +120,7 @@ export default function Content() {
       <h2>{"Via Rabat or Meknes"}</h2>
       <p>
         {`The motorway passes Rabat, so you can stop for a couple of hours at the Kasbah of the Udayas or the Hassan Tower. Approaching Fes, a detour to Meknes and the Roman ruins of Volubilis makes a long but rewarding day. Many travellers save Volubilis for a day trip from Fes instead: a `}
-        <Link href="/transfers/fes-to-meknes-volubilis">{`Fes to Meknes and Volubilis transfer`}</Link>
+        <Link href="/calculator">{`Fes to Meknes and Volubilis transfer`}</Link>
         {` costs from €${fesVolubilis}.`}
       </p>
 
@@ -177,8 +177,8 @@ export default function Content() {
       <p>
         {"The Fes medina, Fes el-Bali, is one of the largest car-free areas in the world. Your driver stops at the nearest gate, such as Bab Boujloud or another gate close to your riad, and helps with your bags; many riads send someone to meet you there. Once you've settled in, read our "}
         <Link href="/blog/fes-tanneries-guide">{"Fes tanneries guide"}</Link>
-        {", and if Chefchaouen is next, see the "}
-        <Link href="/transfers/fes-to-chefchaouen">{`Fes to Chefchaouen transfer (from €${fesChefchaouen})`}</Link>
+        {", and if Chefchaouen is next, see our "}
+        <Link href="/blog/how-to-get-to-chefchaouen">{`Fes to Chefchaouen guide (from €${fesChefchaouen})`}</Link>
         {"."}
       </p>
 
