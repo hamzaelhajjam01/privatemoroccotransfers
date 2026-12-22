@@ -1738,10 +1738,10 @@ main section.marquee {
 .cmp-guarantee p { margin: 0; font-size: 15px; line-height: 1.55; opacity: 0.85; max-width: 680px; }
 .cmp-guarantee-ico { flex-shrink: 0; margin-top: 2px; }
 .cmp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--rule); }
-.cmp-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.cmp-table { width: 100%; min-width: 820px; border-collapse: collapse; font-size: 14px; }
 .cmp-table th, .cmp-table td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
 .cmp-table thead th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; color: var(--muted); background: var(--sand); }
-.cmp-table tbody th { font-weight: 500; color: var(--ink); width: 28%; }
+.cmp-table tbody th { font-weight: 500; color: var(--ink); width: 24%; }
 .cmp-table tbody tr:last-child th, .cmp-table tbody tr:last-child td { border-bottom: 0; }
 .cmp-table .cmp-us-col { background: #F1F8F4; }
 .cmp-table thead .cmp-us-col { color: #0F7A45; background: #E3F2EA; }

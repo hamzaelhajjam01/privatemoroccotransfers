@@ -77,6 +77,22 @@ const homeFaqLd = {
     },
     {
       "@type": "Question",
+      name: "Will the driver take us to shops or carpet sellers?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Never. Our No-Detour Guarantee means your driver only goes where you asked, with no shopping or commission stops. If he makes a stop you did not ask for, your ride is free.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Are child seats free?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Yes. Baby seats, child seats and boosters are free, as many as you need. Tell us your children's ages when you book.",
+      },
+    },
+    {
+      "@type": "Question",
       name: "How do I pay?",
       acceptedAnswer: {
         "@type": "Answer",
@@ -498,6 +514,28 @@ export default function Home() {
               </div>
               <div className="faq-answer">
                 {`Bring a valid foreign driving licence (an International Driving Permit is recommended if not in Latin script), your passport, and a refundable security deposit by credit card hold or cash (we confirm the amount when you book). An agent delivers the car directly at Marrakech Airport (RAK), your hotel, or riad.`}
+              </div>
+            </div>
+            <div className="faq-item">
+              <div className="faq-question">
+                {"Will the driver take us to shops or carpet sellers?"}
+                <span className="faq-icon">
+                  {"+"}
+                </span>
+              </div>
+              <div className="faq-answer">
+                {"Never. Our No-Detour Guarantee means your driver only goes where you asked, with no shopping or commission stops. If he makes a stop you did not ask for, your ride is free."}
+              </div>
+            </div>
+            <div className="faq-item">
+              <div className="faq-question">
+                {"Are child seats free?"}
+                <span className="faq-icon">
+                  {"+"}
+                </span>
+              </div>
+              <div className="faq-answer">
+                {"Yes. Baby seats, child seats and boosters are free, as many as you need. Tell us your children's ages when you book."}
               </div>
             </div>
             <Link href="/faq" className="link-arrow mt-24">
