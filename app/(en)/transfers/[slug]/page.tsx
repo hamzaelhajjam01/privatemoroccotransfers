@@ -15,6 +15,7 @@ import {
 import { buildDirectionalRouteCopy } from "@/lib/route-copy";
 import { EUR_RATE } from "@/lib/pricing";
 import Icon from "@/components/Icon";
+import CompareTable from "@/components/CompareTable";
 import VehiclePriceTag from "@/components/VehiclePriceTag";
 import { hasDirectRailLink } from "@/lib/rail-network";
 import Reviews from "@/components/Reviews";
@@ -545,7 +546,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
-                Door-to-door pickup at your hotel, riad, or airport arrival terminal with {custom?.freeWait ?? "60 minutes free delay waiting"}.
+                Door-to-door pickup at your hotel, riad, or airport arrival terminal with {custom?.freeWait ?? "unlimited free waiting if you're delayed"}.
               </p>
             </div>
 
@@ -563,6 +564,8 @@ export default async function TransferRoutePage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      <CompareTable />
 
       {/* Highlights & What to Expect */}
       {highlights.length > 0 && (

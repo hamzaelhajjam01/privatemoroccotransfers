@@ -66,7 +66,7 @@ const faqLd = {
     "name": "What is included in the price?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, 45 minutes of free waiting is included."
+      "text": "Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, unlimited free waiting is included."
     }
   },
   {
@@ -114,7 +114,7 @@ const faqLd = {
     "name": "What happens if my flight is delayed?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We monitor your flight in real time. If your flight is delayed, your driver adjusts. Up to 45 minutes of waiting is included free of charge."
+      "text": "We monitor your flight in real time. If your flight is delayed, your driver adjusts. Waiting is free, however long it takes."
     }
   },
   {
@@ -251,7 +251,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, 45 minutes of free waiting is included."}
+                    {"Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, unlimited free waiting is included."}
                   </div>
                 </div>
                 <div className="faq-item">
@@ -329,7 +329,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"We monitor your flight in real time. If your flight is delayed, your driver adjusts. Up to 45 minutes of waiting is included free of charge."}
+                    {"We monitor your flight in real time. If your flight is delayed, your driver adjusts. Waiting is free, however long it takes."}
                   </div>
                 </div>
                 <div className="faq-item">

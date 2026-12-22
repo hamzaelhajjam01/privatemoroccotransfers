@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: "Do you cover Marrakech Airport (RAK)?",
-    a: "Yes. We provide professional meet-and-greet airport transfers from Marrakech Menara Airport (RAK) with flight tracking and 45 minutes of free waiting time to any hotel, riad or address in the city and surrounding region.",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Marrakech Menara Airport (RAK) with flight tracking and unlimited free waiting time to any hotel, riad or address in the city and surrounding region.",
   },
   {
     q: "Can I book a day trip from Marrakech?",

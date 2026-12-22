@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CompareTable from "@/components/CompareTable";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -38,7 +39,7 @@ const USE_CASES = [
   {
     href: "/airport-transfers",
     title: "Airport pickups",
-    desc: "Meet & greet with a name sign, free flight tracking and 45 minutes of waiting at every Moroccan airport.",
+    desc: "Meet & greet with a name sign, free flight tracking and unlimited free waiting at every Moroccan airport.",
     img: "/img/blog/airport-transfer.webp",
   },
   {
@@ -179,6 +180,7 @@ export default function PrivateDriverPage() {
         </div>
       </section>
 
+      <CompareTable />
       <section className="section faq" style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="section-header">

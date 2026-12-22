@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: "Do you cover Fes Airport (FEZ)?",
-    a: "Yes. We provide professional meet-and-greet airport transfers from Fes-Saiss Airport (FEZ) with flight tracking and 45 minutes of free waiting time to the closest gate to your riad or hotel.",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Fes-Saiss Airport (FEZ) with flight tracking and unlimited free waiting time to the closest gate to your riad or hotel.",
   },
   {
     q: "Can I book a day trip from Fes?",

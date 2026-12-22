@@ -59,7 +59,7 @@ const homeFaqLd = {
       name: "Was passiert bei Flugverspätung?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Wir verfolgen Ihren Flug live anhand der Flugnummer. Die Abholzeit wird automatisch angepasst und bis zu 45 Minuten Wartezeit nach der Landung sind kostenlos inklusive.",
+        text: "Wir verfolgen Ihren Flug live anhand der Flugnummer. Die Abholzeit wird automatisch angepasst und die Wartezeit nach der Landung ist kostenlos und unbegrenzt.",
       },
     },
     {
@@ -78,7 +78,7 @@ const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 const GERMAN_SERVICES = [
   {
     title: "Flughafentransfer",
-    text: "Persönlicher Empfang mit Namensschild in der Ankunftshalle aller marokkanischen Flughäfen. Live-Flugverfolgung und 45 Minuten kostenlose Wartezeit.",
+    text: "Persönlicher Empfang mit Namensschild in der Ankunftshalle aller marokkanischen Flughäfen. Live-Flugverfolgung und unbegrenzte kostenlose Wartezeit.",
     meta: ["Ab ca. 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/de/airport-transfers",

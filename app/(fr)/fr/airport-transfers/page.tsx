@@ -5,7 +5,7 @@ import { getRoutePriceEur } from "@/lib/pricing";
 
 export const metadata: Metadata = {
   title: { absolute: "Transferts Aéroport Maroc — Tarifs Fixes & Suivi de Vol" },
-  description: "Transfert aéroport au Maroc (RAK, CMN, AGA, ESU, FEZ) avec accueil pancarte. Suivi de vol, 45 min d'attente offerte, paiement au chauffeur.",
+  description: "Transfert aéroport au Maroc (RAK, CMN, AGA, ESU, FEZ) avec accueil pancarte. Suivi de vol, attente illimitée offerte, paiement au chauffeur.",
   alternates: buildMultilingualAlternates("/airport-transfers", "fr"),
 };
 
@@ -22,7 +22,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Transferts Aéroport au Maroc",
-      description: "Transferts privés aéroport au Maroc à tarifs fixes avec suivi de vol et 45 min d'attente gratuite.",
+      description: "Transferts privés aéroport au Maroc à tarifs fixes avec suivi de vol et attente illimitée offerte.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/fr/airport-transfers`,
       provider: {
@@ -44,7 +44,7 @@ const jsonLd = {
       name: "Service de Chauffeur Aéroport au Maroc",
       provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
       areaServed: "Morocco",
-      description: "Transferts privés aéroport à tarifs fixes avec suivi de vol et 45 min d'attente gratuite.",
+      description: "Transferts privés aéroport à tarifs fixes avec suivi de vol et attente illimitée offerte.",
     },
   ],
 };
@@ -139,7 +139,7 @@ export default function FrenchAirportTransfersPage() {
             au Maroc
           </h1>
           <p className="hero-sub">
-            Prise en charge et dépose professionnelles dans tous les aéroports marocains. Votre chauffeur vous attend dans le hall des arrivées avec une pancarte nominative. 45 minutes d'attente gratuite incluses.
+            Prise en charge et dépose professionnelles dans tous les aéroports marocains. Votre chauffeur vous attend dans le hall des arrivées avec une pancarte nominative. Attente gratuite illimitée incluse.
           </p>
         </div>
       </div>
@@ -189,7 +189,7 @@ export default function FrenchAirportTransfersPage() {
                   <ul className="listing-includes">
                     <li>Chauffeur professionnel &amp; carburant inclus</li>
                     <li>Accueil avec pancarte aux arrivées</li>
-                    <li>45 minutes d'attente offerte après atterrissage</li>
+                    <li>Attente illimitée offerte après atterrissage</li>
                     <li>Annulation gratuite jusqu'à 48h</li>
                   </ul>
                   <div className="listing-footer">

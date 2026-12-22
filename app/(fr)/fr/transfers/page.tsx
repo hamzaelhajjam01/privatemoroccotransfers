@@ -51,7 +51,7 @@ const DIRECTORY_FAQS = [
   },
   {
     q: "Qu'est-ce qui est inclus dans le tarif du transfert ?",
-    a: "Nos prix sont 100% tout compris : chauffeur privé attitré, véhicule récent et climatisé, tickets de péage autoroutier, carburant, assistance bagages et eau minérale offerte. Pour les arrivées à l'aéroport, le suivi de votre vol et 45 minutes d'attente offerte sont inclus.",
+    a: "Nos prix sont 100% tout compris : chauffeur privé attitré, véhicule récent et climatisé, tickets de péage autoroutier, carburant, assistance bagages et eau minérale offerte. Pour les arrivées à l'aéroport, le suivi de votre vol et l'attente illimitée offerte sont inclus.",
   },
   {
     q: "Comment s'effectue le règlement ?",
@@ -157,7 +157,7 @@ export default function FrenchTransfersDirectoryPage() {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="clock" size={16} />
               <span style={{ fontSize: "14px", color: "var(--white)" }}>
-                Suivi gratuit des retards de vol (45 min offertes)
+                Suivi gratuit des retards de vol (attente illimitée offerte)
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>

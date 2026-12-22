@@ -11,6 +11,7 @@ import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
+import CompareTable from "@/components/CompareTable";
 import TransferIncludes from "@/components/TransferIncludes";
 import HomeCarRental, { FEATURED_RENTAL_CARS } from "@/components/HomeCarRental";
 import { RENTAL_CARS, RENTAL_MIN_DAYS } from "@/content/rental-cars";
@@ -71,7 +72,7 @@ const homeFaqLd = {
       name: "What if my flight is delayed?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "We follow your flight in real time and adjust pickup automatically. Up to 45 minutes of waiting after landing is included free.",
+        text: "We follow your flight in real time and adjust pickup automatically. Waiting after landing is free, however long it takes.",
       },
     },
     {
@@ -287,6 +288,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <CompareTable />
       <section className="section">
         <div className="wrap">
           <div className="head">
@@ -440,7 +442,7 @@ export default function Home() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"We follow your flight and adjust. Up to 45 minutes of waiting after landing is included free."}
+                {"We follow your flight and adjust. Waiting after landing is free, however long it takes."}
               </div>
             </div>
             <div className="faq-item">

@@ -74,7 +74,7 @@
       },
       {
         "title": "Receção Porta a Porta",
-        "desc": "Recolha no seu hotel, riad ou terminal aeroportuário com 45 minutos de espera gratuita incluídos no aeroporto."
+        "desc": "Recolha no seu hotel, riad ou terminal aeroportuário com espera gratuita ilimitada incluídos no aeroporto."
       },
       {
         "title": "Paragens Panorâmicas Livres",
@@ -217,7 +217,7 @@
       {
         "key": "included",
         "q": "O que está incluído no valor do transfer?",
-        "a": "Inclui motorista privado licenciado, viatura moderna climatizada, combustível, todas as portagens de autoestrada, apoio com bagagens e seguro. Em recolhas de aeroporto inclui seguimento do voo, receção com placa e 45 minutos de espera gratuita."
+        "a": "Inclui motorista privado licenciado, viatura moderna climatizada, combustível, todas as portagens de autoestrada, apoio com bagagens e seguro. Em recolhas de aeroporto inclui seguimento do voo, receção com placa e espera gratuita ilimitada."
       },
       {
         "key": "stops",
@@ -308,7 +308,7 @@
     "Flexible departure timing adapted to your flight arrival or hotel checkout": "Horário de partida flexível ajustado à chegada do voo ou check-out do hotel",
     "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Paragens livres para fotos em miradouros do vale e cafés tradicionais",
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Excursão privada flexível de ida e volta com paragens panorâmicas à escolha",
-    "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Acompanhamento gratuito de atrasos de voo com 45 minutos de espera incluídos",
+    "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting": "Acompanhamento gratuito de atrasos de voo com espera gratuita ilimitada",
     "Free infant, toddler, or child booster seats available on request": "Cadeirinhas de bebé e assentos elevados para crianças disponíveis gratuitamente a pedido",
     "Fixed price of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tarifa transparente em sedan com combustível, logística de montanha e bagagem incluídos",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Receção garantida na sala de chegadas com placa personalizada com o seu nome",

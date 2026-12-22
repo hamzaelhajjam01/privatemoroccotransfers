@@ -1729,3 +1729,39 @@ main section.marquee {
 @media (min-width: 1001px) {
   .rv2-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: clamp(32px, 5vw, 96px); margin-top: clamp(40px, 4vw, 56px); }
 }
+
+/* ── Comparison table + No-Detour Guarantee (components/CompareTable.tsx) ── */
+.cmp-title { max-width: 760px; margin-top: 10px; }
+.cmp-intro { max-width: 640px; color: var(--muted); font-size: 16px; line-height: 1.6; margin: 16px 0 32px; }
+.cmp-guarantee { display: flex; gap: 18px; align-items: flex-start; padding: 24px 28px; background: var(--ink); color: var(--paper); margin-bottom: 28px; }
+.cmp-guarantee h3 { font-size: 18px; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 6px; color: var(--paper); }
+.cmp-guarantee p { margin: 0; font-size: 15px; line-height: 1.55; opacity: 0.85; max-width: 680px; }
+.cmp-guarantee-ico { flex-shrink: 0; margin-top: 2px; }
+.cmp-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--rule); }
+.cmp-table { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
+.cmp-table th, .cmp-table td { padding: 14px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+.cmp-table thead th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 500; color: var(--muted); background: var(--sand); }
+.cmp-table tbody th { font-weight: 500; color: var(--ink); width: 28%; }
+.cmp-table tbody tr:last-child th, .cmp-table tbody tr:last-child td { border-bottom: 0; }
+.cmp-table .cmp-us-col { background: #F1F8F4; }
+.cmp-table thead .cmp-us-col { color: #0F7A45; background: #E3F2EA; }
+.cmp-cell { display: inline-flex; gap: 8px; align-items: baseline; line-height: 1.4; }
+.cmp-mark { font-weight: 700; flex-shrink: 0; }
+.cmp-yes .cmp-mark { color: #0F7A45; }
+.cmp-us-col .cmp-cell { font-weight: 500; color: var(--ink); }
+.cmp-no { color: #A33A2E; }
+.cmp-some { color: #8A6A1F; }
+.cmp-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+@media (max-width: 640px) {
+  .cmp-guarantee { flex-direction: column; gap: 10px; padding: 20px; }
+  .cmp-scroll { overflow: visible; border: 0; }
+  .cmp-table { min-width: 0; }
+  .cmp-table thead { display: none; }
+  .cmp-table, .cmp-table tbody, .cmp-table tr, .cmp-table th, .cmp-table td { display: block; width: 100%; }
+  .cmp-table tr { border: 1px solid var(--rule); margin-bottom: 12px; }
+  .cmp-table tbody th { width: 100%; padding: 12px 14px; background: var(--sand); font-size: 14px; }
+  .cmp-table td { padding: 9px 14px; font-size: 13.5px; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 12px; }
+  .cmp-table td::before { content: attr(data-col); color: var(--muted); font-size: 12px; flex-shrink: 0; max-width: 45%; }
+  .cmp-table td .cmp-cell { text-align: right; justify-content: flex-end; }
+  .cmp-table tbody tr td:last-child { border-bottom: 0; }
+}

@@ -56,7 +56,7 @@ const CALC_I18N: Record<
     currencyMad: "Moroccan Dirham",
     allInclusive: "Fixed price per vehicle (driver, fuel, highway tolls & luggage included). 1 EUR ≈ 11 MAD.",
     includes: ["Driver", "Fuel", "Tolls", "A/C"],
-    waitTag: "45-min airport wait",
+    waitTag: "Unlimited airport waiting",
     doorTag: "Door-to-door",
     btnBook: "Confirm this route on WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
@@ -82,7 +82,7 @@ const CALC_I18N: Record<
     currencyMad: "Dirham Marocain",
     allInclusive: "Tarif fixe tout compris par véhicule (chauffeur, carburant, péages d'autoroute & bagages). 1 EUR ≈ 11 MAD.",
     includes: ["Chauffeur", "Carburant", "Péages", "Clim"],
-    waitTag: "45 min attente aéroport",
+    waitTag: "Attente illimitée à l'aéroport",
     doorTag: "Porte-à-porte",
     btnBook: "Confirmer ce trajet sur WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
@@ -108,7 +108,7 @@ const CALC_I18N: Record<
     currencyMad: "Dirham Marroquí",
     allInclusive: "Tarifa fija por vehículo completo (chófer, combustible, peajes de autopista y maletas). 1 EUR ≈ 11 MAD.",
     includes: ["Chófer", "Combustible", "Peajes", "A/A"],
-    waitTag: "45 min espera aeropuerto",
+    waitTag: "Espera ilimitada en el aeropuerto",
     doorTag: "Puerta a puerta",
     btnBook: "Confirmar este trayecto por WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
@@ -134,7 +134,7 @@ const CALC_I18N: Record<
     currencyMad: "Dirham Marocchino",
     allInclusive: "Tariffa fissa per auto (autista, carburante, pedaggi e bagagli inclusi). 1 EUR ≈ 11 MAD.",
     includes: ["Autista", "Carburante", "Pedaggi", "Clima"],
-    waitTag: "45 min attesa aeroporto",
+    waitTag: "Attesa illimitata inclusa",
     doorTag: "Porta a porta",
     btnBook: "Conferma questa tratta su WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
@@ -160,7 +160,7 @@ const CALC_I18N: Record<
     currencyMad: "Marokkanischer Dirham",
     allInclusive: "Festpreis pro Fahrzeug (inkl. Chauffeur, Treibstoff, Mautgebühren und Gepäck). 1 EUR ≈ 11 MAD.",
     includes: ["Fahrer", "Treibstoff", "Maut", "Klima"],
-    waitTag: "45 Min. Wartezeit",
+    waitTag: "Unbegrenzte Wartezeit",
     doorTag: "Tür-zu-Tür",
     btnBook: "Diese Fahrt auf WhatsApp bestätigen",
     waMsg: (f, t, r, v, eur, mad) =>
@@ -186,7 +186,7 @@ const CALC_I18N: Record<
     currencyMad: "درهم مغربي",
     allInclusive: "سعر ثابت شامل لكل سيارة (السائق، الوقود، رسوم الطرق السريعة والحقائب). 1 يورو ≈ 11 درهم.",
     includes: ["سائق خاص", "وقود", "رسوم الطرق", "تكييف"],
-    waitTag: "45 دقيقة انتظار بالمطار",
+    waitTag: "انتظار غير محدود بالمطار",
     doorTag: "من الباب إلى الباب",
     btnBook: "تأكيد هذه الرحلة عبر واتساب",
     waMsg: (f, t, r, v, eur, mad) =>
@@ -212,7 +212,7 @@ const CALC_I18N: Record<
     currencyMad: "Dirham Marroquino",
     allInclusive: "Tarifa fija por viatura (motorista, combustível, portagens e bagagem). 1 EUR ≈ 11 MAD.",
     includes: ["Motorista", "Combustível", "Portagens", "A/C"],
-    waitTag: "45 min espera aeroporto",
+    waitTag: "Espera ilimitada grátis",
     doorTag: "Porta a porta",
     btnBook: "Confirmar esta rota no WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>
@@ -238,7 +238,7 @@ const CALC_I18N: Record<
     currencyMad: "Marokkaanse Dirham",
     allInclusive: "Vast tarief per voertuig (all-in: chauffeur, brandstof, tolwegen en bagage). 1 EUR ≈ 11 MAD.",
     includes: ["Chauffeur", "Brandstof", "Tolwegen", "Airco"],
-    waitTag: "45 min wachttijd luchthaven",
+    waitTag: "Onbeperkte wachttijd op de luchthaven",
     doorTag: "Deur-tot-deur",
     btnBook: "Bevestig deze route via WhatsApp",
     waMsg: (f, t, r, v, eur, mad) =>

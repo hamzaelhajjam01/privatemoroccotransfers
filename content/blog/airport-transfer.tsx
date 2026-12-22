@@ -23,7 +23,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private transfer from Marrakech airport to the medina?",
-    a: `A fixed €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). The price is per vehicle, not per person, and includes meeting you in arrivals, flight tracking and up to 45 minutes of waiting.`,
+    a: `A fixed €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). The price is per vehicle, not per person, and includes meeting you in arrivals, flight tracking and free waiting, however long it takes.`,
   },
   {
     q: "Is there a bus from Marrakech airport to the city?",
@@ -35,7 +35,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "What happens if my flight is delayed?",
-    a: "We track your flight, so your driver adjusts to the real landing time. Up to 45 minutes of waiting after landing is included at no extra cost, which covers most passport and baggage queues.",
+    a: "We track your flight, so your driver adjusts to the real landing time. Waiting after landing is free, however long it takes, which covers most passport and baggage queues.",
   },
   {
     q: "Can I go straight from Marrakech airport to Essaouira or Agadir?",
@@ -55,7 +55,7 @@ export default function Content() {
       faqs={faqs}
       cta={{
         title: "Landing at Marrakech airport?",
-        sub: `Fixed price from €${sedan} per vehicle: name sign in arrivals, flight tracking and 45 minutes of free waiting.`,
+        sub: `Fixed price from €${sedan} per vehicle: name sign in arrivals, flight tracking and unlimited free waiting.`,
         routeHref: "/transfers/marrakech-airport-to-marrakech",
         routeLabel: "View Airport Transfer",
         wa: "Hello! I read your Marrakech airport guide and would like to book an airport transfer.",
@@ -87,7 +87,7 @@ export default function Content() {
 
       <h2>{"Option 1: A pre-booked private transfer"}</h2>
       <p>
-        {"Your driver meets you in the arrivals hall with a name sign, helps with your luggage and drives you directly to your hotel, or to the closest access point to your riad. You receive your driver's name and phone number on WhatsApp before you fly, and we track your flight so the driver adjusts to the real landing time. Up to 45 minutes of waiting after landing is included."}
+        {"Your driver meets you in the arrivals hall with a name sign, helps with your luggage and drives you directly to your hotel, or to the closest access point to your riad. You receive your driver's name and phone number on WhatsApp before you fly, and we track your flight so the driver adjusts to the real landing time. Waiting after landing is free, however long it takes."}
       </p>
       <p>
         {"A fixed-price "}

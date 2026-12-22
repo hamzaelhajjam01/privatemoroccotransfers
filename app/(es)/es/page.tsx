@@ -59,7 +59,7 @@ const homeFaqLd = {
       name: "¿Qué ocurre si mi vuelo se retrasa?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Rastreio su vuelo en tiempo real mediante su número de vuelo. La hora de recogida se ajusta automáticamente e incluimos 45 minutos de espera gratuita tras el aterrizaje.",
+        text: "Rastreio su vuelo en tiempo real mediante su número de vuelo. La hora de recogida se ajusta automáticamente e la espera es gratuita y sin límite de tiempo tras el aterrizaje.",
       },
     },
     {
@@ -78,7 +78,7 @@ const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 const SPANISH_SERVICES = [
   {
     title: "Traslados de Aeropuerto",
-    text: "Recibimiento con cartel con su nombre en la sala de llegadas de todos los aeropuertos marroquíes. Rastreio de vuelo en directo y 45 minutos de espera gratuita.",
+    text: "Recibimiento con cartel con su nombre en la sala de llegadas de todos los aeropuertos marroquíes. Rastreio de vuelo en directo y espera gratuita ilimitada.",
     meta: ["Desde 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/es/airport-transfers",

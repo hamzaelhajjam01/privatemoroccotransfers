@@ -170,7 +170,7 @@ I would like to confirm availability and finalize my booking.`;
                           <span style="font-size: 12px; color: #9c9c9c; line-height: 1.4; display: block; margin-top: 2px;">Pay directly in cash (EUR/MAD) or card upon arrival.</span>
                         </td>
                         <td width="50%" style="padding: 8px 10px; vertical-align: top;">
-                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ 45-Min Free Airport Wait</strong>
+                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ Unlimited Free Airport Wait</strong>
                           <span style="font-size: 12px; color: #9c9c9c; line-height: 1.4; display: block; margin-top: 2px;">Real-time flight tracking with personalized name board.</span>
                         </td>
                       </tr>

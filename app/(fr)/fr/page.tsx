@@ -67,7 +67,7 @@ const homeFaqLd = {
       name: "Que se passe-t-il si mon vol a du retard ?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nous suivons votre vol en temps réel grâce à son numéro. L'heure de prise en charge est ajustée automatiquement et jusqu'à 45 minutes d'attente offerte après l'atterrissage sont incluses sans frais.",
+        text: "Nous suivons votre vol en temps réel grâce à son numéro. L'heure de prise en charge est ajustée automatiquement et l'attente après l'atterrissage est offerte, sans limite de temps.",
       },
     },
     {
@@ -94,7 +94,7 @@ const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 const FRENCH_SERVICES = [
   {
     title: "Transferts Aéroport",
-    text: "Accueil personnalisé avec pancarte à votre nom dans le hall des arrivées de tous les aéroports marocains. Suivi de vol en temps réel et 45 min d'attente offerte.",
+    text: "Accueil personnalisé avec pancarte à votre nom dans le hall des arrivées de tous les aéroports marocains. Suivi de vol en temps réel et attente illimitée offerte.",
     meta: ["Dès 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/fr/airport-transfers",
@@ -328,7 +328,7 @@ export default function FrenchHomePage() {
                 <span className="faq-icon">+</span>
               </button>
               <div className="faq-answer">
-                <p>{"Votre chauffeur vous attend directement dans le hall des arrivées, juste après le contrôle des douanes, avec une pancarte à votre nom. Nous suivons votre vol en direct et accordons 45 minutes d'attente gratuite après l'atterrissage."}</p>
+                <p>{"Votre chauffeur vous attend directement dans le hall des arrivées, juste après le contrôle des douanes, avec une pancarte à votre nom. Nous suivons votre vol en direct et vous attendons gratuitement, sans limite de temps, après l'atterrissage."}</p>
               </div>
             </div>
             <div className="faq-item">

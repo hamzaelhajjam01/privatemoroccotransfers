@@ -50,7 +50,7 @@ const DIRECTORY_FAQS = [
   },
   {
     q: "What is included in the quoted transfer rate?",
-    a: "Our rates are all-inclusive: dedicated licensed chauffeur, modern air-conditioned vehicle, all highway toll tickets, fuel, door-to-door luggage handling, and complimentary bottled water. For airport pickups, flight delay monitoring and 45 minutes of terminal wait time are included free.",
+    a: "Our rates are all-inclusive: dedicated licensed chauffeur, modern air-conditioned vehicle, all highway toll tickets, fuel, door-to-door luggage handling, and complimentary bottled water. For airport pickups, flight delay monitoring and unlimited terminal waiting is included free.",
   },
   {
     q: "How do I pay for my transfer?",

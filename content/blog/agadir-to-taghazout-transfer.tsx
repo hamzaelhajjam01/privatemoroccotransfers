@@ -33,7 +33,7 @@ const esuTag = find("essaouira-to-taghazout");
 const esuTagSedan = esuTag?.price_sedan ?? 127;
 
 const CORRIDORS: { label: string; slug: string; fallback: number; notes: string }[] = [
-  { label: "Agadir Airport (AGA) → Taghazout", slug: "agadir-airport-to-taghazout", fallback: 77, notes: "Meet & greet inside arrivals, 45 min free wait" },
+  { label: "Agadir Airport (AGA) → Taghazout", slug: "agadir-airport-to-taghazout", fallback: 77, notes: "Meet & greet inside arrivals, unlimited free waiting" },
   { label: "Agadir City → Taghazout", slug: "agadir-to-taghazout", fallback: 77, notes: "Direct hotel or marina pickup along the N1 coast road" },
   { label: "Agadir Airport (AGA) → Agadir City", slug: "agadir-airport-to-agadir", fallback: 77, notes: "Direct drop-off to beach resorts, Corniche & Marina" },
   { label: "Essaouira → Taghazout", slug: "essaouira-to-taghazout", fallback: 127, notes: "Scenic Atlantic coast drive with optional Tamri / Imsouane stop" },
@@ -49,7 +49,7 @@ export const description = `Agadir Airport (AGA) to Taghazout private transfer: 
 export const faqs: GuideFaq[] = [
   {
     q: "How much is a private transfer from Agadir Airport (AGA) to Taghazout?",
-    a: `A fixed-price private transfer from Agadir Al Massira Airport (AGA) to Taghazout is €${agaTagSedan} (${mad(agaTagSedan)} MAD) for a comfort sedan (1–4 passengers), €${agaTagVan} (${mad(agaTagVan)} MAD) for a Mercedes Vito-class van (5–7 passengers, ideal for surfboards), and €${agaTagMini} (${mad(agaTagMini)} MAD) for a minibus (8–12 passengers). Prices are per vehicle, not per person, with meet & greet and 45 minutes of free waiting included.`,
+    a: `A fixed-price private transfer from Agadir Al Massira Airport (AGA) to Taghazout is €${agaTagSedan} (${mad(agaTagSedan)} MAD) for a comfort sedan (1–4 passengers), €${agaTagVan} (${mad(agaTagVan)} MAD) for a Mercedes Vito-class van (5–7 passengers, ideal for surfboards), and €${agaTagMini} (${mad(agaTagMini)} MAD) for a minibus (8–12 passengers). Prices are per vehicle, not per person, with meet & greet and unlimited free waiting included.`,
   },
   {
     q: "How long does the drive from Agadir Airport to Taghazout take?",
@@ -109,7 +109,7 @@ export default function Content() {
         <strong>{`€${agaTagSedan} (${mad(agaTagSedan)} MAD) per sedan`}</strong>
         {` (1–4 passengers) or `}
         <strong>{`€${agaTagVan} (${mad(agaTagVan)} MAD) per van`}</strong>
-        {` (5–7 passengers, recommended for surfboard bags). Flight tracking, arrivals meet & greet, 45 minutes of free waiting, fuel and luggage are included, with zero deposit required under €500.`}
+        {` (5–7 passengers, recommended for surfboard bags). Flight tracking, arrivals meet & greet, unlimited free waiting, fuel and luggage are included, with zero deposit required under €500.`}
       </p>
 
       <h2>{"2026 Agadir Airport to Taghazout transport options & prices"}</h2>
@@ -133,7 +133,7 @@ export default function Content() {
               </td>
               <td style={cell}>{"1–4 pax (suitcases / light luggage)"}</td>
               <td style={cell}>{`€${agaTagSedan} (${mad(agaTagSedan)} MAD) / vehicle`}</td>
-              <td style={cell}>{"Meet & greet, flight tracking, 45 min free wait"}</td>
+              <td style={cell}>{"Meet & greet, flight tracking, unlimited free waiting"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
               <td style={cell}>
@@ -236,7 +236,7 @@ export default function Content() {
 
       <h2>{"Agadir Airport (AGA) vs Agadir city pickup"}</h2>
       <p>
-        {"Agadir Al Massira Airport (AGA) sits about 25 km inland from Agadir beach and 45 km from Taghazout. Your driver tracks your flight number in real time, waits inside the arrivals area holding a sign with your name, and gives you 45 minutes of free waiting time after landing in case passport control or oversized baggage claim runs slow."}
+        {"Agadir Al Massira Airport (AGA) sits about 25 km inland from Agadir beach and 45 km from Taghazout. Your driver tracks your flight number in real time, waits inside the arrivals area holding a sign with your name, and waits for free after landing, however long it takes, in case passport control or oversized baggage claim runs slow."}
       </p>
       <p>
         {"If you are already staying in "}

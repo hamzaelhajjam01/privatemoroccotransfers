@@ -59,7 +59,7 @@ const homeFaqLd = {
       name: "Wat als mijn vlucht vertraging heeft?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Wij volgen uw vlucht live via het vluchtnummer. De ophaaltijd wordt automatisch aangepast en tot 45 minuten wachttijd na landing is gratis inbegrepen.",
+        text: "Wij volgen uw vlucht live via het vluchtnummer. De ophaaltijd wordt automatisch aangepast en de wachttijd na landing is gratis en onbeperkt.",
       },
     },
     {
@@ -78,7 +78,7 @@ const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 const DUTCH_SERVICES = [
   {
     title: "Luchthaven Transfers",
-    text: "Persoonlijk welkom met naambord in de aankomsthal op alle Marokkaanse luchthavens. Live vluchtmonitoring en 45 minuten gratis wachttijd.",
+    text: "Persoonlijk welkom met naambord in de aankomsthal op alle Marokkaanse luchthavens. Live vluchtmonitoring en onbeperkte gratis wachttijd.",
     meta: ["Vanaf €32", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/nl/airport-transfers",

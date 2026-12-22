@@ -118,7 +118,7 @@ export default function Content() {
         </li>
       </ul>
       <p>
-        {"We track your flight, so a delay doesn't cost you anything, and there's 45 minutes of free waiting at every Moroccan airport."}
+        {"We track your flight, so a delay doesn't cost you anything, and waiting is free, with no time limit, at every Moroccan airport."}
       </p>
 
       <h2>{"What a private driver costs"}</h2>
