@@ -112,7 +112,7 @@ const homeFaqLd = {
       name: "Do the drivers speak English?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes — English and French, and many also speak Spanish.",
+        text: "Yes — English and French, and many also speak Spanish or Italian.",
       },
     },
     {
@@ -491,7 +491,7 @@ export default function Home() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"Yes — English and French, and many also speak Spanish."}
+                {"Yes — English and French, and many also speak Spanish or Italian."}
               </div>
             </div>
             <div className="faq-item">

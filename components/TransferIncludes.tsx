@@ -23,7 +23,7 @@ const COPY: Record<LanguageCode, Copy> = {
     items: [
       "Your own private vehicle, never shared",
       "Air conditioning",
-      "A driver who speaks English and French",
+      "A driver who speaks English and French, Spanish or Italian on request",
       "Pickup at your door, or as close as a car can get to your riad",
       "Flight tracking and unlimited free waiting at the airport",
       "Free cancellation up to 48h before",

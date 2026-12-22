@@ -82,7 +82,7 @@ const faqLd = {
     "name": "Do drivers speak English?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. All our drivers speak English and French. Most also speak Spanish. Arabic and Darija are available too."
+      "text": "Yes. All our drivers speak English and French. Many also speak Spanish or Italian. Arabic and Darija are available too."
     }
   },
   {
@@ -280,7 +280,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Yes. All our drivers speak English and French. Most also speak Spanish. Arabic and Darija are available too."}
+                    {"Yes. All our drivers speak English and French. Many also speak Spanish or Italian. Arabic and Darija are available too."}
                   </div>
                 </div>
                 <div className="faq-item">

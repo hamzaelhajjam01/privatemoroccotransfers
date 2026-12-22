@@ -23,7 +23,7 @@ const FAQ = [
   },
   {
     q: "Do your drivers speak English?",
-    a: "Yes. Our drivers are licensed professionals who speak English and French, and several also speak Spanish or Arabic. Let us know your language when you book.",
+    a: "Yes. Our drivers are licensed professionals who speak English and French, and several also speak Spanish, Italian or Arabic. Let us know your language when you book.",
   },
   {
     q: "Is a private driver better than renting a car in Morocco?",
