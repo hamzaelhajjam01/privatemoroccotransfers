@@ -436,8 +436,10 @@ export default function BookingModal() {
   const detailCount = [details.date, details.time, details.pax, details.pickup.trim(), leg ? details.flight.trim() : ""].filter(Boolean).length;
   const today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 
-  const track = (label: string) =>
-    trackWhatsAppLead({ ...req.details, label, route: route || req.details?.route, value: price });
+  /** A WhatsApp tap counts as a Google Ads lead only once a travel date is known. */
+  const hasDate = !!(details.date || known.date);
+  const track = (label: string, qualified = false) =>
+    trackWhatsAppLead({ ...req.details, label, route: route || req.details?.route, value: price, qualified, ref });
 
   const quote = {
     route: route || undefined,
@@ -479,7 +481,7 @@ export default function BookingModal() {
     try {
       await postLead({ name: form.name, email: form.email, phone: form.phone, message: form.trip, source: "booking_popup_email" });
       saveContact({ name: form.name, email: form.email, phone: form.phone });
-      track("Booking popup: email request");
+      track("Booking popup: email request", true);
       setView("sent");
       setStatus("idle");
     } catch {
@@ -497,7 +499,7 @@ export default function BookingModal() {
     try {
       await postLead({ email: quick, name: form.name, message, source: "booking_popup_quote" });
       saveContact({ name: form.name, email: quick, phone: form.phone });
-      track("Booking popup: email me this quote");
+      track("Booking popup: email me this quote", true);
       setQuickState("done");
     } catch {
       setQuickState("error");
@@ -523,7 +525,7 @@ export default function BookingModal() {
   }
 
   const onWhatsApp = (label: string) => {
-    track(label);
+    track(label, hasDate);
     window.setTimeout(() => close(), 350);
   };
 
@@ -858,7 +860,7 @@ export default function BookingModal() {
               </button>
 
               <div className="bk-opt bk-opt-phone">
-                <a className="bk-phone-link" href={`tel:${PHONE_E164}`} onClick={() => track("Booking popup: phone call")}>
+                <a className="bk-phone-link" href={`tel:${PHONE_E164}`} onClick={() => track("Booking popup: phone call", true)}>
                   <span className="bk-ico">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z" /></svg>
                   </span>
