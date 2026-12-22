@@ -180,7 +180,7 @@ I would like to confirm availability and finalize my booking.`;
                           <span style="font-size: 12px; color: #9c9c9c; line-height: 1.4; display: block; margin-top: 2px;">Fuel, highway tolls & luggage included. No hidden surcharges.</span>
                         </td>
                         <td width="50%" style="padding: 8px 10px; vertical-align: top;">
-                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ Free Cancellation (48h)</strong>
+                          <strong style="color: #d6b67e; font-size: 13px; display: block;">✓ Free Cancellation (24h)</strong>
                           <span style="font-size: 12px; color: #9c9c9c; line-height: 1.4; display: block; margin-top: 2px;">Total flexibility should your travel itinerary change.</span>
                         </td>
                       </tr>

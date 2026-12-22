@@ -153,7 +153,7 @@ export default function AirportTransfersPage() {
                     {"Unlimited free waiting"}
                   </li>
                   <li>
-                    {"Free cancellation 48h"}
+                    {"Free cancellation 24h"}
                   </li>
                 </ul>
                 <div className="listing-footer">
@@ -263,7 +263,7 @@ export default function AirportTransfersPage() {
                     {"Unlimited free waiting"}
                   </li>
                   <li>
-                    {"Free cancellation 48h"}
+                    {"Free cancellation 24h"}
                   </li>
                 </ul>
                 <div className="listing-footer">

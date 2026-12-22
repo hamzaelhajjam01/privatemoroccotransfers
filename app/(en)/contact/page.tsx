@@ -5,7 +5,7 @@ import ConsentCheck from "@/components/ConsentCheck";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact & Booking | Private Morocco Transfers" },
-  description: "Book a private driver in Morocco. Send your route and dates and get a fixed price on WhatsApp within 2 hours. No payment needed to book.",
+  description: "Book a private driver in Morocco. Send your route and dates and get a fixed price on WhatsApp within 15 minutes. No payment needed to book.",
   alternates: buildMultilingualAlternates("/contact", "en"),
 };
 
@@ -35,7 +35,7 @@ export default function ContactPage() {
             {"Private Driver"}
           </h1>
           <p className="hero-sub">
-            {"Fill in the form below and we'll confirm your fixed price on WhatsApp within 2 hours. No payment needed to make a booking."}
+            {"Fill in the form below and we'll confirm your fixed price on WhatsApp within 15 minutes. No payment needed to make a booking."}
           </p>
         </div>
       </div>
@@ -247,7 +247,7 @@ export default function ContactPage() {
                     {"Booking request sent!"}
                   </h3>
                   <p style={{ color: "var(--grey-700)", marginTop: "12px" }}>
-                    {"We'll confirm your fixed price on WhatsApp within 2 hours."}
+                    {"We'll confirm your fixed price on WhatsApp within 15 minutes."}
                   </p>
                   <Link href="/" className="btn btn-gold mt-40" style={{ display: "inline-flex" }}>
                     {"Back to Home"}

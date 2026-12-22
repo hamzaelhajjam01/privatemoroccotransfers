@@ -104,7 +104,7 @@ const homeFaqLd = {
       name: "Can I cancel?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Free cancellation up to 48 hours before pickup.",
+        text: "Free cancellation up to 24 hours before pickup.",
       },
     },
     {
@@ -480,7 +480,7 @@ export default function Home() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"Free cancellation up to 48 hours before pickup."}
+                {"Free cancellation up to 24 hours before pickup."}
               </div>
             </div>
             <div className="faq-item">

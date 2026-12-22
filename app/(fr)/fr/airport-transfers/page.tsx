@@ -190,7 +190,7 @@ export default function FrenchAirportTransfersPage() {
                     <li>Chauffeur professionnel &amp; carburant inclus</li>
                     <li>Accueil avec pancarte aux arrivées</li>
                     <li>Attente illimitée offerte après atterrissage</li>
-                    <li>Annulation gratuite jusqu'à 48h</li>
+                    <li>Annulation gratuite jusqu'à 24h</li>
                   </ul>
                   <div className="listing-footer">
                     <div>

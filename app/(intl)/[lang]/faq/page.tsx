@@ -48,7 +48,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Quelle est votre politique d'annulation ?",
-        a: "L'annulation est 100% gratuite jusqu'à 48 heures avant l'heure de prise en charge prévue.",
+        a: "L'annulation est 100% gratuite jusqu'à 24 heures avant l'heure de prise en charge prévue.",
       },
       {
         q: "Que se passe-t-il si mon vol a du retard ?",
@@ -79,7 +79,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "¿Puedo cancelar mi reserva de forma gratuita?",
-        a: "Sí, puede cancelar sin ningún coste hasta 48 horas antes de la hora prevista de recogida.",
+        a: "Sí, puede cancelar sin ningún coste hasta 24 horas antes de la hora prevista de recogida.",
       },
       {
         q: "¿Qué ocurre si mi vuelo llega con retraso?",
@@ -110,7 +110,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Qual è la politica di cancellazione?",
-        a: "La cancellazione è completamente gratuita fino a 48 ore prima della corsa programmata.",
+        a: "La cancellazione è completamente gratuita fino a 24 ore prima della corsa programmata.",
       },
       {
         q: "Cosa succede se il volo è in ritardo?",
@@ -141,7 +141,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Kann ich kostenlos stornieren?",
-        a: "Ja, bis zu 48 Stunden vor der vereinbarten Abholzeit ist die Stornierung zu 100 % kostenfrei.",
+        a: "Ja, bis zu 24 Stunden vor der vereinbarten Abholzeit ist die Stornierung zu 100 % kostenfrei.",
       },
       {
         q: "Was passiert bei Flugverspätungen?",
@@ -172,7 +172,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "ما هي سياسة إلغاء الحجز؟",
-        a: "الإلغاء مجاني بالكامل وبدون أي غرامات حتى 48 ساعة قبل موعد الانطلاق.",
+        a: "الإلغاء مجاني بالكامل وبدون أي غرامات حتى 24 ساعة قبل موعد الانطلاق.",
       },
       {
         q: "ماذا لو تأخرت طائرتي عن موعدها؟",
@@ -203,7 +203,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Como funciona o cancelamento gratuito?",
-        a: "Pode cancelar a sua reserva sem qualquer custo até 48 horas antes da hora marcada para a partida.",
+        a: "Pode cancelar a sua reserva sem qualquer custo até 24 horas antes da hora marcada para a partida.",
       },
       {
         q: "O que acontece se o meu voo atrasar?",
@@ -234,7 +234,7 @@ const FAQ_ITEMS: Record<
       },
       {
         q: "Kan ik gratis annuleren?",
-        a: "Ja, tot 48 uur voor de geplande ophaaltijd kunt u volledig gratis annuleren.",
+        a: "Ja, tot 24 uur voor de geplande ophaaltijd kunt u volledig gratis annuleren.",
       },
       {
         q: "Wat gebeurt er als mijn vlucht vertraagd is?",

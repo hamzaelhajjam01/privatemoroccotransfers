@@ -4,7 +4,7 @@ import { SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Cancellation Policy | Private Morocco Transfers" },
-  description: "Free cancellation up to 48 hours before pickup. Full cancellation policy for private driver bookings in Morocco.",
+  description: "Free cancellation up to 24 hours before pickup. Full cancellation policy for private driver bookings in Morocco.",
   alternates: {
     canonical: `${SITE_URL}/cancellation`,
   },
@@ -41,13 +41,13 @@ export default function CancellationPage() {
               {"Free Cancellation"}
             </h2>
             <p>
-              {"Cancellations made more than 48 hours before the scheduled pickup time are free of charge. No cancellation fee applies."}
+              {"Cancellations made more than 24 hours before the scheduled pickup time are free of charge. No cancellation fee applies."}
             </p>
             <h2>
               {"Late Cancellations"}
             </h2>
             <p>
-              {"Cancellations made within 48 hours of the scheduled pickup time may be subject to a cancellation fee of up to 50% of the booking value."}
+              {"Cancellations made within 24 hours of the scheduled pickup time may be subject to a cancellation fee of up to 50% of the booking value."}
             </p>
             <h2>
               {"Same-Day Cancellations"}
@@ -71,7 +71,7 @@ export default function CancellationPage() {
               {"Flight Delays & Force Majeure"}
             </h2>
             <p>
-              {"In case of flight delays, we adjust your pickup time at no extra cost. In case of force majeure events, we will work with you to reschedule or refund where possible."}
+              {"In case of flight delays, we adjust your pickup time at no extra cost. If your flight is cancelled or moved, we move your transfer to the new time for free. In case of force majeure events, we will work with you to reschedule or refund where possible."}
             </p>
           </div>
         </div>
@@ -82,7 +82,7 @@ export default function CancellationPage() {
             {"Questions?"}
           </h2>
           <p>
-            {"Contact us on WhatsApp — we reply within 2 hours."}
+            {"Contact us on WhatsApp — we reply within 15 minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I have a question about your policies.">

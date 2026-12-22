@@ -203,7 +203,7 @@ export default function Content() {
             {"Book a driver in Agadir"}
           </h2>
           <p>
-            {"Fixed price confirmed on WhatsApp within 2 hours."}
+            {"Fixed price confirmed on WhatsApp within 15 minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I need a private driver in Agadir.">

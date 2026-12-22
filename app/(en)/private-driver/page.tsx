@@ -206,7 +206,7 @@ export default function PrivateDriverPage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">{"Get your fixed price now"}</h2>
-          <p>{"No obligation, no payment needed. We reply within 2 hours."}</p>
+          <p>{"No obligation, no payment needed. We reply within 15 minutes."}</p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me a fixed price?">
               {"Message Us on WhatsApp"}

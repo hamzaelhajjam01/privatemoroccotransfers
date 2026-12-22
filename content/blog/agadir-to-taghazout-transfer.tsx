@@ -73,7 +73,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "Do I pay upfront for an Agadir or Taghazout transfer?",
-    a: "No deposit is required for bookings under €500 (5,500 MAD). You receive your confirmed fixed price on WhatsApp before travelling and pay the driver on the day in cash (EUR or MAD) or by secure card payment link, with free cancellation up to 48 hours before pickup.",
+    a: "No deposit is required for bookings under €500 (5,500 MAD). You receive your confirmed fixed price on WhatsApp before travelling and pay the driver on the day in cash (EUR or MAD) or by secure card payment link, with free cancellation up to 24 hours before pickup.",
   },
 ];
 

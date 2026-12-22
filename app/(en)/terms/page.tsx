@@ -92,7 +92,7 @@ export default function TermsPage() {
             {"Questions?"}
           </h2>
           <p>
-            {"Contact us on WhatsApp — we reply within 2 hours."}
+            {"Contact us on WhatsApp — we reply within 15 minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I have a question about your policies.">
