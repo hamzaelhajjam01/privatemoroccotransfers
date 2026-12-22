@@ -188,8 +188,8 @@ export default function SiteScripts() {
         });
         return;
       }
-      // The booking popup records its own WhatsApp clicks; don't count them twice.
-      if (waLink && !waLink.closest(".bk-dialog")) {
+      // The booking popup and the homepage steps record their own WhatsApp clicks; don't count them twice.
+      if (waLink && !waLink.closest(".bk-dialog") && !waLink.closest("[data-wa-direct]")) {
         trackWhatsAppLead({
           label: waLink.textContent?.trim() || "WhatsApp Link Click",
           route: window.location.pathname,

@@ -18,7 +18,7 @@ const faqLd = {
     "name": "How do I get a price?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 2 hours."
+      "text": "Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 15 minutes."
     }
   },
   {
@@ -50,7 +50,7 @@ const faqLd = {
     "name": "Is there free cancellation?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Cancel free of charge up to 48 hours before your scheduled pickup. Cancellations within 48 hours may be subject to a fee."
+      "text": "Yes. Cancel free of charge up to 24 hours before your scheduled pickup. Cancellations within 24 hours may be subject to a fee."
     }
   },
   {
@@ -66,7 +66,7 @@ const faqLd = {
     "name": "What is included in the price?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, 45 minutes of free waiting is included."
+      "text": "Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, unlimited free waiting is included."
     }
   },
   {
@@ -82,7 +82,7 @@ const faqLd = {
     "name": "Do drivers speak English?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. All our drivers speak English and French. Most also speak Spanish. Arabic and Darija are available too."
+      "text": "Yes. All our drivers speak English and French. Many also speak Spanish or Italian. Arabic and Darija are available too."
     }
   },
   {
@@ -114,7 +114,7 @@ const faqLd = {
     "name": "What happens if my flight is delayed?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We monitor your flight in real time. If your flight is delayed, your driver adjusts. Up to 45 minutes of waiting is included free of charge."
+      "text": "We monitor your flight in real time. If your flight is delayed, your driver adjusts. Waiting is free, however long it takes."
     }
   },
   {
@@ -180,7 +180,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 2 hours."}
+                    {"Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 15 minutes."}
                   </div>
                 </div>
                 <div className="faq-item">
@@ -224,7 +224,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Yes. Cancel free of charge up to 48 hours before your scheduled pickup. Cancellations within 48 hours may be subject to a fee."}
+                    {"Yes. Cancel free of charge up to 24 hours before your scheduled pickup. Cancellations within 24 hours may be subject to a fee."}
                   </div>
                 </div>
               </div>
@@ -251,7 +251,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, 45 minutes of free waiting is included."}
+                    {"Every price includes the driver, the vehicle, fuel, all motorway tolls, and air conditioning. For airport transfers, unlimited free waiting is included."}
                   </div>
                 </div>
                 <div className="faq-item">
@@ -280,7 +280,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Yes. All our drivers speak English and French. Most also speak Spanish. Arabic and Darija are available too."}
+                    {"Yes. All our drivers speak English and French. Many also speak Spanish or Italian. Arabic and Darija are available too."}
                   </div>
                 </div>
                 <div className="faq-item">
@@ -329,7 +329,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"We monitor your flight in real time. If your flight is delayed, your driver adjusts. Up to 45 minutes of waiting is included free of charge."}
+                    {"We monitor your flight in real time. If your flight is delayed, your driver adjusts. Waiting is free, however long it takes."}
                   </div>
                 </div>
                 <div className="faq-item">
@@ -365,7 +365,7 @@ export default function FaqPage() {
             {"Still have a question?"}
           </h2>
           <p>
-            {"Message us on WhatsApp — we respond within 2 hours."}
+            {"Message us on WhatsApp — we respond within 15 minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I have a question about booking a private driver in Morocco.">

@@ -160,7 +160,7 @@ const jsonLd = {
             itemOffered: {
               "@type": "Service",
               name: "Airport Transfers",
-              description: "Door-to-door airport pickups with flight tracking and 45-min free waiting.",
+              description: "Door-to-door airport pickups with flight tracking and unlimited free waiting.",
             },
           },
           {

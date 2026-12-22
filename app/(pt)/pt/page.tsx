@@ -59,7 +59,7 @@ const homeFaqLd = {
       name: "O que acontece se o meu voo atrasar?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Monitorizamos o seu voo em tempo real. A hora de recolha é ajustada automaticamente e incluímos 45 minutos de espera gratuita após a aterragem.",
+        text: "Monitorizamos o seu voo em tempo real. A hora de recolha é ajustada automaticamente e incluímos espera gratuita ilimitada após a aterragem.",
       },
     },
     {
@@ -78,7 +78,7 @@ const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 const PORTUGUESE_SERVICES = [
   {
     title: "Transfers de Aeroporto",
-    text: "Receção com placa com o seu nome na área de chegadas de todos os aeroportos marroquinos. Rastreio de voos em direto e 45 minutos de espera grátis.",
+    text: "Receção com placa com o seu nome na área de chegadas de todos os aeroportos marroquinos. Rastreio de voos em direto e espera gratuita ilimitada.",
     meta: ["A partir de 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/pt/airport-transfers",

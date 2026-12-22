@@ -90,7 +90,7 @@ export default async function ListingPage({ params }: Props) {
                 <li><span><Icon name="luggage" size={16} />Bagages</span><span>{l.bags}</span></li>
                 <li><span><Icon name="car" size={16} />Catégorie</span><span>{CAT_FR[l.category] ?? l.category}</span></li>
                 <li><span><Icon name="globe" size={16} />Langues</span><span>{l.languages.join(", ")}</span></li>
-                <li><span><Icon name="shield-check" size={16} />Annulation</span><span>Gratuite jusqu&apos;à 48 h</span></li>
+                <li><span><Icon name="shield-check" size={16} />Annulation</span><span>Gratuite jusqu&apos;à 24 h</span></li>
               </ul>
               <button type="button" className="btn btn-gold no-ring" data-wa={waMsg}><Icon name="whatsapp" size={18} />Réserver sur WhatsApp</button>
               <Link href="/calculator" className="link-arrow mt-16">Calculer un autre trajet →</Link>

@@ -59,7 +59,7 @@ const homeFaqLd = {
       name: "Cosa succede se il mio volo è in ritardo?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Monitoriamo il vostro volo in tempo reale. L'autista adatta l'orario di arrivo e include fino a 45 minuti di attesa gratuita dopo l'atterraggio.",
+        text: "Monitoriamo il vostro volo in tempo reale. L'autista adatta l'orario di arrivo e l'attesa è gratuita e senza limiti di tempo dopo l'atterraggio.",
       },
     },
     {
@@ -78,7 +78,7 @@ const RENTAL_FROM_EUR_SVC = Math.min(...RENTAL_CARS.map((c) => c.priceEur));
 const ITALIAN_SERVICES = [
   {
     title: "Transfer Aeroporto",
-    text: "Accoglienza con cartello personalizzato nella hall arrivi di tutti gli aeroporti marocchini. Monitoraggio voli in tempo reale e 45 minuti di attesa inclusi.",
+    text: "Accoglienza con cartello personalizzato nella hall arrivi di tutti gli aeroporti marocchini. Monitoraggio voli in tempo reale e attesa gratuita illimitata.",
     meta: ["Da 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/it/airport-transfers",

@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: "Do you cover Marrakech Airport (RAK)?",
-    a: "Yes. We provide professional meet-and-greet airport transfers from Marrakech Menara Airport (RAK) with flight tracking and 45 minutes of free waiting time to any hotel, riad or address in the city and surrounding region.",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Marrakech Menara Airport (RAK) with flight tracking and unlimited free waiting time to any hotel, riad or address in the city and surrounding region.",
   },
   {
     q: "Can I book a day trip from Marrakech?",
@@ -206,7 +206,7 @@ export default function Content() {
             {"Book a driver in Marrakech"}
           </h2>
           <p>
-            {"Fixed price confirmed on WhatsApp within 2 hours."}
+            {"Fixed price confirmed on WhatsApp within 15 minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I need a private driver in Marrakech.">

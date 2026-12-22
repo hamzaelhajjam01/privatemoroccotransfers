@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Icon from "./Icon";
-import { openWhatsApp, trackWhatsAppLead, whatsappUrl } from "@/lib/site";
+import { openWhatsApp, whatsappUrl } from "@/lib/site";
 import { convertPrice, type Currency } from "@/lib/currency";
 import {
   getInitialRouteSelection,
@@ -93,12 +93,7 @@ export default function StickyMobileBookingBar({
       });
       return;
     }
-    trackWhatsAppLead({
-      route: `${from} → ${to}`,
-      label: "Sticky Mobile Booking Bar",
-      value: converted.amount,
-      currency,
-    });
+    // No tracking here: the link opens the booking popup, which records the click itself.
   };
 
   return (

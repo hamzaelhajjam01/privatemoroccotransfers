@@ -127,7 +127,8 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
 
   const route = `${req.from} → ${req.to}`;
   const today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
-  const track = (label: string) => trackWhatsAppLead({ label, route, value: total });
+  /** WhatsApp counts as a Google Ads lead only with a travel date; email and calls always count. */
+  const track = (label: string, qualified = false) => trackWhatsAppLead({ label, route, value: total, qualified, ref });
   const back = () => {
     setDir("back");
     if (step === 3) setStep(2);
@@ -154,7 +155,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
         }),
       });
       if (!res.ok) throw new Error(String(res.status));
-      track("Hero steps: email quote");
+      track("Hero steps: email quote", true);
       setMail("done");
     } catch {
       setMail("error");
@@ -258,7 +259,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
           {summary}
           {totalRow}
           <div className="hb-send">
-            <a className="hb-opt hb-opt-wa" href={whatsappUrl(message)} target="_blank" rel="noopener" data-wa-direct="" onClick={() => track("Hero steps: WhatsApp")}>
+            <a className="hb-opt hb-opt-wa" href={whatsappUrl(message)} target="_blank" rel="noopener" data-wa-direct="" onClick={() => track("Hero steps: WhatsApp", !!d.date)}>
               <span className="hb-ico"><Icon name="whatsapp" size={22} /></span>
               <span className="hb-txt">
                 <strong>{s.waTitle}</strong>
@@ -273,7 +274,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
                 target="_blank"
                 rel="noopener"
                 data-wa-direct=""
-                onClick={() => track("Hero steps: WhatsApp Web")}
+                onClick={() => track("Hero steps: WhatsApp Web", !!d.date)}
               >
                 {s.waWeb} ↗
               </a>
@@ -303,7 +304,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
               {mail === "error" && <p className="field-error" role="alert">{isEmail(email) ? s.error : s.invalidEmail}</p>}
             </form>
             <div className="hb-call">
-              <span>{s.phoneTitle}: <a href={`tel:${PHONE_E164}`} onClick={() => track("Hero steps: call")}>{PHONE_DISPLAY}</a></span>
+              <span>{s.phoneTitle}: <a href={`tel:${PHONE_E164}`} onClick={() => track("Hero steps: call", true)}>{PHONE_DISPLAY}</a></span>
               {!touch && (
                 <button
                   type="button"

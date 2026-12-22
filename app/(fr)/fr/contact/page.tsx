@@ -122,8 +122,8 @@ export default function FrenchContactPage() {
                   <ul style={{ fontSize: "14px", color: "var(--muted)", paddingLeft: "18px", margin: 0, lineHeight: 1.8 }}>
                     <li>0% d'acompte requis pour les réservations &lt; 500 €</li>
                     <li>Règlement en espèces à votre chauffeur à l'arrivée (EUR ou MAD)</li>
-                    <li>Suivi de vol en direct &amp; 45 min d'attente offerte à l'aéroport</li>
-                    <li>Annulation sans frais jusqu'à 48 heures avant le départ</li>
+                    <li>Suivi de vol en direct &amp; attente illimitée offerte à l'aéroport</li>
+                    <li>Annulation sans frais jusqu'à 24 heures avant le départ</li>
                   </ul>
                 </div>
               </div>

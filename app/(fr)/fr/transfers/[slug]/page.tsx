@@ -284,7 +284,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
     },
     {
       q: `Que se passe-t-il si mon vol a du retard ?`,
-      a: `Nous suivons votre vol en temps réel à l'aide de votre numéro de vol. L'heure de prise en charge est ajustée automatiquement sans surcoût, incluant 45 minutes d'attente gratuite après l'atterrissage.`
+      a: `Nous suivons votre vol en temps réel à l'aide de votre numéro de vol. L'heure de prise en charge est ajustée automatiquement sans surcoût, avec une attente gratuite sans limite de temps après l'atterrissage.`
     },
     {
       q: `Le tarif de €${route.price_sedan} est-il par personne ou par véhicule ?`,
@@ -614,7 +614,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
-                Prise en charge à votre porte (riad, hôtel ou hall des arrivées de l'aéroport) avec 45 minutes d'attente offerte en cas de retard.
+                Prise en charge à votre porte (riad, hôtel ou hall des arrivées de l'aéroport) avec une attente offerte sans limite de temps en cas de retard.
               </p>
             </div>
 

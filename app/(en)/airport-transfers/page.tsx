@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CompareTable from "@/components/CompareTable";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
 import { getRoutePriceEur, ROUTES } from "@/lib/pricing";
 
@@ -11,7 +12,7 @@ const fezPrice = getRoutePriceEur("fes-airport-to-fes", 59);
 
 export const metadata: Metadata = {
   title: { absolute: "Airport Transfers Morocco — Fixed Prices & Flight Tracking" },
-  description: "Morocco airport transfers from RAK, CMN, AGA, ESU and FEZ with a driver holding your name. Flight tracking, 45 min free wait, pay on arrival.",
+  description: "Morocco airport transfers from RAK, CMN, AGA, ESU and FEZ with a driver holding your name. Flight tracking, unlimited free waiting, pay on arrival.",
   alternates: buildMultilingualAlternates("/airport-transfers", "en"),
 };
 
@@ -28,7 +29,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Morocco Airport Transfers",
-      description: "Fixed-price private airport transfers across Morocco with flight tracking and 45-min free wait time included.",
+      description: "Fixed-price private airport transfers across Morocco with flight tracking and unlimited free waiting included.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/airport-transfers`,
       provider: {
@@ -50,7 +51,7 @@ const jsonLd = {
       name: "Morocco Airport Chauffeur Service",
       provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
       areaServed: "Morocco",
-      description: "Fixed-price private airport transfers with flight tracking and 45-min free wait.",
+      description: "Fixed-price private airport transfers with flight tracking and unlimited free waiting.",
     },
   ],
 };
@@ -82,7 +83,7 @@ export default function AirportTransfersPage() {
             {"in Morocco"}
           </h1>
           <p className="hero-sub">
-            {"Professional pickup and drop-off at all Moroccan airports. Your driver meets you at arrivals with a name sign. 45 minutes free waiting included."}
+            {"Professional pickup and drop-off at all Moroccan airports. Your driver meets you at arrivals with a name sign. Unlimited free waiting included."}
           </p>
         </div>
       </div>
@@ -149,10 +150,10 @@ export default function AirportTransfersPage() {
                     {"Meet & greet at arrivals"}
                   </li>
                   <li>
-                    {"45 min free waiting"}
+                    {"Unlimited free waiting"}
                   </li>
                   <li>
-                    {"Free cancellation 48h"}
+                    {"Free cancellation 24h"}
                   </li>
                 </ul>
                 <div className="listing-footer">
@@ -205,7 +206,7 @@ export default function AirportTransfersPage() {
                     {"Meet & greet at arrivals"}
                   </li>
                   <li>
-                    {"45 min free waiting"}
+                    {"Unlimited free waiting"}
                   </li>
                   <li>
                     {"More luggage space"}
@@ -259,10 +260,10 @@ export default function AirportTransfersPage() {
                     {"Meet & greet at arrivals"}
                   </li>
                   <li>
-                    {"45 min free waiting"}
+                    {"Unlimited free waiting"}
                   </li>
                   <li>
-                    {"Free cancellation 48h"}
+                    {"Free cancellation 24h"}
                   </li>
                 </ul>
                 <div className="listing-footer">
@@ -313,7 +314,7 @@ export default function AirportTransfersPage() {
                     {"Meet & greet"}
                   </li>
                   <li>
-                    {"45 min free waiting"}
+                    {"Unlimited free waiting"}
                   </li>
                   <li>
                     {"Free cancellation"}
@@ -367,7 +368,7 @@ export default function AirportTransfersPage() {
                     {"Meet & greet"}
                   </li>
                   <li>
-                    {"45 min free waiting"}
+                    {"Unlimited free waiting"}
                   </li>
                   <li>
                     {"Free cancellation"}
@@ -419,10 +420,10 @@ export default function AirportTransfersPage() {
             <div className="step-item">
               <div className="step-num" aria-hidden="true" data-n="02" />
               <h3 className="step-title">
-                {"45-min Free Wait"}
+                {"Unlimited Free Waiting"}
               </h3>
               <p className="step-body">
-                {"Delayed flight? No problem. We track your flight and your driver waits 45 minutes for free."}
+                {"Delayed flight? No problem. We track your flight and your driver waits for free, however long it takes."}
               </p>
             </div>
             <div className="step-item">
@@ -458,7 +459,7 @@ export default function AirportTransfersPage() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"We monitor your flight in real time. If your flight is delayed, your driver adjusts. Up to 45 minutes of free waiting is included."}
+                {"We monitor your flight in real time. If your flight is delayed, your driver adjusts. Waiting is free, however long it takes."}
               </div>
             </div>
             <div className="faq-item">
@@ -497,6 +498,7 @@ export default function AirportTransfersPage() {
           </div>
         </div>
       </section>
+      <CompareTable />
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">

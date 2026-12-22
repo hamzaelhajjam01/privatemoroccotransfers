@@ -166,6 +166,10 @@ export type LeadDetails = {
   label?: string;
   value?: number;
   currency?: string;
+  /** Count it as a Google Ads lead: only for real enquiries (trip date given, email sent, or call). */
+  qualified?: boolean;
+  /** Booking reference shown in the message (PMT-…); sent as transaction_id so leads can be matched to bookings. */
+  ref?: string;
 };
 
 /** Google Ads account tag and the "PMT lead - WhatsApp or email quote" conversion action. */
@@ -196,12 +200,15 @@ export function trackWhatsAppLead(details?: LeadDetails) {
     w.gtag("event", "generate_lead", payload);
     w.gtag("event", "whatsapp_click", payload);
 
-    // Google Ads lead conversion. Copying the phone number isn't a real enquiry, so it doesn't count.
-    if (!/copy phone/i.test(payload.event_label)) {
+    // Google Ads lead conversion: only qualified enquiries (see LeadDetails.qualified).
+    // Plain button clicks still reach GA4 above, but they don't teach Google Ads who to target.
+    if (details?.qualified && !/copy phone/i.test(payload.event_label)) {
+      w.gtag("event", "qualified_lead", payload);
       w.gtag("event", "conversion", {
         send_to: GOOGLE_ADS_LEAD_CONVERSION,
         value: details?.value ?? 1,
         currency: payload.currency,
+        ...(details?.ref ? { transaction_id: details.ref } : {}),
       });
     }
   }

@@ -74,7 +74,7 @@
       },
       {
         "title": "Recibimiento Puerta a Puerta",
-        "desc": "Recogida en su hotel, riad o terminal de llegadas del aeropuerto con 45 minutos de espera gratuita incluidos."
+        "desc": "Recogida en su hotel, riad o terminal de llegadas del aeropuerto con espera gratuita ilimitada incluidos."
       },
       {
         "title": "Paradas Panorámicas Libres",
@@ -120,7 +120,7 @@
       },
       {
         "title": "Confirmación por escrito",
-        "desc": "Le respondemos por WhatsApp en menos de 2 horas con su precio exacto y la hora de recogida. La víspera recibe el nombre y el WhatsApp de su conductor. Seguimos su vuelo en directo."
+        "desc": "Le respondemos por WhatsApp en menos de 15 minutos con su precio exacto y la hora de recogida. La víspera recibe el nombre y el WhatsApp de su conductor. Seguimos su vuelo en directo."
       },
       {
         "title": "Puerta a Puerta y Pago",
@@ -217,7 +217,7 @@
       {
         "key": "included",
         "q": "¿Qué incluye la tarifa del traslado?",
-        "a": "El precio incluye conductor privado con licencia, vehículo moderno con aire acondicionado, combustible, todos los peajes de autopista, ayuda con maletas y seguro. En recogidas de aeropuerto incluye además espera con cartel nominativo y 45 minutos gratuitos."
+        "a": "El precio incluye conductor privado con licencia, vehículo moderno con aire acondicionado, combustible, todos los peajes de autopista, ayuda con maletas y seguro. En recogidas de aeropuerto incluye además espera con cartel nominativo, gratuita y sin límite de tiempo."
       },
       {
         "key": "stops",
@@ -308,7 +308,7 @@
     "Flexible departure timing adapted to your flight arrival or hotel checkout": "Horario de salida adaptable al aterrizaje de su vuelo o salida de su alojamiento",
     "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Paradas flexibles para fotografías en miradores de montaña y cafés junto a la ruta",
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Excursión privada flexible de ida y vuelta con paradas panorámicas a su ritmo",
-    "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Seguimiento gratuito de retrasos aéreos con hasta 45 minutos de espera sin coste",
+    "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting": "Seguimiento gratuito de retrasos aéreos con espera sin coste y sin límite de tiempo",
     "Free infant, toddler, or child booster seats available on request": "Sillas para bebés y elevadores infantiles gratuitos disponibles bajo petición",
     "Fixed price of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Tarifa transparente por berlina con combustible, logística y asistencia incluidos",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Recepción garantizada en el vestíbulo de llegadas con cartel con su nombre",

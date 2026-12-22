@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: "Do you cover Fes Airport (FEZ)?",
-    a: "Yes. We provide professional meet-and-greet airport transfers from Fes-Saiss Airport (FEZ) with flight tracking and 45 minutes of free waiting time to the closest gate to your riad or hotel.",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Fes-Saiss Airport (FEZ) with flight tracking and unlimited free waiting time to the closest gate to your riad or hotel.",
   },
   {
     q: "Can I book a day trip from Fes?",
@@ -206,7 +206,7 @@ export default function Content() {
             {"Book a driver in Fes"}
           </h2>
           <p>
-            {"Fixed price confirmed on WhatsApp within 2 hours."}
+            {"Fixed price confirmed on WhatsApp within 15 minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I need a private driver in Fes.">

@@ -48,7 +48,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         heading: `Votre prise en charge à ${p.fromLocal} vers ${p.toLocal}`,
         introParagraph: `À votre atterrissage à ${p.fromLocal}, notre équipe suit l'horaire réel de votre vol avant même votre sortie des contrôles douaniers. Votre chauffeur vous accueille personnellement dans le hall des arrivées avec une pancarte à votre nom, prend en charge vos bagages et vous conduit directement vers ${p.toLocal} via ${road} (${p.distance}, environ ${p.duration}).`,
         logisticsBullets: [
-          `Suivi GPS des vols en direct à ${p.fromLocal} avec 60 min d'attente offerte après l'atterrissage.`,
+          `Suivi GPS des vols en direct à ${p.fromLocal} avec une attente offerte sans limite de temps après l'atterrissage.`,
           `Accueil nominatif dès la sortie bagages sans aucun supplément en cas de retard aérien.`,
           `Dépose devant votre hôtel, villa ou point d'accès riad le plus proche à ${p.toLocal} avec porteur au besoin.`,
           `Trajet direct de ${p.distance} en véhicule climatisé tout compris à €${p.priceSedan} par berline.`,
@@ -60,7 +60,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
           },
           {
             q: `Est-ce que vous attendez si mon vol vers ${p.fromLocal} a du retard ?`,
-            a: `Oui. Vous nous transmettez votre numéro de vol lors de la confirmation WhatsApp : nous ajustons l'heure de prise en charge en temps réel avec 45 minutes gratuites après l'atterrissage effectif.`,
+            a: `Oui. Vous nous transmettez votre numéro de vol lors de la confirmation WhatsApp : nous ajustons l'heure de prise en charge en temps réel avec une attente gratuite illimitée après l'atterrissage effectif.`,
           },
         ],
       };
@@ -255,7 +255,7 @@ export function buildDirectionalRouteCopy(p: Params): DirectionalCopy {
         },
         {
           q: `What if my inbound flight to ${p.fromLocal} is delayed?`,
-          a: `Our dispatch monitors live flight telemetry using your flight number. Your pickup shifts automatically at zero extra cost, and 60 minutes of landing buffer wait time is always included.`,
+          a: `Our dispatch monitors live flight telemetry using your flight number. Your pickup shifts automatically at zero extra cost, and your driver waits for free after landing, however long it takes.`,
         },
       ],
     };

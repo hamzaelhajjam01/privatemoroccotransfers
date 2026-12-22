@@ -33,7 +33,7 @@ export const faqs: GuideFaq[] = [
   },
   {
     q: "How much is a private transfer from Marrakech airport?",
-    a: `A fixed €${airportSedan} per sedan (1 to 4 passengers), €${airportVan} for a van (5 to 7) and €${airportMinibus} for a minibus (8 to 12) to the medina or a city hotel, including meet and greet in arrivals and 45 minutes of free waiting.`,
+    a: `A fixed €${airportSedan} per sedan (1 to 4 passengers), €${airportVan} for a van (5 to 7) and €${airportMinibus} for a minibus (8 to 12) to the medina or a city hotel, including meet and greet in arrivals and unlimited free waiting.`,
   },
   {
     q: "Is a private driver priced per person or per vehicle?",
@@ -176,7 +176,7 @@ export default function Content() {
       <ul>
         <li>{"A licensed, experienced driver and an air-conditioned vehicle."}</li>
         <li>{"Fuel, motorway tolls and parking."}</li>
-        <li>{"For airport pickups: meet and greet in arrivals with a name sign, flight tracking and 45 minutes of free waiting."}</li>
+        <li>{"For airport pickups: meet and greet in arrivals with a name sign, flight tracking and unlimited free waiting."}</li>
         <li>{"Stops on the way for photos, coffee or lunch on city-to-city transfers."}</li>
       </ul>
       <p>{"Not included: entrance fees, guides at monuments, meals and tips. There are no fuel surcharges or extra fees added at the end."}</p>

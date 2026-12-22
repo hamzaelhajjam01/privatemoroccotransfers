@@ -74,7 +74,7 @@
       },
       {
         "title": "Deur-tot-Deur Service",
-        "desc": "Ophaalservice bij uw hotel, riad of luchthaventerminal met standaard 45 minuten gratis wachttijd na landing."
+        "desc": "Ophaalservice bij uw hotel, riad of luchthaventerminal met standaard onbeperkte gratis wachttijd na landing."
       },
       {
         "title": "Vrije Fotostops Onderweg",
@@ -120,7 +120,7 @@
       },
       {
         "title": "Schriftelijke bevestiging",
-        "desc": "We antwoorden binnen 2 uur op WhatsApp met je exacte prijs en ophaaltijd. De avond ervoor krijg je de naam en het WhatsApp-nummer van je chauffeur. We volgen je vlucht live."
+        "desc": "We antwoorden binnen 15 minuten op WhatsApp met je exacte prijs en ophaaltijd. De avond ervoor krijg je de naam en het WhatsApp-nummer van je chauffeur. We volgen je vlucht live."
       },
       {
         "title": "Deur-tot-Deur & Betaling",
@@ -217,7 +217,7 @@
       {
         "key": "included",
         "q": "Wat is inbegrepen in de transferprijs?",
-        "a": "De prijs is inclusief erkende privéchauffeur, moderne gekoelde auto, brandstof, alle tolwegen, bagagehulp en verzekering. Bij luchthavens zijn vluchtmonitoring, ontvangst met naambordje en 45 minuten gratis wachttijd inbegrepen."
+        "a": "De prijs is inclusief erkende privéchauffeur, moderne gekoelde auto, brandstof, alle tolwegen, bagagehulp en verzekering. Bij luchthavens zijn vluchtmonitoring, ontvangst met naambordje en onbeperkte gratis wachttijd inbegrepen."
       },
       {
         "key": "stops",
@@ -308,7 +308,7 @@
     "Flexible departure timing adapted to your flight arrival or hotel checkout": "Flexibele vertrektijd afgestemd op uw vluchtaankomst of hotel check-out",
     "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Vrije fotostops bij uitzichtpunten over de vallei en traditionele berbercafés",
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexibele privé-excursie met retourvervoer en vrij te kiezen fotomomenten",
-    "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Gratis vluchtmonitoring — automatische aanpassing en 45 minuten vrije wachttijd",
+    "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting": "Gratis vluchtmonitoring — automatische aanpassing en onbeperkte gratis wachttijd",
     "Free infant, toddler, or child booster seats available on request": "Gratis baby- en kinderzitjes op voorhand beschikbaar op aanvraag",
     "Fixed price of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparant tarief per sedan inclusief brandstof, berglogistiek en bagagehulp",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Gegarandeerde ontvangst in de aankomsthal met persoonlijk naambordje",

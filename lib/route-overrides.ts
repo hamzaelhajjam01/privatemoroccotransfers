@@ -43,7 +43,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
     duration: "15–20 min",
     heroLabel: "Fixed Price · Private, Only Your Group",
     road: "Direct city drive",
-    freeWait: "45 minutes of free waiting after landing",
+    freeWait: "unlimited free waiting after landing",
     highlightsLabel: "Arriving at your riad",
     highlightsHeading: "From arrivals to your riad door",
     highlights: [
@@ -64,7 +64,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
         ["Drop-off", "Closest point to your riad, or your hotel", "Nearest street to your address", "Jemaa el-Fna or Gueliz stops"],
         ["Passengers", "1–4 by car, up to 12 by minibus", "Maximum 3", "Shared"],
         ["Luggage", "Driver helps you", "Limited space", "You carry it"],
-        ["If your flight is late", "Flight tracked, 45 minutes of free waiting", "Take the next taxi", "Depends on the timetable"],
+        ["If your flight is late", "Flight tracked, unlimited free waiting", "Take the next taxi", "Depends on the timetable"],
       ],
       note: "Travelling light in the daytime? A petit taxi or the bus is cheaper and works well. The private transfer makes most sense for a first visit, a late landing, children, several suitcases or groups of 4 or more. Taxi and bus prices change, so check them when you land.",
     },
@@ -74,7 +74,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
       intro: "Marrakech Menara Airport (RAK) is only 6 km from the medina and Jemaa el-Fna square. The drive is short, so most of your arrival time is passport control and baggage.",
       bullets: [
         "Before you fly: send your flight number and your riad's name on WhatsApp. The evening before, you get your driver's name and number.",
-        "After landing: passport control, baggage and customs come first. We track your flight, and 45 minutes of waiting is free.",
+        "After landing: passport control, baggage and customs come first. We track your flight, and waiting is free, however long it takes.",
         "In arrivals: look for the sign with your name. You don't need to stop for the drivers offering rides on the way out.",
         "In the car: 15 to 20 minutes to the medina, a little longer at rush hour. You pay your driver in cash, in euros or dirhams.",
       ],
@@ -82,7 +82,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
     faqs: [
       {
         q: "How much is a private transfer from Marrakech Airport to the medina?",
-        a: `€${sedan} for a car (1–4 passengers), €${van} for a van (5–7) and €${minibus} for a minibus (8–12). The price is per vehicle, not per person, and includes the meeting in arrivals, flight tracking, luggage help and 45 minutes of waiting.`,
+        a: `€${sedan} for a car (1–4 passengers), €${van} for a van (5–7) and €${minibus} for a minibus (8–12). The price is per vehicle, not per person, and includes the meeting in arrivals, flight tracking, luggage help and unlimited free waiting.`,
       },
       {
         q: "How much is a taxi from Marrakech Airport to the medina?",
@@ -102,7 +102,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
       },
       {
         q: "What happens if my flight is delayed?",
-        a: "Send us your flight number and your driver follows your actual landing time. 45 minutes of waiting after landing is included.",
+        a: "Send us your flight number and your driver follows your actual landing time. Waiting after landing is free, however long it takes.",
       },
       {
         q: "Is there a bus from Marrakech Airport to the medina?",
@@ -110,7 +110,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
       },
       {
         q: "Do you have child seats?",
-        a: "Yes, baby seats and boosters are free. Tell us your children's ages when you book.",
+        a: "Yes, baby seats, child seats and boosters are free, as many as you need. Tell us your children's ages when you book.",
       },
       {
         q: "How do I book and pay?",

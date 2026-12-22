@@ -17,7 +17,7 @@ export const faqs = [
   },
   {
     q: "Do you cover Casablanca Airport (CMN)?",
-    a: "Yes. We provide professional meet-and-greet airport transfers from Casablanca Mohammed V Airport (CMN) with flight tracking and 45 minutes of free waiting time to any hotel, riad or address in Casablanca, Rabat, Marrakech and Fes.",
+    a: "Yes. We provide professional meet-and-greet airport transfers from Casablanca Mohammed V Airport (CMN) with flight tracking and unlimited free waiting time to any hotel, riad or address in Casablanca, Rabat, Marrakech and Fes.",
   },
   {
     q: "Can I book a day trip from Casablanca?",
@@ -203,7 +203,7 @@ export default function Content() {
             {"Book a driver in Casablanca"}
           </h2>
           <p>
-            {"Fixed price confirmed on WhatsApp within 2 hours."}
+            {"Fixed price confirmed on WhatsApp within 15 minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I need a private driver in Casablanca.">

@@ -583,7 +583,7 @@
       },
       {
         "q": "Do you offer VIP airport transfers at Agadir Airport (AGA)?",
-        "a": "Yes. Your driver waits inside the arrivals hall with a name sign, tracks your flight and adjusts to delays, and includes 45 minutes of free waiting after landing. Groups of 5 to 7 travel in a Mercedes Vito-class van with room for all the luggage. Fixed prices are per vehicle, covering fuel, tolls and luggage."
+        "a": "Yes. Your driver waits inside the arrivals hall with a name sign, tracks your flight and adjusts to delays, and includes free waiting after landing, with no time limit. Groups of 5 to 7 travel in a Mercedes Vito-class van with room for all the luggage. Fixed prices are per vehicle, covering fuel, tolls and luggage."
       },
       {
         "q": "How long does the drive between Marrakech and Agadir Airport take?",
@@ -1461,7 +1461,7 @@
       },
       {
         "q": "Do you offer VIP airport transfers at Agadir Airport (AGA)?",
-        "a": "Yes. Your driver waits inside the arrivals hall with a name sign, tracks your flight and adjusts to delays, and includes 45 minutes of free waiting after landing. Groups of 5 to 7 travel in a Mercedes Vito-class van with room for all the luggage. Fixed prices are per vehicle, covering fuel, tolls and luggage."
+        "a": "Yes. Your driver waits inside the arrivals hall with a name sign, tracks your flight and adjusts to delays, and includes free waiting after landing, with no time limit. Groups of 5 to 7 travel in a Mercedes Vito-class van with room for all the luggage. Fixed prices are per vehicle, covering fuel, tolls and luggage."
       },
       {
         "q": "How long does the drive between Agadir Airport and Marrakech take?",
@@ -3895,7 +3895,7 @@
       },
       {
         "q": "Do you offer VIP airport transfers at Agadir Airport (AGA)?",
-        "a": "Yes. Your driver waits inside the arrivals hall with a name sign, tracks your flight and adjusts to delays, and includes 45 minutes of free waiting after landing. Groups of 5 to 7 travel in a Mercedes Vito-class van with room for all the luggage. Fixed prices are per vehicle, covering fuel, tolls and luggage."
+        "a": "Yes. Your driver waits inside the arrivals hall with a name sign, tracks your flight and adjusts to delays, and includes free waiting after landing, with no time limit. Groups of 5 to 7 travel in a Mercedes Vito-class van with room for all the luggage. Fixed prices are per vehicle, covering fuel, tolls and luggage."
       },
       {
         "q": "How long does the drive between Agadir Airport and Agadir take?",
@@ -5017,7 +5017,7 @@
     "h1": "Private Transfer from Casablanca Airport (CMN) to Casablanca",
     "highlights": [
       "Guaranteed meet & greet inside the arrivals hall with personalized name sign",
-      "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting",
+      "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting",
       "Direct door-to-door private service to your hotel, riad or residence in Casablanca",
       "Fixed price €50 per vehicle — all taxes, airport parking fees and luggage included"
     ],
@@ -5028,7 +5028,7 @@
       },
       {
         "q": "What if my flight into Casablanca Airport (CMN) is delayed?",
-        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including 45 minutes of complimentary waiting after touchdown."
+        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including complimentary waiting with no time limit after touchdown."
       },
       {
         "q": "Is the €50 rate per person or per vehicle?",
@@ -5062,7 +5062,7 @@
     "h1": "Private Transfer from Casablanca to Casablanca Airport (CMN)",
     "highlights": [
       "Guaranteed meet & greet inside the arrivals hall with personalized name sign",
-      "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting",
+      "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting",
       "Direct door-to-door private service to your hotel, riad or residence in Casablanca Airport (CMN)",
       "Fixed price €50 per vehicle — all taxes, airport parking fees and luggage included"
     ],
@@ -5073,7 +5073,7 @@
       },
       {
         "q": "What if my flight into Casablanca is delayed?",
-        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including 45 minutes of complimentary waiting after touchdown."
+        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including complimentary waiting with no time limit after touchdown."
       },
       {
         "q": "Is the €50 rate per person or per vehicle?",
@@ -5107,7 +5107,7 @@
     "h1": "Private Transfer from Fes Airport (FEZ) to Fes",
     "highlights": [
       "Guaranteed meet & greet inside the arrivals hall with personalized name sign",
-      "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting",
+      "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting",
       "Direct door-to-door private service to your hotel, riad or residence in Fes",
       "Fixed price €40 per vehicle — all taxes, airport parking fees and luggage included"
     ],
@@ -5118,7 +5118,7 @@
       },
       {
         "q": "What if my flight into Fes Airport (FEZ) is delayed?",
-        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including 45 minutes of complimentary waiting after touchdown."
+        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including complimentary waiting with no time limit after touchdown."
       },
       {
         "q": "Is the €40 rate per person or per vehicle?",
@@ -5152,7 +5152,7 @@
     "h1": "Private Transfer from Fes to Fes Airport (FEZ)",
     "highlights": [
       "Guaranteed meet & greet inside the arrivals hall with personalized name sign",
-      "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting",
+      "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting",
       "Direct door-to-door private service to your hotel, riad or residence in Fes Airport (FEZ)",
       "Fixed price €40 per vehicle — all taxes, airport parking fees and luggage included"
     ],
@@ -5163,7 +5163,7 @@
       },
       {
         "q": "What if my flight into Fes is delayed?",
-        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including 45 minutes of complimentary waiting after touchdown."
+        "a": "We monitor your flight status in real time using your flight number. Even if your flight is delayed or lands early, your chauffeur will be synchronized with your actual landing time at zero extra cost, including complimentary waiting with no time limit after touchdown."
       },
       {
         "q": "Is the €40 rate per person or per vehicle?",

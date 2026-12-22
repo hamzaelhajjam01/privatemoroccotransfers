@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CompareTable from "@/components/CompareTable";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -22,7 +23,7 @@ const FAQ = [
   },
   {
     q: "Do your drivers speak English?",
-    a: "Yes. Our drivers are licensed professionals who speak English and French, and several also speak Spanish or Arabic. Let us know your language when you book.",
+    a: "Yes. Our drivers are licensed professionals who speak English and French, and several also speak Spanish, Italian or Arabic. Let us know your language when you book.",
   },
   {
     q: "Is a private driver better than renting a car in Morocco?",
@@ -38,7 +39,7 @@ const USE_CASES = [
   {
     href: "/airport-transfers",
     title: "Airport pickups",
-    desc: "Meet & greet with a name sign, free flight tracking and 45 minutes of waiting at every Moroccan airport.",
+    desc: "Meet & greet with a name sign, free flight tracking and unlimited free waiting at every Moroccan airport.",
     img: "/img/blog/airport-transfer.webp",
   },
   {
@@ -179,6 +180,7 @@ export default function PrivateDriverPage() {
         </div>
       </section>
 
+      <CompareTable />
       <section className="section faq" style={{ paddingTop: 0 }}>
         <div className="container">
           <div className="section-header">
@@ -204,7 +206,7 @@ export default function PrivateDriverPage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">{"Get your fixed price now"}</h2>
-          <p>{"No obligation, no payment needed. We reply within 2 hours."}</p>
+          <p>{"No obligation, no payment needed. We reply within 15 minutes."}</p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me a fixed price?">
               {"Message Us on WhatsApp"}

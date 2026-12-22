@@ -74,7 +74,7 @@
       },
       {
         "title": "Tür-zu-Tür-Abholung",
-        "desc": "Abholung am Hotel, Riad oder Flughafenterminal inklusive 45 Minuten kostenloser Wartezeit nach Landung."
+        "desc": "Abholung am Hotel, Riad oder Flughafenterminal inklusive unbegrenzter kostenloser Wartezeit nach Landung."
       },
       {
         "title": "Flexible Fotostopps",
@@ -120,7 +120,7 @@
       },
       {
         "title": "Schriftliche Bestätigung",
-        "desc": "Wir antworten auf WhatsApp innerhalb von 2 Stunden mit Ihrem genauen Preis und der Abholzeit. Am Vorabend erhalten Sie Namen und WhatsApp-Nummer Ihres Fahrers. Ihr Flug wird live verfolgt."
+        "desc": "Wir antworten auf WhatsApp innerhalb von 15 Minuten mit Ihrem genauen Preis und der Abholzeit. Am Vorabend erhalten Sie Namen und WhatsApp-Nummer Ihres Fahrers. Ihr Flug wird live verfolgt."
       },
       {
         "title": "Tür-zu-Tür & Bezahlung",
@@ -217,7 +217,7 @@
       {
         "key": "included",
         "q": "Was ist im Transferpreis enthalten?",
-        "a": "Inbegriffen sind der lizenzierte Privatfahrer, ein modernes klimatisiertes Fahrzeug, Kraftstoff, sämtliche Autobahnmautgebühren, Gepäckhilfe und Versicherung. Bei Flughafenabholungen sind Flugüberwachung, Namensschild und 45 Minuten freie Wartezeit inklusive."
+        "a": "Inbegriffen sind der lizenzierte Privatfahrer, ein modernes klimatisiertes Fahrzeug, Kraftstoff, sämtliche Autobahnmautgebühren, Gepäckhilfe und Versicherung. Bei Flughafenabholungen sind Flugüberwachung, Namensschild und unbegrenzte kostenlose Wartezeit inklusive."
       },
       {
         "key": "stops",
@@ -308,7 +308,7 @@
     "Flexible departure timing adapted to your flight arrival or hotel checkout": "Flexible Abfahrtszeit abgestimmt auf Ihren Flug oder Hotel-Check-out",
     "Flexible photo stops at scenic valley viewpoints and Berber roadside cafés": "Flexible Fotostopps an Tal-Aussichtspunkten und landestypischen Cafés",
     "Flexible private excursion with round-trip transportation and scenic photo stops": "Flexible Privattour inklusive Hin- und Rückfahrt sowie frei wählbaren Fotostopps",
-    "Free flight delay monitoring — your driver adjusts pickup automatically with 45 min free waiting": "Kostenlose Flugüberwachung — automatische Anpassung mit 45 Minuten Gratis-Wartezeit",
+    "Free flight delay monitoring — your driver adjusts pickup automatically with unlimited free waiting": "Kostenlose Flugüberwachung — automatische Anpassung mit unbegrenzter Gratis-Wartezeit",
     "Free infant, toddler, or child booster seats available on request": "Kostenlose Babyschalen und Kindersitze auf vorherigen Wunsch verfügbar",
     "Fixed price of €405 per sedan including fuel, highway/mountain logistics, and luggage care": "Transparenter Limousinen-Tarif inklusive Kraftstoff, Berglogistik und Gepäckservice",
     "Guaranteed meet & greet inside the arrivals hall with personalized name sign": "Zuverlässiger Empfang direkt in der Ankunftshalle mit persönlichem Namensschild",
