@@ -49,7 +49,7 @@ const ESSAOUIRA_DAY_TRIP = 215;
 
 const FAQ_CHILD_SEATS = {
   q: "Do you have child seats?",
-  a: "Yes, baby seats and boosters are free. Tell us your children's ages when you book.",
+  a: "Yes, baby seats, child seats and boosters are free, as many as you need. Tell us your children's ages when you book.",
 };
 const FAQ_BOOK = {
   q: "How do I book and pay?",
@@ -168,7 +168,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
     duration: "2h30",
     heroLabel: "Fixed Price · Private, Only Your Group",
     road: "Via Chichaoua (N8 & R207)",
-    freeWait: "45 minutes of free waiting after landing",
+    freeWait: "unlimited free waiting after landing",
     highlightsLabel: "On the way",
     highlightsHeading: "What you see between Marrakech and Essaouira",
     highlights: [
@@ -213,7 +213,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
       },
       {
         q: "Can you pick us up at Marrakech Airport and drive straight to Essaouira?",
-        a: `Yes. The transfer from Marrakech Airport to Essaouira is €${sedanPrice("marrakech-airport-to-essaouira", 132)} per car. Your driver waits in arrivals with your name, tracks your flight and includes 45 minutes of waiting.`,
+        a: `Yes. The transfer from Marrakech Airport to Essaouira is €${sedanPrice("marrakech-airport-to-essaouira", 132)} per car. Your driver waits in arrivals with your name, tracks your flight and waits for free, however long it takes.`,
       },
       {
         q: "Can we visit Essaouira as a day trip from Marrakech?",
@@ -238,7 +238,7 @@ const OVERRIDES: Record<string, (p: Prices) => RouteOverride> = {
     duration: "2h30",
     heroLabel: "Fixed Price · Private, Only Your Group",
     road: "Via Chichaoua (R207 & N8)",
-    freeWait: "45 minutes of free waiting after landing",
+    freeWait: "unlimited free waiting after landing",
     highlightsLabel: "Good to know",
     highlightsHeading: "Leaving Essaouira for Marrakech",
     highlights: [
