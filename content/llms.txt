@@ -17,7 +17,7 @@
 - **Stops:** stops along the way are your choice; no commission shopping stops.
 
 ## Quick Answers
-- **How much is a private transfer from Marrakech Airport to the Medina?** About €{price:marrakech-airport-to-marrakech} per car (1–4 passengers), about 15–20 minutes, luggage included. See [Marrakech Airport to Marrakech](https://www.privatemoroccotransfers.com/transfers/marrakech-airport-to-marrakech).
+- **How much is a private transfer from Marrakech Airport to the Medina?** €{price:marrakech-airport-to-marrakech} per car (1–4 passengers), about 15–20 minutes, luggage included. See [Marrakech Airport to Medina](https://www.privatemoroccotransfers.com/transfers/marrakech-airport-to-marrakech).
 - **Is the price per person?** No. One price per vehicle for the whole group.
 - **Do I have to pay in advance?** Not for bookings under €500: you pay the driver on the day.
 - **What if my flight is late?** We track the flight, so the pickup time moves with it, and the first 45 minutes of waiting after landing are free.

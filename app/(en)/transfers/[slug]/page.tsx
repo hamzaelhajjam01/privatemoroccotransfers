@@ -21,6 +21,7 @@ import Reviews from "@/components/Reviews";
 import { getReviews } from "@/content/reviews";
 import RouteBookingCard from "@/components/RouteBookingCard";
 import { routeAnswer } from "@/lib/route-answer";
+import { getRouteOverride } from "@/lib/route-overrides";
 import RouteHeroTrust from "@/components/RouteHeroTrust";
 import RouteFaqAccordion from "@/components/RouteFaqAccordion";
 import RouteBottomCta from "@/components/RouteBottomCta";
@@ -49,6 +50,9 @@ export type RouteItem = {
 
 const ALL_ROUTES = routesData as RouteItem[];
 
+const overrideFor = (r: RouteItem) =>
+  getRouteOverride(r.slug, { sedan: r.price_sedan, van: r.price_van, minibus: r.price_minibus });
+
 type Props = {
   params: Promise<{ slug: string }>;
 };
@@ -64,8 +68,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const route = ALL_ROUTES.find((r) => r.slug === slug);
   if (!route) return {};
 
-  const title = buildRouteMetaTitle(route.from, route.to, route.price_sedan, "en");
-  const description = buildRouteMetaDescription(route.from, route.to, route.price_sedan, "en");
+  const custom = overrideFor(route);
+  const title = custom?.title ?? buildRouteMetaTitle(route.from, route.to, route.price_sedan, "en");
+  const description = custom?.description ?? buildRouteMetaDescription(route.from, route.to, route.price_sedan, "en");
   const canonicalUrl = `${SITE_URL}/transfers/${route.slug}`;
 
   return {
@@ -83,7 +88,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           url: "/img/og-image.jpg",
           width: 1200,
           height: 630,
-          alt: `${route.from} to ${route.to} Private Transfer`,
+          alt: `${route.from} to ${custom?.toLabel ?? route.to} Private Transfer`,
         },
       ],
     },
@@ -100,6 +105,11 @@ export default async function TransferRoutePage({ params }: Props) {
   const { slug } = await params;
   const route = ALL_ROUTES.find((r) => r.slug === slug);
   if (!route) notFound();
+
+  const custom = overrideFor(route);
+  const toName = custom?.toLabel ?? route.to;
+  const pageH1 = custom?.h1 || route.h1 || `Private Transfer from ${route.from} to ${route.to}`;
+  const schemaDescription = custom?.description ?? route.seoDescription;
 
   // Related transfers originating from the same city or destination
   const relatedRoutes = ALL_ROUTES.filter(
@@ -146,7 +156,7 @@ export default async function TransferRoutePage({ params }: Props) {
       {
         "@type": "ListItem",
         position: 3,
-        name: `${route.from} to ${route.to}`,
+        name: `${route.from} to ${toName}`,
         item: `${SITE_URL}/transfers/${route.slug}`,
       },
     ],
@@ -155,8 +165,8 @@ export default async function TransferRoutePage({ params }: Props) {
   const productLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: route.h1 || `Private Transfer from ${route.from} to ${route.to}`,
-    description: route.seoDescription,
+    name: pageH1,
+    description: schemaDescription,
     image: `${SITE_URL}/cars/mercedes-vito.webp`,
     url: `${SITE_URL}/transfers/${route.slug}`,
     provider: {
@@ -166,7 +176,7 @@ export default async function TransferRoutePage({ params }: Props) {
     offers: [
       {
         "@type": "Offer",
-        name: `Comfort Sedan (1–4 pax) — ${route.from} to ${route.to}`,
+        name: `Comfort Sedan (1–4 pax) — ${route.from} to ${toName}`,
         price: route.price_sedan,
         priceCurrency: "EUR",
         availability: "https://schema.org/InStock",
@@ -174,7 +184,7 @@ export default async function TransferRoutePage({ params }: Props) {
       },
       {
         "@type": "Offer",
-        name: `Spacious Van (5–7 pax) — ${route.from} to ${route.to}`,
+        name: `Spacious Van (5–7 pax) — ${route.from} to ${toName}`,
         price: route.price_van,
         priceCurrency: "EUR",
         availability: "https://schema.org/InStock",
@@ -182,7 +192,7 @@ export default async function TransferRoutePage({ params }: Props) {
       },
       {
         "@type": "Offer",
-        name: `Private Minibus (8–12 pax) — ${route.from} to ${route.to}`,
+        name: `Private Minibus (8–12 pax) — ${route.from} to ${toName}`,
         price: route.price_minibus,
         priceCurrency: "EUR",
         availability: "https://schema.org/InStock",
@@ -194,8 +204,8 @@ export default async function TransferRoutePage({ params }: Props) {
   const taxiServiceLd = {
     "@context": "https://schema.org",
     "@type": "TaxiService",
-    name: `Private Driver Service ${route.from} to ${route.to}`,
-    description: route.seoDescription,
+    name: `Private Driver Service ${route.from} to ${toName}`,
+    description: schemaDescription,
     url: `${SITE_URL}/transfers/${route.slug}`,
     provider: {
       "@type": "LocalBusiness",
@@ -221,7 +231,8 @@ export default async function TransferRoutePage({ params }: Props) {
     highway: route.highway,
     priceSedan: route.price_sedan,
   });
-  const allFaqs = [...dCopy.faqs, ...(route.faqs || [])];
+  const allFaqs = custom?.faqs ?? [...dCopy.faqs, ...(route.faqs || [])];
+  const highlights = custom?.highlights ?? route.highlights ?? [];
 
   const faqLd =
     allFaqs.length > 0
@@ -255,15 +266,15 @@ export default async function TransferRoutePage({ params }: Props) {
             <Link href="/transfers">Transfers</Link>
             <span className="breadcrumb-sep">/</span>
             <span>
-              {route.from} → {route.to}
+              {route.from} → {toName}
             </span>
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label label-gold" style={{ marginBottom: "16px", display: "inline-block" }}>
-            Fixed Price · 100% Private Door-to-Door
+            {custom?.heroLabel ?? "Fixed Price · 100% Private Door-to-Door"}
           </span>
           <h1 className="heading-xl" style={{ color: "var(--white)", maxWidth: "980px" }}>
-            {route.h1 || `Private Transfer from ${route.from} to ${route.to}`}
+            {pageH1}
           </h1>
           <RouteBookingCard
             lang="en"
@@ -273,7 +284,7 @@ export default async function TransferRoutePage({ params }: Props) {
             prices={[route.price_sedan, route.price_van, route.price_minibus]}
           />
           <p className="hero-sub route-answer" style={{ maxWidth: "750px", marginTop: "18px" }}>
-            {routeAnswer("en", { from: route.from, to: route.to, duration: route.duration, distance: route.distance, sedan: route.price_sedan, van: route.price_van, minibus: route.price_minibus })}
+            {custom?.answer ?? routeAnswer("en", { from: route.from, to: route.to, duration: route.duration, distance: route.distance, sedan: route.price_sedan, van: route.price_van, minibus: route.price_minibus })}
           </p>
 
           {/* Quick Route Facts Strip */}
@@ -292,7 +303,7 @@ export default async function TransferRoutePage({ params }: Props) {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="clock" size={16} />
               <span style={{ fontSize: "15px", color: "var(--muted)" }}>
-                Duration: <strong style={{ color: "var(--white)" }}>~{route.duration}</strong>
+                Duration: <strong style={{ color: "var(--white)" }}>{custom?.duration ?? `~${route.duration}`}</strong>
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
@@ -304,7 +315,7 @@ export default async function TransferRoutePage({ params }: Props) {
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
               <Icon name="car" size={16} />
               <span style={{ fontSize: "15px", color: "var(--muted)" }}>
-                Route: <strong style={{ color: "var(--white)" }}>{route.highway || "Moroccan Expressway"}</strong>
+                Route: <strong style={{ color: "var(--white)" }}>{custom?.road ?? route.highway ?? "Moroccan Expressway"}</strong>
               </span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
@@ -329,7 +340,7 @@ export default async function TransferRoutePage({ params }: Props) {
           <div className="section-header">
             <div>
               <span className="section-label">Select Your Vehicle</span>
-              <h2 className="heading-lg">Fixed prices for {route.from} → {route.to}</h2>
+              <h2 className="heading-lg">Fixed prices for {route.from} → {toName}</h2>
             </div>
             <div style={{ textAlign: "right" }}>
               <span className="mono muted">Fixed price per vehicle (not per person)</span>
@@ -534,7 +545,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
-                Door-to-door pickup at your hotel, riad, or airport arrival terminal with 60 minutes free delay waiting.
+                Door-to-door pickup at your hotel, riad, or airport arrival terminal with {custom?.freeWait ?? "60 minutes free delay waiting"}.
               </p>
             </div>
 
@@ -542,11 +553,11 @@ export default async function TransferRoutePage({ params }: Props) {
               <div style={{ display: "flex", alignItems: "center", gap: "8px", marginBottom: "8px" }}>
                 <Icon name="refresh" size={16} />
                 <h4 style={{ fontSize: "13px", textTransform: "uppercase", letterSpacing: "0.08em", fontWeight: 500, color: "var(--ink)", margin: 0 }}>
-                  Flexible Stops
+                  {custom?.helpTitle ?? "Flexible Stops"}
                 </h4>
               </div>
               <p style={{ fontSize: "14px", color: "var(--muted)", margin: 0, lineHeight: 1.5 }}>
-                Pause for photos, fresh orange juice, or clean highway rest stops anytime during your private journey.
+                {custom?.helpText ?? "Pause for photos, fresh orange juice, or clean highway rest stops anytime during your private journey."}
               </p>
             </div>
           </div>
@@ -554,13 +565,13 @@ export default async function TransferRoutePage({ params }: Props) {
       </section>
 
       {/* Highlights & What to Expect */}
-      {route.highlights && route.highlights.length > 0 && (
+      {highlights.length > 0 && (
         <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
           <div className="container">
             <div className="section-header">
               <div>
-                <span className="section-label">Route Highlights</span>
-                <h2 className="heading-lg">Journey Details &amp; Stopovers</h2>
+                <span className="section-label">{custom?.highlightsLabel ?? "Route Highlights"}</span>
+                <h2 className="heading-lg">{custom?.highlightsHeading ?? "Journey Details & Stopovers"}</h2>
               </div>
             </div>
             <div
@@ -570,7 +581,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 gap: "24px",
               }}
             >
-              {route.highlights.map((highlight, idx) => (
+              {highlights.map((highlight, idx) => (
                 <div
                   key={idx}
                   style={{
@@ -651,7 +662,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 Door-to-Door &amp; Pay on Arrival
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                Your chauffeur meets you at arrivals or your hotel lobby. Enjoy a calm, air-conditioned ride to {route.to} and pay cash on arrival.
+                Your chauffeur meets you at arrivals or your hotel lobby. Enjoy a calm, air-conditioned ride to {custom ? "the medina" : route.to} and pay cash on arrival.
               </p>
             </div>
           </div>
@@ -659,93 +670,151 @@ export default async function TransferRoutePage({ params }: Props) {
       </section>
 
       {/* Transport Comparison Matrix */}
-      <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
-        <div className="container">
-          <div className="section-header">
-            <div>
+      {custom ? (
+        <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+          <div className="container">
+            <div style={{ maxWidth: "820px", marginBottom: "28px" }}>
               <span className="section-label">Travel Comparison</span>
-              <h2 className="heading-lg">Getting from {route.from} to {route.to}</h2>
+              <h2 className="heading-lg mt-12">{custom.comparison.heading}</h2>
+              <p style={{ fontSize: "16px", color: "var(--muted)", lineHeight: 1.65, marginTop: "14px" }}>
+                {custom.comparison.intro}
+              </p>
             </div>
+            <div style={{ overflowX: "auto" }}>
+              <table style={{ width: "100%", borderCollapse: "collapse", minWidth: "640px", fontSize: "14px" }}>
+                <thead>
+                  <tr style={{ background: "var(--ink)", color: "var(--paper)" }}>
+                    {custom.comparison.columns.map((col, i) => (
+                      <th
+                        key={i}
+                        scope="col"
+                        style={{
+                          padding: "16px 20px",
+                          textAlign: "left",
+                          fontFamily: "var(--mono)",
+                          fontWeight: 500,
+                          ...(i === 1 ? { background: "var(--gold-deep)", color: "var(--white)" } : {}),
+                        }}
+                      >
+                        {col}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {custom.comparison.rows.map(([feature, ...cells]) => (
+                    <tr key={feature} style={{ borderBottom: "1px solid var(--rule)" }}>
+                      <th scope="row" style={{ padding: "16px 20px", fontWeight: 500, textAlign: "left" }}>{feature}</th>
+                      {cells.map((cell, i) => (
+                        <td
+                          key={i}
+                          style={{
+                            padding: "16px 20px",
+                            ...(i === 0
+                              ? { background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }
+                              : { color: "var(--muted)" }),
+                          }}
+                        >
+                          {cell}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="cmp-note">{custom.comparison.note}</p>
           </div>
-          <div style={{ overflowX: "auto" }}>
-            <table
-              style={{
-                width: "100%",
-                borderCollapse: "collapse",
-                minWidth: "600px",
-                fontSize: "14px",
-              }}
-            >
-              <thead>
-                <tr style={{ background: "var(--ink)", color: "var(--paper)" }}>
-                  <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
-                    Feature
-                  </th>
-                  <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500, background: "var(--gold-deep)", color: "var(--white)" }}>
-                    Private Morocco Transfers
-                  </th>
-                  {hasRail && (
-                    <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>Train (ONCF)</th>
-                  )}
-                  <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
-                    Public Bus (CTM / Supratours)
-                  </th>
-                  <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
-                    Shared Grand Taxi
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "16px 20px", fontWeight: 500 }}>Pickup &amp; Drop-off</td>
-                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>100% Door-to-Door (Riad / Hotel / Airport)</td>
-                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Station to station (taxi at both ends)</td>}
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Bus station to bus station only</td>
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Taxi rank to taxi rank</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "16px 20px", fontWeight: 500 }}>Travel Time</td>
-                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Direct (~{route.duration})</td>
-                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Fixed timetable</td>}
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Fixed stops (often 1–2 hrs longer)</td>
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Wait until 6 seats fill</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "16px 20px", fontWeight: 500 }}>Pricing Structure</td>
-                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Fixed price per vehicle</td>
-                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Per-person ticket: cheapest for 1–2 travellers</td>}
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Per person ticket + station taxis</td>
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Cash haggling per seat</td>
-                </tr>
-                <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-                  <td style={{ padding: "16px 20px", fontWeight: 500 }}>Comfort &amp; Luggage</td>
-                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Clean modern A/C car, free child seats</td>
-                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Big suitcases are awkward on board</td>}
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Luggage fee per bag</td>
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>6 passengers squeezed, roof luggage</td>
-                </tr>
-                <tr>
-                  <td style={{ padding: "16px 20px", fontWeight: 500 }}>Custom Stops</td>
-                  <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Scenic photo stops &amp; cafe breaks anytime</td>
-                  {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>No personal stops</td>}
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>No personal stops</td>
-                  <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Driver decides stops</td>
-                </tr>
-              </tbody>
-            </table>
+        </section>
+      ) : (
+        <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
+          <div className="container">
+            <div className="section-header">
+              <div>
+                <span className="section-label">Travel Comparison</span>
+                <h2 className="heading-lg">Getting from {route.from} to {route.to}</h2>
+              </div>
+            </div>
+            <div style={{ overflowX: "auto" }}>
+              <table
+                style={{
+                  width: "100%",
+                  borderCollapse: "collapse",
+                  minWidth: "600px",
+                  fontSize: "14px",
+                }}
+              >
+                <thead>
+                  <tr style={{ background: "var(--ink)", color: "var(--paper)" }}>
+                    <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
+                      Feature
+                    </th>
+                    <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500, background: "var(--gold-deep)", color: "var(--white)" }}>
+                      Private Morocco Transfers
+                    </th>
+                    {hasRail && (
+                      <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>Train (ONCF)</th>
+                    )}
+                    <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
+                      Public Bus (CTM / Supratours)
+                    </th>
+                    <th style={{ padding: "16px 20px", textAlign: "left", fontFamily: "var(--mono)", fontWeight: 500 }}>
+                      Shared Grand Taxi
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+                    <td style={{ padding: "16px 20px", fontWeight: 500 }}>Pickup &amp; Drop-off</td>
+                    <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>100% Door-to-Door (Riad / Hotel / Airport)</td>
+                    {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Station to station (taxi at both ends)</td>}
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Bus station to bus station only</td>
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Taxi rank to taxi rank</td>
+                  </tr>
+                  <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+                    <td style={{ padding: "16px 20px", fontWeight: 500 }}>Travel Time</td>
+                    <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Direct (~{route.duration})</td>
+                    {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Fixed timetable</td>}
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Fixed stops (often 1–2 hrs longer)</td>
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Wait until 6 seats fill</td>
+                  </tr>
+                  <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+                    <td style={{ padding: "16px 20px", fontWeight: 500 }}>Pricing Structure</td>
+                    <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Fixed price per vehicle</td>
+                    {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Per-person ticket: cheapest for 1–2 travellers</td>}
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Per person ticket + station taxis</td>
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Cash haggling per seat</td>
+                  </tr>
+                  <tr style={{ borderBottom: "1px solid var(--rule)" }}>
+                    <td style={{ padding: "16px 20px", fontWeight: 500 }}>Comfort &amp; Luggage</td>
+                    <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Clean modern A/C car, free child seats</td>
+                    {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Big suitcases are awkward on board</td>}
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Luggage fee per bag</td>
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>6 passengers squeezed, roof luggage</td>
+                  </tr>
+                  <tr>
+                    <td style={{ padding: "16px 20px", fontWeight: 500 }}>Custom Stops</td>
+                    <td style={{ padding: "16px 20px", background: "rgba(184, 150, 92, 0.08)", fontWeight: 500 }}>Scenic photo stops &amp; cafe breaks anytime</td>
+                    {hasRail && <td style={{ padding: "16px 20px", color: "var(--muted)" }}>No personal stops</td>}
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>No personal stops</td>
+                    <td style={{ padding: "16px 20px", color: "var(--muted)" }}>Driver decides stops</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            {hasRail && <p className="cmp-note">Travelling alone with light luggage? The ONCF train is the cheapest way to make this trip. For 3 or more people, or with suitcases, the car usually costs about the same per person and takes you door to door.</p>}
           </div>
-          {hasRail && <p className="cmp-note">Travelling alone with light luggage? The ONCF train is the cheapest way to make this trip. For 3 or more people, or with suitcases, the car usually costs about the same per person and takes you door to door.</p>}
-        </div>
-      </section>
+        </section>
+      )}
 
       {/* Directional Pickup & Route Logistics */}
       <section className="section" style={{ borderTop: "1px solid var(--rule)" }}>
         <div className="container">
           <div style={{ maxWidth: "820px", marginBottom: "28px" }}>
-            <span className="section-label">{dCopy.sectionLabel}</span>
-            <h2 className="heading-lg mt-12">{dCopy.heading}</h2>
+            <span className="section-label">{custom?.arrival.label ?? dCopy.sectionLabel}</span>
+            <h2 className="heading-lg mt-12">{custom?.arrival.heading ?? dCopy.heading}</h2>
             <p style={{ fontSize: "16px", color: "var(--muted)", lineHeight: 1.65, marginTop: "14px" }}>
-              {dCopy.introParagraph}
+              {custom?.arrival.intro ?? dCopy.introParagraph}
             </p>
           </div>
           <div
@@ -755,7 +824,7 @@ export default async function TransferRoutePage({ params }: Props) {
               gap: "20px",
             }}
           >
-            {dCopy.logisticsBullets.map((item, idx) => (
+            {(custom?.arrival.bullets ?? dCopy.logisticsBullets).map((item, idx) => (
               <div
                 key={idx}
                 style={{
@@ -814,7 +883,7 @@ export default async function TransferRoutePage({ params }: Props) {
               <span className="section-label" style={{ display: "block", marginBottom: "12px" }}>
                 Frequently Asked Questions
               </span>
-              <h2 className="heading-lg">FAQs for {route.from} to {route.to}</h2>
+              <h2 className="heading-lg">FAQs for {route.from} to {toName}</h2>
             </div>
             <RouteFaqAccordion
               faqs={allFaqs}
