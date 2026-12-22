@@ -665,7 +665,7 @@ export default async function TransferRoutePage({ params }: Props) {
                 Door-to-Door &amp; Pay on Arrival
               </h3>
               <p style={{ fontSize: "14px", color: "var(--muted)", lineHeight: 1.6, margin: 0 }}>
-                Your chauffeur meets you at arrivals or your hotel lobby. Enjoy a calm, air-conditioned ride to {custom ? "the medina" : route.to} and pay cash on arrival.
+                Your chauffeur meets you at arrivals or your hotel lobby. Enjoy a calm, air-conditioned ride to {custom?.rideTo ?? route.to} and pay cash on arrival.
               </p>
             </div>
           </div>
