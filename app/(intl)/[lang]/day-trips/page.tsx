@@ -208,7 +208,7 @@ const CONTENT: Record<
     incDriver: "Chauffeur, Treibstoff und Maut inklusive",
     incAc: "Klimatisiertes Fahrzeug",
     incCancel: "Kostenlose Stornierung bis 24 Std.",
-    from: "Ca. ab",
+    from: "Ab",
     perVehicleReturn: "pro Fahrzeug, Hin & Rückfahrt",
     bookTrip: "Buchen",
     ctaH2: "Möchten Sie Ihren eigenen Tag gestalten?",

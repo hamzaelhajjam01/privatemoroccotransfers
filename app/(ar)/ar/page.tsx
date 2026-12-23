@@ -14,6 +14,7 @@ import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
+import RouteLinks from "@/components/RouteLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "سائق خاص وتوصيل VIP في المغرب — أسعار ثابتة شفافة" },
@@ -195,6 +196,7 @@ export default function ArabicHomePage() {
           </div>
           <RoutePriceTable lang="ar" />
           <TransferIncludes lang="ar" />
+          <RouteLinks lang="ar" />
         </div>
       </section>
 

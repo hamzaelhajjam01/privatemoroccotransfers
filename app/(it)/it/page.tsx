@@ -14,6 +14,7 @@ import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
+import RouteLinks from "@/components/RouteLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Autista Privato e Trasferimenti in Marocco — Prezzi Fissi" },
@@ -230,6 +231,7 @@ export default function ItalianHomePage() {
           </div>
           <RoutePriceTable lang="it" />
           <TransferIncludes lang="it" />
+          <RouteLinks lang="it" />
         </div>
       </section>
 

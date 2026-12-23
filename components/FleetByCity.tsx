@@ -123,7 +123,7 @@ const FLEET_I18N: Record<
     ac: "Klima",
     fixedPrice: "Festpreis",
     cancellation: "Kostenlose Stornierung bis 24 Std.",
-    from: "Ca. ab",
+    from: "Ab",
     trip: "/ Fahrt",
     book: "Buchen",
     allCities: "Alle Städte",

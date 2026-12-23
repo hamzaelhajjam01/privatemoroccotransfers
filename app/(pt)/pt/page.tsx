@@ -14,6 +14,7 @@ import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
+import RouteLinks from "@/components/RouteLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Motorista Privado e Transfers em Marrocos — Preços Fixos" },
@@ -230,6 +231,7 @@ export default function PortugueseHomePage() {
           </div>
           <RoutePriceTable lang="pt" />
           <TransferIncludes lang="pt" />
+          <RouteLinks lang="pt" />
         </div>
       </section>
 

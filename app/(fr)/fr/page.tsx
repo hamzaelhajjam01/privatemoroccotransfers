@@ -14,6 +14,7 @@ import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
+import RouteLinks from "@/components/RouteLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Chauffeur Privé & Transferts au Maroc — Tarifs Fixes" },
@@ -254,6 +255,7 @@ export default function FrenchHomePage() {
             <Link href="/fr/transfers/marrakech-to-merzouga">{"Marrakech → Merzouga (Sahara)"}</Link>
           </p>
           <TransferIncludes lang="fr" />
+          <RouteLinks lang="fr" />
           <div style={{ marginTop: "32px", textAlign: "center" }}>
             <Link href="/fr/transfers" className="btn btn-black btn-lg">
               {"Consulter le catalogue des 119 transferts"}

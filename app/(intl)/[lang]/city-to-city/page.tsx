@@ -219,7 +219,7 @@ const CONTENT: Record<
     incDriver: "Chauffeur & Treibstoff inklusive",
     incTolls: "Mautgebühren & Klimaanlage inklusive",
     incCancel: "Kostenlose Stornierung bis 24 Std.",
-    from: "Ca. ab",
+    from: "Ab",
     perVehicle: "pro Fahrzeug",
     viewTransfer: "Tarife ansehen",
     ctaH2: "Benötigen Sie eine individuelle Reiseroute?",

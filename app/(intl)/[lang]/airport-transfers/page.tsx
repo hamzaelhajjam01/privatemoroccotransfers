@@ -228,7 +228,7 @@ const AIRPORT_CONTENT: Record<
     incMeet: "Empfang mit Namensschild bei Ankunft",
     incWait: "Unbegrenzte kostenlose Wartezeit",
     incCancel: "Kostenlose Stornierung bis 24 Std.",
-    from: "Ca. ab",
+    from: "Ab",
     perVehicle: "pro Fahrzeug",
     ctaH2: "Landen Sie demnächst in Marokko?",
     ctaP: "Senden Sie uns Flugnummer und Zielort einfach per WhatsApp für eine schnelle Festpreisbestätigung.",

@@ -299,11 +299,7 @@ export default function Home() {
             <Link href="/blog/sahara-merzouga">{"Marrakech to the Sahara (Merzouga)"}</Link>
           </p>
           <TransferIncludes lang="en" />
-          <div className="rl-head">
-            <h2 className="heading-lg">{"Routes and prices"}</h2>
-            <p>{"Fixed price per car for 1–4 passengers, one way. Open a route for van and minibus prices."}</p>
-          </div>
-          <RouteLinks />
+          <RouteLinks lang="en" />
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", marginTop: "36px" }}>
             <Link href="/transfers" className="btn btn-gold">
               {"Browse All 119 Route Prices"}

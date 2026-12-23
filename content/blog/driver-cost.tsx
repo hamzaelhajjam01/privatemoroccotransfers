@@ -136,7 +136,7 @@ export default function Content() {
           </tbody>
         </table>
       </div>
-      <p>{"Day rates vary with the distance you drive that day: a relaxed day around Marrakech sits at the lower end, a long mountain or desert stage at the upper end."}</p>
+      <p>{"Day rates vary with the distance you drive that day: a relaxed day around Marrakech sits at the lower end, a long mountain or desert stage at the upper end. To see what a day or a longer trip can look like, visit our "}<Link href="/private-driver">{"private driver in Morocco"}</Link>{" page."}</p>
 
       <h2>{"Example route prices"}</h2>
       <p>{"Fixed one-way prices per vehicle for some of our most booked routes:"}</p>
@@ -185,7 +185,7 @@ export default function Content() {
       <ul>
         <li>{"Distance: the main factor. Long routes like Marrakech to Merzouga cost more than short city transfers."}</li>
         <li>{"Vehicle size: a van or minibus costs more than a sedan, but less per person."}</li>
-        <li>{"Return trips: booking the return at the same time gets a 10% discount."}</li>
+        <li>{"Return trips: booking both ways at the same time takes 5% off the return leg."}</li>
         <li>{"Waiting time: day trips include the driver waiting while you visit; extra hours on a transfer are agreed in advance."}</li>      </ul>
 
       <h2>{"How to pay"}</h2>

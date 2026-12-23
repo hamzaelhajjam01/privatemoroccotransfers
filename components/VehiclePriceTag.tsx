@@ -44,7 +44,7 @@ export default function VehiclePriceTag({ priceEur, estLabel = "" }: Props) {
       {currency !== "MAD" ? (
         <span className="vehicle-eur">≈ {madAmount.toLocaleString()} MAD</span>
       ) : (
-        <span className="vehicle-eur">≈ €{priceEur} EUR</span>
+        <span className="vehicle-eur">€{priceEur} EUR</span>
       )}
     </>
   );

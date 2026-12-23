@@ -53,7 +53,7 @@ type Slug = keyof typeof PAGES;
 const POST_META: Record<Slug, { published: string; modified: string; section: string }> = {
   "airport-transfer": { published: "2026-10-10", modified: "2026-11-26", section: "Airport Guides" },
   "day-trips": { published: "2026-10-20", modified: "2026-11-26", section: "Day Trips" },
-  "driver-cost": { published: "2026-10-28", modified: "2026-11-26", section: "Driver FAQ" },
+  "driver-cost": { published: "2026-10-28", modified: "2026-12-23", section: "Driver FAQ" },
   "grand-taxi-vs-private-driver": { published: "2026-11-06", modified: "2026-12-01", section: "Morocco Tips" },
   "marrakech-essaouira": { published: "2026-11-01", modified: "2026-11-26", section: "Route Guides" },
   "sahara-merzouga": { published: "2026-10-15", modified: "2026-11-26", section: "Route Guides" },

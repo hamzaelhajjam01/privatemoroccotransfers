@@ -14,6 +14,7 @@ import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
+import RouteLinks from "@/components/RouteLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Privatchauffeur & Transfers in Marokko — Festpreise" },
@@ -79,7 +80,7 @@ const GERMAN_SERVICES = [
   {
     title: "Flughafentransfer",
     text: "Persönlicher Empfang mit Namensschild in der Ankunftshalle aller marokkanischen Flughäfen. Live-Flugverfolgung und unbegrenzte kostenlose Wartezeit.",
-    meta: ["Ab ca. 32 €", "RAK · CMN · AGA · ESU · FEZ"],
+    meta: ["Ab 32 €", "RAK · CMN · AGA · ESU · FEZ"],
     image: "/img/blog/airport-transfer.webp",
     href: "/de/airport-transfers",
     cta: "Flughafentransfers ansehen",
@@ -230,6 +231,7 @@ export default function GermanHomePage() {
           </div>
           <RoutePriceTable lang="de" />
           <TransferIncludes lang="de" />
+          <RouteLinks lang="de" />
         </div>
       </section>
 

@@ -150,7 +150,7 @@ const DIR_UI: Record<LanguageCode, DirCopy> = {
     bDriver: "Lizenzierter Profi-Chauffeur",
     bDoor: "Tür-zu-Tür-Service (Riad, Hotel oder Terminal)",
     bDeposit: "0% Anzahlung < 500 € — Zahlung vor Ort",
-    fromSedan: "Ca. ab (Limousine)",
+    fromSedan: "Ab (Limousine)",
     ctaLabel: "Preise & Infos",
   },
   ar: {

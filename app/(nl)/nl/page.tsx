@@ -14,6 +14,7 @@ import { getReviews } from "@/content/reviews";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
 import TransferIncludes from "@/components/TransferIncludes";
+import RouteLinks from "@/components/RouteLinks";
 
 export const metadata: Metadata = {
   title: { absolute: "Privé Chauffeur & Transfers in Marokko — Vaste Prijzen" },
@@ -230,6 +231,7 @@ export default function DutchHomePage() {
           </div>
           <RoutePriceTable lang="nl" />
           <TransferIncludes lang="nl" />
+          <RouteLinks lang="nl" />
         </div>
       </section>
 

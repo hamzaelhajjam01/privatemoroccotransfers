@@ -214,7 +214,7 @@ export default function Content() {
 
       <h2>{"Private drivers"}</h2>
       <p>
-        {"A private driver collects you at your hotel, riad or the airport and takes you directly to your destination, stopping wherever you like. Prices are fixed per vehicle, so they become good value for couples, families and groups. They are especially useful for:"}
+        {"A private driver collects you at your hotel, riad or the airport and takes you directly to your destination, stopping wherever you like. Prices are fixed per vehicle, so they become good value for couples, families and groups. For several stops or several days, you can also "}<Link href="/private-driver">{"hire a private driver in Morocco by the day"}</Link>{", from €150 per vehicle. They are especially useful for:"}
       </p>
       <ul>
         <li>
