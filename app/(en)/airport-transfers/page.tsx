@@ -168,7 +168,7 @@ export default function AirportTransfersPage() {
                       {"per vehicle"}
                     </div>
                   </div>
-                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa="Hello, I need an airport transfer: Marrakech Airport to Medina. Can you give me a fixed price?">
+                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa={`Hello, I'd like to book a private transfer from Marrakech Airport to Marrakech Medina (€${rakPrice.eur}).`}>
                     {"Book Now"}
                   </button>
                 </div>
@@ -508,8 +508,8 @@ export default function AirportTransfersPage() {
             {"Fixed price confirmed on WhatsApp — no payment needed upfront."}
           </p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I need an airport transfer in Morocco. Can you give me a fixed price?">
-              {"Get a Fixed Price on WhatsApp"}
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book an airport transfer in Morocco.">
+              {"Book on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
               {"Try the Calculator"}

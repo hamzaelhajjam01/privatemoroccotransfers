@@ -56,7 +56,7 @@ export default function Content() {
         sub: `Fes airport pickups from €${fesAirport}, day trips and transfers across Morocco with transparent fixed prices.`,
         routeHref: "/transfers/fes-airport-to-fes",
         routeLabel: "Fes Airport & City Transfers",
-        wa: "Hello! I read your Fes tanneries guide and would like a price for a transfer from Fes.",
+        wa: "Hello! I read your Fes tanneries guide and would like to book a transfer from Fes.",
       }}
       related={[
         { href: "/blog/marrakech-to-fes", img: "/img/cities/fes.jpg", tag: "Route Guides", title: "Marrakech to Fes: Train, Bus or Private Driver?", excerpt: "Every way to get to Fes, including the Middle Atlas route.", date: "2026-11-29" },

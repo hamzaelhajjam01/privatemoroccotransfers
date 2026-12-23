@@ -145,7 +145,7 @@ export const ROUTE_TABLE_COPY: Record<string, RouteTableCopy> = {
     groupCta: "Senden Sie uns Strecke und Gruppengröße",
     groupMsg: "Guten Tag! Wir sind eine Gruppe ab 13 Personen und möchten ein individuelles Transferangebot.",
     msg: (p) =>
-      `Guten Tag! Ich möchte einen privaten Transfer von ${p.from} nach ${p.to} buchen (${p.veh}, ${p.trip}) – ca. ${p.price}.`,
+      `Guten Tag! Ich möchte einen privaten Transfer von ${p.from} nach ${p.to} buchen (${p.veh}, ${p.trip}) – ${p.price}.`,
   },
   ar: {
     oneWay: "ذهاب فقط",

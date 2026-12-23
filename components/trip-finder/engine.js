@@ -908,7 +908,7 @@ function showResult(q,quiet){
     if(S.type==="tour"&&S.tourCustom&&S.note.trim()) extra.push(`• ${X.wishes}: ${S.note.trim().replace(/\s+/g," ")}`);
     extra.push(`• ${X.luggage}: ${S.bags}`); if(S.child) extra.push(`• ${X.childSeat}`);
     let lines=T.waMsg({typeName:TYPES[S.type].n,route:q.route.replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"'),pax:S.pax,comfort:q.comfort,car:q.car,when:S.when,price:q.request?"§":totalMsg(q.parts)}).split("\n");
-    if(q.request) lines=lines.filter(l=>!l.includes("§"));
+    if(q.request) lines=lines.map(l=>l.includes("§")?X.onRequest:l);
     lines.splice(Math.max(1,lines.length-2),0,...extra); msg=lines.join("\n");
     const mad=(Math.round(q.price*EUR_RATE/10)*10).toLocaleString(LANG);
     title=T.result.title; priceLabel=q.request?"":T.result.yourFixedPrice;

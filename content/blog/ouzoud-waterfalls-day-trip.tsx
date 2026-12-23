@@ -67,7 +67,7 @@ export default function Content() {
         sub: `Full-day return from €${fullDayReturnEur} (~${fullDayReturnMad} MAD) per vehicle, or one-way transfers from €${oneWaySedan} — 0% deposit under €500.`,
         routeHref: "/transfers/marrakech-to-ouzoud-waterfalls",
         routeLabel: "View Ouzoud Route",
-        wa: "Hello! I'd like a fixed quote for a private day trip from Marrakech to Ouzoud Waterfalls.",
+        wa: "Hello! I'd like to book a private day trip from Marrakech to Ouzoud Waterfalls.",
       }}
       related={[
         { href: "/blog/day-trips", img: "/img/cities/ouarzazate.jpg", tag: "Day Trips", title: "7 Best Day Trips from Marrakech with a Private Driver", excerpt: "Essaouira, Ourika, Imlil, Aït Benhaddou, Ouzoud and Agafay compared.", date: "2026-10-20" },

@@ -324,7 +324,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Start again",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hello Private Morocco Transfers! 👋\nI'd like a fixed price for:\n• ${typeName}: ${route}\n• Travellers: ${pax}\n• Vehicle: ${comfort} (${car})\n• When: ${when}\nTrip finder price: from ${price}\nIs a driver available?`,
+      `Hello Private Morocco Transfers! 👋\nI'd like to book:\n• ${typeName}: ${route}\n• Travellers: ${pax}\n• Vehicle: ${comfort} (${car})\n• When: ${when}\nFixed price: ${price}\nIs a driver available?`,
     back: "← Back",
     edit: "← Edit",
     routeInfoTexts: {
@@ -521,7 +521,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Recommencer",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Bonjour Private Morocco Transfers ! 👋\nJe souhaite réserver :\n• ${typeName} : ${route}\n• Voyageurs : ${pax}\n• Véhicule : ${comfort} (${car})\n• Date : ${when}\nPrix simulateur : dès ${price}\nAvez-vous un chauffeur disponible ?`,
+      `Bonjour Private Morocco Transfers ! 👋\nJe souhaite réserver :\n• ${typeName} : ${route}\n• Voyageurs : ${pax}\n• Véhicule : ${comfort} (${car})\n• Date : ${when}\nTarif fixe : ${price}\nAvez-vous un chauffeur disponible ?`,
     back: "← Retour",
     edit: "← Modifier",
     routeInfoTexts: {
@@ -718,7 +718,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Volver a empezar",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `¡Hola Private Morocco Transfers! 👋\nMe gustaría consultar el precio fijo para:\n• ${typeName}: ${route}\n• Pasajeros: ${pax}\n• Vehículo: ${comfort} (${car})\n• Fecha: ${when}\nPrecio del buscador: desde ${price}\n¿Tienen un chófer disponible?`,
+      `¡Hola Private Morocco Transfers! 👋\nMe gustaría reservar:\n• ${typeName}: ${route}\n• Pasajeros: ${pax}\n• Vehículo: ${comfort} (${car})\n• Fecha: ${when}\nPrecio fijo: ${price}\n¿Tienen un chófer disponible?`,
     back: "← Atrás",
     edit: "← Modificar",
     routeInfoTexts: {
@@ -915,7 +915,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Ricomincia",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Buongiorno Private Morocco Transfers! 👋\nVorrei richiedere il prezzo fisso per:\n• ${typeName}: ${route}\n• Passeggeri: ${pax}\n• Veicolo: ${comfort} (${car})\n• Periodo: ${when}\nPrezzo simulatore: da ${price}\nAvete un autista disponibile?`,
+      `Buongiorno Private Morocco Transfers! 👋\nVorrei prenotare:\n• ${typeName}: ${route}\n• Passeggeri: ${pax}\n• Veicolo: ${comfort} (${car})\n• Periodo: ${when}\nPrezzo fisso: ${price}\nAvete un autista disponibile?`,
     back: "← Indietro",
     edit: "← Modifica",
     routeInfoTexts: {
@@ -1112,7 +1112,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Neu starten",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hallo Private Morocco Transfers! 👋\nIch hätte gerne ein Preisangebot für:\n• ${typeName}: ${route}\n• Reisende: ${pax}\n• Fahrzeug: ${comfort} (${car})\n• Reisezeitraum: ${when}\nReise-Finder Festpreis: ab ${price}\nIst ein Fahrer verfügbar?`,
+      `Hallo Private Morocco Transfers! 👋\nIch möchte buchen:\n• ${typeName}: ${route}\n• Reisende: ${pax}\n• Fahrzeug: ${comfort} (${car})\n• Reisezeitraum: ${when}\nFestpreis: ${price}\nIst ein Fahrer verfügbar?`,
     back: "← Zurück",
     edit: "← Anpassen",
     routeInfoTexts: {
@@ -1309,7 +1309,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "البدء من جديد",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `السلام عليكم Private Morocco Transfers! 👋\nأود الاستفسار عن السعر الثابت لخدمة:\n• ${typeName}: ${route}\n• عدد الركاب: ${pax}\n• السيارة: ${comfort} (${car})\n• الموعد: ${when}\nالسعر: ابتداءً من ${price}\nهل يتوفر سائق لهذه الرحلة؟`,
+      `السلام عليكم Private Morocco Transfers! 👋\nأود حجز:\n• ${typeName}: ${route}\n• عدد الركاب: ${pax}\n• السيارة: ${comfort} (${car})\n• الموعد: ${when}\nالسعر الثابت: ${price}\nهل يتوفر سائق لهذه الرحلة؟`,
     back: "رجوع ←",
     edit: "تعديل ←",
     routeInfoTexts: {
@@ -1506,7 +1506,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Começar de novo",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Olá Private Morocco Transfers! 👋\nGostaria de consultar o preço fixo para:\n• ${typeName}: ${route}\n• Passageiros: ${pax}\n• Veículo: ${comfort} (${car})\n• Data: ${when}\nPreço do simulador: desde ${price}\nTêm um motorista disponível?`,
+      `Olá Private Morocco Transfers! 👋\nGostaria de reservar:\n• ${typeName}: ${route}\n• Passageiros: ${pax}\n• Veículo: ${comfort} (${car})\n• Data: ${when}\nPreço fixo: ${price}\nTêm um motorista disponível?`,
     back: "← Voltar",
     edit: "← Alterar",
     routeInfoTexts: {
@@ -1703,7 +1703,7 @@ export const TRIP_FINDER_TRANSLATIONS: Record<LanguageCode, TripFinderI18n> = {
       startAgain: "Opnieuw beginnen",
     },
     waMsg: ({ typeName, route, pax, comfort, car, when, price }) =>
-      `Hallo Private Morocco Transfers! 👋\nIk wil graag een vaste prijs opvragen voor:\n• ${typeName}: ${route}\n• Reizigers: ${pax}\n• Voertuig: ${comfort} (${car})\n• Wanneer: ${when}\nReisplanner prijs: vanaf ${price}\nIs er een chauffeur beschikbaar?`,
+      `Hallo Private Morocco Transfers! 👋\nIk wil graag boeken:\n• ${typeName}: ${route}\n• Reizigers: ${pax}\n• Voertuig: ${comfort} (${car})\n• Wanneer: ${when}\nVaste prijs: ${price}\nIs er een chauffeur beschikbaar?`,
     back: "← Terug",
     edit: "← Wijzigen",
     routeInfoTexts: {

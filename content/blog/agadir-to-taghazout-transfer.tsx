@@ -92,7 +92,7 @@ export default function Content() {
         sub: `Fixed per-vehicle rates from €${agaTagSedan} (${mad(agaTagSedan)} MAD) for sedans or €${agaTagVan} (${mad(agaTagVan)} MAD) for surf vans — 0% deposit under €500.`,
         routeHref: "/transfers/agadir-airport-to-taghazout",
         routeLabel: "Agadir Airport → Taghazout",
-        wa: "Hello! I'd like a fixed price for a private transfer between Agadir Airport and Taghazout.",
+        wa: "Hello! I'd like to book a private transfer from Agadir Airport to Taghazout.",
       }}
       related={[
         { href: "/blog/airport-transfer", img: "/img/cities/marrakech-airport.jpg", tag: "Airport Guides", title: "Marrakech Airport Transfer: Taxi, Bus or Private Driver?", excerpt: "Arrivals pickup, flight tracking and avoiding airport taxi hassle in Morocco.", date: "2026-10-10" },

@@ -220,7 +220,7 @@ export default function TransfersDirectoryPage() {
           <div className="cta-buttons">
             <a
               href={whatsappUrl(
-                "Salam! I would like to check prices for a private transfer in Morocco."
+                "Salam! I would like to book a private transfer in Morocco."
               )}
               target="_blank"
               rel="noopener"

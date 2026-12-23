@@ -74,7 +74,7 @@ export default function FrenchCalculatorPage() {
           </p>
           <div className="cta-buttons">
             <a
-              href="https://wa.me/212760426269?text=Bonjour!%20Je%20souhaite%20un%20devis%20personnalis%C3%A9%20pour%20un%20chauffeur%20priv%C3%A9%20au%20Maroc."
+              href="https://wa.me/212760426269?text=Bonjour!%20Je%20souhaite%20r%C3%A9server%20un%20trajet%20qui%20ne%20figure%20pas%20dans%20votre%20calculateur.%20Pouvez-vous%20me%20donner%20le%20prix%20%3F"
               target="_blank"
               rel="noopener"
               className="btn btn-gold btn-lg no-ring"

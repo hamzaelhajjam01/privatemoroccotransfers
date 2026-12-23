@@ -120,8 +120,8 @@ export default function PrivateDriverPage() {
             {"Your own car and professional chauffeur for a transfer, a day, or your whole trip. Fixed price per vehicle, licensed English-speaking drivers, no shared rides."}
           </p>
           <div className="cta-buttons" style={{ marginTop: "24px" }}>
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me a fixed price?">
-              {"Get a Fixed Price on WhatsApp"}
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book a private driver in Morocco.">
+              {"Book on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
               {"Price Calculator"}
@@ -208,7 +208,7 @@ export default function PrivateDriverPage() {
           <h2 className="heading-xl">{"Get your fixed price now"}</h2>
           <p>{"No obligation, no payment needed. We reply within 15 minutes."}</p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to hire a private driver in Morocco. Can you give me a fixed price?">
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book a private driver in Morocco.">
               {"Message Us on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">

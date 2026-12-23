@@ -57,7 +57,7 @@ export default function Content() {
         sub: `Fixed price from €${sedan} per vehicle from Marrakech, or ask us for a multi-day desert trip with the same driver.`,
         routeHref: "/transfers/marrakech-to-merzouga",
         routeLabel: "View Route Details",
-        wa: "Hello! I read your Marrakech to Merzouga guide and would like a price for a trip to the Sahara.",
+        wa: "Hello! I read your Marrakech to Merzouga guide and would like to book a trip to the Sahara.",
       }}
       related={[
         { href: "/blog/day-trips", img: "/img/cities/ouarzazate.jpg", tag: "Day Trips", title: "Top 7 Day Trips from Marrakech", excerpt: "Agafay, Aït Benhaddou, Ouzoud and more with a private driver.", date: "2026-10-20" },

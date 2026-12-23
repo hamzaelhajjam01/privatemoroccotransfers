@@ -199,7 +199,12 @@ function Combo({ id, name, placeholder, lang, exclude, priceFor, groups, onPick,
           const v = e.target.value;
           setText(v);
           setFromList(false);
-          const exact = LOCATIONS.find((l) => l.key !== exclude && norm(nameOf(l, lang)) === norm(v));
+          const typed = norm(v);
+          const options = LOCATIONS.filter((l) => l.key !== exclude);
+          // The page language first, then any language ("Marrakech" typed on the German page).
+          const exact =
+            options.find((l) => norm(nameOf(l, lang)) === typed) ||
+            options.find((l) => Object.values(l.names).some((n) => norm(n) === typed));
           setPicked(exact || null);
           onPick(exact || null, v);
           setOpen(true);

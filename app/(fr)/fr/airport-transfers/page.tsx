@@ -255,7 +255,7 @@ export default function FrenchAirportTransfersPage() {
           </p>
           <div className="cta-buttons">
             <a
-              href="https://wa.me/212760426269?text=Bonjour!%20Je%20souhaite%20r%C3%A9server%20un%20transfert%20a%C3%A9roport%20au%20Maroc.%20Pouvez-vous%20me%20confirmer%20le%20tarif%20et%20la%20disponibilit%C3%A9%20?"
+              href="https://wa.me/212760426269?text=Bonjour!%20Je%20souhaite%20r%C3%A9server%20un%20transfert%20a%C3%A9roport%20au%20Maroc.%20Pouvez-vous%20me%20confirmer%20la%20disponibilit%C3%A9%20%3F"
               target="_blank"
               rel="noopener"
               className="btn btn-gold btn-lg no-ring"

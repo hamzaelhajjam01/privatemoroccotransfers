@@ -62,6 +62,18 @@ function showStep(next: string) {
 type WidgetService = "airport" | "city" | "day";
 const WIDGET_SERVICES: WidgetService[] = ["airport", "city", "day"];
 type WidgetCopy = { q: string; from: string; to: string };
+/** Price line of the widget message when the trip has no listed price (unlisted place, 13+ passengers). */
+const CONFIRM_PRICE: Record<string, string> = {
+  en: "please confirm",
+  fr: "à confirmer",
+  es: "por confirmar",
+  it: "da confermare",
+  de: "bitte bestätigen",
+  ar: "يرجى التأكيد",
+  pt: "a confirmar",
+  nl: "graag bevestigen",
+};
+
 const WIDGET_COPY: Record<string, Partial<Record<WidgetService, WidgetCopy>> & { service: string; missing: string; price: string }> = {
   en: { price: "Fixed price", service: "Service", missing: "Please fill in where from and where to.",
     city: { q: "Where are you travelling?", from: "e.g. Marrakech", to: "e.g. Essaouira" },
@@ -166,7 +178,7 @@ export default function SiteScripts() {
           }
         }
         openWhatsApp(
-          wa.dataset.wa || "Hello, I would like a quote for a private driver in Morocco.",
+          wa.dataset.wa || "Hello, I'd like to book a private driver in Morocco.",
           { label: wa.textContent?.trim() || "Button WhatsApp Click", route: wa.dataset.route || window.location.pathname },
           { rental }
         );
@@ -182,7 +194,7 @@ export default function SiteScripts() {
         try {
           text = new URL(waLink.href).searchParams.get("text") || "";
         } catch {}
-        openWhatsApp(text || "Hello, I would like a quote for a private driver in Morocco.", {
+        openWhatsApp(text || "Hello, I'd like to book a private driver in Morocco.", {
           label: waLink.textContent?.trim() || "WhatsApp Link Click",
           route: window.location.pathname,
         });
@@ -278,21 +290,22 @@ export default function SiteScripts() {
         const paxEl = form.querySelector<HTMLSelectElement>("[name=passengers]");
         const pax = (paxEl?.selectedOptions?.[0]?.textContent || pass).trim();
 
-        let text = `Hello, I'd like a fixed price quote:\n\nFrom: ${from}\nTo: ${to}\nDate: ${date}\nPassengers: ${pass}\n\nThank you!`;
-        if (isFr) text = `Bonjour! Je souhaite obtenir un devis:\n\nDépart: ${from}\nArrivée: ${to}\nDate: ${date}\nPassagers: ${pass}\n\nMerci!`;
-        else if (isEs) text = `¡Hola! Me gustaría consultar un precio fijo:\n\nOrigen: ${from}\nDestino: ${to}\nFecha: ${date}\nPasajeros: ${pass}\n\n¡Gracias!`;
-        else if (isIt) text = `Buongiorno! Vorrei un preventivo:\n\nPartenza: ${from}\nDestinazione: ${to}\nData: ${date}\nPasseggeri: ${pass}\n\nGrazie!`;
-        else if (isDe) text = `Guten Tag! Ich möchte einen Festpreis anfragen:\n\nAbfahrtsort: ${from}\nZielort: ${to}\nDatum: ${date}\nPassagiere: ${pass}\n\nVielen Dank!`;
-        else if (isAr) text = `السلام عليكم! أود الاستفسار عن سعر ثابت لرحلة:\n\nالانطلاق: ${from}\nالوجهة: ${to}\nالتاريخ: ${date}\nالركاب: ${pass}\n\nشكراً لكم!`;
-        else if (isPt) text = `Olá! Gostaria de um orçamento:\n\nPartida: ${from}\nDestino: ${to}\nData: ${date}\nPassageiros: ${pass}\n\nObrigado!`;
-        else if (isNl) text = `Hallo! Ik wil graag een offerte voor een vaste prijs:\n\nVertrek: ${from}\nBestemming: ${to}\nDatum: ${date}\nPassagiers: ${pass}\n\nBedankt!`;
+        let text = `Hello, I'd like to book this trip:\n\nFrom: ${from}\nTo: ${to}\nDate: ${date}\nPassengers: ${pass}\n\nThank you!`;
+        if (isFr) text = `Bonjour! Je souhaite réserver ce trajet :\n\nDépart: ${from}\nArrivée: ${to}\nDate: ${date}\nPassagers: ${pass}\n\nMerci!`;
+        else if (isEs) text = `¡Hola! Me gustaría reservar este viaje:\n\nOrigen: ${from}\nDestino: ${to}\nFecha: ${date}\nPasajeros: ${pass}\n\n¡Gracias!`;
+        else if (isIt) text = `Buongiorno! Vorrei prenotare questo viaggio:\n\nPartenza: ${from}\nDestinazione: ${to}\nData: ${date}\nPasseggeri: ${pass}\n\nGrazie!`;
+        else if (isDe) text = `Guten Tag! Ich möchte diese Fahrt buchen:\n\nAbfahrtsort: ${from}\nZielort: ${to}\nDatum: ${date}\nPassagiere: ${pass}\n\nVielen Dank!`;
+        else if (isAr) text = `السلام عليكم! أود حجز هذه الرحلة:\n\nالانطلاق: ${from}\nالوجهة: ${to}\nالتاريخ: ${date}\nالركاب: ${pass}\n\nشكراً لكم!`;
+        else if (isPt) text = `Olá! Gostaria de reservar esta viagem:\n\nPartida: ${from}\nDestino: ${to}\nData: ${date}\nPassageiros: ${pass}\n\nObrigado!`;
+        else if (isNl) text = `Hallo! Ik wil graag deze rit boeken:\n\nVertrek: ${from}\nBestemming: ${to}\nDatum: ${date}\nPassagiers: ${pass}\n\nBedankt!`;
 
         // Fixed price shown by the From/To dropdowns (components/LocationFields.tsx).
-        if (form.dataset.price) {
-          const cut = text.lastIndexOf("\n\n");
-          const line = form.dataset.priceLine || `${WIDGET_COPY[widgetLang()].price}: €${form.dataset.price}`;
-          text = cut > 0 ? `${text.slice(0, cut)}\n${line}${text.slice(cut)}` : `${text}\n${line}`;
-        }
+        // Places or groups without a listed price: ask for it, since the site doesn't show one.
+        const cut = text.lastIndexOf("\n\n");
+        const line = form.dataset.price
+          ? form.dataset.priceLine || `${WIDGET_COPY[widgetLang()].price}: €${form.dataset.price}`
+          : `${WIDGET_COPY[widgetLang()].price}: ${CONFIRM_PRICE[widgetLang()] || CONFIRM_PRICE.en}`;
+        text = cut > 0 ? `${text.slice(0, cut)}\n${line}${text.slice(cut)}` : `${text}\n${line}`;
         const serviceLabel = form.dataset.serviceLabel;
         if (serviceLabel && form.dataset.service && form.dataset.service !== "airport") {
           // e.g. "Service: City-to-City" right before the From line.
@@ -324,7 +337,7 @@ Notes: ${v("notes") || "—"}`,
           route: v("route") || undefined,
         });
         openWhatsApp(
-          `Hello, I'd like a fixed price:\n\nName: ${v("name")}\nEmail: ${v("email") || "—"}\nService: ${v("service")}\nRoute: ${v("route")}\nDate / passengers: ${v("date") || "TBD"}\nNotes: ${v("notes") || "—"}`,
+          `Hello, I'd like to book a trip:\n\nName: ${v("name")}\nEmail: ${v("email") || "—"}\nService: ${v("service")}\nRoute: ${v("route")}\nDate / passengers: ${v("date") || "TBD"}\nNotes: ${v("notes") || "—"}`,
           { route: v("route") || "Trip Brief", label: "Trip Brief Form" }
         );
       } else if (form.id === "contactForm") {

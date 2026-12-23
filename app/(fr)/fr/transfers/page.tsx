@@ -245,7 +245,7 @@ export default function FrenchTransfersDirectoryPage() {
           <div className="cta-buttons">
             <a
               href={whatsappUrl(
-                `Bonjour! Je souhaite obtenir un devis pour un transfert privé au Maroc.`
+                `Bonjour! Je souhaite réserver un transfert privé au Maroc.`
               )}
               target="_blank"
               rel="noopener"

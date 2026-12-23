@@ -213,7 +213,7 @@ export default function CalculatorPage() {
             {"Our route not listed? Message us on WhatsApp and we'll price any route in Morocco."}
           </p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I need a custom price quote for a route in Morocco.">
+            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book a route that is not in your price calculator. Can you tell me the price?">
               {"Message Us on WhatsApp"}
             </button>
           </div>

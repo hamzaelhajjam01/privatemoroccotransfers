@@ -50,7 +50,7 @@ const FLEET_CONTENT: Record<
     ctaWa: "Discuter sur WhatsApp",
     ctaCalc: "Calculateur de prix",
     calcUrl: "/fr/calculator",
-    waText: "Bonjour! Je souhaite réserver un chauffeur privé avec un véhicule au Maroc. Pouvez-vous me confirmer vos tarifs fixes?",
+    waText: "Bonjour! Je souhaite réserver un chauffeur privé avec un véhicule au Maroc. Pouvez-vous me confirmer la disponibilité ?",
   },
   es: {
     title: `Nuestra Flota — Sedán, SUV y Monovolumen con Chófer`,
@@ -66,7 +66,7 @@ const FLEET_CONTENT: Record<
     ctaWa: "Escríbanos por WhatsApp",
     ctaCalc: "Calculadora de tarifas",
     calcUrl: "/es/calculator",
-    waText: "¡Hola! Quisiera información y precio para un vehículo con chófer privado en Marruecos. ¿Podrían confirmarme disponibilidad?",
+    waText: "¡Hola! Quisiera reservar un vehículo con chófer privado en Marruecos. ¿Podrían confirmarme disponibilidad?",
   },
   it: {
     title: `La Nostra Flotta — Berline, SUV e Van con Autista in Marocco`,
@@ -82,7 +82,7 @@ const FLEET_CONTENT: Record<
     ctaWa: "Contattaci su WhatsApp",
     ctaCalc: "Calcolatore tariffe",
     calcUrl: "/it/calculator",
-    waText: "Buongiorno! Vorrei prenotare un veicolo con autista privato in Marocco. Potete confermarmi le disponibilità e le tariffe fisse?",
+    waText: "Buongiorno! Vorrei prenotare un veicolo con autista privato in Marocco. Potete confermarmi la disponibilità?",
   },
   de: {
     title: `Unsere Fahrzeugflotte — Limousinen, SUVs & Vans in Marokko`,
@@ -98,7 +98,7 @@ const FLEET_CONTENT: Record<
     ctaWa: "Nachricht auf WhatsApp",
     ctaCalc: "Tarifrechner",
     calcUrl: "/de/calculator",
-    waText: "Guten Tag! Ich interessiere mich für ein Chauffeurfahrzeug in Marokko. Können Sie mir die Verfügbarkeit und Festpreise mitteilen?",
+    waText: "Guten Tag! Ich möchte ein Fahrzeug mit Privatchauffeur in Marokko buchen. Können Sie die Verfügbarkeit bestätigen?",
   },
   ar: {
     title: `أسطول سياراتنا الفاخرة — سيدان، دفع رباعي وفانات VIP`,
@@ -114,7 +114,7 @@ const FLEET_CONTENT: Record<
     ctaWa: "تواصل عبر واتساب",
     ctaCalc: "حاسبة الأسعار",
     calcUrl: "/ar/calculator",
-    waText: "السلام عليكم، أود الاستفسار عن حجز سيارة مع سائق خاص في المغرب. هل يمكنكم تزويدي بالأسعار والتوافر؟",
+    waText: "السلام عليكم، أود حجز سيارة مع سائق خاص في المغرب. هل يمكنكم تأكيد التوافر؟",
   },
   pt: {
     title: `A Nossa Frota — Berlinas, SUVs e Minivans em Marrocos`,
@@ -130,7 +130,7 @@ const FLEET_CONTENT: Record<
     ctaWa: "Mensagem no WhatsApp",
     ctaCalc: "Calculadora de preços",
     calcUrl: "/pt/calculator",
-    waText: "Olá! Gostaria de reservar uma viatura com motorista privado em Marrocos. Poderiam confirmar a disponibilidade e os preços fixos?",
+    waText: "Olá! Gostaria de reservar uma viatura com motorista privado em Marrocos. Poderiam confirmar a disponibilidade?",
   },
   nl: {
     title: `Onze Voertuigen — Sedans, SUVs en Minibusjes in Marokko`,
@@ -146,7 +146,7 @@ const FLEET_CONTENT: Record<
     ctaWa: "Stuur een WhatsApp bericht",
     ctaCalc: "Prijsberekening",
     calcUrl: "/nl/calculator",
-    waText: "Hallo! Ik wil graag een auto met privéchauffeur boeken in Marokko. Kunt u de beschikbaarheid en vaste prijzen bevestigen?",
+    waText: "Hallo! Ik wil graag een auto met privéchauffeur boeken in Marokko. Kunt u de beschikbaarheid bevestigen?",
   },
 };
 

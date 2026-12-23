@@ -58,7 +58,7 @@ export default function Content() {
         sub: "Per vehicle, door to door, with fuel and tolls included.",
         routeHref: "/city-to-city",
         routeLabel: "See City-to-City Prices",
-        wa: "Hello! I read your grand taxi vs private driver guide and would like a price for a private transfer.",
+        wa: "Hello! I read your grand taxi vs private driver guide and would like to book a private transfer.",
       }}
       related={[
         { href: "/blog/getting-around-morocco", img: "/img/cities/al-boraq.jpg", tag: "Morocco Tips", title: "Transportation in Morocco: How to Get Around", excerpt: "Trains, buses, taxis and private drivers compared.", date: "2026-11-06" },

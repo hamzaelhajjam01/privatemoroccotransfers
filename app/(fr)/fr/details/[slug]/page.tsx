@@ -35,7 +35,7 @@ export default async function ListingPage({ params }: Props) {
   const others = listingsInCity(l.city).filter((o) => o.slug !== l.slug);
   const scene = (key: string) => `/img/fleet-scenes/${key}.jpg`;
   const body = l.bodyHtml.replace(/<td>0<\/td>/g, "<td>—</td>");
-  const waMsg = `Bonjour, je souhaite réserver un chauffeur privé avec un ${l.model} à ${l.cityFr}. Pouvez-vous m'envoyer un tarif fixe ?`;
+  const waMsg = `Bonjour, je souhaite réserver un chauffeur privé avec un ${l.model} à ${l.cityFr}. Est-il disponible ?`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",

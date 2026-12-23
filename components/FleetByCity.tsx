@@ -66,7 +66,7 @@ const FLEET_I18N: Record<
     defaultHeading: "Private drivers by city",
     defaultIntro: "Choose your city and vehicle. Every fixed price is per vehicle and includes the driver, fuel, tolls and air conditioning.",
     morocco: "Morocco",
-    waMsg: (m, w) => `Hello, I'd like to book a private driver with a ${m} in ${w}. Can you send me a fixed price?`,
+    waMsg: (m, w) => `Hello, I'd like to book a private driver with a ${m} in ${w}. Is it available?`,
   },
   fr: {
     kicker: (w) => `Chauffeur privé · ${w}`,
@@ -82,7 +82,7 @@ const FLEET_I18N: Record<
     defaultHeading: "Chauffeurs privés par ville",
     defaultIntro: "Choisissez votre ville et votre véhicule. Chaque tarif fixe est par véhicule et inclut le chauffeur, le carburant, les péages et la climatisation.",
     morocco: "Maroc",
-    waMsg: (m, w) => `Bonjour, je souhaite réserver un chauffeur privé avec un(e) ${m} à ${w}. Pouvez-vous me confirmer le tarif fixe?`,
+    waMsg: (m, w) => `Bonjour, je souhaite réserver un chauffeur privé avec un(e) ${m} à ${w}. Pouvez-vous me confirmer la disponibilité ?`,
   },
   es: {
     kicker: (w) => `Chófer privado · ${w}`,
@@ -98,7 +98,7 @@ const FLEET_I18N: Record<
     defaultHeading: "Chófer privado por ciudad",
     defaultIntro: "Elija su ciudad y vehículo. Cada tarifa fija es por vehículo e incluye conductor, combustible, peajes y aire acondicionado.",
     morocco: "Marruecos",
-    waMsg: (m, w) => `¡Hola! Me gustaría reservar un chófer privado con un ${m} en ${w}. ¿Podrían confirmarme el precio fijo y la disponibilidad?`,
+    waMsg: (m, w) => `¡Hola! Me gustaría reservar un chófer privado con un ${m} en ${w}. ¿Podrían confirmarme la disponibilidad?`,
   },
   it: {
     kicker: (w) => `Autista privato · ${w}`,
@@ -114,7 +114,7 @@ const FLEET_I18N: Record<
     defaultHeading: "Autisti privati per città",
     defaultIntro: "Scegliete la vostra città e il veicolo. Ogni tariffa fissa è per auto e include autista, carburante, pedaggi e aria condizionata.",
     morocco: "Marocco",
-    waMsg: (m, w) => `Buongiorno! Vorrei prenotare un autista privato con un ${m} a ${w}. Potete confermarmi la tariffa fissa?`,
+    waMsg: (m, w) => `Buongiorno! Vorrei prenotare un autista privato con un ${m} a ${w}. Potete confermarmi la disponibilità?`,
   },
   de: {
     kicker: (w) => `Privatchauffeur · ${w}`,
@@ -130,7 +130,7 @@ const FLEET_I18N: Record<
     defaultHeading: "Privatchauffeur nach Stadt",
     defaultIntro: "Wählen Sie Ihre Stadt und Ihr Wunschfahrzeug. Jeder Festpreis gilt pro Fahrzeug inklusive Fahrer, Treibstoff, Maut und Klimaanlage.",
     morocco: "Marokko",
-    waMsg: (m, w) => `Guten Tag! Ich möchte einen Privatchauffeur mit einem ${m} in ${w} buchen. Können Sie mir den Festpreis und die Verfügbarkeit bestätigen?`,
+    waMsg: (m, w) => `Guten Tag! Ich möchte einen Privatchauffeur mit einem ${m} in ${w} buchen. Können Sie mir die Verfügbarkeit bestätigen?`,
   },
   ar: {
     kicker: (w) => `سائق خاص · ${w}`,
@@ -146,7 +146,7 @@ const FLEET_I18N: Record<
     defaultHeading: "خدمة سائق خاص حسب المدينة",
     defaultIntro: "اختر مدينتك وسيارتك المفضلة. جميع الأسعار ثابتة لكل سيارة وتشمل السائق، الوقود، رسوم الطرق السريعة والتكييف.",
     morocco: "المغرب",
-    waMsg: (m, w) => `السلام عليكم، أود حجز خدمة سائق خاص بسيارة ${m} في ${w}. هل يمكنكم تأكيد السعر الثابت والتوافر؟`,
+    waMsg: (m, w) => `السلام عليكم، أود حجز خدمة سائق خاص بسيارة ${m} في ${w}. هل يمكنكم تأكيد التوافر؟`,
   },
   pt: {
     kicker: (w) => `Motorista particular · ${w}`,
@@ -162,7 +162,7 @@ const FLEET_I18N: Record<
     defaultHeading: "Motoristas particulares por cidade",
     defaultIntro: "Escolha a sua cidade e veículo. Todos os preços fixos são por veículo e incluem motorista, combustível, portagens e ar condicionado.",
     morocco: "Marrocos",
-    waMsg: (m, w) => `Olá! Gostaria de reservar um motorista privado com um ${m} em ${w}. Poderiam confirmar a disponibilidade e o preço fixo?`,
+    waMsg: (m, w) => `Olá! Gostaria de reservar um motorista privado com um ${m} em ${w}. Poderiam confirmar a disponibilidade?`,
   },
   nl: {
     kicker: (w) => `Privé chauffeur · ${w}`,
@@ -178,7 +178,7 @@ const FLEET_I18N: Record<
     defaultHeading: "Privé chauffeurs per stad",
     defaultIntro: "Kies uw stad en gewenst voertuig. Elke vaste prijs is per voertuig inclusief chauffeur, brandstof, tolgelden en airconditioning.",
     morocco: "Marokko",
-    waMsg: (m, w) => `Hallo! Ik wil graag een privé chauffeur boeken met een ${m} in ${w}. Kunt u de beschikbaarheid en vaste prijs bevestigen?`,
+    waMsg: (m, w) => `Hallo! Ik wil graag een privé chauffeur boeken met een ${m} in ${w}. Kunt u de beschikbaarheid bevestigen?`,
   },
 };
 

@@ -170,8 +170,8 @@ const CONTENT: Record<
     viewTransfer: "Ver Tarifas",
     ctaH2: "¿Necesita un trayecto personalizado?",
     ctaP: "Conectamos cualquier riad, aeropuerto, hotel o campamento en Marruecos. Pida presupuesto en WhatsApp.",
-    ctaWa: "Pedir tarifa en WhatsApp",
-    waText: "¡Hola! Me gustaría cotizar un traslado entre ciudades en Marruecos",
+    ctaWa: "Reservar por WhatsApp",
+    waText: "¡Hola! Me gustaría reservar un traslado entre ciudades en Marruecos",
   },
   it: {
     title: `Trasferimenti Tra Città in Marocco — Prezzi Fissi`,
@@ -197,7 +197,7 @@ const CONTENT: Record<
     viewTransfer: "Vedi Tariffe",
     ctaH2: "Avete in programma un itinerario speciale?",
     ctaP: "Colleghiamo qualsiasi riad, hotel, aeroporto o accampamento nel Sahara. Richiedete il prezzo su WhatsApp.",
-    ctaWa: "Richiedi tariffa su WhatsApp",
+    ctaWa: "Prenota su WhatsApp",
     waText: "Buongiorno! Vorrei prenotare un collegamento tra città in Marocco",
   },
   de: {
@@ -224,8 +224,8 @@ const CONTENT: Record<
     viewTransfer: "Tarife ansehen",
     ctaH2: "Benötigen Sie eine individuelle Reiseroute?",
     ctaP: "Wir verbinden jedes Hotel, jeden Flughafen und jedes Wüstencamp in ganz Marokko. Direkte Preisauskunft auf WhatsApp.",
-    ctaWa: "Festpreis per WhatsApp anfragen",
-    waText: "Guten Tag! Ich interessiere mich für einen Stadt-zu-Stadt Transfer in Marokko",
+    ctaWa: "Per WhatsApp buchen",
+    waText: "Guten Tag! Ich möchte einen Transfer zwischen zwei Städten in Marokko buchen",
   },
   ar: {
     title: `خدمات التنقل الخاص والتوصيل بين المدن بالمغرب`,
@@ -251,8 +251,8 @@ const CONTENT: Record<
     viewTransfer: "عرض الأسعار",
     ctaH2: "هل لديك خط سير مخصص أو رحلة خاصة؟",
     ctaP: "نوفر التنقل بين أي فندق أو مطار أو مخيم صحراوي بالمغرب. احصل على عرض سعر ثابت وفوري عبر واتساب.",
-    ctaWa: "طلب سعر عبر واتساب",
-    waText: "السلام عليكم، أود الاستفسار عن رحلة وتوصيل بين المدن في المغرب",
+    ctaWa: "احجز عبر واتساب",
+    waText: "السلام عليكم، أود حجز رحلة خاصة بين المدن في المغرب",
   },
   pt: {
     title: `Viagens Entre Cidades em Marrocos — Preços Fixos`,
@@ -278,8 +278,8 @@ const CONTENT: Record<
     viewTransfer: "Ver Tarifas",
     ctaH2: "Precisa de um percurso personalizado?",
     ctaP: "Fazemos ligações entre qualquer riad, aeroporto, hotel ou acampamento no Saara. Fale connosco no WhatsApp.",
-    ctaWa: "Pedir cotação no WhatsApp",
-    waText: "Olá! Gostaria de consultar o preço para uma viagem entre cidades em Marrocos",
+    ctaWa: "Reservar no WhatsApp",
+    waText: "Olá! Gostaria de reservar uma viagem entre cidades em Marrocos",
   },
   nl: {
     title: `Stad naar Stad Transfers Marokko — Vaste All-In Tarieven`,
@@ -305,7 +305,7 @@ const CONTENT: Record<
     viewTransfer: "Tarieven Bekijken",
     ctaH2: "Heeft u een specifieke route in gedachten?",
     ctaP: "Wij verzorgen transfers tussen ieder hotel, vliegveld of woestijnkamp in Marokko. Vraag nu uw vaste prijs aan via WhatsApp.",
-    ctaWa: "Vaste prijs via WhatsApp aanvragen",
+    ctaWa: "Boek via WhatsApp",
     waText: "Hallo! Ik wil graag een transfer tussen steden boeken in Marokko",
   },
 };

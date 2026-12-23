@@ -70,7 +70,7 @@ export default function Content() {
         sub: "Fixed prices per vehicle for 150+ routes, with fuel, tolls and the driver included.",
         routeHref: "/calculator",
         routeLabel: "Open Price Calculator",
-        wa: "Hello! I read your private driver cost guide and would like a price for my trip.",
+        wa: "Hello! I read your private driver cost guide and would like to book a private driver.",
       }}
       related={[
         { href: "/blog/grand-taxi-vs-private-driver", img: "/img/cities/grand-taxi.jpg", tag: "Morocco Tips", title: "Grand Taxi vs Private Driver in Morocco", excerpt: "Price, comfort and safety compared.", date: "2026-11-06" },

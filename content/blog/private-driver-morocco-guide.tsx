@@ -74,7 +74,7 @@ export default function Content() {
         sub: `Your own car and English-speaking driver, from €${rak}. Pay on arrival in dollars, euros or dirhams.`,
         routeHref: "/private-driver",
         routeLabel: "Private Driver Prices",
-        wa: "Hello! I'm traveling from the US and I'd like a quote for a private driver in Morocco.",
+        wa: "Hello! I'm traveling from the US and I'd like to book a private driver in Morocco.",
       }}
       related={[
         { href: "/blog/driver-cost", img: "/img/cities/marrakech.jpg", tag: "Driver FAQ", title: "How Much Does a Private Driver Cost in Morocco?", excerpt: "Prices per route, per day and per vehicle.", date: "2026-10-28" },
