@@ -70,7 +70,7 @@ export default function CookiePage() {
             {"Questions?"}
           </h2>
           <p>
-            {"Contact us on WhatsApp — we reply within 15 minutes."}
+            {"Contact us on WhatsApp — we reply in minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I have a question about your policies.">

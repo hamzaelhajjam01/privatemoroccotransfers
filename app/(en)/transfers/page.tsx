@@ -215,7 +215,7 @@ export default function TransfersDirectoryPage() {
         <div className="container">
           <h2 className="heading-xl">Have a special transfer route in mind?</h2>
           <p>
-            Message us anytime on WhatsApp for a custom fixed price. We reply in under 2 hours.
+            Message us anytime on WhatsApp for a custom fixed price. We reply in minutes.
           </p>
           <div className="cta-buttons">
             <a

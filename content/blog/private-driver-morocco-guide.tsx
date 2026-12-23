@@ -187,7 +187,7 @@ export default function Content() {
       <h2>{"How to book a private driver"}</h2>
       <ol>
         <li>{"Send us your route, dates, number of travelers and luggage on WhatsApp, or use the price calculator."}</li>
-        <li>{"We reply, usually within 15 minutes, with a fixed price per vehicle."}</li>
+        <li>{"We reply, usually in minutes, with a fixed price per vehicle."}</li>
         <li>{"Confirm on WhatsApp, and we agree the pickup time and place with you."}</li>
         <li>{"Your driver meets you at the airport, hotel or riad, and you pay on arrival (or the balance, for multi-day trips)."}</li>
       </ol>

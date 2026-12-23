@@ -18,7 +18,7 @@ const faqLd = {
     "name": "How do I get a price?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 15 minutes."
+      "text": "Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price in minutes."
     }
   },
   {
@@ -180,7 +180,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price within 15 minutes."}
+                    {"Fill in the booking widget on our homepage or send us a WhatsApp message with your route, date, and number of passengers. We reply with a fixed all-inclusive price in minutes."}
                   </div>
                 </div>
                 <div className="faq-item">
@@ -365,7 +365,7 @@ export default function FaqPage() {
             {"Still have a question?"}
           </h2>
           <p>
-            {"Message us on WhatsApp — we respond within 15 minutes."}
+            {"Message us on WhatsApp — we respond in minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I have a question about booking a private driver in Morocco.">

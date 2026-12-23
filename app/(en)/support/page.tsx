@@ -128,7 +128,7 @@ export default function SupportPage() {
               {"Can't find your answer?"}
             </h2>
             <p style={{ color: "var(--grey-500)", marginTop: "12px" }}>
-              {"Our team responds on WhatsApp within 15 minutes — usually much faster."}
+              {"Our team responds on WhatsApp in minutes."}
             </p>
             <button className="btn btn-gold btn-lg mt-24" data-wa="Hello, I need support with my booking.">
               {"Message Us on WhatsApp"}

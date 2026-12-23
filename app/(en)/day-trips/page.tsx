@@ -411,7 +411,7 @@ export default function DayTripsPage() {
             {"Get a fixed price now"}
           </h2>
           <p>
-            {"No obligation, no payment needed. We reply within 15 minutes."}
+            {"No obligation, no payment needed. We reply in minutes."}
           </p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I need a private driver in Morocco.">

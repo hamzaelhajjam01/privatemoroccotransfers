@@ -21,7 +21,7 @@ export default function FrenchContactPage() {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label" style={{ color: "var(--gold)" }}>
-            Réponse en Moins de 15 Minutes sur WhatsApp
+            Réponse en Quelques Minutes sur WhatsApp
           </span>
           <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
             Réservez Votre

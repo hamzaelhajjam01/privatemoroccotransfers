@@ -31,7 +31,7 @@ const FAQ = [
   },
   {
     q: "How do I book a private driver?",
-    a: "Message us on WhatsApp with your route and dates. We reply within about 2 hours with a fixed price. No deposit is needed for trips under €500 — you pay your driver on arrival in EUR, MAD, USD or GBP.",
+    a: "Message us on WhatsApp with your route and dates. We reply in minutes with a fixed price. No deposit is needed for trips under €500 — you pay your driver on arrival in EUR, MAD, USD or GBP.",
   },
 ];
 
@@ -206,7 +206,7 @@ export default function PrivateDriverPage() {
       <section className="cta-band">
         <div className="container">
           <h2 className="heading-xl">{"Get your fixed price now"}</h2>
-          <p>{"No obligation, no payment needed. We reply within 15 minutes."}</p>
+          <p>{"No obligation, no payment needed. We reply in minutes."}</p>
           <div className="cta-buttons">
             <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book a private driver in Morocco.">
               {"Message Us on WhatsApp"}

@@ -240,7 +240,7 @@ export default function FrenchTransfersDirectoryPage() {
         <div className="container">
           <h2 className="heading-xl">Besoin d'un transfert sur mesure ?</h2>
           <p>
-            Notre équipe vous répond sur WhatsApp en moins de 15 minutes avec votre tarif fixe.
+            Notre équipe vous répond sur WhatsApp en quelques minutes avec votre tarif fixe.
           </p>
           <div className="cta-buttons">
             <a

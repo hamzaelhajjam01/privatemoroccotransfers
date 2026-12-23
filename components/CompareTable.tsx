@@ -23,7 +23,7 @@ const EN = {
     { label: "Free waiting if your flight is late", us: "Unlimited, however long it takes", budget: ["some", "Often time-limited"], taxi: ["no", "No"], shared: ["no", "Leaves on schedule"] },
     { label: "Know your driver before you land", us: "Name, photo, WhatsApp and plate number the evening before", budget: ["some", "Usually name and number"], taxi: ["no", "No"], shared: ["no", "No"] },
     { label: "Driver waits at arrivals with your name", us: "Included", budget: ["yes", "Included"], taxi: ["no", "You find them"], shared: ["no", "From the station"] },
-    { label: "Quick answers on WhatsApp", us: "Within 15 minutes", budget: ["some", "Often email or call centre"], taxi: ["no", "No booking"], shared: ["no", "Ticket office"] },
+    { label: "Quick answers on WhatsApp", us: "In minutes", budget: ["some", "Often email or call centre"], taxi: ["no", "No booking"], shared: ["no", "Ticket office"] },
     { label: "Free welcome pack", us: "Moroccan SIM card at airport pickups, water and snacks", budget: ["some", "Sometimes water"], taxi: ["no", "No"], shared: ["no", "No"] },
     { label: "Everything in one price", us: "Per vehicle: driver, fuel, tolls, luggage, waiting, child seats. Same price day or night", budget: ["some", "Extras may apply"], taxi: ["no", "Negotiated, can change"], shared: ["some", "Per seat, big luggage often extra"] },
     { label: "Free child seats", us: "As many as you need", budget: ["some", "Varies"], taxi: ["no", "Rarely"], shared: ["no", "No"] },

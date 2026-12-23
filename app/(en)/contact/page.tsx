@@ -5,7 +5,7 @@ import ConsentCheck from "@/components/ConsentCheck";
 
 export const metadata: Metadata = {
   title: { absolute: "Contact & Booking | Private Morocco Transfers" },
-  description: "Book a private driver in Morocco. Send your route and dates and get a fixed price on WhatsApp within 15 minutes. No payment needed to book.",
+  description: "Book a private driver in Morocco. Send your route and dates and get a fixed price on WhatsApp in minutes. No payment needed to book.",
   alternates: buildMultilingualAlternates("/contact", "en"),
 };
 
@@ -27,7 +27,7 @@ export default function ContactPage() {
           </div>
           <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
           <span className="section-label" style={{ color: "var(--gold)" }}>
-            {"We Reply in Under 2 Hours"}
+            {"We Reply in Minutes"}
           </span>
           <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
             {"Book Your"}
@@ -35,7 +35,7 @@ export default function ContactPage() {
             {"Private Driver"}
           </h1>
           <p className="hero-sub">
-            {"Fill in the form below and we'll confirm your fixed price on WhatsApp within 15 minutes. No payment needed to make a booking."}
+            {"Fill in the form below and we'll confirm your fixed price on WhatsApp in minutes. No payment needed to make a booking."}
           </p>
         </div>
       </div>
@@ -247,7 +247,7 @@ export default function ContactPage() {
                     {"Booking request sent!"}
                   </h3>
                   <p style={{ color: "var(--grey-700)", marginTop: "12px" }}>
-                    {"We'll confirm your fixed price on WhatsApp within 15 minutes."}
+                    {"We'll confirm your fixed price on WhatsApp in minutes."}
                   </p>
                   <Link href="/" className="btn btn-gold mt-40" style={{ display: "inline-flex" }}>
                     {"Back to Home"}
@@ -278,7 +278,7 @@ export default function ContactPage() {
                   {"contact@privatemoroccotransfers.com"}
                 </p>
                 <p style={{ fontSize: "0.8rem", color: "var(--grey-500)" }}>
-                  {"We reply within 2 hours"}
+                  {"We reply in minutes"}
                 </p>
               </div>
               <div style={{ borderTop: "1px solid var(--rule)", paddingTop: "24px", marginBottom: "32px" }}>
