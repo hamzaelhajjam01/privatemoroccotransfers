@@ -31,7 +31,7 @@ const COPY: Record<Lang, Copy> = {
 function Avatar({ r, size = 48 }: { r: Review; size?: number }) {
   if (r.photo) {
     // eslint-disable-next-line @next/next/no-img-element
-    return <img className="rev-avatar" src={r.photo} alt="" width={size} height={size} style={{ width: size, height: size }} loading="lazy" />;
+    return <img className="rev-avatar" src={r.photo} alt={`${r.name}, Google reviewer`} width={size} height={size} style={{ width: size, height: size }} loading="lazy" />;
   }
   return <span className="rev-avatar rev-initial" style={{ width: size, height: size }} aria-hidden="true">{r.name.charAt(0)}</span>;
 }

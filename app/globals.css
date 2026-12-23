@@ -1765,3 +1765,23 @@ main section.marquee {
   .cmp-table td .cmp-cell { text-align: right; justify-content: flex-end; }
   .cmp-table tbody tr td:last-child { border-bottom: 0; }
 }
+
+/* ── Homepage "Routes and prices" links (components/RouteLinks.tsx) ── */
+.rl-head { margin: 64px 0 24px; }
+.rl-head p { margin-top: 10px; font-size: 16px; color: var(--muted); }
+.rl-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px 32px; }
+.rl-group summary { list-style: none; pointer-events: none; padding-bottom: 10px; border-bottom: 1px solid var(--gold); }
+.rl-group summary::-webkit-details-marker { display: none; }
+.rl-group h3 { font-size: 18px; font-weight: 600; letter-spacing: -0.01em; }
+.rl-group ul { list-style: none; }
+.rl-group a { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 15px; line-height: 1.35; }
+.rl-group a:hover { color: var(--gold-deep); }
+.rl-group b { font-weight: 600; white-space: nowrap; }
+@media (max-width: 1023px) { .rl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) {
+  .rl-head { margin: 48px 0 12px; }
+  .rl-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .rl-group summary { pointer-events: auto; cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-color: var(--rule); }
+  .rl-group summary::after { content: "+"; font-size: 22px; line-height: 1; color: var(--gold-deep); }
+  .rl-group[open] summary::after { content: "–"; }
+}

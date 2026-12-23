@@ -11,6 +11,8 @@ import MostBookedSection from "@/components/MostBookedSection";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import LocationFields from "@/components/LocationFields";
 import RoutePriceTable from "@/components/RoutePriceTable";
+import RouteLinks from "@/components/RouteLinks";
+import routePrices from "@/content/route-prices.json";
 import CompareTable from "@/components/CompareTable";
 import TransferIncludes from "@/components/TransferIncludes";
 import HomeCarRental, { FEATURED_RENTAL_CARS } from "@/components/HomeCarRental";
@@ -21,9 +23,12 @@ const RENTAL_PRICES = RENTAL_CARS.map((c) => c.priceEur);
 const RENTAL_FROM_EUR = Math.min(...RENTAL_PRICES);
 const RENTAL_MAX_EUR = Math.max(...RENTAL_PRICES);
 
+/** Marrakech Airport to the medina, the cheapest airport pickup. */
+const AIRPORT_FROM_EUR = routePrices.find((r) => r.slug === "marrakech-airport-to-marrakech")?.price_sedan ?? 32;
+
 export const metadata: Metadata = {
-  title: { absolute: "Private Morocco Transfers – Private Driver & Airport Transfers" },
-  description: `Private Morocco Transfers: private drivers, airport transfers, and Marrakech car rental from €${RENTAL_FROM_EUR}/day (full insurance, unlimited km) across Morocco.`,
+  title: { absolute: "Morocco Airport Transfers & Private Driver | Fixed Prices" },
+  description: `Private transfers across Morocco at fixed prices. Airport pickups from €${AIRPORT_FROM_EUR} per car, city-to-city rides and day trips. Book on WhatsApp, free cancellation.`,
   alternates: {
     canonical: SITE_URL,
     languages: {
@@ -294,6 +299,11 @@ export default function Home() {
             <Link href="/blog/sahara-merzouga">{"Marrakech to the Sahara (Merzouga)"}</Link>
           </p>
           <TransferIncludes lang="en" />
+          <div className="rl-head">
+            <h2 className="heading-lg">{"Routes and prices"}</h2>
+            <p>{"Fixed price per car for 1–4 passengers, one way. Open a route for van and minibus prices."}</p>
+          </div>
+          <RouteLinks />
           <div style={{ display: "flex", gap: "16px", flexWrap: "wrap", marginTop: "36px" }}>
             <Link href="/transfers" className="btn btn-gold">
               {"Browse All 119 Route Prices"}

@@ -39,7 +39,7 @@ export default function ReviewSlides({ slides, readFull, showLabels, children }:
               {r.translatedFrom && <p className="rev-translated">{r.translatedFrom}</p>}
               <div className="rv2-who">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                {r.photo && <img className="rev-avatar" src={r.photo} alt="" width={64} height={64} style={{ width: 64, height: 64 }} loading="lazy" />}
+                {r.photo && <img className="rev-avatar" src={r.photo} alt={`${r.name}, Google reviewer`} width={64} height={64} style={{ width: 64, height: 64 }} loading="lazy" />}
                 <div>
                   <strong>{r.name}</strong>
                   {r.route && <span>{r.route}</span>}
