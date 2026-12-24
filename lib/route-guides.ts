@@ -31,6 +31,13 @@ const G: Record<string, RouteGuide> = {
     title: "Ouzoud Waterfalls day trip: route, boat rides and prices",
     excerpt: "155 km from Marrakech: private driver cost, Barbary macaques, raft rides and timing.",
   },
+  aitBenHaddou: {
+    href: "/blog/ait-ben-haddou-day-trip",
+    img: BLOG_IMAGES["ait-ben-haddou-day-trip"],
+    tag: "Day Trips",
+    title: "Aït Benhaddou & Ouarzazate day trip: route, stops and prices",
+    excerpt: "200 km over Tizi n'Tichka: full-day & one-way private driver rates, Telouet and film studios.",
+  },
   taghazout: {
     href: "/blog/agadir-to-taghazout-transfer",
     img: BLOG_IMAGES["agadir-to-taghazout-transfer"],
@@ -119,7 +126,8 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     : /taghazout|agadir|imsouane|paradise-valley/.test(s) ? G.taghazout
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara
     : /essaouira/.test(s) && /marrakech/.test(s) ? G.essaouira
-    : /imlil|ouarzazate|ait-ben|oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
+    : /ait-ben|ouarzazate/.test(s) ? G.aitBenHaddou
+    : /imlil|oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
     : /chefchaouen/.test(s) ? G.chefchaouen
     : /marrakech/.test(s) && /(^|-)fes(-|$)/.test(s) ? G.marrakechFes
     : /(^|-)fes(-|$)/.test(s) && !/airport/.test(s) ? G.fes

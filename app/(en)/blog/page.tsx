@@ -75,6 +75,28 @@ export default function BlogPage() {
       <section className="section">
         <div className="container">
           <div className="blog-grid">
+            <div className="blog-card" data-category="route">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["ait-ben-haddou-day-trip"]})` }}></div>
+              <span className="blog-tag">
+                {"Day Trips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/ait-ben-haddou-day-trip">
+                  {"Marrakech to Aït Benhaddou & Ouarzazate Day Trip: Private Driver Guide (2026)"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"200 km (~4h) over Tizi n'Tichka pass: €285 (3,140 MAD) return or €159 (1,749 MAD) one-way per vehicle, Telouet route and Ouarzazate studios."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-24"}
+                </span>
+                <span>
+                  {"9 min read"}
+                </span>
+              </div>
+            </div>
             <div className="blog-card" data-category="airport">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["agadir-to-taghazout-transfer"]})` }}></div>
               <span className="blog-tag">

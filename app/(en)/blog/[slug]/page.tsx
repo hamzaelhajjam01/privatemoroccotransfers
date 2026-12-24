@@ -21,6 +21,7 @@ import * as PrivateDriverMoroccoGuide from "@/content/blog/private-driver-morocc
 import * as MoroccoItineraryPrivateDriver from "@/content/blog/morocco-itinerary-private-driver";
 import * as OuzoudWaterfallsDayTrip from "@/content/blog/ouzoud-waterfalls-day-trip";
 import * as AgadirToTaghazoutTransfer from "@/content/blog/agadir-to-taghazout-transfer";
+import * as AitBenHaddouDayTrip from "@/content/blog/ait-ben-haddou-day-trip";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -41,6 +42,7 @@ const PAGES = {
   "morocco-itinerary-private-driver": MoroccoItineraryPrivateDriver,
   "ouzoud-waterfalls-day-trip": OuzoudWaterfallsDayTrip,
   "agadir-to-taghazout-transfer": AgadirToTaghazoutTransfer,
+  "ait-ben-haddou-day-trip": AitBenHaddouDayTrip,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -69,6 +71,7 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "morocco-itinerary-private-driver": { published: "2026-12-14", modified: "2026-12-14", section: "Route Guides" },
   "ouzoud-waterfalls-day-trip": { published: "2026-12-15", modified: "2026-12-15", section: "Day Trips" },
   "agadir-to-taghazout-transfer": { published: "2026-12-20", modified: "2026-12-21", section: "Airport Guides" },
+  "ait-ben-haddou-day-trip": { published: "2026-12-24", modified: "2026-12-24", section: "Day Trips" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

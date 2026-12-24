@@ -132,7 +132,9 @@ export default function Content() {
         {"The longest day trip and one of the most spectacular. The road crosses the High Atlas over the Tizi n'Tichka pass to Aït Benhaddou, a UNESCO-listed fortified village of earth and straw used as a set in many famous films. Continue to Ouarzazate for the Taourirt Kasbah or the film studios."}
       </p>
       <p>
-        {`About 200 km, around 4 hours each way, so start early. Full day €${DAY.benhaddou} per vehicle. Heading further? See our `}
+        {`About 200 km, around 4 hours each way, so start early. Full day €${DAY.benhaddou} per vehicle. Read our full `}
+        <Link href="/blog/ait-ben-haddou-day-trip">{"Marrakech to Aït Benhaddou & Ouarzazate day trip guide"}</Link>
+        {", or if heading further to the dunes, see our "}
         <Link href="/blog/sahara-merzouga">{"Marrakech to Merzouga guide"}</Link>
         {"."}
       </p>

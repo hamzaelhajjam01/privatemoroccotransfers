@@ -105,7 +105,7 @@ export default function DayTripsPage() {
               </div>
               <div className="listing-body">
                 <h3 className="listing-title">
-                  {"Essaouira from Marrakech"}
+                  <Link href="/blog/marrakech-essaouira">{"Essaouira from Marrakech"}</Link>
                 </h3>
                 <div className="listing-features">
                   <span className="feature-tag">
@@ -255,7 +255,7 @@ export default function DayTripsPage() {
               </div>
               <div className="listing-body">
                 <h3 className="listing-title">
-                  {"Ait Benhaddou & Ouarzazate"}
+                  <Link href="/blog/ait-ben-haddou-day-trip">{"Ait Benhaddou & Ouarzazate"}</Link>
                 </h3>
                 <div className="listing-features">
                   <span className="feature-tag">
