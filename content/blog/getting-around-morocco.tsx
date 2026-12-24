@@ -183,7 +183,7 @@ export default function Content() {
         <li>{"Buy tickets on the ONCF website or app, or at the station."}</li>
         <li>{"Stations are in the new towns, so you still need a taxi to reach a riad in the medina."}</li>
       </ul>
-      <p>{"The limit: the line ends in Marrakech. There is no train to Essaouira, Agadir, Ouarzazate, Chefchaouen or the Sahara."}</p>
+      <p>{"The limit: the line ends in Marrakech. There is no train to Essaouira, Ouarzazate, Chefchaouen or the Sahara, and none "}<Link href="/blog/marrakech-to-agadir">{"from Marrakech to Agadir"}</Link>{"."}</p>
 
       <h2>{"Coaches: CTM and Supratours"}</h2>
       <p>
@@ -199,7 +199,9 @@ export default function Content() {
         {" explains prices and when each makes sense."}
       </p>
       <p>
-        {"Inside cities, petit taxis carry up to three passengers. Their colour changes from city to city. Ask for the meter or agree the price before you set off, especially from airports and train stations. In Rabat and Casablanca, the tram is also an easy way to get around."}
+        {"Inside cities, petit taxis carry up to three passengers. Their colour changes from city to city. Ask for the meter or agree the price before you set off, especially from airports and train stations. Our "}
+        <Link href="/blog/taxi-in-marrakech">{"guide to taxis in Marrakech"}</Link>
+        {" lists fair prices. In Rabat and Casablanca, the tram is also an easy way to get around."}
       </p>
 
       <h2>{"Renting a car"}</h2>

@@ -22,6 +22,9 @@ import * as MoroccoItineraryPrivateDriver from "@/content/blog/morocco-itinerary
 import * as OuzoudWaterfallsDayTrip from "@/content/blog/ouzoud-waterfalls-day-trip";
 import * as AgadirToTaghazoutTransfer from "@/content/blog/agadir-to-taghazout-transfer";
 import * as AitBenHaddouDayTrip from "@/content/blog/ait-ben-haddou-day-trip";
+import * as MarrakechToAgadir from "@/content/blog/marrakech-to-agadir";
+import * as IsMoroccoSafe from "@/content/blog/is-morocco-safe";
+import * as TaxiInMarrakech from "@/content/blog/taxi-in-marrakech";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -43,6 +46,9 @@ const PAGES = {
   "ouzoud-waterfalls-day-trip": OuzoudWaterfallsDayTrip,
   "agadir-to-taghazout-transfer": AgadirToTaghazoutTransfer,
   "ait-ben-haddou-day-trip": AitBenHaddouDayTrip,
+  "marrakech-to-agadir": MarrakechToAgadir,
+  "is-morocco-safe": IsMoroccoSafe,
+  "taxi-in-marrakech": TaxiInMarrakech,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -57,7 +63,7 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "day-trips": { published: "2026-10-20", modified: "2026-11-26", section: "Day Trips" },
   "driver-cost": { published: "2026-10-28", modified: "2026-12-23", section: "Driver FAQ" },
   "grand-taxi-vs-private-driver": { published: "2026-11-06", modified: "2026-12-01", section: "Morocco Tips" },
-  "marrakech-essaouira": { published: "2026-11-01", modified: "2026-11-26", section: "Route Guides" },
+  "marrakech-essaouira": { published: "2026-11-01", modified: "2026-12-24", section: "Route Guides" },
   "sahara-merzouga": { published: "2026-10-15", modified: "2026-11-26", section: "Route Guides" },
   "getting-around-morocco": { published: "2026-11-06", modified: "2026-12-21", section: "Morocco Tips" },
   "fes-tanneries-guide": { published: "2026-11-06", modified: "2026-12-21", section: "Morocco Tips" },
@@ -72,6 +78,9 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "ouzoud-waterfalls-day-trip": { published: "2026-12-15", modified: "2026-12-15", section: "Day Trips" },
   "agadir-to-taghazout-transfer": { published: "2026-12-20", modified: "2026-12-21", section: "Airport Guides" },
   "ait-ben-haddou-day-trip": { published: "2026-12-24", modified: "2026-12-24", section: "Day Trips" },
+  "marrakech-to-agadir": { published: "2026-12-24", modified: "2026-12-24", section: "Route Guides" },
+  "is-morocco-safe": { published: "2026-12-24", modified: "2026-12-24", section: "Morocco Tips" },
+  "taxi-in-marrakech": { published: "2026-12-24", modified: "2026-12-24", section: "Morocco Tips" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

@@ -76,6 +76,72 @@ export default function BlogPage() {
         <div className="container">
           <div className="blog-grid">
             <div className="blog-card" data-category="route">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["marrakech-to-agadir"]})` }}></div>
+              <span className="blog-tag">
+                {"Route Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/marrakech-to-agadir">
+                  {"Marrakech to Agadir: Bus, Taxi or Private Driver?"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"240 km, about 3 hours and no train: coach, grand taxi, rental car and private driver compared."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-24"}
+                </span>
+                <span>
+                  {"6 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="tips">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["taxi-in-marrakech"]})` }}></div>
+              <span className="blog-tag">
+                {"Morocco Tips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/taxi-in-marrakech">
+                  {"Taxis in Marrakech: Fair Prices, Meters, Uber and Scams"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"What a ride should cost by day and at night, and how to avoid overpaying."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-24"}
+                </span>
+                <span>
+                  {"6 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="tips">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["is-morocco-safe"]})` }}></div>
+              <span className="blog-tag">
+                {"Morocco Tips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/is-morocco-safe">
+                  {"Is Morocco Safe to Visit? What Travellers Should Know"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"What official travel advice says, common scams, tips for women and families, and emergency numbers."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-24"}
+                </span>
+                <span>
+                  {"7 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="route">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["ait-ben-haddou-day-trip"]})` }}></div>
               <span className="blog-tag">
                 {"Day Trips"}

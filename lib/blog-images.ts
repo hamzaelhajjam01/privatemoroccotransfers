@@ -3,6 +3,9 @@
  * cards, post headers, Open Graph metadata, structured data, and route guides.
  */
 export const BLOG_IMAGES = {
+  "marrakech-to-agadir": "/img/cities/agadir.jpg",
+  "is-morocco-safe": "/img/cities/marrakech.jpg",
+  "taxi-in-marrakech": "/img/cities/grand-taxi.jpg",
   "ait-ben-haddou-day-trip": "/img/cities/ouarzazate.jpg",
   "agadir-to-taghazout-transfer": "/img/cities/taghazout.jpg",
   "ouzoud-waterfalls-day-trip": "/img/cities/ouzoud.jpg",

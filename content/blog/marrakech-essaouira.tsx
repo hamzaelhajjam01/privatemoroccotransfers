@@ -7,6 +7,7 @@ const r = (routeData as RoutePrice[]).find((x) => x.slug === "marrakech-to-essao
 const sedan = r?.price_sedan ?? 170;
 const van = r?.price_van ?? 200;
 const minibus = r?.price_minibus ?? 270;
+const airportPrice = (routeData as RoutePrice[]).find((x) => x.slug === "marrakech-airport-to-essaouira")?.price_sedan ?? 132;
 /** Full-day return excursion price, as listed on /day-trips. */
 const DAY_TRIP = 215;
 
@@ -95,7 +96,7 @@ export default function Content() {
         <Link href="/transfers/marrakech-to-essaouira">{"Marrakech to Essaouira private transfer"}</Link>
         {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle, not per person, and include fuel and tolls. Arriving by plane? The `}
         <Link href="/transfers/marrakech-airport-to-essaouira">{"Marrakech airport to Essaouira transfer"}</Link>
-        {" is the same price."}
+        {` costs €${airportPrice}, a little more than from the city.`}
       </p>
 
       <h2>{"Day trip or overnight?"}</h2>

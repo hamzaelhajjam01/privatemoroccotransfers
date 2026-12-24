@@ -45,6 +45,13 @@ const G: Record<string, RouteGuide> = {
     title: "Agadir Airport to Taghazout transfer: surf, taxi & prices",
     excerpt: "45 km from AGA: fixed sedan & van rates, surfboard space and coastal drop-offs.",
   },
+  marrakechAgadir: {
+    href: "/blog/marrakech-to-agadir",
+    img: BLOG_IMAGES["marrakech-to-agadir"],
+    tag: "Route Guides",
+    title: "Marrakech to Agadir: bus, taxi or private driver?",
+    excerpt: "240 km and no train: times, prices and the easiest way to travel.",
+  },
   essaouira: {
     href: "/blog/marrakech-essaouira",
     img: BLOG_IMAGES["marrakech-essaouira"],
@@ -123,6 +130,7 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     /agafay/.test(s) ? G.agafay
     : /ourika|setti-fatma/.test(s) ? G.ourika
     : /ouzoud/.test(s) ? G.ouzoud
+    : /marrakech/.test(s) && /agadir/.test(s) ? G.marrakechAgadir
     : /taghazout|agadir|imsouane|paradise-valley/.test(s) ? G.taghazout
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara
     : /essaouira/.test(s) && /marrakech/.test(s) ? G.essaouira

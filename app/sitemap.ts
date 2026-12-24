@@ -69,6 +69,9 @@ const BLOG_SLUGS = [
   "ouzoud-waterfalls-day-trip",
   "agadir-to-taghazout-transfer",
   "ait-ben-haddou-day-trip",
+  "marrakech-to-agadir",
+  "is-morocco-safe",
+  "taxi-in-marrakech",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -117,6 +120,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}/blog/${slug}`,
     lastModified:
       slug === "ait-ben-haddou-day-trip" ||
+      slug === "marrakech-to-agadir" ||
+      slug === "is-morocco-safe" ||
+      slug === "taxi-in-marrakech" ||
+      slug === "marrakech-essaouira" ||
       slug === "agadir-to-taghazout-transfer" ||
       slug === "fes-tanneries-guide" ||
       slug === "getting-around-morocco" ||

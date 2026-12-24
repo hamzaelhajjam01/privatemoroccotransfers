@@ -102,7 +102,9 @@ export default function Content() {
       </p>
       <p>
         {"To understand how Moroccan taxis work, see our "}
-        <Link href="/blog/grand-taxi-vs-private-driver">{"guide to grand taxis vs private drivers"}</Link>
+        <Link href="/blog/taxi-in-marrakech">{"guide to taxis in Marrakech"}</Link>
+        {", with fair prices, or our "}
+        <Link href="/blog/grand-taxi-vs-private-driver">{"comparison of grand taxis and private drivers"}</Link>
         {"."}
       </p>
 
