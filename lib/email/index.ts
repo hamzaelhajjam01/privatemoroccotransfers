@@ -1,5 +1,5 @@
 import { Resend } from "resend";
-import { generateQuoteEmailHtml, QuoteLeadData } from "./templates/quote-email";
+import { quoteEmail, QuoteLeadData } from "./templates/quote-email";
 import { generateAdminAlertHtml } from "./templates/admin-alert";
 import { SUPPORT_EMAIL } from "@/lib/site";
 import { cancelLink, scheduleFollowUp } from "./follow-up";
@@ -35,16 +35,13 @@ export async function processLead(lead: QuoteLeadData) {
   let customerSent = false;
   let adminSent = false;
 
-  // 1. Send Luxury HTML Quote to Customer
+  // 1. Send the quote to the customer, in the language of the page they used
   try {
-    const routeName = lead.quote?.route || "Morocco Private Transfer";
-    const priceText = lead.quote?.priceEUR ? ` (€${lead.quote.priceEUR})` : "";
     const { data, error } = await resend.emails.send({
       from: fromEmail,
       to: [lead.email],
       replyTo: SUPPORT_EMAIL,
-      subject: `Your Quote: ${routeName}${priceText} — Private Morocco Transfers`,
-      html: generateQuoteEmailHtml(lead),
+      ...quoteEmail(lead),
     });
     if (error) throw new Error(`${error.name}: ${error.message}`);
     customerSent = true;
@@ -71,7 +68,7 @@ export async function processLead(lead: QuoteLeadData) {
       from: fromEmail,
       to: adminEmails,
       replyTo: lead.email,
-      subject: `🔔 New Quote Lead: ${lead.name || "Traveler"} — ${lead.quote?.route || "Transfer"} (€${lead.quote?.priceEUR || 0})`,
+      subject: `🔔 New Quote Lead: ${lead.name || "Traveler"} — ${lead.quote?.route || "Transfer"} (${lead.quote?.priceEUR ? `€${lead.quote.priceEUR}` : "no price shown"})`,
       html: generateAdminAlertHtml(lead, followUpId ? cancelLink(followUpId) : undefined),
     });
     if (error) throw new Error(`${error.name}: ${error.message}`);

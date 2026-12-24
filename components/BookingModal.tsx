@@ -438,6 +438,7 @@ export default function BookingModal() {
   const quote = {
     route: route || undefined,
     priceEUR: price,
+    extra: req.rental && price && rentalCalc?.deliveryMad ? `+ ${rentalCalc.deliveryMad} ${ru.delivery}` : undefined,
     trip: message,
     when: req.rental
       ? [rentalForm.start, rentalForm.end].filter(Boolean).join(" → ") || undefined

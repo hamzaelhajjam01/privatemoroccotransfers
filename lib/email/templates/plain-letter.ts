@@ -2,7 +2,7 @@ import { SITE_URL, SITE_NAME, WHATSAPP_NUMBER } from "@/lib/site";
 import { LANGUAGES, type LanguageCode } from "@/lib/i18n";
 import { esc } from "./escape";
 
-export type LetterBlock = string | { rows: [label: string, value: string][] };
+export type LetterBlock = string | { rows: [label: string, value: string][] } | { title: string; items: string[] };
 
 /** A short, personal-looking email: paragraphs, an optional price list and one WhatsApp button. */
 export function letter(lang: LanguageCode, blocks: LetterBlock[], button: { label: string; href: string }, small: string) {
@@ -18,6 +18,14 @@ ${blocks
   .map((b) =>
     typeof b === "string"
       ? `<p ${p}>${esc(b)}</p>`
+      : "items" in b
+      ? `<p style="margin:0 0 6px;font-size:16px;line-height:1.6;font-weight:700;color:#1f1f1f;">${esc(b.title)}</p>
+<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse;margin:0 0 16px;">${b.items
+          .map(
+            (item) =>
+              `<tr><td style="width:24px;padding:4px 0;vertical-align:top;font-size:16px;line-height:1.5;color:#7a5c23;text-align:${align};">✓</td><td style="padding:4px 0;font-size:16px;line-height:1.5;color:#1f1f1f;text-align:${align};">${esc(item)}</td></tr>`,
+          )
+          .join("")}</table>`
       : `<table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;border-collapse:collapse;margin:0 0 16px;">${b.rows
           .map(
             ([label, value]) =>
@@ -33,7 +41,7 @@ ${blocks
 </body>
 </html>`;
   const text = [
-    ...blocks.map((b) => (typeof b === "string" ? b : b.rows.map(([l, v]) => `- ${l}: ${v}`).join("\n"))),
+    ...blocks.map((b) => (typeof b === "string" ? b : "items" in b ? [b.title, ...b.items.map((i) => `- ${i}`)].join("\n") : b.rows.map(([l, v]) => `- ${l}: ${v}`).join("\n"))),
     `${button.label}: ${button.href}`,
     small,
     `${SITE_NAME}\nWhatsApp: +${WHATSAPP_NUMBER}\n${SITE_URL}`,

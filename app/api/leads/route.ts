@@ -115,6 +115,7 @@ export async function POST(req: Request) {
         comfort: clean(rawQuote.comfort, 40) || undefined,
         when: clean(rawQuote.when, 60) || undefined,
         priceEUR: bounded(rawQuote.priceEUR, 20000),
+        extra: clean(rawQuote.extra, 60) || undefined,
       }
     : null;
 

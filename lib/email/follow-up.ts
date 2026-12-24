@@ -34,7 +34,7 @@ export function followUpEmail(lead: QuoteLeadData) {
     subject: fill(t.remindSubject, v),
     ...letter(
       lang,
-      [fill(t.hello, v), fill(t.remindIntro, v), fill(t.remindPrice, v), t.remindBook],
+      [fill(t.hello, v), fill(t.remindIntro, v), fill(t.remindPrice, v), { title: t.perksTitle, items: t.perks }, t.custom, t.remindBook],
       { label: t.button, href: whatsappUrl(fill(t.waRemind, v)) },
       t.remindLast,
     ),

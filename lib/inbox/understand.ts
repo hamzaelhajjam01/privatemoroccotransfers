@@ -11,7 +11,12 @@ import { LOCALIZED_PLACES, getLocalizedPlace, type LanguageCode } from "@/lib/i1
  */
 export type Reading =
   | { reply: false; reason: string }
-  | { reply: true; lang: LanguageCode; route?: RouteRecord };
+  | { reply: true; lang: LanguageCode; route?: RouteRecord; rental?: boolean };
+
+/** Asking for a rental car, in any of the 8 languages (text already passed through normalise). */
+const RENTAL =
+  /\b(?:rent(?:al|als|ing)?|hire (?:a|the) (?:car|suv|4x4)|car hire|self.?drive|location (?:de |d )?(?:une )?voitures?|en location|louer|alquil\w*|noleggi\w*|mietwagen|mieten|leihwagen|alug\w*|huurauto\w*|huren)\b|كراء|تأجير|استئجار|إيجار/;
+const WITH_DRIVER = /\b(?:with (?:a |your |private )*(?:driver|chauffeur)|avec (?:un )?chauffeur|con (?:un )?(?:conductor|chofer|autista)|mit fahrer|com motorista|met (?:een )?chauffeur)\b|مع سائق/;
 
 /** Lowercase, no accents, no quoted earlier messages, single spaces. Arabic letters are kept. */
 export function normalise(text: string): string {
@@ -275,5 +280,7 @@ export function readEnquiry(subject: string, body: string): Reading {
   if (!TRAVEL.test(text) || !(place || MOROCCO.test(text))) return { reply: false, reason: "not clearly a travel enquiry" };
   const lang = detectLang(text);
   // Read the subject and the message separately: "Marrakech" ending one must not join the start of the other.
-  return { reply: true, lang, route: findRoute(`${normalise(subject)} . ${normalise(body)}`, lang) };
+  const route = findRoute(`${normalise(subject)} . ${normalise(body)}`, lang);
+  const all = `${normalise(subject)} . ${normalise(body)}`;
+  return { reply: true, lang, route, rental: !route && RENTAL.test(all) && !WITH_DRIVER.test(all) };
 }

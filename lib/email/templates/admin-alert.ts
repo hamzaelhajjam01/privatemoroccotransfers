@@ -25,7 +25,7 @@ export function generateAdminAlertHtml(lead: QuoteLeadData, stopReminderUrl?: st
   <div style="max-width: 580px; margin: 0 auto; background: #ffffff; border-radius: 10px; border: 1px solid #e4e4e7; overflow: hidden;">
     <div style="background: #18181b; padding: 20px 24px; color: #ffffff;">
       <span style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: #d6b67e; font-weight: 600;">NEW WEBSITE LEAD</span>
-      <h2 style="margin: 4px 0 0; font-size: 18px; color: #d6b67e; font-weight: 700;">Trip Quote: ${route} (€${priceEur})</h2>
+      <h2 style="margin: 4px 0 0; font-size: 18px; color: #d6b67e; font-weight: 700;">Trip Quote: ${route} (${priceEur ? `€${priceEur}` : "no price shown"})</h2>
     </div>
 
     <div style="padding: 24px;">
@@ -60,7 +60,7 @@ export function generateAdminAlertHtml(lead: QuoteLeadData, stopReminderUrl?: st
         </tr>
         <tr>
           <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Fixed Price:</td>
-          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; color: #b45309; font-weight: 700; font-size: 18px;">€${priceEur}</td>
+          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; color: #b45309; font-weight: 700; font-size: 18px;">${priceEur ? `€${priceEur}` : "No price shown"}</td>
         </tr>
         <tr>
           <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Vehicle:</td>

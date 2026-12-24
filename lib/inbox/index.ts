@@ -1,3 +1,6 @@
+import { open } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { Resend } from "resend";
 import { SUPPORT_EMAIL, whatsappUrl } from "@/lib/site";
 import { AUTO_TEXTS, fill, greetingName } from "@/lib/email/auto-texts";
@@ -79,7 +82,7 @@ export function headerProblem(source: string, from: string): string | undefined 
 }
 
 export function buildReply(reading: Extract<Reading, { reply: true }>, senderName: string | undefined, subject: string | null) {
-  const { lang, route } = reading;
+  const { lang, route, rental } = reading;
   const t = AUTO_TEXTS[lang];
   const v = {
     name: greetingName(senderName),
@@ -102,12 +105,28 @@ export function buildReply(reading: Extract<Reading, { reply: true }>, senderNam
   } else {
     blocks.push(t.replyNoPrice);
   }
+  // The benefits belong to trips with a driver; a rental car comes without one.
+  if (!rental) blocks.push({ title: t.perksTitle, items: t.perks }, t.custom);
   blocks.push(t.needed, t.whatsapp);
   const s = (subject || "").replace(/[\r\n]+/g, " ").trim().slice(0, 200);
   return {
     subject: /^re:/i.test(s) ? s : `Re: ${s || "Private Morocco Transfers"}`,
     ...letter(lang, blocks, { label: t.button, href: whatsappUrl(fill(route ? t.waReply : t.waGeneral, v)) }, t.auto),
   };
+}
+
+/**
+ * The host runs the site as two processes side by side. Creating this file succeeds in only one
+ * of them, so an email that both are looking at is still answered once.
+ */
+async function claim(uid: number): Promise<boolean> {
+  try {
+    await (await open(join(tmpdir(), `pmt-inbox-${uid}`), "wx")).close();
+    return true;
+  } catch (err) {
+    if ((err as NodeJS.ErrnoException).code === "EEXIST") return false;
+    throw err;
+  }
 }
 
 // In-memory only: the flag on the message is what really prevents a second reply.
@@ -144,6 +163,8 @@ async function handle(box: string, m: Message, mode: "send" | "draft"): Promise<
   const now = Date.now();
   sentToday = sentToday.filter((t) => now - t < 24 * 3600_000);
   if (sentToday.length >= MAX_PER_DAY) return "daily limit reached";
+
+  if (!(await claim(m.uid))) return "handled by the other process";
 
   // Mark first, then answer: if marking fails we stay silent rather than risk answering twice.
   const marked = await json<Message>(`${folder}/${m.uid}`, { method: "PATCH", body: { addFlags: [FLAG] } });
