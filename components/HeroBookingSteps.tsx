@@ -14,6 +14,7 @@ import { BOOKING_EXTRAS, BOOKING_T } from "./booking-i18n";
 import Icon from "./Icon";
 import CountUp from "./CountUp";
 import ConsentCheck, { consentText } from "./ConsentCheck";
+import { MAIL_TIP } from "@/lib/mail-tip";
 
 export const HERO_STEPS_EVENT = "pmt:hero-steps";
 export type HeroStepsRequest = {
@@ -277,7 +278,10 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
             <form className="hb-mail" onSubmit={sendMail} noValidate>
               <label className="field-label" htmlFor="hb-email">{s.emailTitle} · {s.emailSub}</label>
               {mail === "done" ? (
-                <p className="hb-done"><Check /> {s.quickDone}</p>
+                <div role="status">
+                  <p className="hb-done"><Check /> {s.quickDone}</p>
+                  <p className="hb-mail-tip">{MAIL_TIP[lang]}</p>
+                </div>
               ) : (
                 <div className="hb-mail-row">
                   <input

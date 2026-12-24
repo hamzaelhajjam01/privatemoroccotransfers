@@ -8,6 +8,7 @@ import { TRIP_FINDER_TRANSLATIONS } from "./i18n";
 import ROUTE_PRICES from "../../content/route-prices.json";
 import { isAdVisit, trackWhatsAppLead } from "../../lib/site";
 import { CURRENCIES, EUR_RATE } from "../../lib/currency";
+import { MAIL_TIP } from "../../lib/mail-tip";
 import { RENTAL_CARS, RENTAL_MIN_DAYS, RENTAL_DELIVERY_OUTSIDE_MAD } from "../../content/rental-cars";
 import { TRIP_FINDER_EXTRA } from "./i18n-extra";
 
@@ -623,7 +624,7 @@ function bindMail(el,q){
       await submitLead(lead);
       track("quiz_email_submit",{price:Math.round(q.price),trip:S.type,consent:ok.checked});
       trackWhatsAppLead({label:"Trip Finder: email quote",route:q.route,value:Math.round(q.price),currency:"EUR"});
-      f.innerHTML=`<div class="mail-ok"><i></i><div><b>${T.result.thanksMsg(name, email)}</b>${ok.checked?`<span>${T.result.consentConfirmed}</span>`:""}</div></div>`;
+      f.innerHTML=`<div class="mail-ok"><i></i><div><b>${T.result.thanksMsg(name, email)}</b><span class="mail-tip">${MAIL_TIP[LANG]||MAIL_TIP.en}</span>${ok.checked?`<span>${T.result.consentConfirmed}</span>`:""}</div></div>`;
       G&&G.fromTo(f.firstChild,{opacity:0,y:8},{opacity:1,y:0,duration:.6,ease:"expo.out"});
     }catch(err){
       btn.disabled=false; btn.firstChild.textContent=T.result.emailBtn;

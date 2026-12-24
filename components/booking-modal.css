@@ -216,6 +216,7 @@ html.bk-lock, html.bk-lock body { overflow: hidden; }
 .bk-spin { display: inline-block; width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: bk-rot .7s linear infinite; vertical-align: -3px; }
 
 /* Success */
+.bk-mail-tip { margin: 6px 0 0; font-size: 14px; line-height: 1.5; }
 .bk-sent { position: relative; align-items: center; text-align: center; padding: 40px 28px 28px; gap: 12px; }
 .bk-x-corner { position: absolute; top: 18px; inset-inline-end: 18px; margin: 0; }
 .bk-sent-ico { display: grid; place-items: center; width: 60px; height: 60px; background: var(--bk-gold); color: #000; }

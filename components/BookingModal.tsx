@@ -31,6 +31,7 @@ import { BOOKING_EXTRAS, BOOKING_T } from "./booking-i18n";
 import ConsentCheck, { consentText } from "./ConsentCheck";
 import { RENTAL_UI } from "@/lib/rental-i18n";
 import type { LanguageCode } from "@/lib/i18n";
+import { MAIL_TIP } from "@/lib/mail-tip";
 import Icon from "./Icon";
 
 const isEmail = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
@@ -889,7 +890,10 @@ export default function BookingModal() {
               <form className="bk-quick" onSubmit={submitQuick} noValidate>
                 <label htmlFor="bk-quick-email" className="bk-quick-label">{s.quickLabel}</label>
                 {quickState === "done" ? (
-                  <p className="bk-quick-done"><Check /> {s.quickDone}</p>
+                  <div role="status">
+                    <p className="bk-quick-done"><Check /> {s.quickDone}</p>
+                    <p className="bk-mail-tip">{MAIL_TIP[lang]}</p>
+                  </div>
                 ) : (
                   <div className="bk-quick-row">
                     <input
@@ -989,6 +993,7 @@ export default function BookingModal() {
             <div className="bk-sent-ico" aria-hidden="true"><Check size={28} /></div>
             <h2 id="bk-title" className="bk-title">{s.successTitle}</h2>
             <p className="bk-sub">{s.successText}</p>
+            <p className="bk-mail-tip">{MAIL_TIP[lang]}</p>
             <div className="bk-sent-wa">
               <p>{s.successWa}</p>
               <a

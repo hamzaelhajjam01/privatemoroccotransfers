@@ -1483,6 +1483,7 @@ html, body { overflow-x: clip; }
 .booking-widget .field-input.is-invalid { animation: bw-shake .35s ease-in-out; }
 .hb-opt { transition: transform .18s, box-shadow .18s, border-color .18s; }
 .hb-opt:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+.hb-mail-tip { margin: 6px 0 0; font-size: 14px; line-height: 1.5; }
 .hb-done { animation: bw-fade-up .3s ease-out; }
 .hb-done svg { animation: bw-pop .35s ease-out .05s both; }
 @media (prefers-reduced-motion: reduce) {

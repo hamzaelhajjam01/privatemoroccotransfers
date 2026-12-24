@@ -195,6 +195,7 @@
 .tf .mail-ok i::after{content:"";width:12px;height:6px;border-left:2px solid var(--copper-hi);border-bottom:2px solid var(--copper-hi);transform:rotate(-45deg) translate(1px,-2px)}
 .tf .mail-ok b{display:block;font-weight:400;font-size:19px}
 .tf .mail-ok span{color:var(--grey);font-size:14px}
+.tf .mail-ok .mail-tip{display:block;margin-top:6px}
 .tf .or{display:flex;align-items:center;gap:12px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
 .tf .or::before,.tf .or::after{content:"";flex:1;height:1px;background:var(--line)}
 @media (max-width:520px){.tf .mail-f{grid-template-columns:1fr}}

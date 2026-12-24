@@ -4,7 +4,6 @@ import type { LanguageCode } from "@/lib/i18n";
 export type QuoteTexts = {
   subject: string;
   subjectNoPrice: string;
-  tagline: string;
   intro: string;
   introRental: string;
   request: string;
@@ -23,7 +22,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   en: {
     subject: "Your quote: {route}",
     subjectNoPrice: "We received your request: {route}",
-    tagline: "Private driver in Morocco",
     intro: "Here is the fixed price you asked for.",
     introRental: "Here is the fixed price for your rental car.",
     request: "Your request",
@@ -40,7 +38,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   fr: {
     subject: "Votre devis : {route}",
     subjectNoPrice: "Nous avons bien reçu votre demande : {route}",
-    tagline: "Chauffeur privé au Maroc",
     intro: "Voici le prix fixe que vous avez demandé.",
     introRental: "Voici le prix fixe de votre voiture de location.",
     request: "Votre demande",
@@ -57,7 +54,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   es: {
     subject: "Su presupuesto: {route}",
     subjectNoPrice: "Hemos recibido su solicitud: {route}",
-    tagline: "Conductor privado en Marruecos",
     intro: "Este es el precio fijo que nos ha pedido.",
     introRental: "Este es el precio fijo de su coche de alquiler.",
     request: "Su solicitud",
@@ -74,7 +70,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   it: {
     subject: "Il suo preventivo: {route}",
     subjectNoPrice: "Abbiamo ricevuto la sua richiesta: {route}",
-    tagline: "Autista privato in Marocco",
     intro: "Ecco il prezzo fisso che ci ha chiesto.",
     introRental: "Ecco il prezzo fisso della sua auto a noleggio.",
     request: "La sua richiesta",
@@ -91,7 +86,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   de: {
     subject: "Ihr Angebot: {route}",
     subjectNoPrice: "Wir haben Ihre Anfrage erhalten: {route}",
-    tagline: "Privatfahrer in Marokko",
     intro: "Hier ist der gewünschte Festpreis.",
     introRental: "Hier ist der Festpreis für Ihren Mietwagen.",
     request: "Ihre Anfrage",
@@ -108,7 +102,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   pt: {
     subject: "O seu orçamento: {route}",
     subjectNoPrice: "Recebemos o seu pedido: {route}",
-    tagline: "Motorista privado em Marrocos",
     intro: "Este é o preço fixo que nos pediu.",
     introRental: "Este é o preço fixo do seu carro de aluguer.",
     request: "O seu pedido",
@@ -125,7 +118,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   nl: {
     subject: "Uw offerte: {route}",
     subjectNoPrice: "We hebben uw aanvraag ontvangen: {route}",
-    tagline: "Privéchauffeur in Marokko",
     intro: "Dit is de vaste prijs die u heeft aangevraagd.",
     introRental: "Dit is de vaste prijs voor uw huurauto.",
     request: "Uw aanvraag",
@@ -142,7 +134,6 @@ export const QUOTE_TEXTS: Record<LanguageCode, QuoteTexts> = {
   ar: {
     subject: "عرض السعر الخاص بك: {route}",
     subjectNoPrice: "لقد وصلنا طلبك: {route}",
-    tagline: "سائق خاص في المغرب",
     intro: "هذا هو السعر الثابت الذي طلبته.",
     introRental: "هذا هو السعر الثابت لسيارة الكراء.",
     request: "طلبك",
