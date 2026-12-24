@@ -2,6 +2,7 @@ import { Resend } from "resend";
 import { generateQuoteEmailHtml, QuoteLeadData } from "./templates/quote-email";
 import { generateAdminAlertHtml } from "./templates/admin-alert";
 import { SUPPORT_EMAIL } from "@/lib/site";
+import { cancelLink, scheduleFollowUp } from "./follow-up";
 
 export type { QuoteLeadData };
 
@@ -53,14 +54,25 @@ export async function processLead(lead: QuoteLeadData) {
     results.customerEmailError = (err as Error)?.message || String(err);
   }
 
-  // 2. Send Lead Alert to Admin
+  // 2. Schedule the single reminder (24 h later). A failure here never affects the quote itself.
+  let followUpId: string | undefined;
+  if (customerSent) {
+    try {
+      followUpId = await scheduleFollowUp(resend, fromEmail, lead);
+      results.followUpId = followUpId;
+    } catch (err: unknown) {
+      console.error("[email] Failed to schedule the reminder:", err);
+    }
+  }
+
+  // 3. Send Lead Alert to Admin
   try {
     const { data, error } = await resend.emails.send({
       from: fromEmail,
       to: adminEmails,
       replyTo: lead.email,
       subject: `🔔 New Quote Lead: ${lead.name || "Traveler"} — ${lead.quote?.route || "Transfer"} (€${lead.quote?.priceEUR || 0})`,
-      html: generateAdminAlertHtml(lead),
+      html: generateAdminAlertHtml(lead, followUpId ? cancelLink(followUpId) : undefined),
     });
     if (error) throw new Error(`${error.name}: ${error.message}`);
     adminSent = true;
@@ -75,7 +87,7 @@ export async function processLead(lead: QuoteLeadData) {
     console.error("[email] No email sent for this lead:", JSON.stringify(lead));
   }
 
-  // 3. Add to Resend Audience if marketing consent was granted
+  // 4. Add to Resend Audience if marketing consent was granted
   if (lead.marketingConsent && audienceId) {
     try {
       const nameParts = (lead.name || "").trim().split(/\s+/);

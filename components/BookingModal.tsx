@@ -473,7 +473,7 @@ export default function BookingModal() {
     setFormError("");
     setStatus("sending");
     try {
-      await postLead({ name: form.name, email: form.email, phone: form.phone, message: form.trip, source: "booking_popup_email" });
+      await postLead({ name: form.name, email: form.email, phone: form.phone, message: form.trip, source: req?.rental ? "booking_popup_rental" : "booking_popup_email" });
       saveContact({ name: form.name, email: form.email, phone: form.phone });
       track("Booking popup: email request", true);
       setView("sent");
@@ -491,7 +491,7 @@ export default function BookingModal() {
     }
     setQuickState("sending");
     try {
-      await postLead({ email: quick, name: form.name, message, source: "booking_popup_quote" });
+      await postLead({ email: quick, name: form.name, message, source: req?.rental ? "booking_popup_rental" : "booking_popup_quote" });
       saveContact({ name: form.name, email: quick, phone: form.phone });
       track("Booking popup: email me this quote", true);
       setQuickState("done");

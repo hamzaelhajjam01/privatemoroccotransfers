@@ -1,7 +1,7 @@
 import { QuoteLeadData } from "./quote-email";
 import { esc, num } from "./escape";
 
-export function generateAdminAlertHtml(lead: QuoteLeadData): string {
+export function generateAdminAlertHtml(lead: QuoteLeadData, stopReminderUrl?: string): string {
   // Everything below comes from the visitor's browser: escape text and force numbers to be numbers.
   const name = esc(lead.name || "Anonymous Traveler");
   const phone = lead.phone ? esc(lead.phone) : "";
@@ -93,6 +93,10 @@ export function generateAdminAlertHtml(lead: QuoteLeadData): string {
           Reply to Customer Directly
         </a>
       </div>
+      ${stopReminderUrl ? `<p style="margin: 20px 0 0; font-size: 13px; line-height: 1.5; color: #71717a; text-align: center;">
+        The client gets one reminder in 24 hours. Already booked?
+        <a href="${esc(stopReminderUrl)}" style="color: #2563eb;">Don't send the reminder</a>
+      </p>` : ""}
     </div>
 
     <div style="background: #fafafa; padding: 12px 24px; border-top: 1px solid #e4e4e7; font-size: 12px; color: #71717a; text-align: center;">

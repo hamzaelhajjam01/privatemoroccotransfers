@@ -606,7 +606,7 @@ function vehicle(car,tier,fresh){ if(!W) return; W.showCar(car,carInfo(car,tier)
 /* ---------- email quote + marketing consent ---------- */
 const isEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 async function submitLead(lead){
-  const res=await fetch(LEAD_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...lead,source:"trip_finder_3d",page:location.pathname,fromAd:isAdVisit()})});
+  const res=await fetch(LEAD_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({source:"trip_finder_3d",...lead,page:location.pathname,fromAd:isAdVisit()})});
   if(!res.ok) throw {code:"http_"+res.status};
 }
 function bindMail(el,q){
@@ -618,7 +618,7 @@ function bindMail(el,q){
     if(!isEmail(email)){em.setAttribute("aria-invalid","true");msg.className="mail-msg err";msg.textContent=T.result.emailErrorInvalid;em.focus();return;}
     btn.disabled=true; btn.firstChild.textContent=T.result.emailSending;
     const lead={name,email,marketingConsent:ok.checked,consentText:ok.checked?T.result.consentText:null,createdAt:new Date().toISOString(),
-      quote:q.lead,...(q.note?{message:q.note}:{})};
+      quote:q.lead,...(q.note?{message:q.note}:{}),...(q.rentalLead?{source:"trip_finder_rental"}:{})};
     try{
       await submitLead(lead);
       track("quiz_email_submit",{price:Math.round(q.price),trip:S.type,consent:ok.checked});
@@ -900,7 +900,7 @@ function showResult(q,quiet){
     title=X.rental.resultTitle; priceLabel=X.rental.yourPrice; sub=X.rental.resultSub(q.days,fmt(q.perDay));
     rows=[[X.rental.car,`${q.car} · ${q.cat}`],[X.rental.dates,`${dates} · ${X.rental.days(q.days)}`],[X.rental.delivery,`${q.place} · ${q.fee?fmt(q.fee):X.rental.free}`]];
     badges=X.rental.includes; fine=X.rental.fine;
-    q.lead={trip:X.rental.tripName,route:q.place,vehicle:q.car,comfort:q.cat,when:`${dates} (${X.rental.days(q.days)})`,priceEUR:Math.round(q.price)}; q.note="";
+    q.lead={trip:X.rental.tripName,route:q.place,vehicle:q.car,comfort:q.cat,when:`${dates} (${X.rental.days(q.days)})`,priceEUR:Math.round(q.price)}; q.note=""; q.rentalLead=true;
   } else {
     const extra=[];
     if(q.ret) extra.push(`• ${X.returnTrip}${S.date2?": "+fmtDate(S.date2):""}`);
