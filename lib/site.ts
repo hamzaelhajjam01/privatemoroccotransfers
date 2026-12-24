@@ -162,32 +162,44 @@ export function whatsappUrl(message: string) {
 }
 
 const AD_VISIT_KEY = "pmt_ad";
+/** Google Ads counts a lead up to 30 days after the ad click. */
+const AD_WINDOW_SECONDS = 30 * 24 * 60 * 60;
+
+/** Google's own ad-click cookies (set by the Google tag) show a client who clicked an ad earlier and came back. */
+function hasRecentAdClickCookie(): boolean {
+  const now = Date.now() / 1000;
+  return document.cookie.split(";").some((part) => {
+    const time = /^\s*_gcl_(?:aw|gb|ag)=.*?(?:GCL\.|\$i|%24i)(\d{10})(?!\d)/.exec(part)?.[1];
+    return !!time && now - Number(time) < AD_WINDOW_SECONDS;
+  });
+}
 
 /**
- * True when this visit started from a Google ad (Google adds gclid/gbraid/wbraid to the landing URL).
- * Only a yes/no flag is kept, for this tab only; the click ID itself is never stored.
+ * True when the visitor came from a Google ad: in this visit (Google adds gclid/gbraid/wbraid to the landing URL)
+ * or in the last 30 days. We only keep a yes/no flag for this tab; the click ID itself is never stored by us.
  */
 export function isAdVisit(): boolean {
   if (typeof window === "undefined") return false;
   const fromAd = /[?&](gclid|gbraid|wbraid)=[^&]/.test(window.location.search);
   try {
     if (fromAd) sessionStorage.setItem(AD_VISIT_KEY, "1");
-    return fromAd || sessionStorage.getItem(AD_VISIT_KEY) === "1";
+    return fromAd || sessionStorage.getItem(AD_VISIT_KEY) === "1" || hasRecentAdClickCookie();
   } catch {
     return fromAd;
   }
 }
 
 /**
- * Short booking reference so leads can be matched across WhatsApp, email and the agency.
- * PMT-1224-K4QZ, or PMT-A1224-K4QZ when the visitor came from a Google ad. The client sees it, so the mark stays neutral.
+ * Short booking reference (PMT-1224-K4QZ) to match a booking to its Google Ads lead.
+ * Only clients who came from a Google ad get one; everyone else gets "" and sees no ref.
  */
 export function newBookingRef(): string {
+  if (!isAdVisit()) return "";
   const d = new Date();
   const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
   let r = "";
   for (let i = 0; i < 4; i++) r += chars[Math.floor(Math.random() * chars.length)];
-  return `PMT-${isAdVisit() ? "A" : ""}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${r}`;
+  return `PMT-${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${r}`;
 }
 
 export type LeadDetails = {
@@ -197,7 +209,7 @@ export type LeadDetails = {
   currency?: string;
   /** Count it as a Google Ads lead: only for real enquiries (trip date given, email sent, or call). */
   qualified?: boolean;
-  /** Booking reference shown in the message (PMT-…); sent as transaction_id so leads can be matched to bookings. */
+  /** Booking reference shown in the message (PMT-…, Google ad clients only); sent as transaction_id so leads can be matched to bookings. */
   ref?: string;
 };
 

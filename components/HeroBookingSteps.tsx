@@ -113,7 +113,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
     if (d.name.trim()) lines.push(`${s.name}: ${d.name.trim()}`);
     const cut = base.lastIndexOf("\n\n");
     const body = lines.length ? (cut > 0 ? `${base.slice(0, cut)}\n${lines.join("\n")}${base.slice(cut)}` : `${base}\n${lines.join("\n")}`) : base;
-    return `${body}\n\nRef: ${ref}`;
+    return ref ? `${body}\n\nRef: ${ref}` : body;
   }, [req, d, child, ret, canReturn, leg, ref, s, x]);
 
   if (!req) return <div ref={box} className="hb" hidden />;
