@@ -78,6 +78,14 @@ export function generateAdminAlertHtml(lead: QuoteLeadData): string {
           <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Source:</td>
           <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5;">${esc(lead.source || "trip_finder")}</td>
         </tr>
+        <tr>
+          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Page:</td>
+          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5;">${esc(lead.page || "Unknown")}</td>
+        </tr>
+        <tr>
+          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5; font-weight: 600;">Google Ads:</td>
+          <td style="padding: 8px 0; border-bottom: 1px solid #f4f4f5;">${lead.fromAd === undefined ? "Unknown" : lead.fromAd ? "YES" : "No"}</td>
+        </tr>
       </table>
 
       <div style="text-align: center; margin-top: 24px;">

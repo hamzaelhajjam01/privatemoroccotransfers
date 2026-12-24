@@ -19,6 +19,10 @@ export type QuoteLeadData = {
     priceEUR?: number;
   } | null;
   source?: string;
+  /** Page the request was sent from, e.g. /transfers/marrakech-to-essaouira (team email only). */
+  page?: string;
+  /** Visit started from a Google ad (team email only, never shown to the customer). */
+  fromAd?: boolean;
   /** Phone / WhatsApp number left in the booking popup (optional). */
   phone?: string;
   /** Free-text trip details from the booking popup (optional). */

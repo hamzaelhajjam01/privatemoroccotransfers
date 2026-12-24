@@ -7,7 +7,7 @@
  * so it works on every route without per-page wiring.
  */
 import { useEffect } from "react";
-import { openWhatsApp, trackWhatsAppLead, type RentalInfo } from "@/lib/site";
+import { isAdVisit, openWhatsApp, trackWhatsAppLead, type RentalInfo } from "@/lib/site";
 import { HERO_STEPS_EVENT, type HeroStepsRequest } from "./HeroBookingSteps";
 
 const val = (root: ParentNode, sel: string) =>
@@ -33,6 +33,8 @@ function emailLead(root: ParentNode, d: { email: string; name?: string; phone?: 
       phone: d.phone || undefined,
       message: d.message,
       source: d.source,
+      page: window.location.pathname,
+      fromAd: isAdVisit(),
       quote: d.route ? { route: d.route } : null,
       marketingConsent: optIn,
       consentText: optIn ? c?.dataset.consentText || null : null,
@@ -162,6 +164,11 @@ function showWidgetErrors(form: HTMLFormElement, fields: HTMLInputElement[], mes
 }
 
 export default function SiteScripts() {
+  // Remember on the landing page that this visit came from a Google ad, before navigation drops the URL parameters.
+  useEffect(() => {
+    isAdVisit();
+  }, []);
+
   useEffect(() => {
     function onClick(e: MouseEvent) {
       const t = e.target as HTMLElement;

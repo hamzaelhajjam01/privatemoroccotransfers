@@ -6,7 +6,7 @@ import * as THREE from "three";
 import { gsap } from "gsap";
 import { TRIP_FINDER_TRANSLATIONS } from "./i18n";
 import ROUTE_PRICES from "../../content/route-prices.json";
-import { trackWhatsAppLead } from "../../lib/site";
+import { isAdVisit, trackWhatsAppLead } from "../../lib/site";
 import { CURRENCIES, EUR_RATE } from "../../lib/currency";
 import { RENTAL_CARS, RENTAL_MIN_DAYS, RENTAL_DELIVERY_OUTSIDE_MAD } from "../../content/rental-cars";
 import { TRIP_FINDER_EXTRA } from "./i18n-extra";
@@ -606,7 +606,7 @@ function vehicle(car,tier,fresh){ if(!W) return; W.showCar(car,carInfo(car,tier)
 /* ---------- email quote + marketing consent ---------- */
 const isEmail=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 async function submitLead(lead){
-  const res=await fetch(LEAD_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...lead,source:"trip_finder_3d"})});
+  const res=await fetch(LEAD_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({...lead,source:"trip_finder_3d",page:location.pathname,fromAd:isAdVisit()})});
   if(!res.ok) throw {code:"http_"+res.status};
 }
 function bindMail(el,q){

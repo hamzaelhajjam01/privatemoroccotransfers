@@ -161,6 +161,35 @@ export function whatsappUrl(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
+const AD_VISIT_KEY = "pmt_ad";
+
+/**
+ * True when this visit started from a Google ad (Google adds gclid/gbraid/wbraid to the landing URL).
+ * Only a yes/no flag is kept, for this tab only; the click ID itself is never stored.
+ */
+export function isAdVisit(): boolean {
+  if (typeof window === "undefined") return false;
+  const fromAd = /[?&](gclid|gbraid|wbraid)=[^&]/.test(window.location.search);
+  try {
+    if (fromAd) sessionStorage.setItem(AD_VISIT_KEY, "1");
+    return fromAd || sessionStorage.getItem(AD_VISIT_KEY) === "1";
+  } catch {
+    return fromAd;
+  }
+}
+
+/**
+ * Short booking reference so leads can be matched across WhatsApp, email and the agency.
+ * PMT-1224-K4QZ, or PMT-A1224-K4QZ when the visitor came from a Google ad. The client sees it, so the mark stays neutral.
+ */
+export function newBookingRef(): string {
+  const d = new Date();
+  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  let r = "";
+  for (let i = 0; i < 4; i++) r += chars[Math.floor(Math.random() * chars.length)];
+  return `PMT-${isAdVisit() ? "A" : ""}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${r}`;
+}
+
 export type LeadDetails = {
   route?: string;
   label?: string;

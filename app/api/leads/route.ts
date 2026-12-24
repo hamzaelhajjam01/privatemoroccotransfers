@@ -119,6 +119,7 @@ export async function POST(req: Request) {
     : null;
 
   const source = String(body.source ?? "trip_finder");
+  const page = String(body.page ?? "");
   const lead: QuoteLeadData = {
     name: clean(body.name, 80),
     email,
@@ -127,6 +128,8 @@ export async function POST(req: Request) {
     createdAt: new Date().toISOString(),
     quote,
     source: /^[a-z0-9_]{1,40}$/i.test(source) ? source : "unknown",
+    page: /^\/[\w\-/%]{0,150}$/.test(page) ? page : undefined,
+    fromAd: typeof body.fromAd === "boolean" ? body.fromAd : undefined,
     phone: typeof body.phone === "string" ? body.phone.replace(/[^\d+()\s-]/g, "").slice(0, 30) || undefined : undefined,
     message: typeof body.message === "string" ? cleanMultiline(body.message, 1500) || undefined : undefined,
   };

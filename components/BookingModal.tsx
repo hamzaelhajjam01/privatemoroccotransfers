@@ -22,6 +22,8 @@ import {
   PHONE_DISPLAY,
   PHONE_E164,
   WHATSAPP_NUMBER,
+  isAdVisit,
+  newBookingRef,
   trackWhatsAppLead,
   whatsappUrl,
 } from "@/lib/site";
@@ -174,14 +176,6 @@ const NO_EXTRAS: Extras = { child: false, ret: false, notes: "" };
 const roundTripTotal = (oneWay: number) => Math.round(oneWay * 1.95);
 /** Message already asks for a round trip (price table "Round trip" tab, calculator…). */
 const ROUND_TRIP = /round[\s-]?trip|aller[\s-]retour|ida y vuelta|andata e ritorno|hin- und r[üu]ck|ذهاب وعودة|ida e volta|retourrit|\bretour\b/i;
-/** Short booking reference so leads can be matched across WhatsApp, email and the agency. */
-function newRef(): string {
-  const d = new Date();
-  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-  let r = "";
-  for (let i = 0; i < 4; i++) r += chars[Math.floor(Math.random() * chars.length)];
-  return `PMT-${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${r}`;
-}
 type RentalPlace = "marrakech" | "airport" | "other";
 type RentalForm = { start: string; end: string; time: string; place: RentalPlace; city: string };
 const NO_RENTAL: RentalForm = { start: "", end: "", time: "", place: "marrakech", city: "" };
@@ -255,7 +249,7 @@ export default function BookingModal() {
       setCopied(false);
       setDetails(NO_DETAILS);
       setExtras(NO_EXTRAS);
-      setRef(newRef());
+      setRef(newBookingRef());
       setRentalForm(NO_RENTAL);
       setDetailsOpen(false);
       const c = readContact();
@@ -318,8 +312,8 @@ export default function BookingModal() {
 
   const s = BOOKING_T[lang] || BOOKING_T.en;
   const x = BOOKING_EXTRAS[lang] || BOOKING_EXTRAS.en;
-  /** "Ref: PMT-1209-K4QZ · en · /transfers/…" closes every message. */
-  const refLine = ref ? `Ref: ${ref} · ${lang} · ${typeof window !== "undefined" ? window.location.pathname : ""}` : "";
+  /** "Ref: PMT-1209-K4QZ" closes every message. */
+  const refLine = ref ? `Ref: ${ref}` : "";
   const ru = RENTAL_UI[lang as LanguageCode] || RENTAL_UI.en;
 
   /** The WhatsApp/QR/email message: the CTA's text plus any trip details the visitor added. */
@@ -457,7 +451,7 @@ export default function BookingModal() {
     const res = await fetch("/api/leads", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ createdAt: new Date().toISOString(), marketingConsent: false, quote, ...body }),
+      body: JSON.stringify({ createdAt: new Date().toISOString(), marketingConsent: false, quote, page: window.location.pathname, fromAd: isAdVisit(), ...body }),
     });
     if (!res.ok) throw new Error(String(res.status));
   }

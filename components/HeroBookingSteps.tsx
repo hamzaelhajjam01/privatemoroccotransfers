@@ -9,7 +9,7 @@
  */
 import { useEffect, useMemo, useRef, useState } from "react";
 import qrcode from "qrcode-generator";
-import { PHONE_DISPLAY, PHONE_E164, WHATSAPP_NUMBER, trackWhatsAppLead, whatsappUrl } from "@/lib/site";
+import { PHONE_DISPLAY, PHONE_E164, WHATSAPP_NUMBER, isAdVisit, newBookingRef, trackWhatsAppLead, whatsappUrl } from "@/lib/site";
 import { BOOKING_EXTRAS, BOOKING_T } from "./booking-i18n";
 import Icon from "./Icon";
 import CountUp from "./CountUp";
@@ -30,13 +30,6 @@ const AIRPORT = /airport|a[ée]roport|aeropuerto|aeroporto|flughafen|luchthaven|
 const isEmail = (v: string) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
 const roundTrip = (oneWay: number) => Math.round(oneWay * 1.95);
 
-function newRef(): string {
-  const d = new Date();
-  const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-  let r = "";
-  for (let i = 0; i < 4; i++) r += chars[Math.floor(Math.random() * chars.length)];
-  return `PMT-${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${r}`;
-}
 
 function Qr({ text }: { text: string }) {
   const svg = useMemo(() => {
@@ -83,7 +76,7 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
       setReq(r);
       setStep(2);
       setD((v) => ({ ...v, date: r.date }));
-      setRef((old) => old || newRef());
+      setRef((old) => old || newBookingRef());
       setTouch(window.matchMedia("(pointer: coarse)").matches);
       setMail("idle");
     };
@@ -120,8 +113,8 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
     if (d.name.trim()) lines.push(`${s.name}: ${d.name.trim()}`);
     const cut = base.lastIndexOf("\n\n");
     const body = lines.length ? (cut > 0 ? `${base.slice(0, cut)}\n${lines.join("\n")}${base.slice(cut)}` : `${base}\n${lines.join("\n")}`) : base;
-    return `${body}\n\nRef: ${ref} · ${lang} · ${typeof window !== "undefined" ? window.location.pathname : "/"}`;
-  }, [req, d, child, ret, canReturn, leg, ref, lang, s, x]);
+    return `${body}\n\nRef: ${ref}`;
+  }, [req, d, child, ret, canReturn, leg, ref, s, x]);
 
   if (!req) return <div ref={box} className="hb" hidden />;
 
@@ -152,6 +145,8 @@ export default function HeroBookingSteps({ lang }: { lang: string }) {
           name: d.name,
           message,
           source: "hero_steps_quote",
+          page: window.location.pathname,
+          fromAd: isAdVisit(),
         }),
       });
       if (!res.ok) throw new Error(String(res.status));
