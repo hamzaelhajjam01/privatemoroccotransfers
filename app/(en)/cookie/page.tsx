@@ -10,6 +10,14 @@ export const metadata: Metadata = {
   },
 };
 
+const COOKIES = [
+  { name: "_ga", service: "Google Analytics", use: "tells visitors apart so visits can be counted.", kept: "2 years" },
+  { name: "_ga_ followed by a code", service: "Google Analytics", use: "keep track of your current visit.", kept: "2 years" },
+  { name: "_gcl_au", service: "Google Ads", use: "measures how well our ads work.", kept: "90 days" },
+  { name: "_gcl_aw, _gcl_gb, _gcl_ag", service: "Google Ads", use: "remember that you clicked one of our ads. Only set if you came from an ad.", kept: "90 days" },
+  { name: "_gcl_ls", service: "Google Ads", use: "a copy of the ad click information, saved in your browser's storage instead of a cookie.", kept: "90 days" },
+];
+
 export default function CookiePage() {
   return (
     <>
@@ -47,13 +55,40 @@ export default function CookiePage() {
               {"Cookies We Use"}
             </h2>
             <p>
-              {"We use a single preference cookie to remember whether you've accepted our cookie banner. We do not use tracking, advertising or analytics cookies."}
+              {"We use Google Analytics to count visits and see which pages people use, and Google Ads to measure whether our ads lead to enquiries and to show relevant ads. These cookies are set by Google's tags on our website:"}
+            </p>
+            <ul style={{ listStyle: "disc", paddingInlineStart: "20px" }}>
+              {COOKIES.map((c) => (
+                <li key={c.name}>
+                  <strong>{c.name}</strong>{` (${c.service}): ${c.use} Kept for up to ${c.kept}.`}
+                </li>
+              ))}
+            </ul>
+            <p>
+              {"If you accept, Google may also set or read cookies on its own domains, such as doubleclick.net and google.com. "}
+              <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener" style={{ textDecoration: "underline" }}>
+                {"How Google uses cookies"}
+              </a>
             </p>
             <h2>
-              {"Managing Cookies"}
+              {"What We Save in Your Browser"}
             </h2>
             <p>
-              {"You can disable cookies in your browser settings at any time. Note that disabling cookies may affect some site functionality."}
+              {"We also save a few things in your browser's own storage so the website works: your cookie choice, the currency you picked, whether you closed the offer bar and, if you ask for a quote by email, your contact details so you don't have to type them again. If you arrive from a Google ad and have not declined, we note that until you close the tab, so we can add a booking reference to your message."}
+            </p>
+            <h2>
+              {"Your Choice"}
+            </h2>
+            <p>
+              {"In the EU/EEA, the UK and Switzerland, Google cookies stay off until you accept them. In other countries they are on until you decline. If you decline, we delete the Google cookies listed above from this website. Google then only receives basic signals without cookies, for example that a page was opened."}
+            </p>
+            <p>
+              {"You can change your choice at any time with the button below, or with the \"Cookie settings\" link at the bottom of every page. You can also delete or block cookies in your browser settings."}
+            </p>
+            <p>
+              <button type="button" className="btn btn-black no-ring" data-cookie-settings="">
+                {"Cookie settings"}
+              </button>
             </p>
             <h2>
               {"Changes to This Policy"}

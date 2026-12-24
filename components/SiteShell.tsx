@@ -14,6 +14,7 @@ import { SITE_URL, WHATSAPP_NUMBER, SOCIAL_LINKS, GBP_URL } from "@/lib/site";
 import "@/app/globals.css";
 import "@/components/booking-modal.css";
 import type { LanguageCode } from "@/lib/i18n";
+import { CONSENT_ACCEPTED, CONSENT_DECLINED, CONSENT_KEY, CONSENT_REQUIRED_REGIONS, consentState } from "@/lib/consent";
 
 const interTight = Inter_Tight({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-inter-tight" });
 // Plex Mono is monospaced: a monospaced stand-in (same letter widths) keeps lines from re-wrapping
@@ -206,12 +207,22 @@ export default function SiteShell({ lang, children }: { lang: LanguageCode; chil
         </Script>
         {/* Google tags (GTM, Analytics, Ads) are ~550 KB and block the phone for ~0.8 s,
             so they load on the visitor's first scroll, tap or key press (or after 15 s).
-            gtag() is defined straight away, so events sent before that are queued, not lost. */}
+            gtag() is defined straight away, so events sent before that are queued, not lost.
+            Consent Mode v2 comes first: Google cookies are off in the EU/EEA, UK and Switzerland until
+            the visitor accepts, and on elsewhere; a saved choice from the cookie banner always wins. */}
         <Script id="google-tags" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             window.gtag = gtag;
+            gtag('consent', 'default', ${JSON.stringify({ ...consentState("denied"), region: CONSENT_REQUIRED_REGIONS })});
+            gtag('consent', 'default', ${JSON.stringify(consentState("granted"))});
+            gtag('set', 'ads_data_redaction', true);
+            try {
+              var choice = localStorage.getItem('${CONSENT_KEY}');
+              if (choice === '${CONSENT_ACCEPTED}') gtag('consent', 'update', ${JSON.stringify(consentState("granted"))});
+              if (choice === '${CONSENT_DECLINED}') gtag('consent', 'update', ${JSON.stringify(consentState("denied"))});
+            } catch (e) {}
             gtag('js', new Date());
             gtag('config', 'G-8GZHQFFZ4Z', { page_path: window.location.pathname });
             gtag('config', 'AW-587649176');
@@ -247,7 +258,7 @@ export default function SiteShell({ lang, children }: { lang: LanguageCode; chil
           <Footer lang={lang} />
         </FooterGate>
         <WhatsAppFloat />
-        <CookieBanner />
+        <CookieBanner lang={lang} />
         <SiteScripts />
         <LazyBackgrounds />
         <BookingModal />

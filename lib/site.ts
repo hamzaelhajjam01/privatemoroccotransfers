@@ -1,3 +1,5 @@
+import { AD_VISIT_KEY, CONSENT_DECLINED, savedConsent } from "./consent";
+
 /** Site-wide settings. Set NEXT_PUBLIC_WHATSAPP_NUMBER in .env.local (digits only, with country code). */
 export const SITE_NAME = "Private Morocco Transfers";
 export const SITE_URL = "https://www.privatemoroccotransfers.com";
@@ -161,7 +163,6 @@ export function whatsappUrl(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 
-const AD_VISIT_KEY = "pmt_ad";
 /** Google Ads counts a lead up to 30 days after the ad click. */
 const AD_WINDOW_SECONDS = 30 * 24 * 60 * 60;
 
@@ -177,10 +178,12 @@ function hasRecentAdClickCookie(): boolean {
 /**
  * True when the visitor came from a Google ad: in this visit (Google adds gclid/gbraid/wbraid to the landing URL)
  * or in the last 30 days. We only keep a yes/no flag for this tab; the click ID itself is never stored by us.
+ * Visitors who declined cookies: only the current page URL is checked, nothing is saved or read.
  */
 export function isAdVisit(): boolean {
   if (typeof window === "undefined") return false;
   const fromAd = /[?&](gclid|gbraid|wbraid)=[^&]/.test(window.location.search);
+  if (savedConsent() === CONSENT_DECLINED) return fromAd;
   try {
     if (fromAd) sessionStorage.setItem(AD_VISIT_KEY, "1");
     return fromAd || sessionStorage.getItem(AD_VISIT_KEY) === "1" || hasRecentAdClickCookie();

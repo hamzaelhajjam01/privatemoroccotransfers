@@ -28,6 +28,7 @@ const FOOTER_I18N: Record<
     terms: string;
     privacy: string;
     cookies: string;
+    cookieSettings: string;
     cancellation: string;
     support: string;
   }
@@ -54,6 +55,7 @@ const FOOTER_I18N: Record<
     terms: "Terms",
     privacy: "Privacy",
     cookies: "Cookies",
+    cookieSettings: "Cookie settings",
     cancellation: "Cancellation",
     support: "Support",
   },
@@ -79,6 +81,7 @@ const FOOTER_I18N: Record<
     terms: "Conditions",
     privacy: "Confidentialité",
     cookies: "Cookies",
+    cookieSettings: "Paramètres des cookies",
     cancellation: "Annulation",
     support: "Support",
   },
@@ -104,6 +107,7 @@ const FOOTER_I18N: Record<
     terms: "Términos",
     privacy: "Privacidad",
     cookies: "Cookies",
+    cookieSettings: "Configurar cookies",
     cancellation: "Cancelación",
     support: "Soporte",
   },
@@ -129,6 +133,7 @@ const FOOTER_I18N: Record<
     terms: "Termini",
     privacy: "Privacy",
     cookies: "Cookie",
+    cookieSettings: "Impostazioni cookie",
     cancellation: "Cancellazione",
     support: "Assistenza",
   },
@@ -154,6 +159,7 @@ const FOOTER_I18N: Record<
     terms: "AGB",
     privacy: "Datenschutz",
     cookies: "Cookies",
+    cookieSettings: "Cookie-Einstellungen",
     cancellation: "Stornierung",
     support: "Hilfe",
   },
@@ -179,6 +185,7 @@ const FOOTER_I18N: Record<
     terms: "الشروط",
     privacy: "الخصوصية",
     cookies: "ملفات تعريف الارتباط",
+    cookieSettings: "إعدادات ملفات تعريف الارتباط",
     cancellation: "سياسة الإلغاء",
     support: "الدعم الفني",
   },
@@ -204,6 +211,7 @@ const FOOTER_I18N: Record<
     terms: "Termos",
     privacy: "Privacidade",
     cookies: "Cookies",
+    cookieSettings: "Definições de cookies",
     cancellation: "Cancelamento",
     support: "Apoio ao Cliente",
   },
@@ -229,6 +237,7 @@ const FOOTER_I18N: Record<
     terms: "Voorwaarden",
     privacy: "Privacy",
     cookies: "Cookies",
+    cookieSettings: "Cookie-instellingen",
     cancellation: "Annuleren",
     support: "Klantenservice",
   },
@@ -394,6 +403,10 @@ export default function Footer({ lang }: { lang: LanguageCode }) {
           <Link href="/terms">{t.terms}</Link>
           <Link href="/privacy">{t.privacy}</Link>
           <Link href="/cookie">{t.cookies}</Link>
+          {/* Opens the cookie banner again (components/CookieBanner.tsx). */}
+          <button type="button" className="footer-link-btn" data-cookie-settings="">
+            {t.cookieSettings}
+          </button>
           <Link href="/cancellation">{t.cancellation}</Link>
           <Link href="/support">{t.support}</Link>
         </div>
