@@ -25,6 +25,8 @@ import * as AitBenHaddouDayTrip from "@/content/blog/ait-ben-haddou-day-trip";
 import * as MarrakechToAgadir from "@/content/blog/marrakech-to-agadir";
 import * as IsMoroccoSafe from "@/content/blog/is-morocco-safe";
 import * as TaxiInMarrakech from "@/content/blog/taxi-in-marrakech";
+import * as BestTimeToVisitMorocco from "@/content/blog/best-time-to-visit-morocco";
+import * as TippingInMorocco from "@/content/blog/tipping-in-morocco";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -49,6 +51,8 @@ const PAGES = {
   "marrakech-to-agadir": MarrakechToAgadir,
   "is-morocco-safe": IsMoroccoSafe,
   "taxi-in-marrakech": TaxiInMarrakech,
+  "best-time-to-visit-morocco": BestTimeToVisitMorocco,
+  "tipping-in-morocco": TippingInMorocco,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -81,6 +85,8 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "marrakech-to-agadir": { published: "2026-12-24", modified: "2026-12-24", section: "Route Guides" },
   "is-morocco-safe": { published: "2026-12-24", modified: "2026-12-24", section: "Morocco Tips" },
   "taxi-in-marrakech": { published: "2026-12-24", modified: "2026-12-24", section: "Morocco Tips" },
+  "best-time-to-visit-morocco": { published: "2026-12-25", modified: "2026-12-25", section: "Morocco Tips" },
+  "tipping-in-morocco": { published: "2026-12-25", modified: "2026-12-25", section: "Morocco Tips" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

@@ -172,7 +172,11 @@ export default function Content() {
       <h2>{"Tips for day trips from Marrakech"}</h2>
       <ul>
         <li>{"Start early, around 8 am, to avoid the midday heat and the tour buses."}</li>
-        <li>{"Bring cash in dirhams for lunch, entrance fees and local guides."}</li>
+        <li>
+          {"Bring cash in dirhams for lunch, entrance fees and local guides. Our "}
+          <Link href="/blog/tipping-in-morocco">{"tipping guide"}</Link>
+          {" lists the usual amounts."}
+        </li>
         <li>{"Wear good shoes for Ouzoud, Ourika and Imlil, where paths can be steep and wet."}</li>
         <li>{"Bring a warm layer for the mountains and Agafay evenings, even in spring."}</li>
       </ul>

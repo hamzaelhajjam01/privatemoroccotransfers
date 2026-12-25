@@ -72,12 +72,14 @@ const BLOG_SLUGS = [
   "marrakech-to-agadir",
   "is-morocco-safe",
   "taxi-in-marrakech",
+  "best-time-to-visit-morocco",
+  "tipping-in-morocco",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-24");
+  const TODAY = new Date("2026-12-25");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
@@ -119,6 +121,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
     lastModified:
+      slug === "best-time-to-visit-morocco" ||
+      slug === "tipping-in-morocco" ||
       slug === "ait-ben-haddou-day-trip" ||
       slug === "marrakech-to-agadir" ||
       slug === "is-morocco-safe" ||

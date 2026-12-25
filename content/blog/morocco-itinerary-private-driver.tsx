@@ -167,13 +167,17 @@ export default function Content() {
       <h2>{"What's included vs. excluded with a private driver"}</h2>
       <ul>
         <li><strong>{"Included: "}</strong>{"Modern air-conditioned vehicle (sedan, Mercedes Vito-class van or minibus), licensed English- and French-speaking driver, all fuel, highway tolls, luggage handling, pickup/drop-off at hotels or riads and the driver's overnight board on multi-day trips."}</li>
-        <li><strong>{"Excluded (you choose your own level): "}</strong>{"Your hotels/riads, desert camp stays, lunches/drinks, monument tickets and optional local medina walking guides. Ask us for suggested mid-range or luxury riad pairings if you want recommendations."}</li>
+        <li><strong>{"Excluded (you choose your own level): "}</strong>{"Your hotels/riads, desert camp stays, lunches/drinks, monument tickets and optional local medina walking guides. Ask us for suggested mid-range or luxury riad pairings if you want recommendations. "}<Link href="/blog/tipping-in-morocco">{"Tips"}</Link>{" are up to you."}</li>
       </ul>
 
       <h2>{"Tips for booking a multi-day driver in Morocco"}</h2>
       <ul>
         <li>{"Avoid cramming Marrakech → Sahara → Marrakech back-and-forth if you also plan to visit Fes — finish in Fes or Casablanca instead."}</li>
-        <li>{"Travel in spring (March–May) or autumn (September–November) for mild temperatures in both the Atlas passes and the dunes."}</li>
+        <li>
+          {"Travel in spring (March–May) or autumn (September–November) for mild temperatures in both the Atlas passes and the dunes. Our "}
+          <Link href="/blog/best-time-to-visit-morocco">{"month-by-month weather guide"}</Link>
+          {" has the details."}
+        </li>
         <li>{"For groups of 5 or more, upgrading to a Mercedes van or minibus keeps everyone comfortable with suitcase room on mountain legs."}</li>
         <li>{"Confirm your pickup riad's street access: drivers coordinate with riad staff so a porter meets you at the nearest gate."}</li>
       </ul>

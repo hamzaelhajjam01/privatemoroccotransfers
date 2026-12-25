@@ -75,6 +75,50 @@ export default function BlogPage() {
       <section className="section">
         <div className="container">
           <div className="blog-grid">
+            <div className="blog-card" data-category="tips">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["best-time-to-visit-morocco"]})` }}></div>
+              <span className="blog-tag">
+                {"Morocco Tips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/best-time-to-visit-morocco">
+                  {"Best Time to Visit Morocco in 2027: Weather by Month"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"Temperatures for the cities, coast and desert, Ramadan and Eid dates, and when to go for each trip."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-25"}
+                </span>
+                <span>
+                  {"6 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="tips">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["tipping-in-morocco"]})` }}></div>
+              <span className="blog-tag">
+                {"Morocco Tips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/tipping-in-morocco">
+                  {"Tipping in Morocco: How Much to Tip Drivers, Guides and Hotels"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"Usual amounts in dirhams, when to tip, and when you don't need to."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-25"}
+                </span>
+                <span>
+                  {"5 min read"}
+                </span>
+              </div>
+            </div>
             <div className="blog-card" data-category="route">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["marrakech-to-agadir"]})` }}></div>
               <span className="blog-tag">

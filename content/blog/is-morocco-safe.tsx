@@ -161,7 +161,11 @@ export default function Content() {
         <li>{"All drugs are illegal, including cannabis, with prison sentences and heavy fines."}</li>
         <li>{"Alcohol is only legal in licensed places, never in the street."}</li>
         <li>{"Don't photograph police, military or government sites, and ask people before taking their picture."}</li>
-        <li>{"During Ramadan, avoid eating, drinking or smoking in public in the daytime. The next one starts in February 2027."}</li>
+        <li>
+          {"During Ramadan, avoid eating, drinking or smoking in public in the daytime. The next one starts in February 2027. See the dates in our "}
+          <Link href="/blog/best-time-to-visit-morocco">{"guide to the best time to visit"}</Link>
+          {"."}
+        </li>
       </ul>
 
       <h2>{"Roads and transport"}</h2>
