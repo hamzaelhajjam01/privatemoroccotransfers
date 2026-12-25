@@ -16,6 +16,7 @@ import { buildDirectionalRouteCopy } from "@/lib/route-copy";
 import { EUR_RATE } from "@/lib/pricing";
 import Icon from "@/components/Icon";
 import CompareTable from "@/components/CompareTable";
+import IncludedPerks from "@/components/IncludedPerks";
 import VehiclePriceTag from "@/components/VehiclePriceTag";
 import { hasDirectRailLink } from "@/lib/rail-network";
 import Reviews from "@/components/Reviews";
@@ -259,7 +260,7 @@ export default async function TransferRoutePage({ params }: Props) {
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
 
       {/* Hero Header (Dark Storey Architecture Header) */}
-      <div className="page-hero rh">
+      <div className="page-hero rh rh-tight">
         <div className="container rh-grid">
           <div className="breadcrumb">
             <Link href="/">Home</Link>
@@ -334,6 +335,8 @@ export default async function TransferRoutePage({ params }: Props) {
           />
         </div>
       </div>
+
+      <IncludedPerks />
 
       {/* Main Pricing & Booking Section */}
       <section id="vehicles" style={{ scrollMarginTop: "112px" }} className="section">

@@ -79,16 +79,18 @@ export default function WhatsAppFloat() {
       const pad = 12;
       const w = isRoutePage && sel ? 140 : 48;
       const x1 = vw - 14 - w - pad;
-      const y1 = vh - 14 - 48 - pad;
+      // On /private-driver the button sits above the phone booking bar (0 when there is no bar).
+      const lift = document.querySelector<HTMLElement>(".sticky-day-bar")?.offsetHeight ?? 0;
+      const y1 = vh - 14 - 48 - pad - lift;
       const x2 = vw - 14 + pad;
-      const y2 = vh - 14 + pad;
+      const y2 = vh - 14 + pad - lift;
 
       const targets = document.querySelectorAll<HTMLElement>(
         "main a.btn, main button.btn, main [data-wa], main .rpt-book, .booking-widget"
       );
       let overlaps = false;
       for (const el of targets) {
-        if (ref.current?.contains(el)) continue;
+        if (ref.current?.contains(el) || el.closest(".sticky-day-bar")) continue;
         const r = el.getBoundingClientRect();
         if (r.width === 0 || r.height === 0) continue;
         if (r.right >= x1 && r.left <= x2 && r.bottom >= y1 && r.top <= y2) {

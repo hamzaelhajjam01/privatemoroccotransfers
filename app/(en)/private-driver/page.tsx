@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CompareTable from "@/components/CompareTable";
+import Icon from "@/components/Icon";
+import IncludedPerks from "@/components/IncludedPerks";
 import Reviews from "@/components/Reviews";
+import StickyDayRateBar from "@/components/StickyDayRateBar";
 import routeData from "@/content/route-prices.json";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER } from "@/lib/site";
 
@@ -49,12 +52,23 @@ const TOURS = [
   { name: "Grand circuit: Sahara, Fes, Chefchaouen", note: "7 days", price: "€1,290" },
 ];
 
+const BOOK_MESSAGE = "Hello, I'd like to book a private driver in Morocco.";
+
+const HERO_POINTS = [
+  "No shop stops, or the ride is free",
+  "Free drinks and Moroccan cookies on board",
+  "Free cancellation up to 24h, no deposit under €500",
+];
+
 const INCLUDED = [
   "A licensed driver who speaks English and French",
   "Fuel and all motorway tolls",
   "Your own air-conditioned car, never shared",
   "Child seats, free, as many as you need",
   "Photo, coffee and lunch stops where you want them",
+  "Free drinks and Moroccan cookies",
+  "Same price day or night",
+  "Driver's name, photo, WhatsApp and plate number the evening before",
   "On multi-day trips, the driver's room and meals",
 ];
 const NOT_INCLUDED = [
@@ -168,30 +182,50 @@ export default function PrivateDriverPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className="page-hero">
-        <div className="container">
+      <div className="page-hero pd-hero">
+        <div className="container pd-hero-grid">
           <div className="breadcrumb">
             <Link href="/">{"Home"}</Link>
             <span className="breadcrumb-sep">{"/"}</span>
             <span>{"Private Driver in Morocco"}</span>
           </div>
-          <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
-          <h1 className="heading-xl" style={{ color: "var(--white)" }}>
-            {"Private Driver in Morocco"}
-          </h1>
-          <p className="hero-sub">
-            {"Your own car and English-speaking driver, from €150 for a full day. One fixed price per vehicle, with fuel and tolls included."}
-          </p>
-          <div className="cta-buttons" style={{ marginTop: "24px" }}>
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book a private driver in Morocco.">
-              {"Book on WhatsApp"}
-            </button>
-            <Link href="/calculator" className="btn btn-outline-white btn-lg">
-              {"Price Calculator"}
-            </Link>
+          <div className="pd-hero-text">
+            <p className="pd-hero-rating">{"★ 5.0 rated on Google · 900+ transfers in 2026"}</p>
+            <h1 className="heading-xl" style={{ color: "var(--white)" }}>
+              {"Private Driver in Morocco"}
+            </h1>
+            <p className="hero-sub">
+              {"Your own car and English-speaking driver, from €150 a day. One price per car, fuel and tolls included."}
+            </p>
+            <ul className="pd-hero-points">
+              {HERO_POINTS.map((x) => (
+                <li key={x}><Icon name="check" size={18} />{x}</li>
+              ))}
+            </ul>
+            <div className="cta-buttons">
+              <button className="btn btn-gold btn-lg" data-wa={BOOK_MESSAGE}>
+                {"Book on WhatsApp"}
+              </button>
+              <Link href="/calculator" className="btn btn-outline-white btn-lg">
+                {"Price Calculator"}
+              </Link>
+            </div>
           </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            className="pd-hero-photo"
+            src="/img/private-driver-group-720.webp"
+            srcSet="/img/private-driver-group-480.webp 480w, /img/private-driver-group-720.webp 720w, /img/private-driver-group-1200.webp 1200w"
+            sizes="(max-width: 900px) calc(100vw - 32px), 46vw"
+            width={1200}
+            height={783}
+            alt="Our driver with a group of travellers and their van at the airport in Morocco"
+            fetchPriority="high"
+          />
         </div>
       </div>
+
+      <IncludedPerks />
 
       <section className="section">
         <div className="container">
@@ -250,7 +284,9 @@ export default function PrivateDriverPage() {
         </div>
       </section>
 
-      <section className="section" style={{ paddingTop: 0 }}>
+      <Reviews />
+
+      <section className="section">
         <div className="container">
           <span className="section-label">{"Trip ideas"}</span>
           <h2 className="heading-lg">{"Where a driver can take you"}</h2>
@@ -349,7 +385,7 @@ export default function PrivateDriverPage() {
           <div className="listing-grid">
             {USE_CASES.map((u) => (
               <div className="listing-card" key={u.href}>
-                <div className="listing-img" style={{ backgroundImage: `url(${u.img})` }}>
+                <div className="listing-img" data-bg={u.img}>
                   <span className="listing-fixed-badge">{"Fixed Price"}</span>
                 </div>
                 <div className="listing-body">
@@ -367,7 +403,6 @@ export default function PrivateDriverPage() {
         </div>
       </section>
 
-      <Reviews />
       <CompareTable />
       <section className="section faq" style={{ paddingTop: 0 }}>
         <div className="container">
@@ -396,7 +431,7 @@ export default function PrivateDriverPage() {
           <h2 className="heading-xl">{"Get your fixed price now"}</h2>
           <p>{"No obligation, no payment needed. We reply in minutes."}</p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book a private driver in Morocco.">
+            <button className="btn btn-gold btn-lg" data-wa={BOOK_MESSAGE}>
               {"Message Us on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
@@ -405,6 +440,8 @@ export default function PrivateDriverPage() {
           </div>
         </div>
       </section>
+
+      <StickyDayRateBar message={BOOK_MESSAGE} />
     </>
   );
 }

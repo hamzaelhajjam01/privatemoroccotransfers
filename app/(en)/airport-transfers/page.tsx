@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CompareTable from "@/components/CompareTable";
+import IncludedPerks from "@/components/IncludedPerks";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
 import { getRoutePriceEur, ROUTES } from "@/lib/pricing";
 
@@ -87,6 +88,7 @@ export default function AirportTransfersPage() {
           </p>
         </div>
       </div>
+      <IncludedPerks airportFirst />
       <div className="filter-bar">
         <div className="container">
           <div className="filter-bar-inner">

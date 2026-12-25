@@ -41,6 +41,8 @@ type L = {
   trustNoDeposit: string;
   trustDepositOver: string;
   trustConfirmed: string;
+  /** Extra check lines under the Book button (English only for now). */
+  trustExtra?: string[];
   evening: string;
   reviewBy: string;
   hello: string;
@@ -78,6 +80,7 @@ const T: Record<string, L> = {
     trustNoDeposit: "Zero deposit · pay your driver on arrival",
     trustDepositOver: "Deposit from €500 · balance cash on arrival",
     trustConfirmed: "Confirmed price in writing before travel",
+    trustExtra: ["No shop stops, or the ride is free", "Free drinks and Moroccan cookies"],
     evening:
       "The evening before pickup, your driver sends his name, WhatsApp number and car details.",
     reviewBy: "Max B. · Google review",
@@ -449,6 +452,7 @@ export default function RouteBookingCard({ lang, from, to, routeEn, prices }: Pr
     t.trustCancel,
     under500 ? t.trustNoDeposit : t.trustDepositOver,
     t.trustConfirmed,
+    ...(t.trustExtra ?? []),
   ];
 
   return (

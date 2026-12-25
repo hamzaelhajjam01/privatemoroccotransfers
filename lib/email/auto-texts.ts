@@ -58,7 +58,7 @@ export const AUTO_TEXTS: Record<LanguageCode, AutoTexts> = {
     perks: [
       "Child seats, as many as you need",
       "Waiting at the airport if your flight is late, however long it takes",
-      "A Moroccan SIM card at airport pickups, plus water and snacks",
+      "A Moroccan SIM card at airport pickups, plus free drinks and Moroccan cookies",
       "Cancellation up to 24 hours before",
     ],
     custom: "Want to see more of Morocco? We also plan custom trips: a stop on the way, a day trip or several days with your own driver, who waits while you visit. Tell us what you'd like to see and we'll send you a fixed price.",

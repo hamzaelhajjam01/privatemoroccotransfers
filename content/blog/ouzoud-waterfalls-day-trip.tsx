@@ -163,7 +163,7 @@ export default function Content() {
       <ul>
         <li><strong>{"Follow the scenic waterfall loop: "}</strong>{"Start along the top viewpoints, descend the shaded path past small souvenir stalls and olive trees to the lower basin, and return up the stone steps on the opposite side."}</li>
         <li><strong>{"Take a wooden raft boat ride (20–30 MAD / €2–€3 per person): "}</strong>{"Local boatmen paddle colourful rafts right into the mist below the main cascade."}</li>
-        <li><strong>{"Spot wild Barbary macaques: "}</strong>{"Troops of wild monkeys live in the trees along the path, especially in the mid-morning and late afternoon. Keep snacks zipped in your bag and avoid feeding them."}</li>
+        <li><strong>{"Spot wild Barbary macaques: "}</strong>{"Troops of wild monkeys live in the trees along the path, especially in the mid-morning and late afternoon. Keep food zipped in your bag and avoid feeding them."}</li>
         <li><strong>{"Riverside lunch (100–160 MAD / €10–€15 per person): "}</strong>{"Terraced cafés line the steps facing the cascades—order a slow-cooked Berber tagine with a front-row view of the rainbows in the mist."}</li>
         <li><strong>{"Optional local guide (100–200 MAD / €10–€20 per group): "}</strong>{"Local guides offer to walk groups down the back trail and explain the olive presses. The main stairs are straightforward without one, so only hire a guide if you want the longer valley loop—and agree the fee beforehand."}</li>
       </ul>

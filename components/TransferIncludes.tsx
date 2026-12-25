@@ -29,7 +29,7 @@ const COPY: Record<LanguageCode, Copy> = {
       "Free cancellation up to 24h before",
       "Fuel and highway tolls",
       "All your luggage",
-      "Free Moroccan SIM card at airport pickups, water and snacks",
+      "Free Moroccan SIM card at airport pickups, free drinks and Moroccan cookies",
       "Same price day or night, free rebooking if your flight changes",
     ],
     priceLead: "The price is for the car, not per person.",
