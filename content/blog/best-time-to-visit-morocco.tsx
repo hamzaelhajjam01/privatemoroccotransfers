@@ -103,9 +103,7 @@ export default function Content() {
         </table>
       </div>
       <p>
-        {"These are averages for 1991 to 2020, from "}
-        <a href="https://www.climatestotravel.com/climate/morocco" target="_blank" rel="noopener">{"Climates to Travel"}</a>
-        {". Errachidia is the nearest city to the Merzouga dunes with long weather records. A heatwave can be far hotter than the average, and the dunes are usually hotter than the city in summer."}
+        {"These are averages for 1991 to 2020, published by Climates to Travel. Errachidia is the nearest city to the Merzouga dunes with long weather records. A heatwave can be far hotter than the average, and the dunes are usually hotter than the city in summer."}
       </p>
 
       <h2>{"Spring: March to May"}</h2>
@@ -181,9 +179,7 @@ export default function Content() {
         </li>
         <li>
           <strong>{"Music: "}</strong>
-          {"the "}
-          <a href="https://www.festival-gnaoua.net/en/home/" target="_blank" rel="noopener">{"Gnaoua festival"}</a>
-          {" in Essaouira is announced for 24 to 26 June 2027. Book your room and transfer early."}
+          {"the Gnaoua festival in Essaouira is announced for 24 to 26 June 2027. Book your room and transfer early."}
         </li>
       </ul>
 

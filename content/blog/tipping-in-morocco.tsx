@@ -79,11 +79,7 @@ export default function Content() {
 
       <h2>{"How much to tip in Morocco"}</h2>
       <p>
-        {"There is no official list. We compared several travel guides in December 2026, including "}
-        <a href="https://www.intrepidtravel.com/us/morocco/tipping-in-morocco" target="_blank" rel="noopener">{"Intrepid"}</a>
-        {" and "}
-        <a href="https://tasteofmaroc.com/tipping-in-morocco/" target="_blank" rel="noopener">{"Taste of Maroc"}</a>
-        {", and these are the usual amounts:"}
+        {"There is no official list. We compared several travel guides in December 2026, and these are the usual amounts:"}
       </p>
       <div style={{ overflowX: "auto", margin: "24px 0" }}>
         <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "14px" }}>
