@@ -4,10 +4,10 @@ import { useEffect, useState } from "react";
 import Icon from "./Icon";
 
 /**
- * Bottom bar on phones for /private-driver, same look as StickyMobileBookingBar on route pages.
+ * Bottom bar on phones for /private-driver and /airport-transfers, same look as StickyMobileBookingBar on route pages.
  * The button is a normal data-wa button, so it opens the same booking popup as the main one.
  */
-export default function StickyDayRateBar({ message }: { message: string }) {
+export default function StickyDayRateBar({ label, price, message }: { label: string; price: string; message: string }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -24,10 +24,10 @@ export default function StickyDayRateBar({ message }: { message: string }) {
     <aside className="sticky-booking-bar sticky-day-bar" aria-label="Quick booking">
       <div className="sticky-booking-inner">
         <div className="sticky-booking-meta">
-          <span className="sticky-booking-route">{"Private driver"}</span>
+          <span className="sticky-booking-route">{label}</span>
           <span className="sticky-booking-price">
             <span className="sticky-booking-from">{"From"}</span>
-            <strong>{"€150 / day"}</strong>
+            <strong>{price}</strong>
           </span>
         </div>
         <button type="button" className="btn btn-gold btn-sm no-ring sticky-booking-btn" data-wa={message}>

@@ -79,7 +79,7 @@ export default function WhatsAppFloat() {
       const pad = 12;
       const w = isRoutePage && sel ? 140 : 48;
       const x1 = vw - 14 - w - pad;
-      // On /private-driver the button sits above the phone booking bar (0 when there is no bar).
+      // On /private-driver and /airport-transfers the button sits above the phone booking bar (0 when there is no bar).
       const lift = document.querySelector<HTMLElement>(".sticky-day-bar")?.offsetHeight ?? 0;
       const y1 = vh - 14 - 48 - pad - lift;
       const x2 = vw - 14 + pad;

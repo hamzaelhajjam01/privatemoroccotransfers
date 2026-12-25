@@ -441,7 +441,7 @@ export default function PrivateDriverPage() {
         </div>
       </section>
 
-      <StickyDayRateBar message={BOOK_MESSAGE} />
+      <StickyDayRateBar label="Private driver" price="€150 / day" message={BOOK_MESSAGE} />
     </>
   );
 }

@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CompareTable from "@/components/CompareTable";
+import Icon from "@/components/Icon";
 import IncludedPerks from "@/components/IncludedPerks";
+import Reviews from "@/components/Reviews";
+import StickyDayRateBar from "@/components/StickyDayRateBar";
 import { SITE_NAME, SITE_URL, WHATSAPP_NUMBER, buildMultilingualAlternates } from "@/lib/site";
 import { getRoutePriceEur, ROUTES } from "@/lib/pricing";
 
@@ -10,6 +13,14 @@ const rakVanPrice = ROUTES.find((r) => r.slug === "marrakech-airport-to-marrakec
 const cmnPrice = getRoutePriceEur("casablanca-airport-to-casablanca", 59);
 const agaPrice = getRoutePriceEur("agadir-airport-to-agadir", 77);
 const fezPrice = getRoutePriceEur("fes-airport-to-fes", 59);
+
+const BOOK_MESSAGE = "Hello, I'd like to book an airport transfer in Morocco.";
+
+const HERO_POINTS = [
+  "Unlimited free waiting, even if your flight is late",
+  "Free Moroccan SIM card, drinks and cookies",
+  "Free cancellation up to 24h, no deposit under €500",
+];
 
 export const metadata: Metadata = {
   title: { absolute: "Airport Transfers Morocco — Fixed Prices & Flight Tracking" },
@@ -61,8 +72,8 @@ export default function AirportTransfersPage() {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <div className="page-hero">
-        <div className="container">
+      <div className="page-hero pd-hero">
+        <div className="container pd-hero-grid">
           <div className="breadcrumb">
             <Link href="/">
               {"Home"}
@@ -74,18 +85,41 @@ export default function AirportTransfersPage() {
               {"Airport Transfers"}
             </span>
           </div>
-          <div className="hero-rule" style={{ marginBottom: "24px" }}></div>
-          <span className="section-label" style={{ color: "var(--gold)" }}>
-            {"Fixed Price · Meet & Greet Included"}
-          </span>
-          <h1 className="heading-xl mt-16" style={{ color: "var(--white)" }}>
-            {"Airport Transfers"}
-            <br />
-            {"in Morocco"}
-          </h1>
-          <p className="hero-sub">
-            {"Professional pickup and drop-off at all Moroccan airports. Your driver meets you at arrivals with a name sign. Unlimited free waiting included."}
-          </p>
+          <div className="pd-hero-text">
+            <p className="pd-hero-rating">{"★ 5.0 rated on Google · 900+ transfers in 2026"}</p>
+            <h1 className="heading-xl" style={{ color: "var(--white)" }}>
+              {"Airport Transfers"}
+              <br />
+              {"in Morocco"}
+            </h1>
+            <p className="hero-sub">
+              {`Your driver waits at arrivals with your name on a sign. From €${rakPrice.eur} per car in Marrakech, fuel and luggage included.`}
+            </p>
+            <ul className="pd-hero-points">
+              {HERO_POINTS.map((x) => (
+                <li key={x}><Icon name="check" size={18} />{x}</li>
+              ))}
+            </ul>
+            <div className="cta-buttons">
+              <button className="btn btn-gold btn-lg" data-wa={BOOK_MESSAGE}>
+                {"Book on WhatsApp"}
+              </button>
+              <a href="#airport-prices" className="btn btn-outline-white btn-lg">
+                {"See airport prices"}
+              </a>
+            </div>
+          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            className="pd-hero-photo"
+            src="/img/private-driver-group-720.webp"
+            srcSet="/img/private-driver-group-480.webp 480w, /img/private-driver-group-720.webp 720w, /img/private-driver-group-1200.webp 1200w"
+            sizes="(max-width: 900px) calc(100vw - 32px), 46vw"
+            width={1200}
+            height={783}
+            alt="Our driver with a group of travellers and their van at the airport in Morocco"
+            fetchPriority="high"
+          />
         </div>
       </div>
       <IncludedPerks airportFirst />
@@ -112,7 +146,7 @@ export default function AirportTransfersPage() {
       </div>
       <section className="section">
         <div className="container">
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "32px", flexWrap: "wrap", gap: "16px" }}>
+          <div id="airport-prices" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "32px", flexWrap: "wrap", gap: "16px" }}>
             <div>
               <span className="section-label">{"Airport Corridors"}</span>
               <h2 className="heading-lg" style={{ margin: 0 }}>{"Available Airport Pickups"}</h2>
@@ -138,7 +172,7 @@ export default function AirportTransfersPage() {
                     {"RAK Airport"}
                   </span>
                   <span className="feature-tag">
-                    {"1–3 pax"}
+                    {"1–4 pax"}
                   </span>
                   <span className="feature-tag">
                     {"Sedan"}
@@ -187,17 +221,17 @@ export default function AirportTransfersPage() {
               </div>
               <div className="listing-body">
                 <h3 className="listing-title">
-                  {"Marrakech Airport → Any Hotel (SUV)"}
+                  {"Marrakech Airport → Any Hotel (Van)"}
                 </h3>
                 <div className="listing-features">
                   <span className="feature-tag">
                     {"RAK Airport"}
                   </span>
                   <span className="feature-tag">
-                    {"1–5 pax"}
+                    {"5–7 pax"}
                   </span>
                   <span className="feature-tag">
-                    {"SUV"}
+                    {"Van"}
                   </span>
                 </div>
                 <ul className="listing-includes">
@@ -226,7 +260,7 @@ export default function AirportTransfersPage() {
                       {"per vehicle"}
                     </div>
                   </div>
-                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa="Hello, I need an SUV airport transfer in Marrakech.">
+                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa="Hello, I need a van airport transfer in Marrakech.">
                     {"Book Now"}
                   </button>
                 </div>
@@ -248,7 +282,7 @@ export default function AirportTransfersPage() {
                     {"CMN Airport"}
                   </span>
                   <span className="feature-tag">
-                    {"1–3 pax"}
+                    {"1–4 pax"}
                   </span>
                   <span className="feature-tag">
                     {"Sedan"}
@@ -302,7 +336,7 @@ export default function AirportTransfersPage() {
                     {"AGA Airport"}
                   </span>
                   <span className="feature-tag">
-                    {"1–3 pax"}
+                    {"1–4 pax"}
                   </span>
                   <span className="feature-tag">
                     {"Sedan"}
@@ -356,7 +390,7 @@ export default function AirportTransfersPage() {
                     {"FEZ Airport"}
                   </span>
                   <span className="feature-tag">
-                    {"1–3 pax"}
+                    {"1–4 pax"}
                   </span>
                   <span className="feature-tag">
                     {"Sedan"}
@@ -397,6 +431,7 @@ export default function AirportTransfersPage() {
           </div>
         </div>
       </section>
+      <Reviews />
       <section className="section" style={{ background: "var(--sand)" }}>
         <div className="container">
           <div className="section-header">
@@ -483,7 +518,7 @@ export default function AirportTransfersPage() {
                 </span>
               </div>
               <div className="faq-answer">
-                {"Yes. Airport transfers require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). Fixed price per vehicle including luggage, meet & greet and flight delay monitoring."}
+                {"Yes. Airport transfers under €500 require zero deposit (pay cash in EUR or MAD directly to your driver upon arrival). Fixed price per vehicle including luggage, meet & greet and flight delay monitoring."}
               </div>
             </div>
             <div className="faq-item">
@@ -510,7 +545,7 @@ export default function AirportTransfersPage() {
             {"Fixed price confirmed on WhatsApp — no payment needed upfront."}
           </p>
           <div className="cta-buttons">
-            <button className="btn btn-gold btn-lg" data-wa="Hello, I'd like to book an airport transfer in Morocco.">
+            <button className="btn btn-gold btn-lg" data-wa={BOOK_MESSAGE}>
               {"Book on WhatsApp"}
             </button>
             <Link href="/calculator" className="btn btn-outline-white btn-lg">
@@ -519,6 +554,7 @@ export default function AirportTransfersPage() {
           </div>
         </div>
       </section>
+      <StickyDayRateBar label="Airport transfer" price={`€${rakPrice.eur}`} message={BOOK_MESSAGE} />
     </>
   );
 }
