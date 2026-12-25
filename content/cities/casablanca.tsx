@@ -87,6 +87,9 @@ export default function Content() {
                     <option>
                       {"5–7 (Minivan)"}
                     </option>
+                    <option>
+                      {"8–12 (Minibus)"}
+                    </option>
                   </select>
                 </div>
               </div>

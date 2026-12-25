@@ -96,6 +96,9 @@ export default function ContactPage() {
                         <option>
                           {"Minivan (5–7 pax)"}
                         </option>
+                        <option>
+                          {"Minibus (8–12 pax)"}
+                        </option>
                       </select>
                     </div>
                     <div>
@@ -126,6 +129,18 @@ export default function ContactPage() {
                         </option>
                         <option>
                           {"8"}
+                        </option>
+                        <option>
+                          {"9"}
+                        </option>
+                        <option>
+                          {"10"}
+                        </option>
+                        <option>
+                          {"11"}
+                        </option>
+                        <option>
+                          {"12"}
                         </option>
                       </select>
                     </div>
