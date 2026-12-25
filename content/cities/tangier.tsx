@@ -82,13 +82,13 @@ export default function Content() {
                   </label>
                   <select id="bw-passengers" className="field-input calc-select" name="passengers">
                     <option>
-                      {"1–3 (Sedan)"}
+                      {"1–4 (Sedan)"}
                     </option>
                     <option>
-                      {"1–5 (SUV)"}
+                      {"1–4 (SUV)"}
                     </option>
                     <option>
-                      {"1–8 (Minivan)"}
+                      {"5–7 (Minivan)"}
                     </option>
                   </select>
                 </div>

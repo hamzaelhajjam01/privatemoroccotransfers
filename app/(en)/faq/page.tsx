@@ -98,7 +98,7 @@ const faqLd = {
     "name": "What vehicles do you use?",
     "acceptedAnswer": {
       "@type": "Answer",
-      "text": "We operate sedans for 1–3 passengers, SUVs for 1–5 passengers, and minivans for 1–8 passengers. All vehicles are air-conditioned, clean and well-maintained."
+      "text": "We operate sedans for 1–4 passengers, SUVs for 1–4 passengers, and minivans for 5–7 passengers. All vehicles are air-conditioned, clean and well-maintained."
     }
   },
   {
@@ -302,7 +302,7 @@ export default function FaqPage() {
                     </span>
                   </div>
                   <div className="faq-answer">
-                    {"We operate sedans for 1–3 passengers, SUVs for 1–5 passengers, and minivans for 1–8 passengers. All vehicles are air-conditioned, clean and well-maintained."}
+                    {"We operate sedans for 1–4 passengers, SUVs for 1–4 passengers, and minivans for 5–7 passengers. All vehicles are air-conditioned, clean and well-maintained."}
                   </div>
                 </div>
                 <div className="faq-item">

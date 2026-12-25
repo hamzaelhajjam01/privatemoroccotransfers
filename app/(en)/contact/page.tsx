@@ -91,10 +91,10 @@ export default function ContactPage() {
                           {"Sedan (1–4 pax)"}
                         </option>
                         <option>
-                          {"SUV (1–5 pax)"}
+                          {"SUV (1–4 pax)"}
                         </option>
                         <option>
-                          {"Minivan (1–8 pax)"}
+                          {"Minivan (5–7 pax)"}
                         </option>
                       </select>
                     </div>
