@@ -88,7 +88,7 @@ export default function ContactPage() {
                       </label>
                       <select className="field-input calc-select" id="cf-vehicle">
                         <option>
-                          {"Sedan (1–3 pax)"}
+                          {"Sedan (1–4 pax)"}
                         </option>
                         <option>
                           {"SUV (1–5 pax)"}
