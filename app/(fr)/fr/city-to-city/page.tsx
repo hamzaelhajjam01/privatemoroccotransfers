@@ -25,10 +25,7 @@ const jsonLd = {
       description: "Liaisons privées directes de ville à ville au Maroc avec chauffeurs professionnels agréés, carburant et péages inclus.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/fr/city-to-city`,
-      provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+      provider: { "@id": `${SITE_URL}/#service` },
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
@@ -42,7 +39,7 @@ const jsonLd = {
     {
       "@type": "TaxiService",
       name: "Service Intervilles Chauffeur Privé Maroc",
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+      provider: { "@id": `${SITE_URL}/#service` },
       areaServed: "Morocco",
       description: "Liaisons privées directes de ville à ville au Maroc avec chauffeurs professionnels agréés.",
     },

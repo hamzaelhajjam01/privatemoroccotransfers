@@ -44,10 +44,7 @@ const jsonLd = {
       description: "Fixed-price private airport transfers across Morocco with flight tracking and unlimited free waiting included.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/airport-transfers`,
-      provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+      provider: { "@id": `${SITE_URL}/#service` },
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
@@ -61,7 +58,7 @@ const jsonLd = {
     {
       "@type": "TaxiService",
       name: "Morocco Airport Chauffeur Service",
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+      provider: { "@id": `${SITE_URL}/#service` },
       areaServed: "Morocco",
       description: "Fixed-price private airport transfers with flight tracking and unlimited free waiting.",
     },

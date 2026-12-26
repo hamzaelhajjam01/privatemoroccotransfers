@@ -47,7 +47,7 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
     description: c.schemaDesc,
     url: pageUrl,
     inLanguage: lang,
-    provider: { "@type": "LocalBusiness", name: SITE_NAME, telephone: `+${WHATSAPP_NUMBER}`, url: SITE_URL },
+    provider: { "@id": `${SITE_URL}/#service` },
     areaServed: { "@type": "Country", name: "Morocco" },
     offers: {
       "@type": "Offer",

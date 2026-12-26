@@ -42,7 +42,7 @@ export default async function ListingPage({ params }: Props) {
     name: `${l.model} avec chauffeur à ${l.cityFr}`,
     serviceType: "Chauffeur privé / transfert aéroport",
     areaServed: l.cityFr,
-    provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL },
+    provider: { "@id": `${SITE_URL}/#service` },
     image: l.images[0],
     offers: { "@type": "Offer", priceCurrency: "EUR", price: l.fromEur, availability: "https://schema.org/InStock" },
   };

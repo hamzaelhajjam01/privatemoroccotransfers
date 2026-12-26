@@ -256,10 +256,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
         description: heroSubText,
         image: `${SITE_URL}/cars/mercedes-vito.webp`,
         url: routeUrl,
-        provider: {
-          "@type": "LocalBusiness",
-          name: SITE_NAME,
-        },
+        provider: { "@id": `${SITE_URL}/#service` },
         offers: [
           {
             "@type": "Offer",
@@ -291,11 +288,7 @@ export default async function LocalizedRoutePage({ params }: Props) {
         "@type": "TaxiService",
         name: h1Text,
         description: heroSubText,
-        provider: {
-          "@type": "LocalBusiness",
-          name: SITE_NAME,
-          url: SITE_URL,
-        },
+        provider: { "@id": `${SITE_URL}/#service` },
         areaServed: {
           "@type": "Country",
           name: "Morocco",

@@ -400,23 +400,7 @@ export function getTripFinderJsonLd(lang: LanguageCode) {
         name: data.h1,
         serviceType: "Private Chauffeur & Airport Transfer Service",
         description: data.desc,
-        provider: {
-          "@type": "TravelAgency",
-          name: SITE_NAME,
-          url: SITE_URL,
-          telephone: "+212760426269",
-          priceRange: "€€",
-          address: {
-            "@type": "PostalAddress",
-            addressCountry: "MA",
-            addressLocality: "Marrakech",
-          },
-          geo: {
-            "@type": "GeoCoordinates",
-            latitude: 31.6295,
-            longitude: -7.9811,
-          },
-        },
+        provider: { "@id": `${SITE_URL}/#service` },
         areaServed: [
           {
             "@type": "Country",

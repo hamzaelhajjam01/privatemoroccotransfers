@@ -171,10 +171,7 @@ export default async function TransferRoutePage({ params }: Props) {
     description: schemaDescription,
     image: `${SITE_URL}/cars/mercedes-vito.webp`,
     url: `${SITE_URL}/transfers/${route.slug}`,
-    provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+    provider: { "@id": `${SITE_URL}/#service` },
     offers: [
       {
         "@type": "Offer",
@@ -209,12 +206,7 @@ export default async function TransferRoutePage({ params }: Props) {
     name: `Private Driver Service ${route.from} to ${toName}`,
     description: schemaDescription,
     url: `${SITE_URL}/transfers/${route.slug}`,
-    provider: {
-      "@type": "LocalBusiness",
-      name: SITE_NAME,
-      telephone: `+${WHATSAPP_NUMBER}`,
-      url: SITE_URL,
-    },
+    provider: { "@id": `${SITE_URL}/#service` },
     areaServed: {
       "@type": "Country",
       name: "Morocco",

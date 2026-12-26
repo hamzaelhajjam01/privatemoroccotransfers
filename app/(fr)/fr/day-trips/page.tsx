@@ -24,10 +24,7 @@ const jsonLd = {
       description: "Excursions privées d'une journée avec chauffeur dédié, prise en charge à l'hôtel, arrêts panoramiques et retour le soir.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/fr/day-trips`,
-      provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+      provider: { "@id": `${SITE_URL}/#service` },
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
@@ -41,7 +38,7 @@ const jsonLd = {
     {
       "@type": "TouristInformationCenter",
       name: "Informations Excursions Privées Maroc",
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+      provider: { "@id": `${SITE_URL}/#service` },
       areaServed: "Morocco",
       description: "Excursions privées d'une journée avec chauffeur dédié, prise en charge à l'hôtel et retour le soir.",
     },

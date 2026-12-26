@@ -105,7 +105,7 @@ export default async function LocalizedCarRentalPage({ params }: Props) {
         url: pageUrl,
         inLanguage: L,
         areaServed: "Morocco",
-        provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL },
+        provider: { "@id": `${SITE_URL}/#service` },
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "EUR",

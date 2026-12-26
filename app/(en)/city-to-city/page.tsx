@@ -32,10 +32,7 @@ const jsonLd = {
       description: "Door-to-door private intercity highway transfers between all Moroccan cities with licensed drivers, fuel and tolls included.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/city-to-city`,
-      provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+      provider: { "@id": `${SITE_URL}/#service` },
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
@@ -49,7 +46,7 @@ const jsonLd = {
     {
       "@type": "TaxiService",
       name: "Morocco Intercity Chauffeur Service",
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+      provider: { "@id": `${SITE_URL}/#service` },
       areaServed: "Morocco",
       description: "Door-to-door highway transfers between all Moroccan cities with licensed drivers.",
     },

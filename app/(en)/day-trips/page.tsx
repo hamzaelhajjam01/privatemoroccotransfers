@@ -24,10 +24,7 @@ const jsonLd = {
       description: "Full-day private driver excursions across Morocco with door-to-door hotel pickup, scenic stops, and flexible schedules.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/day-trips`,
-      provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+      provider: { "@id": `${SITE_URL}/#service` },
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
@@ -41,7 +38,7 @@ const jsonLd = {
     {
       "@type": "TouristInformationCenter",
       name: "Morocco Private Day Trips Info",
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+      provider: { "@id": `${SITE_URL}/#service` },
       areaServed: "Morocco",
       description: "Full-day private driver excursions with door-to-door hotel pickup and scenic stops.",
     },

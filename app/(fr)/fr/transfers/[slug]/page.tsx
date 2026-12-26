@@ -212,10 +212,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
     description: i18nContent?.heroSub || `Service de transfert privé avec chauffeur professionnel entre ${fromFr} et ${toFr}. Tarif garanti tout compris.`,
     image: `${SITE_URL}/cars/mercedes-vito.webp`,
     url: `${SITE_URL}/fr/transfers/${route.slug}`,
-    provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+    provider: { "@id": `${SITE_URL}/#service` },
     offers: [
       {
         "@type": "Offer",
@@ -251,12 +248,7 @@ export default async function FrenchTransferRoutePage({ params }: Props) {
     inLanguage: "fr",
     description: i18nContent?.heroSub || `Service de transfert privé avec chauffeur professionnel entre ${fromFr} et ${toFr}.`,
     url: `${SITE_URL}/fr/transfers/${route.slug}`,
-    provider: {
-      "@type": "LocalBusiness",
-      name: SITE_NAME,
-      telephone: `+${WHATSAPP_NUMBER}`,
-      url: SITE_URL,
-    },
+    provider: { "@id": `${SITE_URL}/#service` },
     areaServed: {
       "@type": "Country",
       name: "Morocco",

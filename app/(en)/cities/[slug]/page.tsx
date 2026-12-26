@@ -72,7 +72,7 @@ export default async function Page({ params }: Props) {
         "@type": "TaxiService",
         name: `Private Driver & Transfers in ${cityName}`,
         url: `${SITE_URL}/cities/${slug}`,
-        provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+        provider: { "@id": `${SITE_URL}/#service` },
         areaServed: { "@type": "City", name: cityName },
         description: page.description,
       },

@@ -81,7 +81,7 @@ const jsonLd = {
       description: "Self-drive car rental in Marrakech and across Morocco with full insurance, unlimited kilometres and delivery to Marrakech airport, hotels and riads.",
       url: `${SITE_URL}/car-rental`,
       areaServed: "Morocco",
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL },
+      provider: { "@id": `${SITE_URL}/#service` },
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",

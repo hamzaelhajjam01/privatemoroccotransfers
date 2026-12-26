@@ -156,7 +156,7 @@ const jsonLd = {
       description:
         "Hire a private driver and vehicle in Morocco for one transfer, a full day from €150 or a multi-day tour. Fixed price per vehicle, licensed English-speaking drivers.",
       url: `${SITE_URL}/private-driver`,
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+      provider: { "@id": `${SITE_URL}/#service` },
       areaServed: { "@type": "Country", name: "Morocco" },
       offers: {
         "@type": "AggregateOffer",

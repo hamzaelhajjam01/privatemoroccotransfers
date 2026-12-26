@@ -25,10 +25,7 @@ const jsonLd = {
       description: "Transferts privés aéroport au Maroc à tarifs fixes avec suivi de vol et attente illimitée offerte.",
       image: `${SITE_URL}/cars/mercedes-vito.webp`,
       url: `${SITE_URL}/fr/airport-transfers`,
-      provider: {
-        "@type": "LocalBusiness",
-        name: SITE_NAME,
-      },
+      provider: { "@id": `${SITE_URL}/#service` },
       offers: {
         "@type": "AggregateOffer",
         priceCurrency: "EUR",
@@ -42,7 +39,7 @@ const jsonLd = {
     {
       "@type": "TaxiService",
       name: "Service de Chauffeur Aéroport au Maroc",
-      provider: { "@type": "LocalBusiness", name: SITE_NAME, url: SITE_URL, telephone: `+${WHATSAPP_NUMBER}` },
+      provider: { "@id": `${SITE_URL}/#service` },
       areaServed: "Morocco",
       description: "Transferts privés aéroport à tarifs fixes avec suivi de vol et attente illimitée offerte.",
     },
