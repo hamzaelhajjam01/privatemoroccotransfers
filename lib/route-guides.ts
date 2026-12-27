@@ -31,6 +31,13 @@ const G: Record<string, RouteGuide> = {
     title: "Ouzoud Waterfalls day trip: route, boat rides and prices",
     excerpt: "155 km from Marrakech: private driver cost, Barbary macaques, raft rides and timing.",
   },
+  imlil: {
+    href: "/blog/imlil-high-atlas-day-trip",
+    img: BLOG_IMAGES["imlil-high-atlas-day-trip"],
+    tag: "Day Trips",
+    title: "Imlil & High Atlas day trip: route, walks and prices",
+    excerpt: "65 km from Marrakech: full-day & one-way private driver rates, Asni market and Toubkal views.",
+  },
   aitBenHaddou: {
     href: "/blog/ait-ben-haddou-day-trip",
     img: BLOG_IMAGES["ait-ben-haddou-day-trip"],
@@ -135,7 +142,8 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara
     : /essaouira/.test(s) && /marrakech/.test(s) ? G.essaouira
     : /ait-ben|ouarzazate/.test(s) ? G.aitBenHaddou
-    : /imlil|oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
+    : /imlil/.test(s) ? G.imlil
+    : /oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
     : /chefchaouen/.test(s) ? G.chefchaouen
     : /marrakech/.test(s) && /(^|-)fes(-|$)/.test(s) ? G.marrakechFes
     : /(^|-)fes(-|$)/.test(s) && !/airport/.test(s) ? G.fes

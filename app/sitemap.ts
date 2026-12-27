@@ -74,12 +74,13 @@ const BLOG_SLUGS = [
   "taxi-in-marrakech",
   "best-time-to-visit-morocco",
   "tipping-in-morocco",
+  "imlil-high-atlas-day-trip",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-25");
+  const TODAY = new Date("2026-12-27");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
@@ -121,19 +122,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
     lastModified:
-      slug === "best-time-to-visit-morocco" ||
-      slug === "tipping-in-morocco" ||
-      slug === "ait-ben-haddou-day-trip" ||
-      slug === "marrakech-to-agadir" ||
-      slug === "is-morocco-safe" ||
-      slug === "taxi-in-marrakech" ||
-      slug === "marrakech-essaouira" ||
-      slug === "agadir-to-taghazout-transfer" ||
-      slug === "fes-tanneries-guide" ||
-      slug === "getting-around-morocco" ||
-      slug === "how-to-get-to-chefchaouen" ||
-      slug === "marrakech-to-fes"
+      slug === "imlil-high-atlas-day-trip" ||
+      slug === "day-trips"
         ? TODAY
+        : slug === "best-time-to-visit-morocco" ||
+          slug === "tipping-in-morocco"
+        ? new Date("2026-12-25")
+        : slug === "ait-ben-haddou-day-trip" ||
+          slug === "marrakech-to-agadir" ||
+          slug === "is-morocco-safe" ||
+          slug === "taxi-in-marrakech" ||
+          slug === "marrakech-essaouira" ||
+          slug === "agadir-to-taghazout-transfer" ||
+          slug === "fes-tanneries-guide" ||
+          slug === "getting-around-morocco" ||
+          slug === "how-to-get-to-chefchaouen" ||
+          slug === "marrakech-to-fes"
+        ? new Date("2026-12-24")
         : slug === "ouzoud-waterfalls-day-trip"
         ? new Date("2026-12-15")
         : slug === "morocco-itinerary-private-driver"

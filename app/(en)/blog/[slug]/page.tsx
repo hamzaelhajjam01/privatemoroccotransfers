@@ -27,6 +27,7 @@ import * as IsMoroccoSafe from "@/content/blog/is-morocco-safe";
 import * as TaxiInMarrakech from "@/content/blog/taxi-in-marrakech";
 import * as BestTimeToVisitMorocco from "@/content/blog/best-time-to-visit-morocco";
 import * as TippingInMorocco from "@/content/blog/tipping-in-morocco";
+import * as ImlilHighAtlasDayTrip from "@/content/blog/imlil-high-atlas-day-trip";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -53,6 +54,7 @@ const PAGES = {
   "taxi-in-marrakech": TaxiInMarrakech,
   "best-time-to-visit-morocco": BestTimeToVisitMorocco,
   "tipping-in-morocco": TippingInMorocco,
+  "imlil-high-atlas-day-trip": ImlilHighAtlasDayTrip,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -64,7 +66,7 @@ type Slug = keyof typeof PAGES;
  */
 const POST_META: Record<Slug, { published: string; modified: string; section: string }> = {
   "airport-transfer": { published: "2026-10-10", modified: "2026-11-26", section: "Airport Guides" },
-  "day-trips": { published: "2026-10-20", modified: "2026-11-26", section: "Day Trips" },
+  "day-trips": { published: "2026-10-20", modified: "2026-12-27", section: "Day Trips" },
   "driver-cost": { published: "2026-10-28", modified: "2026-12-23", section: "Driver FAQ" },
   "grand-taxi-vs-private-driver": { published: "2026-11-06", modified: "2026-12-01", section: "Morocco Tips" },
   "marrakech-essaouira": { published: "2026-11-01", modified: "2026-12-24", section: "Route Guides" },
@@ -87,6 +89,7 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "taxi-in-marrakech": { published: "2026-12-24", modified: "2026-12-24", section: "Morocco Tips" },
   "best-time-to-visit-morocco": { published: "2026-12-25", modified: "2026-12-25", section: "Morocco Tips" },
   "tipping-in-morocco": { published: "2026-12-25", modified: "2026-12-25", section: "Morocco Tips" },
+  "imlil-high-atlas-day-trip": { published: "2026-12-27", modified: "2026-12-27", section: "Day Trips" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

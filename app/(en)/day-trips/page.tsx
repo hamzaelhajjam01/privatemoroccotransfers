@@ -202,7 +202,7 @@ export default function DayTripsPage() {
               </div>
               <div className="listing-body">
                 <h3 className="listing-title">
-                  {"Atlas Mountains & Imlil"}
+                  <Link href="/blog/imlil-high-atlas-day-trip">{"Atlas Mountains & Imlil"}</Link>
                 </h3>
                 <div className="listing-features">
                   <span className="feature-tag">

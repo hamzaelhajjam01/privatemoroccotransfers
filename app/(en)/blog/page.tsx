@@ -75,6 +75,28 @@ export default function BlogPage() {
       <section className="section">
         <div className="container">
           <div className="blog-grid">
+            <div className="blog-card" data-category="route">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["imlil-high-atlas-day-trip"]})` }}></div>
+              <span className="blog-tag">
+                {"Day Trips"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/imlil-high-atlas-day-trip">
+                  {"Marrakech to Imlil & High Atlas Day Trip: Private Driver Guide (2027)"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"65 km (~1h30) into the Toubkal foothills: €150 (1,650 MAD) full-day return or €86 (946 MAD) one-way per vehicle, Asni souk and Aroumd walk."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-27"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
             <div className="blog-card" data-category="tips">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["best-time-to-visit-morocco"]})` }}></div>
               <span className="blog-tag">
@@ -632,32 +654,6 @@ export default function BlogPage() {
                 </span>
                 <span>
                   {"5 min read"}
-                </span>
-              </div>
-            </div>
-            <div className="blog-card" data-category="tips">
-              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["getting-around"]})` }}>
-                <div className="blog-img-label" style={{ display: "none" }}>
-                  {"Morocco · Travel Tips"}
-                </div>
-              </div>
-              <span className="blog-tag">
-                {"Morocco Tips"}
-              </span>
-              <h2 className="blog-title">
-                <Link href="/blog/getting-around-morocco">
-                  {"Getting Around Morocco: Trains, Buses, Taxis or Private Driver?"}
-                </Link>
-              </h2>
-              <p className="blog-excerpt">
-                {"A practical comparison of transport options in Morocco to help you choose the right way to travel between cities."}
-              </p>
-              <div className="blog-meta">
-                <span>
-                  {"2026-10-05"}
-                </span>
-                <span>
-                  {"6 min read"}
                 </span>
               </div>
             </div>

@@ -125,7 +125,11 @@ export default function Content() {
       <p>
         {"Imlil is the mountain village at the foot of Jebel Toubkal, North Africa's highest peak. Even without trekking, the drive through Asni and up the valley is beautiful, and you can walk to the village of Aroumd or have lunch on a kasbah terrace with views of the peaks. Asni has a busy weekly market on Saturdays."}
       </p>
-      <p>{`About 65 km, 1.5 hours each way. Full day €${DAY.imlil} per vehicle.`}</p>
+      <p>
+        {`About 65 km, 1.5 hours each way. Full day €${DAY.imlil} per vehicle. Read our `}
+        <Link href="/blog/imlil-high-atlas-day-trip">{"Marrakech to Imlil & High Atlas day trip guide"}</Link>
+        {"."}
+      </p>
 
       <h2>{"4. Aït Benhaddou and Ouarzazate"}</h2>
       <p>
@@ -143,7 +147,11 @@ export default function Content() {
       <p>
         {"Morocco's most impressive waterfalls drop about 110 m in several tiers into a green gorge. Walk down to the base past olive groves, take a small boat close to the falls, and look out for the Barbary macaques that live around the trails."}
       </p>
-      <p>{`About 155 km, 2.5 hours each way. Full day €${DAY.ouzoud} per vehicle.`}</p>
+      <p>
+        {`About 155 km, 2.5 hours each way. Full day €${DAY.ouzoud} per vehicle. See our `}
+        <Link href="/blog/ouzoud-waterfalls-day-trip">{"Marrakech to Ouzoud Waterfalls day trip guide"}</Link>
+        {"."}
+      </p>
 
       <h2>{"6. Agafay Desert"}</h2>
       <p>
