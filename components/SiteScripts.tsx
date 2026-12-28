@@ -8,6 +8,7 @@
  */
 import { useEffect } from "react";
 import { isAdVisit, openWhatsApp, trackWhatsAppLead, type RentalInfo } from "@/lib/site";
+import { startOpenAiPixel } from "@/lib/openai-ads";
 import { HERO_STEPS_EVENT, type HeroStepsRequest } from "./HeroBookingSteps";
 
 const val = (root: ParentNode, sel: string) =>
@@ -167,6 +168,7 @@ export default function SiteScripts() {
   // Remember on the landing page that this visit came from a Google ad, before navigation drops the URL parameters.
   useEffect(() => {
     isAdVisit();
+    startOpenAiPixel();
   }, []);
 
   useEffect(() => {

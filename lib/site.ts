@@ -1,4 +1,5 @@
 import { AD_VISIT_KEY, CONSENT_DECLINED, savedConsent } from "./consent";
+import { trackOpenAiLead } from "./openai-ads";
 
 /** Site-wide settings. Set NEXT_PUBLIC_WHATSAPP_NUMBER in .env.local (digits only, with country code). */
 export const SITE_NAME = "Private Morocco Transfers";
@@ -256,6 +257,9 @@ export function trackWhatsAppLead(details?: LeadDetails) {
       });
     }
   }
+
+  // ChatGPT Ads: every contact counts, with or without a date (visitors from a ChatGPT ad only).
+  if (!/copy phone/i.test(payload.event_label)) trackOpenAiLead();
 
   // 2. Google Tag Manager custom event
   if (Array.isArray(w.dataLayer)) {

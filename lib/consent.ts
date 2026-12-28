@@ -7,6 +7,8 @@ export const CONSENT_KEY = "mpd_cookie";
 /** "accepted" (without -v2) was given to the old text, which did not mention Google: those visitors are asked again. */
 export const CONSENT_ACCEPTED = "accepted-v2";
 export const CONSENT_DECLINED = "declined";
+/** Set when the visitor accepted the banner text that also names OpenAI (see lib/openai-ads.ts). */
+export const OPENAI_CONSENT_KEY = "pmt_oai_ok";
 export type ConsentChoice = typeof CONSENT_ACCEPTED | typeof CONSENT_DECLINED;
 
 /** Set for one tab when the visitor came from a Google ad (see isAdVisit in lib/site.ts). */
@@ -55,6 +57,8 @@ export function clearGoogleCookies() {
 export function saveConsent(choice: ConsentChoice) {
   try {
     localStorage.setItem(CONSENT_KEY, choice);
+    if (choice === CONSENT_ACCEPTED) localStorage.setItem(OPENAI_CONSENT_KEY, "1");
+    else localStorage.removeItem(OPENAI_CONSENT_KEY);
   } catch {
     /* storage blocked: the choice still counts for this page */
   }

@@ -15,6 +15,8 @@ const COOKIES = [
   { name: "_ga_ followed by a code", service: "Google Analytics", use: "keep track of your current visit.", kept: "2 years" },
   { name: "_gcl_au", service: "Google Ads", use: "measures how well our ads work.", kept: "90 days" },
   { name: "_gcl_aw, _gcl_gb, _gcl_ag", service: "Google Ads", use: "remember that you clicked one of our ads. Only set if you came from an ad.", kept: "90 days" },
+  { name: "__oppref", service: "OpenAI, ChatGPT Ads", use: "remembers that you clicked one of our ads in ChatGPT. Only set if you came from one.", kept: "30 days" },
+  { name: "__obref", service: "OpenAI, ChatGPT Ads", use: "helps count enquiries from our ChatGPT ads. Only set if you came from one.", kept: "1 year" },
   { name: "_gcl_ls", service: "Google Ads", use: "a copy of the ad click information, saved in your browser's storage instead of a cookie.", kept: "90 days" },
 ];
 
@@ -55,7 +57,7 @@ export default function CookiePage() {
               {"Cookies We Use"}
             </h2>
             <p>
-              {"We use Google Analytics to count visits and see which pages people use, and Google Ads to measure whether our ads lead to enquiries and to show relevant ads. These cookies are set by Google's tags on our website:"}
+              {"We use Google Analytics to count visits and see which pages people use, and Google Ads to measure whether our ads lead to enquiries and to show relevant ads. If you came from one of our ads in ChatGPT, OpenAI's tag also measures whether you contact us. These cookies are set by Google's and OpenAI's tags on our website:"}
             </p>
             <ul style={{ listStyle: "disc", paddingInlineStart: "20px" }}>
               {COOKIES.map((c) => (
@@ -64,6 +66,9 @@ export default function CookiePage() {
                 </li>
               ))}
             </ul>
+            <p>
+              {"On visits from a ChatGPT ad, OpenAI's tag may also read contact details you type into our forms, such as your email or phone number, turn them into a scrambled code (a hash) in your browser and send that code to OpenAI to match your enquiry to the ad."}
+            </p>
             <p>
               {"If you accept, Google may also set or read cookies on its own domains, such as doubleclick.net and google.com. "}
               <a href="https://policies.google.com/technologies/cookies" target="_blank" rel="noopener" style={{ textDecoration: "underline" }}>
@@ -80,7 +85,7 @@ export default function CookiePage() {
               {"Your Choice"}
             </h2>
             <p>
-              {"In the EU/EEA, the UK and Switzerland, Google cookies stay off until you accept them. In other countries they are on until you decline. If you decline, we delete the Google cookies listed above from this website. Google then only receives basic signals without cookies, for example that a page was opened."}
+              {"In the EU/EEA, the UK and Switzerland, Google and OpenAI cookies stay off until you accept them. In other countries they are on until you decline. If you decline, we delete the Google cookies listed above from this website. Google then only receives basic signals without cookies, for example that a page was opened."}
             </p>
             <p>
               {"You can change your choice at any time with the button below, or with the \"Cookie settings\" link at the bottom of every page. You can also delete or block cookies in your browser settings."}
