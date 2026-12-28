@@ -7,12 +7,12 @@ const routes = routeData as RoutePrice[];
 const eur = (slug: string, fallback: number) => routes.find((r) => r.slug === slug)?.price_sedan ?? fallback;
 const volubilis = eur("fes-to-meknes-volubilis", 105);
 const chefchaouen = eur("fes-to-chefchaouen", 220);
-const merzouga = eur("fes-to-merzouga", 295);
-const fesAirport = eur("fes-airport-to-fes", 40);
-const marrakech = eur("fes-to-marrakech", 300);
+const merzouga = eur("fes-to-merzouga", 336);
+const fesAirport = eur("fes-airport-to-fes", 59);
+const marrakech = eur("fes-to-marrakech", 359);
 
-export const title = "Fes Tanneries Guide: Visiting Chouara Tannery in 2026 | Private Morocco Transfers";
-export const description = "How to visit the Chouara Tannery in Fes in 2026: best terraces and time of day, how the dyeing works, avoiding touts, and day trips from Fes.";
+export const title = "Fes Tanneries Guide: Visiting Chouara Tannery (2027) | Private Morocco Transfers";
+export const description = "How to visit the Chouara Tannery in Fes in 2027: best terraces and time of day, how the dyeing works, avoiding touts, and day trips from Fes.";
 
 export const faqs: GuideFaq[] = [
   {
@@ -160,8 +160,8 @@ export default function Content() {
         {"Fes is closer to the Erg Chebbi dunes than Marrakech: about 7 hours via Ifrane, Midelt and the Ziz Valley. A "}
         <Link href="/transfers/fes-to-merzouga">{"Fes to Merzouga transfer"}</Link>
         {` costs from €${merzouga}; read our `}
-        <Link href="/blog/sahara-merzouga">{"Sahara guide"}</Link>
-        {" to plan the trip."}
+        <Link href="/blog/fes-to-merzouga">{"Fes to Merzouga Sahara guide"}</Link>
+        {" to plan the drive and stops."}
       </p>
     </GuidePost>
   );

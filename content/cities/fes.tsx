@@ -177,6 +177,9 @@ export default function Content() {
                 <Link href="/blog/how-to-get-to-chefchaouen" className="btn btn-outline">
                   {"Fes to Chefchaouen Guide"}
                 </Link>
+                <Link href="/blog/fes-to-merzouga" className="btn btn-outline">
+                  {"Fes to Merzouga Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>

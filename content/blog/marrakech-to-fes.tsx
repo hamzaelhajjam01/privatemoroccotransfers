@@ -128,6 +128,8 @@ export default function Content() {
       <p>
         {"If you have three or more days, consider the long way round: from Marrakech over the High Atlas to the dunes of Merzouga, then north to Fes through the Ziz Valley and Midelt. It's one of the classic Morocco road trips. Read our "}
         <Link href="/blog/sahara-merzouga">{"Marrakech to Merzouga guide"}</Link>
+        {" and "}
+        <Link href="/blog/fes-to-merzouga">{"Fes to Merzouga guide"}</Link>
         {", see the "}
         <Link href="/transfers/fes-to-merzouga">{`Fes to Merzouga transfer (from €${fesMerzouga})`}</Link>
         {", or ask about our "}

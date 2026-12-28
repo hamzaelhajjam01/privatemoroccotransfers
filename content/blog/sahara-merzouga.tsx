@@ -85,7 +85,9 @@ export default function Content() {
       <p>
         {"From "}
         <Link href="/transfers/fes-to-merzouga">{"Fes to Merzouga"}</Link>
-        {` (about 460 km, 7 hours, from €${fes}) the road crosses the Middle Atlas via Ifrane and Midelt and follows the Ziz Valley's palm gorges to Erfoud.`}
+        {` (about 460 km, 7 hours, from €${fes}) the road crosses the Middle Atlas via Ifrane and Midelt and follows the Ziz Valley's palm gorges to Erfoud—see our dedicated `}
+        <Link href="/blog/fes-to-merzouga">{"Fes to Merzouga guide"}</Link>
+        {" for the full Middle Atlas stop-by-stop breakdown."}
       </p>
 
       <h2>{"One day or two?"}</h2>

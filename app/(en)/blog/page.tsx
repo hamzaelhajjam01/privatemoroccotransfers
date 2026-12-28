@@ -76,6 +76,28 @@ export default function BlogPage() {
         <div className="container">
           <div className="blog-grid">
             <div className="blog-card" data-category="route">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["fes-to-merzouga"]})` }}></div>
+              <span className="blog-tag">
+                {"Route Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/fes-to-merzouga">
+                  {"Fes to Merzouga & Sahara Desert: Private Driver Guide (2027)"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"460 km (~7h) via Ifrane, Azrou cedar forest and Ziz Valley: €336 (3,696 MAD) sedan, €345 van and €377 minibus per vehicle."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-28"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="route">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["imlil-high-atlas-day-trip"]})` }}></div>
               <span className="blog-tag">
                 {"Day Trips"}

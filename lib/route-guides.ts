@@ -73,6 +73,13 @@ const G: Record<string, RouteGuide> = {
     title: "Marrakech to Merzouga: the Sahara road trip guide",
     excerpt: "The route over the Atlas to the Erg Chebbi dunes, and how to split the drive.",
   },
+  fesMerzouga: {
+    href: "/blog/fes-to-merzouga",
+    img: BLOG_IMAGES["fes-to-merzouga"],
+    tag: "Route Guides",
+    title: "Fes to Merzouga: Middle Atlas, Ziz Valley & prices",
+    excerpt: "460 km (~7h) via Ifrane and Azrou: fixed sedan, van and minibus rates to Erg Chebbi.",
+  },
   fes: {
     href: "/blog/fes-tanneries-guide",
     img: BLOG_IMAGES["fes-tanneries-guide"],
@@ -139,6 +146,7 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     : /ouzoud/.test(s) ? G.ouzoud
     : /marrakech/.test(s) && /agadir/.test(s) ? G.marrakechAgadir
     : /taghazout|agadir|imsouane|paradise-valley/.test(s) ? G.taghazout
+    : /fes.*merzouga|merzouga.*fes/.test(s) ? G.fesMerzouga
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara
     : /essaouira/.test(s) && /marrakech/.test(s) ? G.essaouira
     : /ait-ben|ouarzazate/.test(s) ? G.aitBenHaddou
