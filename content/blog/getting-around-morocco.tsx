@@ -1,3 +1,4 @@
+import { FES_CHEFCHAOUEN_EUR } from "@/lib/pair-prices";
 import Link from "next/link";
 import GuidePost, { type GuideFaq } from "@/components/GuidePost";
 import routeData from "@/content/route-prices.json";
@@ -10,7 +11,7 @@ const eur = (slug: string, fallback: number) => find(slug)?.price_sedan ?? fallb
 const airportRak = eur("marrakech-airport-to-marrakech", 40);
 const essaouira = eur("marrakech-to-essaouira", 170);
 const casaAirport = eur("casablanca-airport-to-marrakech", 175);
-const fesChef = eur("fes-to-chefchaouen", 220);
+const fesChef = eur("fes-to-chefchaouen", FES_CHEFCHAOUEN_EUR);
 const marrakechFes = eur("marrakech-to-fes", 300);
 const merzouga = eur("marrakech-to-merzouga", 405);
 
@@ -21,7 +22,7 @@ const TRIPS: { trip: string; train: string; best: string; slug: string; href?: s
   { trip: "Marrakech to Fes", train: "Yes, about 7h", best: "Train, or a driver via the Middle Atlas", slug: "marrakech-to-fes", fallback: 300 },
   { trip: "Marrakech to Essaouira", train: "No", best: "Coach or private driver", slug: "marrakech-to-essaouira", fallback: 170 },
   { trip: "Marrakech to Agadir", train: "No", best: "Coach or private driver", slug: "marrakech-to-agadir", fallback: 170 },
-  { trip: "Fes to Chefchaouen", train: "No", best: "Coach or private driver", slug: "fes-to-chefchaouen", href: "/blog/how-to-get-to-chefchaouen", fallback: 220 },
+  { trip: "Fes to Chefchaouen", train: "No", best: "Coach or private driver", slug: "fes-to-chefchaouen", href: "/blog/how-to-get-to-chefchaouen", fallback: FES_CHEFCHAOUEN_EUR },
   { trip: "Marrakech to the Sahara (Merzouga)", train: "No", best: "Private driver or a desert tour", slug: "marrakech-to-merzouga", fallback: 405 },
 ];
 

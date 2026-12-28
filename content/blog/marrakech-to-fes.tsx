@@ -1,3 +1,4 @@
+import { FES_CHEFCHAOUEN_EUR } from "@/lib/pair-prices";
 import Link from "next/link";
 import GuidePost, { type GuideFaq } from "@/components/GuidePost";
 import routeData from "@/content/route-prices.json";
@@ -11,7 +12,7 @@ const van = r?.price_van ?? 345;
 const minibus = r?.price_minibus ?? 511;
 const fesMerzouga = find("fes-to-merzouga")?.price_sedan ?? 295;
 const marrakechMerzouga = find("marrakech-to-merzouga")?.price_sedan ?? 405;
-const fesChefchaouen = find("fes-to-chefchaouen")?.price_sedan ?? 220;
+const fesChefchaouen = find("fes-to-chefchaouen")?.price_sedan ?? FES_CHEFCHAOUEN_EUR;
 const fesVolubilis = find("fes-to-meknes-volubilis")?.price_sedan ?? 105;
 
 export const title = "Marrakech to Fes: Train, Bus or Private Driver? (2026) | Private Morocco Transfers";

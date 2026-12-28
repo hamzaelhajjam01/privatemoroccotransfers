@@ -1,3 +1,4 @@
+import { FES_CHEFCHAOUEN_EUR } from "@/lib/pair-prices";
 import Link from "next/link";
 import GuidePost, { type GuideFaq } from "@/components/GuidePost";
 import routeData from "@/content/route-prices.json";
@@ -7,7 +8,7 @@ const routes = routeData as RoutePrice[];
 const find = (slug: string) => routes.find((r) => r.slug === slug);
 const eur = (slug: string, fallback: number) => find(slug)?.price_sedan ?? fallback;
 const tangier = eur("tangier-to-chefchaouen", 135);
-const fes = eur("fes-to-chefchaouen", 220);
+const fes = eur("fes-to-chefchaouen", FES_CHEFCHAOUEN_EUR);
 const casablanca = eur("casablanca-to-chefchaouen", 260);
 const marrakech = eur("marrakech-to-chefchaouen", 295);
 const tangierVan = find("tangier-to-chefchaouen")?.price_van ?? 160;
@@ -15,7 +16,7 @@ const tangierVan = find("tangier-to-chefchaouen")?.price_van ?? 160;
 /** Origins compared in the table: [label, slug, fallback price, best for]. */
 const FROM: { label: string; slug: string; fallback: number; best: string }[] = [
   { label: "Tangier", slug: "tangier-to-chefchaouen", fallback: 135, best: "Closest city and airport; the easiest way in" },
-  { label: "Fes", slug: "fes-to-chefchaouen", fallback: 220, best: "Popular stop between Fes and the north" },
+  { label: "Fes", slug: "fes-to-chefchaouen", fallback: FES_CHEFCHAOUEN_EUR, best: "Popular stop between Fes and the north" },
   { label: "Casablanca", slug: "casablanca-to-chefchaouen", fallback: 260, best: "Long-haul flights landing at CMN" },
   { label: "Marrakech", slug: "marrakech-to-chefchaouen", fallback: 295, best: "Long day; many split it or go via Fes" },
 ];

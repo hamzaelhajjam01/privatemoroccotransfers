@@ -1,3 +1,4 @@
+import { FES_CHEFCHAOUEN_EUR } from "@/lib/pair-prices";
 import Link from "next/link";
 import GuidePost, { type GuideFaq } from "@/components/GuidePost";
 import routeData from "@/content/route-prices.json";
@@ -6,7 +7,7 @@ type RoutePrice = { slug: string; price_sedan: number };
 const routes = routeData as RoutePrice[];
 const eur = (slug: string, fallback: number) => routes.find((r) => r.slug === slug)?.price_sedan ?? fallback;
 const volubilis = eur("fes-to-meknes-volubilis", 105);
-const chefchaouen = eur("fes-to-chefchaouen", 220);
+const chefchaouen = eur("fes-to-chefchaouen", FES_CHEFCHAOUEN_EUR);
 const merzouga = eur("fes-to-merzouga", 336);
 const fesAirport = eur("fes-airport-to-fes", 59);
 const marrakech = eur("fes-to-marrakech", 359);

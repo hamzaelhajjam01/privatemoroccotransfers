@@ -70,6 +70,7 @@ export type VehicleKey = keyof typeof VEHICLES;
 export { EUR_RATE, CURRENCIES, convertPrice } from "./currency";
 export type { Currency } from "./currency";
 import { EUR_RATE } from "./currency";
+import { pairPrice } from "./pair-prices";
 
 function cleanCity(name: string): string {
   return name
@@ -215,7 +216,8 @@ export function quote(
     const pairKey1 = `${fromC}-${toC}`;
     const pairKey2 = `${toC}-${fromC}`;
     km = DISTANCE_MATRIX[pairKey1] ?? DISTANCE_MATRIX[pairKey2] ?? 120;
-    hours = Math.round((km / 80) * 10) / 10;
+    const pair = pairPrice(fromC, toC);
+    hours = pair?.hours ?? Math.round((km / 80) * 10) / 10;
 
     switch (vehicle) {
       case "sedan":
@@ -231,6 +233,7 @@ export function quote(
         baseEur = Math.max(60, Math.round(km * 1.25));
         break;
     }
+    baseEur = pair?.[vehicle] ?? baseEur;
   }
 
   // Round trip gives 5% discount on return leg (1.95x base)

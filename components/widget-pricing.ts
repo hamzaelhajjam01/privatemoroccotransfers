@@ -5,6 +5,7 @@
  */
 import routeData from "@/content/route-prices.json";
 import { LOCATIONS, type Loc } from "./widget-locations";
+import { pairPrice } from "@/lib/pair-prices";
 
 export type Route = { from: string; to: string; price_sedan: number; price_van: number; price_minibus: number };
 const ROUTE_INDEX = new Map<string, Route>();
@@ -60,8 +61,13 @@ export function estimate(a: Loc, b: Loc, tier: number): number {
   EST_CACHE.set(key, price);
   return price;
 }
+/** "Fes Airport (FEZ)" and "Fes" → "fes", as in lib/pair-prices.ts */
+const cityKey = (l: Loc) => (l.routes[0] ?? l.key).toLowerCase().replace(/\s*\([^)]*\)/g, "").replace(/ airport$/, "");
 export type PriceInfo = { price: number; fixed: boolean };
 export function priceBetween(a: Loc, b: Loc, tier: number): PriceInfo {
   const r = routeBetween(a, b);
-  return r ? { price: tierPrice(r, tier), fixed: true } : { price: estimate(a, b, tier), fixed: false };
+  if (r) return { price: tierPrice(r, tier), fixed: true };
+  const pair = pairPrice(cityKey(a), cityKey(b));
+  const set = pair && [pair.sedan, pair.suv, pair.minivan, pair.minibus][Math.min(tier, 3)];
+  return set ? { price: set, fixed: true } : { price: estimate(a, b, tier), fixed: false };
 }
