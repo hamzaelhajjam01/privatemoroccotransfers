@@ -110,7 +110,9 @@ export default function Content() {
 
       <h2>{"Option 4: A private driver"}</h2>
       <p>
-        {"With a private transfer, your driver meets you in the arrivals hall at Casablanca airport (or at your hotel in Casablanca), carries your luggage and drives you straight to your hotel or the closest access point to your riad in Marrakech. You leave when you want, stop when you want, and there are no connections."}
+        {"With a private transfer, your driver meets you in the arrivals hall at "}
+        <Link href="/blog/casablanca-airport-transfer">{"Casablanca Airport (CMN)"}</Link>
+        {" (or at your hotel in Casablanca), carries your luggage and drives you straight to your hotel or the closest access point to your riad in Marrakech. You leave when you want, stop when you want, and there are no connections."}
       </p>
       <p>
         {`A fixed-price `}

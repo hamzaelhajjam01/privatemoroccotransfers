@@ -133,8 +133,8 @@ export default function Content() {
         <Link href="/blog/fes-to-merzouga">{"Fes to Merzouga guide"}</Link>
         {", see the "}
         <Link href="/transfers/fes-to-merzouga">{`Fes to Merzouga transfer (from €${fesMerzouga})`}</Link>
-        {", or ask about our "}
-        <Link href="/multi-day-tours">{"multi-day tours"}</Link>
+        {", or see our "}
+        <Link href="/multi-day-tours/marrakech-to-fes-desert-tour">{"Marrakech to Fes desert tour"}</Link>
         {" with one driver for the whole trip."}
       </p>
 

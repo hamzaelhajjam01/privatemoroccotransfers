@@ -124,8 +124,10 @@ export default function Content() {
         {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle, not per person, and include the driver, fuel and tolls. Stops on the way are up to you.`}
       </p>
       <p>
-        {"For a two- or three-day trip with the same driver, including the return to Marrakech or onward to Fes, see our "}
+        {"For a two- or three-day trip with the same driver, see our "}
         <Link href="/multi-day-tours">{"multi-day tours"}</Link>
+        {" back to Marrakech, our "}
+        <Link href="/multi-day-tours/marrakech-to-fes-desert-tour">{"Marrakech to Fes desert tour"}</Link>
         {" or send us your dates for a fixed quote. Multi-day trips of €500 or more need a 30% deposit; the rest is paid in Morocco."}
       </p>
 

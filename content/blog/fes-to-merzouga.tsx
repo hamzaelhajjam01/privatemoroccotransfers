@@ -112,7 +112,7 @@ export default function Content() {
             <tr style={{ borderBottom: "2px solid var(--gold)", textAlign: "left" }}>
               <th style={cell}>{"Option"}</th>
               <th style={cell}>{"Travel Time"}</th>
-              <th style={cell}>{"Estimated Cost"}</th>
+              <th style={cell}>{"Cost"}</th>
               <th style={cell}>{"Stops & Comfort"}</th>
             </tr>
           </thead>
@@ -135,7 +135,7 @@ export default function Content() {
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
               <td style={cell}>
-                <Link href="/multi-day-tours">{"3–4 Day Fes → Sahara → Marrakech"}</Link>
+                <Link href="/multi-day-tours/fes-to-marrakech-desert-tour">{"3–4 Day Fes → Sahara → Marrakech"}</Link>
               </td>
               <td style={cell}>{"3 or 4 days"}</td>
               <td style={cell}>{`From €${desertTourEur} (${desertTourMad} MAD) / vehicle`}</td>
@@ -211,7 +211,7 @@ export default function Content() {
         <li>
           <strong>{"Fes → Merzouga → Marrakech (3 or 4 days): "}</strong>
           {`The classic open-jaw crossing: you enter the desert from Fes via Azrou and the Ziz Valley, sleep in an Erg Chebbi camp, then drive west through Todra Gorge, Dades Valley, Ouarzazate and Aït Benhaddou into Marrakech. Our `}
-          <Link href="/multi-day-tours">{`3–4 day Fes to Marrakech desert tour starts at €${desertTourEur} (${desertTourMad} MAD)`}</Link>
+          <Link href="/multi-day-tours/fes-to-marrakech-desert-tour">{`3–4 day Fes to Marrakech desert tour starts at €${desertTourEur} (${desertTourMad} MAD)`}</Link>
           {" per vehicle with the same driver and driver accommodation included."}
         </li>
         <li>

@@ -1826,6 +1826,21 @@ main section.marquee {
   .perks-airport ul { grid-template-columns: minmax(0, 1fr); gap: 10px; }
 }
 
+/* ── Desert tour pages (app/(en)/multi-day-tours/[slug]) ── */
+.tour-days { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 32px 0 0; padding: 0; }
+.tour-days li { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--rule); }
+.tour-days img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 783; object-fit: cover; }
+.tour-day-body { display: flex; flex-direction: column; flex: 1; padding: 20px; }
+.tour-day-label { font-size: 15px; font-weight: 600; color: var(--gold-deep); }
+.tour-days h3 { margin: 6px 0 4px; font-size: 20px; font-weight: 500; line-height: 1.25; letter-spacing: -0.02em; }
+.tour-day-drive { font-size: 15px; color: var(--muted); }
+.tour-day-body p { margin: 14px 0; font-size: 16px; line-height: 1.5; }
+.tour-day-night { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 15px; font-weight: 500; }
+@media (max-width: 900px) {
+  .tour-days { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .tour-day-body { padding: 16px; }
+}
+
 /* ── Private driver page (app/(en)/private-driver); /airport-transfers uses the same pd-hero top ── */
 .page-hero.pd-hero { padding-top: 40px; padding-bottom: clamp(40px, 5vw, 80px); }
 .pd-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(28px, 4vw, 64px); align-items: center; }

@@ -171,6 +171,9 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Casablanca.">
                   {"Book in Casablanca"}
                 </button>
+                <Link href="/blog/casablanca-airport-transfer" className="btn btn-outline">
+                  {"Casablanca Airport (CMN) Guide"}
+                </Link>
                 <Link href="/blog/casablanca-to-marrakech" className="btn btn-outline">
                   {"Casablanca to Marrakech Guide"}
                 </Link>

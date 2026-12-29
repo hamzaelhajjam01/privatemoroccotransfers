@@ -132,7 +132,9 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
                   <span className="listing-fixed-badge">{c.fixed}</span>
                 </div>
                 <div className="listing-body">
-                  <h3 className="listing-title">{t.title[lang]}</h3>
+                  <h3 className="listing-title">
+                    {lang === "en" && t.enPage ? <Link href={t.enPage}>{t.title.en}</Link> : t.title[lang]}
+                  </h3>
                   <div className="listing-features">
                     {t.places.map((p) => (
                       <span className="feature-tag" key={p}>
@@ -145,6 +147,12 @@ export default function MultiDayTours({ lang }: { lang: LanguageCode }) {
                       <li key={inc}>{inc}</li>
                     ))}
                   </ul>
+                  {lang === "en" && t.enNote ? (
+                    <p style={{ margin: "14px 0 16px", fontSize: "15px" }}>
+                      {`${t.enNote.text} `}
+                      <Link href={t.enNote.href} style={{ textDecoration: "underline", textUnderlineOffset: "3px" }}>{t.enNote.label}</Link>
+                    </p>
+                  ) : null}
                   <div className="listing-footer">
                     <div>
                       <div className="listing-price-from">{c.from}</div>

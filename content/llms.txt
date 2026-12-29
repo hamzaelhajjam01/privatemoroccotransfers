@@ -76,6 +76,8 @@ How this compares with other ways to travel in Morocco:
 - **Do you offer VIP airport transfers?** Yes, at Marrakech (RAK), Casablanca (CMN), Agadir (AGA), Essaouira (ESU) and Fes (FEZ): meet and greet inside arrivals with a name sign, flight tracking and unlimited free waiting. See [Airport transfers](https://www.privatemoroccotransfers.com/airport-transfers).
 
 ## Travel Guides
+- [Casablanca Airport (CMN) Transfer Guide](https://www.privatemoroccotransfers.com/blog/casablanca-airport-transfer): arrivals at CMN Terminal 1 & 2, ONCF train vs Aérobus vs grand taxi vs private driver (€59 / 649 MAD to Casablanca, €159 to Marrakech, €227 to Fes, €168 to Oualidia, €314 to Essaouira).
+- [Morocco Itinerary for 5 Days](https://www.privatemoroccotransfers.com/blog/morocco-itinerary-5-days): three routes with driving times: imperial cities (€920 per vehicle), Marrakech to Fes via the Sahara (from €670 per vehicle), or Marrakech with day trips.
 - [Fes to Merzouga & Sahara Desert Guide](https://www.privatemoroccotransfers.com/blog/fes-to-merzouga): 460 km (~7h) via Ifrane, Azrou cedar forest and the Ziz Valley, €336 (3,696 MAD) sedan, €345 (3,795 MAD) van, €377 (4,147 MAD) minibus, plus 3–4 day Fes–Merzouga–Marrakech tours (€670).
 - [Marrakech to Imlil & High Atlas Day Trip Guide](https://www.privatemoroccotransfers.com/blog/imlil-high-atlas-day-trip): 65 km (~1h30) into the Toubkal foothills, €150 (1,650 MAD) full-day return or €86 (946 MAD) one-way sedan, €91 (1,001 MAD) from RAK Airport, Asni market and Aroumd walk.
 - [Best Time to Visit Morocco in 2027](https://www.privatemoroccotransfers.com/blog/best-time-to-visit-morocco): average highs and lows by month for Marrakech, Essaouira, Fes and the desert, expected Ramadan and Eid dates, best months for each kind of trip.
@@ -115,5 +117,7 @@ How this compares with other ways to travel in Morocco:
 ## Multi-Day Private Tours
 For multi-day private desert tours (3-day Erg Chebbi / Merzouga from €555; 4-day Marrakech – Draa Valley – Merzouga – Dades Luxury Sahara Loop from €740 chauffeur-only or €1,910 / 21,000 MAD all-inclusive luxury stays for 2 guests) and custom circuits with your own driver, see:
 - [Multi-Day Private Tours](https://www.privatemoroccotransfers.com/multi-day-tours)
+- [Fes to Marrakech Desert Tour](https://www.privatemoroccotransfers.com/multi-day-tours/fes-to-marrakech-desert-tour): 3 or 4 days via Azrou, Merzouga, Todra Gorge, Dades and Aït Ben Haddou, from €670 (7,370 MAD) per vehicle with driver, fuel and tolls; hotels and desert camp not included.
+- [Marrakech to Fes Desert Tour](https://www.privatemoroccotransfers.com/multi-day-tours/marrakech-to-fes-desert-tour): the same route in the other direction, 3 or 4 days, from €670 (7,370 MAD) per vehicle.
 For the full catalog of all 119 active route corridors with exact distance, drive time, and pricing, see:
 - [Full route & pricing catalog (llms-full.txt)](https://www.privatemoroccotransfers.com/llms-full.txt)

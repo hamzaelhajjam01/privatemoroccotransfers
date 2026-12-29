@@ -10,6 +10,9 @@ export type MultiDayTour = {
   priceEur: number;
   priceMad: number;
   img: string;
+  /** Tours with their own page (English only), linked from the card on the English tours page. */
+  enPage?: string;
+  enNote?: { text: string; href: string; label: string };
   wa: L;
 };
 
@@ -107,6 +110,7 @@ export const MULTI_DAY_TOURS: MultiDayTour[] = [
     priceEur: 920,
     priceMad: 10120,
     img: "/img/hero-city-to-city.webp",
+    enNote: { text: "See the day-by-day plan:", href: "/blog/morocco-itinerary-5-days", label: "5 days in Morocco" },
     wa: {
       en: "Hello, I am interested in the 5-day imperial cities tour.",
       fr: "Bonjour, je suis intéressé(e) par le circuit des villes impériales de 5 jours.",
@@ -172,6 +176,8 @@ export const MULTI_DAY_TOURS: MultiDayTour[] = [
     priceEur: 670,
     priceMad: 7370,
     img: "/img/blog/sahara-merzouga.webp",
+    enPage: "/multi-day-tours/fes-to-marrakech-desert-tour",
+    enNote: { text: "Starting in Marrakech?", href: "/multi-day-tours/marrakech-to-fes-desert-tour", label: "Marrakech to Fes desert tour" },
     wa: {
       en: "Hello, I am interested in the Fes to Marrakech Sahara Desert Tour.",
       fr: "Bonjour, je suis intéressé(e) par le circuit désert de Fès à Marrakech.",

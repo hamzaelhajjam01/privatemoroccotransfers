@@ -167,7 +167,11 @@ export default function Content() {
         <Link href="/transfers/marrakech-airport-to-agadir">{`Agadir (from €${agadir})`}</Link>
         {" or any other city. See all our "}
         <Link href="/airport-transfers">{"airport transfers"}</Link>
-        {", including pickups at Casablanca, Agadir, Fes and Tangier airports."}
+        {", including pickups at "}
+        <Link href="/blog/casablanca-airport-transfer">{"Casablanca Airport (CMN)"}</Link>
+        {", "}
+        <Link href="/blog/agadir-to-taghazout-transfer">{"Agadir Airport (AGA)"}</Link>
+        {", Fes and Tangier airports."}
       </p>
 
       <h2>{"How to book your airport transfer"}</h2>

@@ -160,6 +160,8 @@ export function getLocalizedPath(pathname: string, targetLang: LanguageCode): st
   }
 
   if (cleanPath === "/") return home;
+  // Single tour pages exist in English only: go to that language's tours page.
+  if (section === "multi-day-tours") return `/${targetLang}/multi-day-tours`;
   // English-only pages (blog, private driver, legal…) would 404: send to that language's homepage.
   if (!SHARED_SECTIONS.has(section) && !(section === "details" && targetLang === "fr")) return home;
   return `/${targetLang}${cleanPath}`;

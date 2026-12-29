@@ -94,6 +94,13 @@ const G: Record<string, RouteGuide> = {
     title: "Marrakech airport transfer: taxi, bus or private driver?",
     excerpt: "What happens after landing at RAK and how to avoid airport taxi hassle.",
   },
+  casablancaAirport: {
+    href: "/blog/casablanca-airport-transfer",
+    img: BLOG_IMAGES["casablanca-airport-transfer"],
+    tag: "Airport Guides",
+    title: "Casablanca Airport (CMN) transfer: taxi, train or private driver?",
+    excerpt: "CMN arrivals to Casablanca (€59), Marrakech (€159), Fes (€227), ONCF train and grand taxis compared.",
+  },
   dayTrips: {
     href: "/blog/day-trips",
     img: BLOG_IMAGES["day-trips"],
@@ -145,6 +152,7 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     : /ourika|setti-fatma/.test(s) ? G.ourika
     : /ouzoud/.test(s) ? G.ouzoud
     : /marrakech/.test(s) && /agadir/.test(s) ? G.marrakechAgadir
+    : /casablanca-airport/.test(s) && !/marrakech/.test(s) ? G.casablancaAirport
     : /taghazout|agadir|imsouane|paradise-valley/.test(s) ? G.taghazout
     : /fes.*merzouga|merzouga.*fes/.test(s) ? G.fesMerzouga
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara

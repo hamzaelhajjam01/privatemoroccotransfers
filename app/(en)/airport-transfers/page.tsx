@@ -426,6 +426,14 @@ export default function AirportTransfersPage() {
               </div>
             </div>
           </div>
+          <p className="mt-24" style={{ color: "var(--grey-700)", fontSize: "0.95rem" }}>
+            {"Arrival guides: "}
+            <Link href="/blog/airport-transfer">{"Marrakech Airport (RAK)"}</Link>
+            {" · "}
+            <Link href="/blog/casablanca-airport-transfer">{"Casablanca Airport (CMN)"}</Link>
+            {" · "}
+            <Link href="/blog/agadir-to-taghazout-transfer">{"Agadir Airport (AGA)"}</Link>
+          </p>
         </div>
       </section>
       <Reviews />

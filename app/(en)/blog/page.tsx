@@ -75,6 +75,50 @@ export default function BlogPage() {
       <section className="section">
         <div className="container">
           <div className="blog-grid">
+            <div className="blog-card" data-category="airport">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["casablanca-airport-transfer"]})` }}></div>
+              <span className="blog-tag">
+                {"Airport Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/casablanca-airport-transfer">
+                  {"Casablanca Airport (CMN) Transfer Guide: Taxi, Train or Private Driver?"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"CMN Terminal 1 & 2 arrivals: €59 (649 MAD) to Casablanca, €159 to Marrakech, €227 to Fes, ONCF train and grand taxi rates compared."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-29"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="route">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["morocco-itinerary-5-days"]})` }}></div>
+              <span className="blog-tag">
+                {"Route Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/morocco-itinerary-5-days">
+                  {"Morocco Itinerary for 5 Days: 3 Routes That Work"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"Imperial cities, the Sahara or Marrakech with day trips: day-by-day plans with real driving times and prices per vehicle."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-28"}
+                </span>
+                <span>
+                  {"8 min read"}
+                </span>
+              </div>
+            </div>
             <div className="blog-card" data-category="route">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["fes-to-merzouga"]})` }}></div>
               <span className="blog-tag">

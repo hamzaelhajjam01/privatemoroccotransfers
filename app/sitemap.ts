@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import routesData from "@/content/routes.json";
+import { DESERT_TOUR_SLUGS } from "@/lib/desert-tours";
 import { LISTINGS } from "@/lib/listings";
 import { SITE_URL } from "@/lib/site";
 import { PRIORITY_ROUTE_SLUGS, isPriorityRoute } from "@/lib/priority-routes";
@@ -76,12 +77,14 @@ const BLOG_SLUGS = [
   "tipping-in-morocco",
   "imlil-high-atlas-day-trip",
   "fes-to-merzouga",
+  "morocco-itinerary-5-days",
+  "casablanca-airport-transfer",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-28");
+  const TODAY = new Date("2026-12-29");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
@@ -123,10 +126,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
     lastModified:
-      slug === "fes-to-merzouga" ||
-      slug === "sahara-merzouga" ||
-      slug === "fes-tanneries-guide"
+      slug === "casablanca-airport-transfer" ||
+      slug === "casablanca-to-marrakech" ||
+      slug === "airport-transfer"
         ? TODAY
+        : slug === "morocco-itinerary-5-days" ||
+          slug === "morocco-itinerary-private-driver" ||
+          slug === "marrakech-to-fes" ||
+          slug === "fes-to-merzouga" ||
+          slug === "sahara-merzouga" ||
+          slug === "fes-tanneries-guide"
+        ? new Date("2026-12-28")
         : slug === "imlil-high-atlas-day-trip" ||
           slug === "day-trips"
         ? new Date("2026-12-27")
@@ -141,16 +151,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
           slug === "agadir-to-taghazout-transfer" ||
           slug === "fes-tanneries-guide" ||
           slug === "getting-around-morocco" ||
-          slug === "how-to-get-to-chefchaouen" ||
-          slug === "marrakech-to-fes"
+          slug === "how-to-get-to-chefchaouen"
         ? new Date("2026-12-24")
         : slug === "ouzoud-waterfalls-day-trip"
         ? new Date("2026-12-15")
-        : slug === "morocco-itinerary-private-driver"
-        ? new Date("2026-12-14")
         : new Date("2026-12-12"),
     changeFrequency: "monthly",
     priority: 0.7,
+  }));
+
+  const desertTours: MetadataRoute.Sitemap = DESERT_TOUR_SLUGS.map((slug) => ({
+    url: `${SITE_URL}/multi-day-tours/${slug}`,
+    lastModified: TODAY,
+    changeFrequency: "weekly",
+    priority: 0.85,
   }));
 
   const LOCALIZED_HUBS = ["airport-transfers", "city-to-city", "day-trips", "multi-day-tours", "trip-finder", "fleet", "calculator", "faq", "about", "contact"];
@@ -189,5 +203,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  return [...hubs, ...localizedHubEntries, ...rentalPages, ...routes, ...frRoutes, ...localizedRoutes, ...frListings, ...cities, ...blogPosts];
+  return [...hubs, ...localizedHubEntries, ...rentalPages, ...routes, ...frRoutes, ...localizedRoutes, ...frListings, ...cities, ...desertTours, ...blogPosts];
 }

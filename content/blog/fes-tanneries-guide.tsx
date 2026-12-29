@@ -162,7 +162,9 @@ export default function Content() {
         <Link href="/transfers/fes-to-merzouga">{"Fes to Merzouga transfer"}</Link>
         {` costs from €${merzouga}; read our `}
         <Link href="/blog/fes-to-merzouga">{"Fes to Merzouga Sahara guide"}</Link>
-        {" to plan the drive and stops."}
+        {" to plan the drive and stops, or cross to the south on our "}
+        <Link href="/multi-day-tours/fes-to-marrakech-desert-tour">{"Fes to Marrakech desert tour"}</Link>
+        {"."}
       </p>
     </GuidePost>
   );

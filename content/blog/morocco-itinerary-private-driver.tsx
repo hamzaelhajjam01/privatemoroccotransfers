@@ -95,7 +95,7 @@ export default function Content() {
               <td style={cell}>{"€555 (6,105 MAD)"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-              <td style={cell}>{"Fes to Marrakech Desert Tour"}</td>
+              <td style={cell}><Link href="/multi-day-tours/fes-to-marrakech-desert-tour">{"Fes to Marrakech Desert Tour"}</Link></td>
               <td style={cell}>{"Azrou cedar forest, Merzouga, Todra, Marrakech"}</td>
               <td style={cell}>{"3–4 days"}</td>
               <td style={cell}>{"€670 (7,370 MAD)"}</td>
@@ -107,7 +107,7 @@ export default function Content() {
               <td style={cell}>{"€740 (8,140 MAD)"}</td>
             </tr>
             <tr style={{ borderBottom: "1px solid var(--rule)" }}>
-              <td style={cell}>{"Imperial Cities Circuit"}</td>
+              <td style={cell}><Link href="/blog/morocco-itinerary-5-days">{"Imperial Cities Circuit"}</Link></td>
               <td style={cell}>{"Casablanca, Rabat, Meknes, Fes, Marrakech"}</td>
               <td style={cell}>{"5 days"}</td>
               <td style={cell}>{"€920 (10,120 MAD)"}</td>
