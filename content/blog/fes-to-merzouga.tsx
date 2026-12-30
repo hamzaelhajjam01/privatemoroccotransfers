@@ -169,7 +169,9 @@ export default function Content() {
         <Link href="/transfers/merzouga-to-fes">{`Merzouga to Fes transfer (€${fesMerzouga.price_sedan} / ${mad(fesMerzouga.price_sedan)} MAD)`}</Link>
         {" carries a 5% return-leg discount when you book both ways, and "}
         <Link href="/transfers/fes-airport-to-fes">{`Fes-Saïss Airport (FEZ) pickups start at €${fesAirport.price_sedan} (${mad(fesAirport.price_sedan)} MAD)`}</Link>
-        {"."}
+        {" (see our "}
+        <Link href="/blog/fes-airport-transfer">{"Fes Airport transfer guide"}</Link>
+        {")."}
       </p>
 
       <h2>{"The N13 route: Fes to Merzouga stop by stop"}</h2>

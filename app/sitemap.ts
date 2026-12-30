@@ -79,12 +79,13 @@ const BLOG_SLUGS = [
   "fes-to-merzouga",
   "morocco-itinerary-5-days",
   "casablanca-airport-transfer",
+  "fes-airport-transfer",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Real dates per URL: today for updated intl route pages, stable date for unchanged pages.
   const BASE_DATE = new Date("2026-11-12");
-  const TODAY = new Date("2026-12-29");
+  const TODAY = new Date("2026-12-30");
   const INTL_ROUTE_UPDATE_DATE = new Date("2026-12-07");
 
   const hubs: MetadataRoute.Sitemap = STATIC_HUBS.map((h) => ({
@@ -126,16 +127,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPosts: MetadataRoute.Sitemap = BLOG_SLUGS.map((slug) => ({
     url: `${SITE_URL}/blog/${slug}`,
     lastModified:
-      slug === "casablanca-airport-transfer" ||
-      slug === "casablanca-to-marrakech" ||
+      slug === "fes-airport-transfer" ||
+      slug === "fes-to-merzouga" ||
+      slug === "fes-tanneries-guide" ||
       slug === "airport-transfer"
         ? TODAY
+        : slug === "casablanca-airport-transfer" ||
+          slug === "casablanca-to-marrakech"
+        ? new Date("2026-12-29")
         : slug === "morocco-itinerary-5-days" ||
           slug === "morocco-itinerary-private-driver" ||
           slug === "marrakech-to-fes" ||
-          slug === "fes-to-merzouga" ||
-          slug === "sahara-merzouga" ||
-          slug === "fes-tanneries-guide"
+          slug === "sahara-merzouga"
         ? new Date("2026-12-28")
         : slug === "imlil-high-atlas-day-trip" ||
           slug === "day-trips"

@@ -101,6 +101,13 @@ const G: Record<string, RouteGuide> = {
     title: "Casablanca Airport (CMN) transfer: taxi, train or private driver?",
     excerpt: "CMN arrivals to Casablanca (€59), Marrakech (€159), Fes (€227), ONCF train and grand taxis compared.",
   },
+  fesAirport: {
+    href: "/blog/fes-airport-transfer",
+    img: BLOG_IMAGES["fes-airport-transfer"],
+    tag: "Airport Guides",
+    title: "Fes Airport (FEZ) transfer: taxi, bus or private driver?",
+    excerpt: "FEZ arrivals to Fes Medina (€59 / 649 MAD), medina gate drop-offs, Line 16 bus and grand taxis compared.",
+  },
   dayTrips: {
     href: "/blog/day-trips",
     img: BLOG_IMAGES["day-trips"],
@@ -162,6 +169,7 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     : /oukaimeden|lalla-takerkoust/.test(s) ? G.dayTrips
     : /chefchaouen/.test(s) ? G.chefchaouen
     : /marrakech/.test(s) && /(^|-)fes(-|$)/.test(s) ? G.marrakechFes
+    : /fes-airport/.test(s) ? G.fesAirport
     : /(^|-)fes(-|$)/.test(s) && !/airport/.test(s) ? G.fes
     : /casablanca/.test(s) && /marrakech/.test(s) ? G.casablanca
     : /marrakech-airport/.test(s) ? G.airport

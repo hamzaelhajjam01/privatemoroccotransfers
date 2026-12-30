@@ -31,6 +31,7 @@ import * as ImlilHighAtlasDayTrip from "@/content/blog/imlil-high-atlas-day-trip
 import * as FesToMerzouga from "@/content/blog/fes-to-merzouga";
 import * as MoroccoItinerary5Days from "@/content/blog/morocco-itinerary-5-days";
 import * as CasablancaAirportTransfer from "@/content/blog/casablanca-airport-transfer";
+import * as FesAirportTransfer from "@/content/blog/fes-airport-transfer";
 
 const PAGES = {
   "airport-transfer": AirportTransfer,
@@ -61,6 +62,7 @@ const PAGES = {
   "fes-to-merzouga": FesToMerzouga,
   "morocco-itinerary-5-days": MoroccoItinerary5Days,
   "casablanca-airport-transfer": CasablancaAirportTransfer,
+  "fes-airport-transfer": FesAirportTransfer,
 } as const;
 
 type Slug = keyof typeof PAGES;
@@ -71,14 +73,14 @@ type Slug = keyof typeof PAGES;
  * links added to every post).
  */
 const POST_META: Record<Slug, { published: string; modified: string; section: string }> = {
-  "airport-transfer": { published: "2026-10-10", modified: "2026-12-29", section: "Airport Guides" },
+  "airport-transfer": { published: "2026-10-10", modified: "2026-12-30", section: "Airport Guides" },
   "day-trips": { published: "2026-10-20", modified: "2026-12-27", section: "Day Trips" },
   "driver-cost": { published: "2026-10-28", modified: "2026-12-23", section: "Driver FAQ" },
   "grand-taxi-vs-private-driver": { published: "2026-11-06", modified: "2026-12-01", section: "Morocco Tips" },
   "marrakech-essaouira": { published: "2026-11-01", modified: "2026-12-24", section: "Route Guides" },
   "sahara-merzouga": { published: "2026-10-15", modified: "2026-12-28", section: "Route Guides" },
   "getting-around-morocco": { published: "2026-11-06", modified: "2026-12-21", section: "Morocco Tips" },
-  "fes-tanneries-guide": { published: "2026-11-06", modified: "2026-12-28", section: "Morocco Tips" },
+  "fes-tanneries-guide": { published: "2026-11-06", modified: "2026-12-30", section: "Morocco Tips" },
   "agafay-desert": { published: "2026-11-14", modified: "2026-11-14", section: "Day Trips" },
   "ourika-valley": { published: "2026-11-14", modified: "2026-11-14", section: "Day Trips" },
   "casablanca-to-marrakech": { published: "2026-11-26", modified: "2026-12-29", section: "Route Guides" },
@@ -96,9 +98,10 @@ const POST_META: Record<Slug, { published: string; modified: string; section: st
   "best-time-to-visit-morocco": { published: "2026-12-25", modified: "2026-12-25", section: "Morocco Tips" },
   "tipping-in-morocco": { published: "2026-12-25", modified: "2026-12-25", section: "Morocco Tips" },
   "imlil-high-atlas-day-trip": { published: "2026-12-27", modified: "2026-12-27", section: "Day Trips" },
-  "fes-to-merzouga": { published: "2026-12-28", modified: "2026-12-28", section: "Route Guides" },
+  "fes-to-merzouga": { published: "2026-12-28", modified: "2026-12-30", section: "Route Guides" },
   "morocco-itinerary-5-days": { published: "2026-12-28", modified: "2026-12-28", section: "Route Guides" },
   "casablanca-airport-transfer": { published: "2026-12-29", modified: "2026-12-29", section: "Airport Guides" },
+  "fes-airport-transfer": { published: "2026-12-30", modified: "2026-12-30", section: "Airport Guides" },
 };
 /** Times are stated at midday Morocco time so the calendar date is the same in every timezone. */
 const iso = (d: string) => `${d}T12:00:00+01:00`;

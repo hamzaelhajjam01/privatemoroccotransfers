@@ -136,7 +136,9 @@ export default function Content() {
         <Link href="/blog/marrakech-to-fes">{"Marrakech to Fes guide"}</Link>
         {` compares the train, coach and a private driver (from €${marrakech}). Flying in? A `}
         <Link href="/transfers/fes-airport-to-fes">{"Fes airport transfer"}</Link>
-        {` costs from €${fesAirport}.`}
+        {` costs from €${fesAirport}—see our `}
+        <Link href="/blog/fes-airport-transfer">{"Fes Airport (FEZ) arrival guide"}</Link>
+        {" for Line 16 bus, grand taxi and medina gate drop-off details."}
       </p>
 
       <h2>{"Day trips and onward journeys from Fes"}</h2>

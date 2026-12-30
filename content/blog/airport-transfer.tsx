@@ -171,7 +171,9 @@ export default function Content() {
         <Link href="/blog/casablanca-airport-transfer">{"Casablanca Airport (CMN)"}</Link>
         {", "}
         <Link href="/blog/agadir-to-taghazout-transfer">{"Agadir Airport (AGA)"}</Link>
-        {", Fes and Tangier airports."}
+        {", "}
+        <Link href="/blog/fes-airport-transfer">{"Fes Airport (FEZ)"}</Link>
+        {" and Tangier airports."}
       </p>
 
       <h2>{"How to book your airport transfer"}</h2>

@@ -3,6 +3,7 @@
  * cards, post headers, Open Graph metadata, structured data, and route guides.
  */
 export const BLOG_IMAGES = {
+  "fes-airport-transfer": "/img/cities/fes.jpg",
   "casablanca-airport-transfer": "/img/cities/casablanca.jpg",
   "morocco-itinerary-5-days": "/img/cities/casablanca.jpg",
   "fes-to-merzouga": "/img/cities/merzouga.jpg",

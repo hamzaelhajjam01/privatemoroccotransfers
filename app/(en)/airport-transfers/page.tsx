@@ -433,6 +433,8 @@ export default function AirportTransfersPage() {
             <Link href="/blog/casablanca-airport-transfer">{"Casablanca Airport (CMN)"}</Link>
             {" · "}
             <Link href="/blog/agadir-to-taghazout-transfer">{"Agadir Airport (AGA)"}</Link>
+            {" · "}
+            <Link href="/blog/fes-airport-transfer">{"Fes Airport (FEZ)"}</Link>
           </p>
         </div>
       </section>

@@ -171,6 +171,9 @@ export default function Content() {
                 <button className="btn btn-black" data-wa="Hello, I need a private driver in Fes.">
                   {"Book in Fes"}
                 </button>
+                <Link href="/blog/fes-airport-transfer" className="btn btn-outline">
+                  {"Fes Airport (FEZ) Guide"}
+                </Link>
                 <Link href="/blog/fes-tanneries-guide" className="btn btn-outline">
                   {"Fes Tanneries & Day Trips"}
                 </Link>
