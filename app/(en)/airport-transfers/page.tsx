@@ -13,6 +13,7 @@ const rakVanPrice = ROUTES.find((r) => r.slug === "marrakech-airport-to-marrakec
 const cmnPrice = getRoutePriceEur("casablanca-airport-to-casablanca", 59);
 const agaPrice = getRoutePriceEur("agadir-airport-to-agadir", 77);
 const fezPrice = getRoutePriceEur("fes-airport-to-fes", 59);
+const esuPrice = getRoutePriceEur("essaouira-airport-esu-to-essaouira", 50);
 
 const BOOK_MESSAGE = "Hello, I'd like to book an airport transfer in Morocco.";
 
@@ -137,6 +138,9 @@ export default function AirportTransfersPage() {
             </button>
             <button className="filter-btn" data-filter="fes">
               {"Fes"}
+            </button>
+            <button className="filter-btn" data-filter="essaouira">
+              {"Essaouira"}
             </button>
           </div>
         </div>
@@ -425,6 +429,60 @@ export default function AirportTransfersPage() {
                 </div>
               </div>
             </div>
+            <div className="listing-card" data-category="essaouira">
+              <div className="listing-card-head">
+                <span className="listing-badge">
+                  {"Airport Transfer"}
+                </span>
+                <span className="listing-fixed-badge">
+                  {"Fixed Price"}
+                </span>
+              </div>
+              <div className="listing-body">
+                <h3 className="listing-title"><Link href="/transfers/essaouira-airport-esu-to-essaouira">{"Essaouira Airport → Medina / Hotel"}</Link></h3>
+                <div className="listing-features">
+                  <span className="feature-tag">
+                    {"ESU Airport"}
+                  </span>
+                  <span className="feature-tag">
+                    {"1–4 pax"}
+                  </span>
+                  <span className="feature-tag">
+                    {"Sedan"}
+                  </span>
+                </div>
+                <ul className="listing-includes">
+                  <li>
+                    {"Driver & fuel included"}
+                  </li>
+                  <li>
+                    {"Meet & greet"}
+                  </li>
+                  <li>
+                    {"Unlimited free waiting"}
+                  </li>
+                  <li>
+                    {"Free cancellation"}
+                  </li>
+                </ul>
+                <div className="listing-footer">
+                  <div>
+                    <div className="listing-price-from">
+                      {"From"}
+                    </div>
+                    <div className="listing-price-amount">
+                      {`€${esuPrice.eur} (${esuPrice.mad.toLocaleString("en-US")} MAD)`}
+                    </div>
+                    <div className="listing-price-unit">
+                      {"per vehicle"}
+                    </div>
+                  </div>
+                  <button className="btn btn-gold" style={{ padding: "10px 20px", fontSize: "0.72rem" }} data-wa={`Hello, I need an airport transfer from Essaouira Airport (ESU) (€${esuPrice.eur}).`}>
+                    {"Book Now"}
+                  </button>
+                </div>
+              </div>
+            </div>
           </div>
           <p className="mt-24" style={{ color: "var(--grey-700)", fontSize: "0.95rem" }}>
             {"Arrival guides: "}
@@ -435,6 +493,8 @@ export default function AirportTransfersPage() {
             <Link href="/blog/agadir-to-taghazout-transfer">{"Agadir Airport (AGA)"}</Link>
             {" · "}
             <Link href="/blog/fes-airport-transfer">{"Fes Airport (FEZ)"}</Link>
+            {" · "}
+            <Link href="/blog/essaouira-airport-transfer">{"Essaouira Airport (ESU)"}</Link>
           </p>
         </div>
       </section>

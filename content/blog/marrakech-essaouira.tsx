@@ -96,7 +96,9 @@ export default function Content() {
         <Link href="/transfers/marrakech-to-essaouira">{"Marrakech to Essaouira private transfer"}</Link>
         {` costs €${sedan} per sedan (1 to 4 passengers), €${van} for a van (5 to 7) and €${minibus} for a minibus (8 to 12). Prices are per vehicle, not per person, and include fuel and tolls. Arriving by plane? The `}
         <Link href="/transfers/marrakech-airport-to-essaouira">{"Marrakech airport to Essaouira transfer"}</Link>
-        {` costs €${airportPrice}, a little more than from the city.`}
+        {` costs €${airportPrice}, a little more than from the city. Flying into Essaouira-Mogador instead? Read our `}
+        <Link href="/blog/essaouira-airport-transfer">{"Essaouira Airport (ESU) transfer guide"}</Link>
+        {"."}
       </p>
 
       <h2>{"Day trip or overnight?"}</h2>

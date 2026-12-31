@@ -173,6 +173,8 @@ export default function Content() {
         <Link href="/blog/agadir-to-taghazout-transfer">{"Agadir Airport (AGA)"}</Link>
         {", "}
         <Link href="/blog/fes-airport-transfer">{"Fes Airport (FEZ)"}</Link>
+        {", "}
+        <Link href="/blog/essaouira-airport-transfer">{"Essaouira Airport (ESU)"}</Link>
         {" and Tangier airports."}
       </p>
 

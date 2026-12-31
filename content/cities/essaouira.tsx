@@ -174,6 +174,9 @@ export default function Content() {
                 <Link href="/blog/marrakech-essaouira" className="btn btn-outline">
                   {"Marrakech & Essaouira Guide"}
                 </Link>
+                <Link href="/blog/essaouira-airport-transfer" className="btn btn-outline">
+                  {"Essaouira Airport (ESU) Guide"}
+                </Link>
                 <Link href="/calculator" className="btn btn-outline">
                   {"Calculate Price"}
                 </Link>

@@ -76,6 +76,28 @@ export default function BlogPage() {
         <div className="container">
           <div className="blog-grid">
             <div className="blog-card" data-category="airport">
+              <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["essaouira-airport-transfer"]})` }}></div>
+              <span className="blog-tag">
+                {"Airport Guides"}
+              </span>
+              <h2 className="blog-title">
+                <Link href="/blog/essaouira-airport-transfer">
+                  {"Essaouira Airport (ESU) Transfer Guide: Taxi, Bus or Private Driver?"}
+                </Link>
+              </h2>
+              <p className="blog-excerpt">
+                {"ESU arrivals to Essaouira Medina (€50 / 550 MAD), Marrakech (€136), Taghazout (€136), Agadir (€150), airport taxi and bus rates compared."}
+              </p>
+              <div className="blog-meta">
+                <span>
+                  {"2026-12-31"}
+                </span>
+                <span>
+                  {"7 min read"}
+                </span>
+              </div>
+            </div>
+            <div className="blog-card" data-category="airport">
               <div className="blog-img" style={{ backgroundImage: `url(${BLOG_IMAGES["fes-airport-transfer"]})` }}></div>
               <span className="blog-tag">
                 {"Airport Guides"}

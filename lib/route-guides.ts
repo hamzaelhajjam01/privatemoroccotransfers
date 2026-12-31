@@ -108,6 +108,13 @@ const G: Record<string, RouteGuide> = {
     title: "Fes Airport (FEZ) transfer: taxi, bus or private driver?",
     excerpt: "FEZ arrivals to Fes Medina (€59 / 649 MAD), medina gate drop-offs, Line 16 bus and grand taxis compared.",
   },
+  essaouiraAirport: {
+    href: "/blog/essaouira-airport-transfer",
+    img: BLOG_IMAGES["essaouira-airport-transfer"],
+    tag: "Airport Guides",
+    title: "Essaouira Airport (ESU) transfer: taxi, bus or private driver?",
+    excerpt: "ESU arrivals to Essaouira Medina (€50 / 550 MAD), Marrakech (€136), Taghazout (€136) and surfboard transfers.",
+  },
   dayTrips: {
     href: "/blog/day-trips",
     img: BLOG_IMAGES["day-trips"],
@@ -160,6 +167,7 @@ export function guidesForRoute(slug: string): RouteGuide[] {
     : /ouzoud/.test(s) ? G.ouzoud
     : /marrakech/.test(s) && /agadir/.test(s) ? G.marrakechAgadir
     : /casablanca-airport/.test(s) && !/marrakech/.test(s) ? G.casablancaAirport
+    : /essaouira-airport/.test(s) ? G.essaouiraAirport
     : /taghazout|agadir|imsouane|paradise-valley/.test(s) ? G.taghazout
     : /fes.*merzouga|merzouga.*fes/.test(s) ? G.fesMerzouga
     : /merzouga|zagora|sahara|erg-/.test(s) ? G.sahara

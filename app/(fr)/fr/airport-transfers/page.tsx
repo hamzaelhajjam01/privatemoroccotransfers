@@ -54,8 +54,8 @@ const AIRPORT_LISTINGS = [
     tag: "Aéroport RAK",
     pax: "1–4 passagers",
     type: "Berline Confort",
-    priceEur: 30,
-    priceMad: 330,
+    priceEur: 32,
+    priceMad: 352,
     bg: "/img/blog/airport-transfer.webp",
   },
   {
@@ -65,8 +65,8 @@ const AIRPORT_LISTINGS = [
     tag: "Aéroport RAK",
     pax: "1–4 passagers",
     type: "Berline Confort",
-    priceEur: 35,
-    priceMad: 385,
+    priceEur: 50,
+    priceMad: 550,
     bg: "/img/fleet-scenes/mercedes-e-class.webp",
   },
   {
@@ -76,8 +76,8 @@ const AIRPORT_LISTINGS = [
     tag: "Aéroport CMN",
     pax: "1–4 passagers",
     type: "Berline Confort",
-    priceEur: 40,
-    priceMad: 440,
+    priceEur: 59,
+    priceMad: 649,
     bg: "/img/fleet-scenes/bmw-5-series.webp",
   },
   {
@@ -87,8 +87,8 @@ const AIRPORT_LISTINGS = [
     tag: "Aéroport CMN",
     pax: "1–4 passagers",
     type: "Berline Confort",
-    priceEur: 150,
-    priceMad: 1650,
+    priceEur: 159,
+    priceMad: 1749,
     bg: "/img/hero-city-to-city.webp",
   },
   {
@@ -98,8 +98,8 @@ const AIRPORT_LISTINGS = [
     tag: "Aéroport AGA",
     pax: "1–4 passagers",
     type: "Berline Confort",
-    priceEur: 45,
-    priceMad: 500,
+    priceEur: 77,
+    priceMad: 847,
     bg: "/img/routes/marrakech-agadir.webp",
   },
   {
@@ -109,9 +109,20 @@ const AIRPORT_LISTINGS = [
     tag: "Aéroport FEZ",
     pax: "1–4 passagers",
     type: "Berline Confort",
-    priceEur: 60,
-    priceMad: 660,
+    priceEur: 59,
+    priceMad: 649,
     bg: "/img/fleet-scenes/skoda-octavia.webp",
+  },
+  {
+    category: "essaouira",
+    title: "Aéroport d'Essaouira (ESU) → Médina / Hôtel",
+    slug: "essaouira-airport-esu-to-essaouira",
+    tag: "Aéroport ESU",
+    pax: "1–4 passagers",
+    type: "Berline Confort",
+    priceEur: 50,
+    priceMad: 550,
+    bg: "/img/cities/essaouira.jpg",
   },
 ];
 
@@ -149,6 +160,7 @@ export default function FrenchAirportTransfersPage() {
             <button className="filter-btn" data-filter="casablanca">Casablanca (CMN)</button>
             <button className="filter-btn" data-filter="agadir">Agadir (AGA)</button>
             <button className="filter-btn" data-filter="fes">Fès (FEZ)</button>
+            <button className="filter-btn" data-filter="essaouira">Essaouira (ESU)</button>
           </div>
         </div>
       </div>
